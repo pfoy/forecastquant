@@ -1,0 +1,39 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getAllNews, formatShortDate } from '../../lib/content';
+
+const articles = getAllNews();
+---
+
+<BaseLayout
+  title="Weather, Storm, Aurora & Earthquake News"
+  description="Data-driven reporting on severe US winter storms, NOAA warnings, global earthquakes, solar wind telemetry, and weather-driven energy demand."
+>
+  <div class="page-header">
+    <p class="eyebrow">ForecastQuant Newsroom</p>
+    <h1>Weather, Seismic &amp; Space Weather News</h1>
+    <p class="lead">
+      Quantitative reporting anchored directly in NOAA National Weather Service bulletins, USGS seismic feeds, SWPC solar telemetry, and GFS forecast models.
+    </p>
+  </div>
+
+  <div class="grid-3">
+    {articles.map((a) => (
+      <article class="news-card">
+        <a href={`/news/${a.slug}/`}>
+          <img src={a.image} alt={a.imageAlt} width="1200" height="675" loading="lazy" />
+        </a>
+        <div class="news-card-body">
+          <div class="news-meta">
+            <span class="badge badge-accent">{a.category}</span>
+            <span>{formatShortDate(a.publishedAt)}</span>
+            <span>&middot;</span>
+            <span>{a.readTime}</span>
+          </div>
+          <h3><a href={`/news/${a.slug}/`}>{a.title}</a></h3>
+          <p class="news-excerpt">{a.excerpt}</p>
+        </div>
+      </article>
+    ))}
+  </div>
+</BaseLayout>

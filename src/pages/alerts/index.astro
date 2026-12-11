@@ -1,0 +1,149 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import alertsData from '../../data/alerts.json';
+
+const MARINE_CODES = new Set(['PK', 'PZ', 'LS', 'LM', 'LH', 'LE', 'LO', 'AM', 'AN', 'GM', 'PH', 'PM', 'PS']);
+const stateCodeLabel = (code: string) => {
+  const labels: Record<string, string> = {
+    PK: 'Alaska Marine (PK)',
+    PZ: 'Pacific Marine (PZ)',
+    LS: 'Lake Superior (LS)',
+    LM: 'Lake Michigan (LM)',
+    AM: 'Atlantic Marine (AM)',
+    AN: 'NE Atlantic Marine (AN)',
+    GM: 'Gulf Marine (GM)',
+  };
+  return labels[code] || code;
+};
+
+const datasetSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'NOAA National Weather Service Active Severe Weather Alerts',
+  description: 'Live US active severe, extreme, and moderate weather warnings, watches, and advisories from NOAA api.weather.gov.',
+  creator: { '@type': 'Organization', name: 'NOAA National Weather Service' },
+  dateModified: alertsData.fetchedAt,
+};
+---
+
+<BaseLayout
+  title="Live US Severe Weather Alerts"
+  description="Real-time NOAA National Weather Service severe weather warnings, winter storm alerts, flood warnings, and high wind watches across the United States."
+  jsonLd={datasetSchema}
+>
+  <div class="page-header">
+    <p class="eyebrow">Live NOAA / National Weather Service Feed</p>
+    <h1>US Active Severe Weather Alerts</h1>
+    <p class="lead">
+      Monitoring {alertsData.totalActive} active Extreme, Severe, and Moderate weather bulletins directly from the NOAA National Weather Service CAP feed. Updated {alertsData.fetchedAt.replace('T', ' ').replace('Z', ' UTC')}.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Total Active Bulletins</div>
+      <div class="kpi-value">{alertsData.totalActive}</div>
+      <div class="kpi-sub">Extreme, Severe &amp; Moderate</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Severe / Extreme</div>
+      <div class="kpi-value" style="color:var(--severe);">{alertsData.severityCounts.Extreme + alertsData.severityCounts.Severe}</div>
+      <div class="kpi-sub">{alertsData.severityCounts.Extreme} Extreme &middot; {alertsData.severityCounts.Severe} Severe</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Moderate Advisories</div>
+      <div class="kpi-value" style="color:var(--moderate);">{alertsData.severityCounts.Moderate}</div>
+      <div class="kpi-sub">Active watches &amp; advisories</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Top Active Hazard</div>
+      <div class="kpi-value" style="font-size:1.25rem;">{alertsData.topEvents[0]?.event ?? 'Weather Advisory'}</div>
+      <div class="kpi-sub">{alertsData.topEvents[0]?.count ?? 0} active bulletins</div>
+    </div>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card">
+      <h3 style="margin-bottom:12px;">Most Frequent Active Hazard Types</h3>
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        {alertsData.topEvents.slice(0, 8).map((ev) => (
+          <div style="display:flex;justify-content:space-between;align-items:center;font-size:14px;padding-bottom:6px;border-bottom:1px solid var(--border);">
+            <span>{ev.event}</span>
+            <span class="mono" style="font-weight:700;">{ev.count}</span>
+          </div>
+        ))}
+      </div>
+    </div>
+    <div class="card">
+      <h3 style="margin-bottom:12px;">Busiest Forecast Zones &amp; States</h3>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;">
+        {alertsData.topStates.map((st) => (
+          <span class:list={['badge', MARINE_CODES.has(st.state) ? 'badge-cyan' : 'badge-accent']}>
+            {stateCodeLabel(st.state)}: {st.count}
+          </span>
+        ))}
+      </div>
+      <p style="font-size:13px;color:var(--ink-muted);margin:14px 0 0;">
+        Two-letter state abbreviations reflect NWS UGC forecast zones. Blue-cyan badges denote offshore marine or Great Lakes forecast waters.
+      </p>
+    </div>
+  </div>
+
+  <div class="filter-bar">
+    <input id="alert-search" type="search" placeholder="Filter by state (WA, MT, CA, AK), hazard (Flood, Winter, Wind), or area..." />
+    <select id="alert-sev">
+      <option value="ALL">All Severities ({alertsData.alerts.length} shown)</option>
+      <option value="Severe">Severe Only ({alertsData.severityCounts.Severe})</option>
+      <option value="Moderate">Moderate Only</option>
+    </select>
+  </div>
+
+  <div class="table-wrap">
+    <table id="alerts-table">
+      <thead>
+        <tr>
+          <th>Severity</th>
+          <th>Hazard</th>
+          <th>Zones</th>
+          <th>Affected Area &amp; Bulletin</th>
+          <th>Issued By</th>
+        </tr>
+      </thead>
+      <tbody>
+        {alertsData.alerts.map((a) => (
+          <tr data-sev={a.severity} data-text={`${a.event} ${a.area} ${a.states.join(' ')} ${a.sender}`.toLowerCase()}>
+            <td>
+              <span class:list={['badge', a.severity === 'Severe' || a.severity === 'Extreme' ? 'badge-severe' : 'badge-moderate']}>
+                {a.severity}
+              </span>
+            </td>
+            <td style="font-weight:700;min-width:165px;">{a.event}</td>
+            <td class="mono" style="white-space:nowrap;">{a.states.join(', ') || 'US'}</td>
+            <td>
+              <div style="font-weight:600;margin-bottom:3px;">{a.area}</div>
+              <div style="font-size:12.5px;color:var(--ink-muted);">{a.summary}</div>
+            </td>
+            <td style="font-size:13px;color:var(--ink-secondary);min-width:140px;">{a.sender}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <script is:inline>
+    const qInput = document.getElementById('alert-search');
+    const sevSelect = document.getElementById('alert-sev');
+    const rows = Array.from(document.querySelectorAll('#alerts-table tbody tr'));
+    function filterAlerts() {
+      const q = (qInput.value || '').trim().toLowerCase();
+      const sev = sevSelect.value;
+      for (const r of rows) {
+        const matchSev = sev === 'ALL' || r.dataset.sev === sev;
+        const matchQ = !q || (r.dataset.text || '').includes(q);
+        r.style.display = matchSev && matchQ ? '' : 'none';
+      }
+    }
+    qInput.addEventListener('input', filterAlerts);
+    sevSelect.addEventListener('change', filterAlerts);
+  </script>
+</BaseLayout>

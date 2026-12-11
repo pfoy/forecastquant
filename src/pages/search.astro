@@ -1,0 +1,49 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Search ForecastQuant" description="Search ForecastQuant weather news, reference guides, calculators, and live trackers.">
+  <div class="page-header">
+    <p class="eyebrow">Site Search</p>
+    <h1>Search ForecastQuant</h1>
+    <p class="lead">Filter news articles, meteorology guides, interactive calculators, and live NOAA/USGS/SWPC trackers.</p>
+  </div>
+
+  <div class="filter-bar">
+    <input id="site-search-input" type="search" placeholder="Search aurora, earthquake, wind chill, HDD, winter storm, Kp..." autofocus />
+  </div>
+  <div id="site-search-results" class="grid-2"></div>
+
+  <script is:inline>
+    const input = document.getElementById('site-search-input');
+    const resultsEl = document.getElementById('site-search-results');
+    let docs = [];
+
+    fetch('/search-index.json')
+      .then((r) => r.json())
+      .then((data) => {
+        docs = data;
+        render('');
+      });
+
+    function render(q) {
+      const term = (q || '').trim().toLowerCase();
+      const matches = !term
+        ? docs.slice(0, 12)
+        : docs.filter((d) => (d.title + ' ' + d.excerpt + ' ' + d.type).toLowerCase().includes(term));
+
+      if (!matches.length) {
+        resultsEl.innerHTML = '<div class="card"><p style="margin:0;">No matching pages found. Try another keyword.</p></div>';
+        return;
+      }
+      resultsEl.innerHTML = matches
+        .map(
+          (m) =>
+            `<div class="card"><span class="badge badge-accent" style="margin-bottom:8px;">${m.type}</span><h3><a href="${m.url}" style="color:var(--ink);">${m.title}</a></h3><p style="font-size:14px;color:var(--ink-secondary);margin:6px 0 0;">${m.excerpt}</p></div>`
+        )
+        .join('');
+    }
+
+    input.addEventListener('input', (e) => render(e.target.value));
+  </script>
+</BaseLayout>

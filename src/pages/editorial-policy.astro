@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { EDITORIAL_EMAIL } from '../config';
+---
+
+<BaseLayout title="Editorial Policy" description="ForecastQuant editorial standards, primary-source verification rules, and correction procedures.">
+  <div class="article-wrap">
+    <p class="eyebrow">Editorial Standards</p>
+    <h1>Editorial Policy &amp; Corrections</h1>
+    <div class="prose">
+      <p>
+        ForecastQuant prioritizes primary-source meteorological and geophysical records over secondary speculation. Every news article cites the underlying NOAA, NWS, USGS, or SWPC observation window, measurement unit, and geographic scope.
+      </p>
+      <p>
+        ForecastQuant is an informational data publication and is not an official government warning authority. During life-threatening weather or seismic emergencies, always follow official directives from the National Weather Service, local emergency managers, and civil defense agencies.
+      </p>
+      <p>
+        Spot a factual error or outdated telemetry reading? Email <a href={`mailto:${EDITORIAL_EMAIL}`}>{EDITORIAL_EMAIL}</a> with the article URL and source link; verified corrections are logged promptly.
+      </p>
+    </div>
+  </div>
+</BaseLayout>

@@ -1,0 +1,103 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_NAME, SITE_URL } from '../../config';
+import { getAllNews, formatShortDate, type NewsArticle } from '../../lib/content';
+
+export function getStaticPaths() {
+  return getAllNews().map((article) => ({
+    params: { slug: article.slug },
+    props: { article },
+  }));
+}
+
+interface Props {
+  article: NewsArticle;
+}
+
+const { article } = Astro.props;
+const related = getAllNews().filter((a) => a.slug !== article.slug).slice(0, 3);
+
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'NewsArticle',
+  headline: article.title,
+  description: article.excerpt,
+  datePublished: article.publishedAt,
+  dateModified: article.publishedAt,
+  image: [`${SITE_URL}${article.image}`],
+  author: { '@type': 'Organization', name: article.author },
+  publisher: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL },
+  mainEntityOfPage: `${SITE_URL}/news/${article.slug}/`,
+};
+---
+
+<BaseLayout
+  title={article.title}
+  description={article.excerpt}
+  ogImage={article.image}
+  ogType="article"
+  jsonLd={articleSchema}
+>
+  <article class="article-wrap">
+    <p class="eyebrow"><a href="/news/">News</a> / {article.category}</p>
+    <h1>{article.title}</h1>
+    <div class="news-meta" style="margin-bottom:14px;">
+      <span>By {article.author}</span>
+      <span>&middot;</span>
+      <time datetime={article.publishedAt}>{formatShortDate(article.publishedAt)}</time>
+      <span>&middot;</span>
+      <span>{article.readTime}</span>
+    </div>
+
+    <img class="article-hero" src={article.image} alt={article.imageAlt} width="1200" height="675" />
+
+    <div class="takeaway-box">
+      <div class="kpi-label" style="margin-bottom:8px;color:var(--accent);">Key Telemetry Takeaways</div>
+      <ul style="margin:0;padding-left:18px;font-size:15px;">
+        {article.keyTakeaways.map((t) => (
+          <li style="margin-bottom:6px;">{t}</li>
+        ))}
+      </ul>
+    </div>
+
+    <div class="prose">
+      {article.body.map((p) => (
+        <p>{p}</p>
+      ))}
+    </div>
+
+    {article.sources.length > 0 && (
+      <div class="card" style="margin-top:28px;">
+        <h3 style="margin-bottom:8px;">Primary Data Sources</h3>
+        <ul style="margin:0;padding-left:18px;font-size:14px;">
+          {article.sources.map((s) => (
+            <li style="margin-bottom:5px;">
+              <a href={s.url} target="_blank" rel="noopener noreferrer">{s.label}</a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    )}
+  </article>
+
+  <div class="section-head">
+    <h2>More From ForecastQuant Newsroom</h2>
+    <a href="/news/" class="section-link">All Articles &rarr;</a>
+  </div>
+  <div class="grid-3">
+    {related.map((r) => (
+      <article class="news-card">
+        <a href={`/news/${r.slug}/`}>
+          <img src={r.image} alt={r.imageAlt} width="1200" height="675" loading="lazy" />
+        </a>
+        <div class="news-card-body">
+          <div class="news-meta">
+            <span class="badge badge-accent">{r.category}</span>
+            <span>{formatShortDate(r.publishedAt)}</span>
+          </div>
+          <h3><a href={`/news/${r.slug}/`}>{r.title}</a></h3>
+        </div>
+      </article>
+    ))}
+  </div>
+</BaseLayout>

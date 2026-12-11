@@ -1,0 +1,90 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Hurricane Wind, Barometric Pressure & Surge Calculator"
+  description="Convert storm sustained wind speeds across mph, knots, and km/h, map Saffir-Simpson categories, kinetic wind pressure (psf), and typical central pressure."
+>
+  <div class="page-header">
+    <p class="eyebrow">Severe Storm Physics Calculator</p>
+    <h1>Storm Wind, Pressure &amp; Kinetic Force Calculator</h1>
+    <p class="lead">
+      Wind load scales with the square of velocity (<code>P = 0.00256 &times; V<sup>2</sup></code> in psf). Enter 1-minute sustained wind speed to see Saffir-Simpson classification, structural wind pressure, and typical central barometric pressure.
+    </p>
+  </div>
+
+  <div class="calc-grid">
+    <div class="card">
+      <h3 style="margin-bottom:14px;">Cyclone / Gale Inputs</h3>
+      <div class="field">
+        <label for="windVal">1-Minute Sustained Wind Speed</label>
+        <input id="windVal" type="number" value="115" min="10" max="220" step="1" />
+      </div>
+      <div class="field">
+        <label for="windUnit">Input Unit</label>
+        <select id="windUnit">
+          <option value="mph">Miles per Hour (mph)</option>
+          <option value="kt">Knots (kt)</option>
+          <option value="kmh">Kilometers per Hour (km/h)</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="result-panel">
+      <div class="kpi-label">Saffir-Simpson / Marine Classification</div>
+      <div class="result-big" id="out-cat">Category 3</div>
+      <div class="result-row">
+        <span>Speed (mph / kt / km/h)</span>
+        <span id="out-speeds">115 mph / 100 kt / 185 km/h</span>
+      </div>
+      <div class="result-row">
+        <span>Dynamic Wind Pressure</span>
+        <span id="out-psf">33.9 psf</span>
+      </div>
+      <div class="result-row">
+        <span>Force vs. 50 mph Gale</span>
+        <span id="out-mult">5.29x</span>
+      </div>
+      <div class="result-row">
+        <span>Typical Central Pressure</span>
+        <span id="out-pres">945 to 964 hPa</span>
+      </div>
+    </div>
+  </div>
+
+  <script is:inline>
+    const valEl = document.getElementById('windVal');
+    const unitEl = document.getElementById('windUnit');
+
+    function calcStorm() {
+      const raw = Math.max(0, parseFloat(valEl.value) || 0);
+      const u = unitEl.value;
+      const mph = u === 'mph' ? raw : u === 'kt' ? raw * 1.15078 : raw * 0.621371;
+      const kt = mph / 1.15078;
+      const kmh = mph * 1.60934;
+      const psf = 0.00256 * mph * mph;
+      const mult = (mph * mph) / (50 * 50);
+
+      let cat = 'Sub-Gale Breeze';
+      let pres = '1008+ hPa';
+      if (mph >= 157) { cat = 'Category 5 Major Hurricane'; pres = '< 920 hPa'; }
+      else if (mph >= 130) { cat = 'Category 4 Major Hurricane'; pres = '920 to 944 hPa'; }
+      else if (mph >= 111) { cat = 'Category 3 Major Hurricane'; pres = '945 to 964 hPa'; }
+      else if (mph >= 96) { cat = 'Category 2 Hurricane'; pres = '965 to 979 hPa'; }
+      else if (mph >= 74) { cat = 'Category 1 Hurricane'; pres = '980 to 994 hPa'; }
+      else if (mph >= 55) { cat = 'Storm Warning / Strong TS'; pres = '990 to 1000 hPa'; }
+      else if (mph >= 39) { cat = 'Gale / Tropical Storm'; pres = '996 to 1005 hPa'; }
+
+      document.getElementById('out-cat').textContent = cat;
+      document.getElementById('out-speeds').textContent =
+        Math.round(mph) + ' mph / ' + Math.round(kt) + ' kt / ' + Math.round(kmh) + ' km/h';
+      document.getElementById('out-psf').textContent = psf.toFixed(1) + ' psf';
+      document.getElementById('out-mult').textContent = mult.toFixed(2) + 'x';
+      document.getElementById('out-pres').textContent = pres;
+    }
+
+    [valEl, unitEl].forEach((el) => el.addEventListener('input', calcStorm));
+    calcStorm();
+  </script>
+</BaseLayout>

@@ -1,0 +1,98 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Heating & Cooling Degree Days (HDD / CDD) Utility Calculator"
+  description="Calculate official NOAA 65 F base Heating Degree Days (HDD) and Cooling Degree Days (CDD) and convert monthly thermal load into estimated electricity or gas costs."
+>
+  <div class="page-header">
+    <p class="eyebrow">Energy Weather Calculator</p>
+    <h1>Heating &amp; Cooling Degree Days (HDD / CDD)</h1>
+    <p class="lead">
+      Utilities, natural gas traders, and HVAC engineers measure weather-driven energy load using the 65 F NOAA degree-day base. Enter daily highs and lows to model monthly demand and bill impact.
+    </p>
+  </div>
+
+  <div class="calc-grid">
+    <div class="card">
+      <h3 style="margin-bottom:14px;">Temperature &amp; Utility Rate Inputs</h3>
+      <div class="field">
+        <label for="tmax">Daily High Temperature (&deg;F)</label>
+        <input id="tmax" type="number" value="42" step="1" />
+      </div>
+      <div class="field">
+        <label for="tmin">Daily Low Temperature (&deg;F)</label>
+        <input id="tmin" type="number" value="28" step="1" />
+      </div>
+      <div class="field">
+        <label for="days">Billing Period Length (Days)</label>
+        <input id="days" type="number" value="30" min="1" max="365" step="1" />
+      </div>
+      <div class="field">
+        <label for="costPerDD">Household Energy Sensitivity ($ per Degree Day)</label>
+        <input id="costPerDD" type="number" value="0.22" min="0.05" max="2.0" step="0.01" />
+      </div>
+    </div>
+
+    <div class="result-panel">
+      <div class="kpi-label">Daily Mean / Degree Days</div>
+      <div class="result-big" id="out-dd">30.0 HDD</div>
+      <div class="result-row">
+        <span>Daily Mean Temperature</span>
+        <span id="out-mean">35.0 &deg;F</span>
+      </div>
+      <div class="result-row">
+        <span>Period Cumulative Load</span>
+        <span id="out-cum">900 HDD</span>
+      </div>
+      <div class="result-row">
+        <span>Estimated Weather-Driven Bill</span>
+        <span id="out-bill">$198.00</span>
+      </div>
+      <div class="result-row">
+        <span>Grid Demand Regime</span>
+        <span id="out-regime">Heavy Winter Heating Load</span>
+      </div>
+    </div>
+  </div>
+
+  <script is:inline>
+    const tmaxEl = document.getElementById('tmax');
+    const tminEl = document.getElementById('tmin');
+    const daysEl = document.getElementById('days');
+    const rateEl = document.getElementById('costPerDD');
+
+    function calcDD() {
+      const tmax = parseFloat(tmaxEl.value) || 0;
+      const tmin = parseFloat(tminEl.value) || 0;
+      const days = Math.max(1, parseFloat(daysEl.value) || 30);
+      const rate = Math.max(0, parseFloat(rateEl.value) || 0.22);
+
+      const mean = (tmax + tmin) / 2;
+      const hdd = Math.max(0, 65 - mean);
+      const cdd = Math.max(0, mean - 65);
+      const isHeating = hdd >= cdd;
+      const dailyDD = isHeating ? hdd : cdd;
+      const label = isHeating ? 'HDD' : 'CDD';
+      const cumDD = dailyDD * days;
+      const bill = cumDD * rate;
+
+      let regime = 'Mild Shoulder Season';
+      if (hdd >= 35) regime = 'Extreme Arctic Heating Demand';
+      else if (hdd >= 20) regime = 'Heavy Winter Heating Load';
+      else if (hdd >= 8) regime = 'Moderate Heating Load';
+      else if (cdd >= 18) regime = 'Peak Summer AC Grid Stress';
+      else if (cdd >= 8) regime = 'Moderate Cooling Load';
+
+      document.getElementById('out-dd').textContent = dailyDD.toFixed(1) + ' ' + label;
+      document.getElementById('out-mean').textContent = mean.toFixed(1) + ' °F';
+      document.getElementById('out-cum').textContent = Math.round(cumDD).toLocaleString() + ' ' + label;
+      document.getElementById('out-bill').textContent = '$' + bill.toFixed(2);
+      document.getElementById('out-regime').textContent = regime;
+    }
+
+    [tmaxEl, tminEl, daysEl, rateEl].forEach((el) => el.addEventListener('input', calcDD));
+    calcDD();
+  </script>
+</BaseLayout>

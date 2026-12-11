@@ -1,0 +1,50 @@
+import type { APIRoute } from 'astro';
+import { SITE_URL, CALCULATORS } from '../config';
+import { getAllNews, getAllGuides } from '../lib/content';
+
+export const GET: APIRoute = () => {
+  const today = new Date().toISOString().slice(0, 10);
+  const staticUrls = [
+    '/',
+    '/alerts/',
+    '/earthquakes/',
+    '/space-weather/',
+    '/cities/',
+    '/calculators/',
+    '/news/',
+    '/guides/',
+    '/about/',
+    '/methodology/',
+    '/editorial-policy/',
+    '/contact/',
+    '/privacy/',
+    '/terms/',
+    '/search/',
+  ];
+
+  const calcUrls = CALCULATORS.map((c) => `/calculators/${c.slug}/`);
+  const newsUrls = getAllNews().map((n) => ({
+    path: `/news/${n.slug}/`,
+    lastmod: n.publishedAt.slice(0, 10),
+  }));
+  const guideUrls = getAllGuides().map((g) => ({
+    path: `/guides/${g.slug}/`,
+    lastmod: g.updatedAt.slice(0, 10),
+  }));
+
+  const entries = [
+    ...staticUrls.map((p) => ({ path: p, lastmod: today })),
+    ...calcUrls.map((p) => ({ path: p, lastmod: today })),
+    ...newsUrls,
+    ...guideUrls,
+  ];
+
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${entries
+  .map((e) => `  <url><loc>${SITE_URL}${e.path}</loc><lastmod>${e.lastmod}</lastmod></url>`)
+  .join('\n')}
+</urlset>`;
+
+  return new Response(xml, { headers: { 'Content-Type': 'application/xml; charset=utf-8' } });
+};

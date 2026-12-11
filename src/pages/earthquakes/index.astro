@@ -1,0 +1,126 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import quakesData from '../../data/earthquakes.json';
+
+const datasetSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'USGS Global M4.5+ Earthquake Monitor (7-Day Feed)',
+  description: 'Global seismic events of Magnitude 4.5 and above recorded by the USGS Earthquake Hazards Program over the past 7 days.',
+  creator: { '@type': 'Organization', name: 'U.S. Geological Survey' },
+  dateModified: quakesData.fetchedAt,
+};
+
+const magBadge = (m: number) => {
+  if (m >= 6.0) return 'badge-severe';
+  if (m >= 5.0) return 'badge-moderate';
+  return 'badge-accent';
+};
+---
+
+<BaseLayout
+  title="Live Global Earthquake Monitor (M4.5+)"
+  description="Real-time USGS global M4.5+ earthquake tracker with moment magnitude, focal depth, coordinates, tsunami flags, and seismic energy calculator."
+  jsonLd={datasetSchema}
+>
+  <div class="page-header">
+    <p class="eyebrow">Live USGS Earthquake Hazards Program Feed</p>
+    <h1>Global M4.5+ Earthquake Monitor</h1>
+    <p class="lead">
+      Tracking {quakesData.totalCount} global seismic events of Magnitude 4.5 or higher over the last 7 days from the U.S. Geological Survey. Updated {quakesData.fetchedAt.replace('T', ' ').replace('Z', ' UTC')}.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">7-Day M4.5+ Quakes</div>
+      <div class="kpi-value">{quakesData.totalCount}</div>
+      <div class="kpi-sub">USGS global seismic feed</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Strongest Event</div>
+      <div class="kpi-value" style="color:var(--severe);">M{quakesData.maxQuake?.mag ?? '0.0'}</div>
+      <div class="kpi-sub">{quakesData.maxQuake?.place ?? 'Global'}</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">M5.0+ / M6.0+ Split</div>
+      <div class="kpi-value">{quakesData.m5PlusCount} / {quakesData.m6PlusCount}</div>
+      <div class="kpi-sub">M5+ moderate to M6+ strong</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Mean Focal Depth</div>
+      <div class="kpi-value">{quakesData.avgDepthKm} km</div>
+      <div class="kpi-sub">{quakesData.tsunamiFlagged} tsunami-flagged event(s)</div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:22px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;">
+    <div>
+      <h3 style="margin-bottom:4px;">Compare Earthquake Energy Release</h3>
+      <p style="margin:0;font-size:14px;color:var(--ink-secondary);">
+        A single whole-number jump on the Moment Magnitude scale releases 31.6x more seismic energy. Run exact comparisons with our interactive calculator.
+      </p>
+    </div>
+    <a href="/calculators/earthquake-energy/" class="btn">Open Energy Calculator &rarr;</a>
+  </div>
+
+  <div class="filter-bar">
+    <input id="quake-search" type="search" placeholder="Search region (Fiji, Indonesia, Japan, Alaska, Chile, Philippines)..." />
+    <select id="quake-mag">
+      <option value="4.5">M4.5+ (All {quakesData.earthquakes.length} shown)</option>
+      <option value="5.0">M5.0+ Only ({quakesData.m5PlusCount})</option>
+      <option value="6.0">M6.0+ Only ({quakesData.m6PlusCount})</option>
+    </select>
+  </div>
+
+  <div class="table-wrap">
+    <table id="quakes-table">
+      <thead>
+        <tr>
+          <th>Mag</th>
+          <th>Location</th>
+          <th class="num">Depth</th>
+          <th>Coordinates</th>
+          <th>UTC Time</th>
+          <th>Flags</th>
+        </tr>
+      </thead>
+      <tbody>
+        {quakesData.earthquakes.map((q) => (
+          <tr data-mag={q.mag} data-place={q.place.toLowerCase()}>
+            <td>
+              <span class:list={['badge', magBadge(q.mag)]}>M{q.mag.toFixed(1)}</span>
+            </td>
+            <td style="font-weight:600;">
+              <a href={q.url} target="_blank" rel="noopener noreferrer">{q.place}</a>
+            </td>
+            <td class="num">{q.depthKm.toFixed(1)} km</td>
+            <td class="mono" style="font-size:12.5px;white-space:nowrap;">{q.lat.toFixed(2)}, {q.lon.toFixed(2)}</td>
+            <td class="mono" style="font-size:12.5px;white-space:nowrap;">{q.time.replace('T', ' ').replace('Z', '')}</td>
+            <td>
+              {q.tsunami > 0 ? <span class="badge badge-severe">Tsunami Flag</span> : <span class="badge badge-ok">Normal</span>}
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <script is:inline>
+    const searchEl = document.getElementById('quake-search');
+    const magEl = document.getElementById('quake-mag');
+    const qRows = Array.from(document.querySelectorAll('#quakes-table tbody tr'));
+    function filterQuakes() {
+      const term = (searchEl.value || '').trim().toLowerCase();
+      const minM = parseFloat(magEl.value || '4.5');
+      for (const r of qRows) {
+        const m = parseFloat(r.dataset.mag || '0');
+        const okMag = m >= minM;
+        const okTerm = !term || (r.dataset.place || '').includes(term);
+        r.style.display = okMag && okTerm ? '' : 'none';
+      }
+    }
+    searchEl.addEventListener('input', filterQuakes);
+    magEl.addEventListener('change', filterQuakes);
+  </script>
+</BaseLayout>

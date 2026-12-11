@@ -1,0 +1,68 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_NAME, SITE_URL } from '../../config';
+import { getAllGuides, type GuideArticle } from '../../lib/content';
+
+export function getStaticPaths() {
+  return getAllGuides().map((guide) => ({
+    params: { slug: guide.slug },
+    props: { guide },
+  }));
+}
+
+interface Props {
+  guide: GuideArticle;
+}
+
+const { guide } = Astro.props;
+const guideSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: guide.title,
+  description: guide.excerpt,
+  datePublished: guide.updatedAt,
+  dateModified: guide.updatedAt,
+  image: [`${SITE_URL}${guide.image}`],
+  publisher: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL },
+};
+---
+
+<BaseLayout
+  title={guide.title}
+  description={guide.excerpt}
+  ogImage={guide.image}
+  ogType="article"
+  jsonLd={guideSchema}
+>
+  <article class="article-wrap">
+    <p class="eyebrow"><a href="/guides/">Guides</a> / {guide.category}</p>
+    <h1>{guide.title}</h1>
+    <div class="news-meta" style="margin-bottom:14px;">
+      <span>Updated {guide.updatedAt}</span>
+      <span>&middot;</span>
+      <span>{guide.readTime}</span>
+    </div>
+
+    <img class="article-hero" src={guide.image} alt={guide.imageAlt} width="1200" height="675" />
+
+    <div class="grid-3" style="margin-bottom:24px;">
+      {guide.keyFacts.map((f) => (
+        <div class="kpi-card">
+          <div class="kpi-label">{f.label}</div>
+          <div class="kpi-value" style="font-size:1.15rem;">{f.value}</div>
+        </div>
+      ))}
+    </div>
+
+    <div class="prose">
+      {guide.sections.map((sec) => (
+        <>
+          <h2>{sec.heading}</h2>
+          {sec.paragraphs.map((p) => (
+            <p>{p}</p>
+          ))}
+        </>
+      ))}
+    </div>
+  </article>
+</BaseLayout>

@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Data Methodology" description="How ForecastQuant ingests NOAA NWS, USGS, SWPC, and GFS meteorological telemetry and computes calculator outputs.">
+  <div class="article-wrap">
+    <p class="eyebrow">Methodology</p>
+    <h1>Data &amp; Calculation Methodology</h1>
+    <div class="prose">
+      <h2>Primary Telemetry Pipelines</h2>
+      <ul>
+        <li><strong>NOAA / National Weather Service Alerts:</strong> Pulled directly from <code>api.weather.gov/alerts/active</code> filtered to actual Extreme, Severe, and Moderate bulletins with full NWS UGC zone parsing.</li>
+        <li><strong>USGS Global Earthquakes:</strong> Pulled from the official USGS Earthquake Hazards Program 7-day M4.5+ GeoJSON feed with moment magnitude, focal depth (km), coordinates, and tsunami flag status.</li>
+        <li><strong>NOAA SWPC Space Weather:</strong> Ingested from NOAA Space Weather Prediction Center Planetary Kp 3-hour telemetry, NOAA R/S/G 3-day scales, DSCOVR/ACE solar wind proton speed, IMF Bt/Bz, and F10.7 solar radio flux.</li>
+        <li><strong>US Metro Degree Days:</strong> Derived from NOAA GFS forecast outputs across 20 major US metropolitan stations using the standard 65 F NOAA HDD/CDD base.</li>
+      </ul>
+      <h2>Calculator Equations</h2>
+      <p>
+        Thermal risk outputs implement the official NOAA NWS Wind Chill equation and Rothfusz multiple-regression Heat Index formula. Seismic comparisons apply the Gutenberg-Richter radiated energy scaling relation (10<sup>1.5</sup> energy multiplier per whole magnitude step). Wind pressure calculations use standard aerodynamic dynamic pressure (0.00256 * V<sup>2</sup> in psf).
+      </p>
+    </div>
+  </div>
+</BaseLayout>

@@ -1,0 +1,188 @@
+[
+  {
+    "slug": "how-to-read-noaa-nws-watch-advisory-warning-hierarchy",
+    "title": "How to Read NOAA NWS Alerts: Advisory vs. Watch vs. Warning",
+    "category": "Severe Weather",
+    "updatedAt": "2026-12-11",
+    "readTime": "5 min read",
+    "image": "/images/winter-storm.jpg",
+    "imageAlt": "Deep snow accumulation along a highway after a winter storm warning",
+    "excerpt": "A quantitative breakdown of NOAA's Common Alerting Protocol (CAP) severity tiers, lead times, and how NWS forecast offices classify land vs. marine hazards.",
+    "keyFacts": [
+      { "label": "Primary Feed", "value": "NOAA CAP v1.2 API" },
+      { "label": "Top Severity Tier", "value": "Extreme / Severe" },
+      { "label": "Forecast Offices", "value": "122 US WFOs" }
+    ],
+    "sections": [
+      {
+        "heading": "The Three Core NWS Escalation Tiers",
+        "paragraphs": [
+          "The National Weather Service organizes weather hazards into three operational tiers: Advisories, Watches, and Warnings. An Advisory signals nuisance or moderate conditions (such as 2 to 4 inches of snow or brisk winds) that require extra caution but do not meet life-threatening thresholds.",
+          "A Watch means atmospheric ingredients are favorable for dangerous weather within the next 12 to 48 hours. A Warning means hazardous weather is either occurring right now, imminent on radar, or forecast with high confidence (typically 80% or higher), demanding immediate protective action."
+        ]
+      },
+      {
+        "heading": "How CAP Severity Tags Map to Risk",
+        "paragraphs": [
+          "In NOAA's machine-readable Common Alerting Protocol (CAP) feed used by ForecastQuant, every bulletin carries both a severity field (Extreme, Severe, Moderate, Minor) and urgency/certainty metadata. Tornado Emergencies, Flash Flood Emergencies, and Extreme Wind Warnings trigger the Extreme tier, while standard Winter Storm Warnings, Flood Warnings, and High Wind Warnings populate the Severe tier.",
+          "Separating land UGC zones (two-letter state codes like WA, MT, CA) from marine zones (PK for Alaska offshore waters, LS for Lake Superior, AM for Atlantic coastal waters) prevents offshore gale bursts from distorting inland population-risk dashboards."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "kp-index-and-imf-bz-guide-to-forecasting-northern-lights",
+    "title": "Planetary Kp Index & IMF Bz: A Quantitative Guide to Forecasting Auroras",
+    "category": "Space Weather",
+    "updatedAt": "2026-12-11",
+    "readTime": "6 min read",
+    "image": "/images/aurora-borealis.jpg",
+    "imageAlt": "Bright green aurora borealis arc glowing over dark northern peaks",
+    "excerpt": "Why solar wind speed alone is not enough for mid-latitude Northern Lights, and how southward Bz magnetic reconnection drives G1 to G5 geomagnetic storms.",
+    "keyFacts": [
+      { "label": "Storm Threshold", "value": "Kp 5.0 (G1 Storm)" },
+      { "label": "Key Coupling Metric", "value": "Southward Bz (< -5 nT)" },
+      { "label": "Cadence", "value": "3-Hour Planetary Index" }
+    ],
+    "sections": [
+      {
+        "heading": "What the Planetary Kp Index Measures",
+        "paragraphs": [
+          "The Planetary K-index (Kp) quantifies global geomagnetic field disturbance on a quasi-logarithmic scale from 0 (dead quiet) to 9 (extreme G5 storm), averaged every three hours from a network of ground magnetometers. Values from 0 to 3 represent quiet to unsettled conditions where the auroral oval stays locked near high polar latitudes.",
+          "Once Kp hits 5 (NOAA G1 Minor Storm), the auroral oval expands equatorward enough to reach the northern tier of the contiguous United States, Scotland, and southern Scandinavia. Extreme G4 and G5 events (Kp 8 to 9) can push visible auroras below 40 degrees North."
+        ]
+      },
+      {
+        "heading": "Why IMF Bz Is the Real Trigger",
+        "paragraphs": [
+          "Experienced aurora forecasters watch real-time L1 satellite telemetry (DSCOVR and ACE, stationed roughly 1 million miles upstream from Earth) for 15 to 45 minutes of advance warning. Two metrics matter most: solar wind proton speed (above 500 km/s is elevated) and the north-south component of the Interplanetary Magnetic Field, known as Bz.",
+          "Earth's own magnetic field points northward at the magnetopause. When incoming solar wind carries a northward (+Bz) field, the fields repel and auroras remain muted even at 450 km/s wind speeds. When Bz flips sharply southward (-5 nT to -20 nT), magnetic reconnection opens the magnetosphere and unleashes intense substorms."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "heating-and-cooling-degree-days-hdd-cdd-explained",
+    "title": "Heating & Cooling Degree Days (HDD / CDD): How Weather Moves Energy Markets",
+    "category": "Energy Weather",
+    "updatedAt": "2026-12-11",
+    "readTime": "5 min read",
+    "image": "/images/power-grid-weather.jpg",
+    "imageAlt": "Electrical power transmission towers against a cold winter evening sky",
+    "excerpt": "How NOAA's 65 F base degree-day formula converts daily high and low temperatures into natural gas storage draws, power grid load, and household utility bills.",
+    "keyFacts": [
+      { "label": "Standard US Base", "value": "65 F (18.3 C)" },
+      { "label": "Formula", "value": "|65 - Mean Temp|" },
+      { "label": "Primary Users", "value": "Utilities & Gas Desks" }
+    ],
+    "sections": [
+      {
+        "heading": "Calculating Daily HDD and CDD",
+        "paragraphs": [
+          "NOAA defines daily mean temperature as the arithmetic average of the 24-hour maximum and minimum temperature: (T_max + T_min) / 2. If that mean sits below 65 F, the difference equals Heating Degree Days (HDD). If it rises above 65 F, the difference equals Cooling Degree Days (CDD).",
+          "For example, a winter day with a high of 40 F and a low of 20 F has a mean of 30 F, generating 35 HDD and 0 CDD. A summer day with a high of 94 F and a low of 76 F has a mean of 85 F, generating 20 CDD and 0 HDD."
+        ]
+      },
+      {
+        "heading": "Translating Degree Days Into Energy Demand",
+        "paragraphs": [
+          "Degree days are additive across weeks, billing cycles, and winter seasons. Because residential furnaces, heat pumps, and central air conditioners run roughly in proportion to the indoor-outdoor temperature gap, utilities and Henry Hub natural gas traders track population-weighted Gas-Weighted Degree Days (GWDD) daily.",
+          "Comparing actual cumulative HDD against the 30-year NOAA climate normal immediately reveals whether a winter cold snap is pulling natural gas inventories down faster than historical averages."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "usgs-moment-magnitude-scale-and-earthquake-depth-explained",
+    "title": "USGS Moment Magnitude (Mw) and Focal Depth: Why M6.4 Can Feel Lighter Than M5.5",
+    "category": "Seismology",
+    "updatedAt": "2026-12-11",
+    "readTime": "5 min read",
+    "image": "/images/seismic-fault.jpg",
+    "imageAlt": "Exposed geological ridge along an active crustal earthquake fault",
+    "excerpt": "Understanding the logarithmic 31.6x energy step of Moment Magnitude and why shallow 10 km crustal quakes cause far greater surface intensity than 550 km slab ruptures.",
+    "keyFacts": [
+      { "label": "Amplitude Step (+1.0)", "value": "10x Wave Height" },
+      { "label": "Energy Step (+1.0)", "value": "31.62x Energy" },
+      { "label": "Shallow Threshold", "value": "< 70 km Depth" }
+    ],
+    "sections": [
+      {
+        "heading": "Why Seismologists Replaced the Richter Scale",
+        "paragraphs": [
+          "Modern USGS catalogs use Moment Magnitude (Mw) rather than the original 1935 Richter local scale (ML), which saturates above M6.5 and underestimates giant megathrust ruptures. Moment Magnitude directly measures physical seismic moment: rock rigidity multiplied by fault rupture area and average slip distance.",
+          "Because the scale is base-10 logarithmic, increasing magnitude by +1.0 multiplies recorded seismic wave amplitude by 10x and total radiated energy by 10^1.5, or approximately 31.62x. A +2.0 jump (such as M5.0 to M7.0) unleashes 1,000 times more seismic energy."
+        ]
+      },
+      {
+        "heading": "Focal Depth Governs Surface Damage",
+        "paragraphs": [
+          "Magnitude alone never predicts destruction. Earthquakes are classified as shallow (0 to 70 km), intermediate (70 to 300 km), or deep-focus (300 to 700 km). Deep subduction-slab events like M6+ quakes 570 km beneath Fiji travel hundreds of kilometers through attenuating mantle rock before reaching people.",
+          "By contrast, a shallow M5.5 to M6.2 rupture 8 to 15 km beneath an urban sedimentary basin delivers violent Peak Ground Acceleration (PGA) directly into buildings."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "saffir-simpson-hurricane-scale-and-squared-wind-pressure",
+    "title": "Saffir-Simpson Hurricane Scale & Squared Wind Force Physics",
+    "category": "Severe Storms",
+    "updatedAt": "2026-12-11",
+    "readTime": "5 min read",
+    "image": "/images/hurricane-eye.jpg",
+    "imageAlt": "Orbital photograph of a powerful tropical cyclone eye wall",
+    "excerpt": "Why Category 5 winds carry more than four times the aerodynamic load of a Category 1 storm, and why storm surge depends on basin bathymetry as much as peak gusts.",
+    "keyFacts": [
+      { "label": "Cat 1 Threshold", "value": "74 mph (64 kt)" },
+      { "label": "Major Hurricane", "value": "Cat 3+ (111+ mph)" },
+      { "label": "Pressure Formula", "value": "0.00256 * V^2 psf" }
+    ],
+    "sections": [
+      {
+        "heading": "Nonlinear Structural Wind Loads",
+        "paragraphs": [
+          "The Saffir-Simpson Hurricane Wind Scale classifies tropical cyclones from Category 1 (74 to 95 mph 1-minute sustained winds) up to Category 5 (157 mph or higher). Because aerodynamic drag scales with the square of wind velocity, structural stress rises far faster than the category number suggests.",
+          "At 75 mph (Category 1), dynamic wind pressure is roughly 14.4 pounds per square foot (psf). At 157 mph (Category 5 threshold), pressure leaps to 63.1 psf, over 4.3 times the lateral force pushing against walls, roof decking, and electrical towers."
+        ]
+      },
+      {
+        "heading": "Why Storm Surge Breaks Category Rules",
+        "paragraphs": [
+          "Historically, coastal storm surge accounts for the majority of hurricane fatalities. Surge height is not solely a function of peak wind speed; it depends heavily on storm radius (wind field diameter), forward speed, tide timing, and the slope of the offshore continental shelf.",
+          "A wide Category 2 storm pushing water over a shallow Gulf shelf can generate a larger, deadlier surge than a compact Category 4 cyclone hitting a steep deep-water coastline."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "wind-chill-and-heat-index-equations-explained",
+    "title": "NWS Wind Chill & Rothfusz Heat Index: How Apparent Temperature Works",
+    "category": "Thermal Risk",
+    "updatedAt": "2026-12-11",
+    "readTime": "5 min read",
+    "image": "/images/severe-thunderstorm.jpg",
+    "imageAlt": "Intense convective storm front advancing across coastal skies",
+    "excerpt": "The physics of convective heat loss in winter windstorms and evaporative cooling limits in humid summer heatwaves.",
+    "keyFacts": [
+      { "label": "Wind Chill Window", "value": "<= 50 F & >= 3 mph" },
+      { "label": "Heat Index Window", "value": ">= 80 F" },
+      { "label": "Frostbite Danger", "value": "<= -18 F (30 min)" }
+    ],
+    "sections": [
+      {
+        "heading": "How Wind Accelerates Heat Loss",
+        "paragraphs": [
+          "In still cold air, the human body maintains a thin insulating boundary layer of warm air right against the skin. Moving wind strips that boundary layer away, accelerating convective heat transfer and driving exposed skin temperature rapidly toward ambient air temperature.",
+          "NOAA's official Wind Chill equation models facial heat transfer at a walking speed of 3 mph and wind measured at a 5-foot height. Note that wind chill cannot cool inanimate objects like car engines or water pipes below actual air temperature, though it does speed up how fast they reach freezing."
+        ]
+      },
+      {
+        "heading": "Humidity and Evaporative Cooling Limits",
+        "paragraphs": [
+          "In hot weather, the body cools itself primarily by evaporating sweat. As relative humidity climbs, the vapor pressure gradient narrows and sweat evaporates far more slowly, causing core body temperature to rise.",
+          "The NWS Rothfusz Heat Index equation translates dry-bulb temperature and relative humidity into an equivalent shaded apparent temperature. Direct sunlight can raise perceived heat stress by an additional 10 to 15 degrees Fahrenheit."
+        ]
+      }
+    ]
+  }
+]

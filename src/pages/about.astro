@@ -1,0 +1,25 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { EDITORIAL_EMAIL } from '../config';
+---
+
+<BaseLayout title="About ForecastQuant" description="About ForecastQuant's quantitative weather, severe storm, aurora, and seismic data platform.">
+  <div class="article-wrap">
+    <p class="eyebrow">About</p>
+    <h1>About ForecastQuant</h1>
+    <div class="prose">
+      <p>
+        ForecastQuant publishes quantitative weather intelligence, live NOAA severe storm alerts, USGS seismic monitors, SWPC space weather telemetry, and engineering-grade meteorology calculators.
+      </p>
+      <p>
+        Every tracker and article on ForecastQuant is built directly on official public federal and meteorological feeds, including the NOAA National Weather Service CAP API, the U.S. Geological Survey Earthquake Hazards Program, NOAA Space Weather Prediction Center, and NOAA GFS numerical weather prediction models.
+      </p>
+      <p>
+        Our mission is to strip away sensationalized hype and deliver verifiable numbers: barometric drops, moment magnitudes, solar wind velocity, interplanetary magnetic field orientation, and 65 F base Heating and Cooling Degree Days.
+      </p>
+      <p>
+        For data inquiries, corrections, or syndication requests, contact <a href={`mailto:${EDITORIAL_EMAIL}`}>{EDITORIAL_EMAIL}</a>.
+      </p>
+    </div>
+  </div>
+</BaseLayout>

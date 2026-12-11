@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Page Not Found (404)" description="The requested ForecastQuant page could not be found.">
+  <div class="article-wrap" style="text-align:center;padding:48px 0;">
+    <p class="eyebrow">HTTP 404</p>
+    <h1>Forecast Route Not Found</h1>
+    <p class="lead" style="margin:0 auto 24px;">
+      The page you requested has moved or does not exist. Jump back into our live NOAA, USGS, and SWPC monitors below.
+    </p>
+    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+      <a href="/" class="btn">Homepage</a>
+      <a href="/alerts/" class="btn" style="background:#0284c7;">Live NWS Alerts</a>
+      <a href="/earthquakes/" class="btn" style="background:#0f172a;">USGS Earthquakes</a>
+    </div>
+  </div>
+</BaseLayout>

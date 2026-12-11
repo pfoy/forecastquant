@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { CALCULATORS } from '../../config';
+---
+
+<BaseLayout
+  title="Meteorology, Aurora & Seismic Calculators"
+  description="Five interactive quantitative calculators for NWS Wind Chill and Heat Index, Aurora Kp latitude viewing, Heating and Cooling Degree Days, Hurricane Wind Pressure, and Earthquake Energy Release."
+>
+  <div class="page-header">
+    <p class="eyebrow">Interactive Weather &amp; Geophysics Toolkit</p>
+    <h1>ForecastQuant Calculators</h1>
+    <p class="lead">
+      Browser-native engineering calculators built on official NOAA National Weather Service, SWPC geomagnetic, Saffir-Simpson, and USGS Moment Magnitude equations.
+    </p>
+  </div>
+
+  <div class="grid-3">
+    {CALCULATORS.map((c) => (
+      <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;gap:14px;">
+        <div>
+          <span class="badge badge-accent" style="margin-bottom:10px;">{c.category}</span>
+          <h3><a href={`/calculators/${c.slug}/`} style="color:var(--ink);">{c.title}</a></h3>
+          <p style="font-size:14px;color:var(--ink-secondary);margin:8px 0 0;">{c.description}</p>
+        </div>
+        <a href={`/calculators/${c.slug}/`} class="section-link">Launch Calculator &rarr;</a>
+      </div>
+    ))}
+  </div>
+</BaseLayout>

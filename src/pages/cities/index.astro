@@ -1,0 +1,87 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import citiesData from '../../data/us_cities.json';
+
+const sortedCities = [...citiesData.cities].sort((a, b) => b.hdd - a.hdd);
+---
+
+<BaseLayout
+  title="20-City US Weather, Barometric Pressure & Heating Degree Days"
+  description="Live NOAA GFS temperature, feels-like wind chill, barometric pressure, wind speed, and 65 F base Heating/Cooling Degree Days across 20 major US metros."
+>
+  <div class="page-header">
+    <p class="eyebrow">Live NOAA GFS Meteorological Model Board</p>
+    <h1>20-City US Weather &amp; Degree-Day Telemetry</h1>
+    <p class="lead">
+      Current temperatures, sea-level pressure, peak winds, and 65 F base Heating Degree Days (HDD) across 20 major US utility and population hubs. Updated {citiesData.fetchedAt.replace('T', ' ').replace('Z', ' UTC')}.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">20-City Mean HDD</div>
+      <div class="kpi-value">{citiesData.avgHdd}</div>
+      <div class="kpi-sub">65 F NOAA heating base</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Coldest Metro</div>
+      <div class="kpi-value" style="color:var(--cyan);">{citiesData.coldest.tempF}&deg;F</div>
+      <div class="kpi-sub">{citiesData.coldest.city}, {citiesData.coldest.state} ({citiesData.coldest.hdd} HDD)</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Warmest Metro</div>
+      <div class="kpi-value" style="color:var(--moderate);">{citiesData.warmest.tempF}&deg;F</div>
+      <div class="kpi-sub">{citiesData.warmest.city}, {citiesData.warmest.state}</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Windiest Peak</div>
+      <div class="kpi-value">{citiesData.windiest.maxWindMph} mph</div>
+      <div class="kpi-sub">{citiesData.windiest.city}, {citiesData.windiest.state}</div>
+    </div>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Metro</th>
+          <th class="num">Temp</th>
+          <th class="num">Feels Like</th>
+          <th class="num">High / Low</th>
+          <th class="num">HDD</th>
+          <th class="num">Wind</th>
+          <th class="num">Pressure</th>
+          <th class="num">Humidity</th>
+        </tr>
+      </thead>
+      <tbody>
+        {sortedCities.map((c) => (
+          <tr>
+            <td style="font-weight:700;">{c.city}, {c.state}</td>
+            <td class="num" style="font-weight:700;">{c.tempF.toFixed(1)}&deg;F</td>
+            <td class="num">{c.feelsLikeF.toFixed(1)}&deg;F</td>
+            <td class="num">{c.highF?.toFixed(0)}&deg; / {c.lowF?.toFixed(0)}&deg;</td>
+            <td class="num">
+              <span class:list={['badge', c.hdd >= 28 ? 'badge-accent' : c.hdd > 0 ? 'badge-cyan' : 'badge-ok']}>
+                {c.hdd.toFixed(1)}
+              </span>
+            </td>
+            <td class="num">{c.windMph.toFixed(1)} mph</td>
+            <td class="num">{c.pressureHpa.toFixed(1)} hPa</td>
+            <td class="num">{c.humidity}%</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card" style="margin-top:24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;">
+    <div>
+      <h3 style="margin-bottom:4px;">Estimate Monthly Heating or Cooling Utility Bills</h3>
+      <p style="margin:0;font-size:14px;color:var(--ink-secondary);">
+        Turn any metro's daily HDD or CDD value into projected monthly kWh or natural gas costs with our Degree-Day Calculator.
+      </p>
+    </div>
+    <a href="/calculators/degree-days/" class="btn">Open HDD/CDD Calculator &rarr;</a>
+  </div>
+</BaseLayout>

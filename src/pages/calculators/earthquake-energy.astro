@@ -1,0 +1,80 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Earthquake Magnitude & Seismic Energy Release Calculator"
+  description="Compare any two USGS Moment Magnitudes (Mw) to compute seismic wave amplitude ratios, energy release multipliers, and metric tons of TNT equivalent."
+>
+  <div class="page-header">
+    <p class="eyebrow">Seismology Calculator</p>
+    <h1>Earthquake Magnitude &amp; Energy Release Calculator</h1>
+    <p class="lead">
+      Because the Moment Magnitude scale is logarithmic, each +1.0 step multiplies shaking amplitude by 10x and total seismic energy release by 31.62x (<code>10<sup>1.5</sup></code>).
+    </p>
+  </div>
+
+  <div class="calc-grid">
+    <div class="card">
+      <h3 style="margin-bottom:14px;">Magnitude Comparison Inputs</h3>
+      <div class="field">
+        <label for="magA">Primary Earthquake Magnitude (M<sub>w</sub>)</label>
+        <input id="magA" type="number" value="6.4" min="1.0" max="9.5" step="0.1" />
+      </div>
+      <div class="field">
+        <label for="magB">Reference Earthquake Magnitude (M<sub>w</sub>)</label>
+        <input id="magB" type="number" value="4.5" min="1.0" max="9.5" step="0.1" />
+      </div>
+    </div>
+
+    <div class="result-panel">
+      <div class="kpi-label">Seismic Energy Multiplier (A vs. B)</div>
+      <div class="result-big" id="out-energy-mult">707.9x</div>
+      <div class="result-row">
+        <span>Magnitude Difference (&Delta;M)</span>
+        <span id="out-dm">+1.9</span>
+      </div>
+      <div class="result-row">
+        <span>Wave Amplitude Ratio</span>
+        <span id="out-amp">79.4x</span>
+      </div>
+      <div class="result-row">
+        <span>Primary Event Radiated Energy</span>
+        <span id="out-joules">2.51e+14 J</span>
+      </div>
+      <div class="result-row">
+        <span>TNT Equivalent Yield</span>
+        <span id="out-tnt">60,017 metric tons</span>
+      </div>
+    </div>
+  </div>
+
+  <script is:inline>
+    const magAEl = document.getElementById('magA');
+    const magBEl = document.getElementById('magB');
+
+    function calcQuake() {
+      const mA = parseFloat(magAEl.value) || 6.0;
+      const mB = parseFloat(magBEl.value) || 4.5;
+      const dm = mA - mB;
+      const amp = Math.pow(10, Math.abs(dm));
+      const energyMult = Math.pow(10, 1.5 * Math.abs(dm));
+      // Gutenberg-Richter radiated seismic energy: log10(E_joules) = 1.5*M + 4.8
+      const joules = Math.pow(10, 1.5 * mA + 4.8);
+      const tntTons = joules / 4.184e9;
+
+      const fmtMult = (x) => (x >= 1000 ? Math.round(x).toLocaleString() + 'x' : x.toFixed(1) + 'x');
+      document.getElementById('out-energy-mult').textContent = fmtMult(energyMult);
+      document.getElementById('out-dm').textContent = (dm >= 0 ? '+' : '') + dm.toFixed(1);
+      document.getElementById('out-amp').textContent = fmtMult(amp);
+      document.getElementById('out-joules').textContent = joules.toExponential(2) + ' J';
+      document.getElementById('out-tnt').textContent =
+        tntTons >= 1e6
+          ? (tntTons / 1e6).toFixed(2) + 'M metric tons'
+          : Math.round(tntTons).toLocaleString() + ' metric tons';
+    }
+
+    [magAEl, magBEl].forEach((el) => el.addEventListener('input', calcQuake));
+    calcQuake();
+  </script>
+</BaseLayout>

@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getAllGuides } from '../../lib/content';
+
+const guides = getAllGuides();
+---
+
+<BaseLayout
+  title="Meteorology, Aurora & Seismic Reference Guides"
+  description="Evergreen quantitative explainers on reading NOAA NWS alerts, Kp index aurora forecasting, Heating Degree Days, Saffir-Simpson wind physics, and USGS Moment Magnitude."
+>
+  <div class="page-header">
+    <p class="eyebrow">Quantitative Field Reference</p>
+    <h1>Meteorology &amp; Geophysics Guides</h1>
+    <p class="lead">
+      Clear mathematical explainers on the forecasting models, alert hierarchies, and geophysical scales behind ForecastQuant's live monitors.
+    </p>
+  </div>
+
+  <div class="grid-3">
+    {guides.map((g) => (
+      <article class="news-card">
+        <a href={`/guides/${g.slug}/`}>
+          <img src={g.image} alt={g.imageAlt} width="1200" height="675" loading="lazy" />
+        </a>
+        <div class="news-card-body">
+          <div class="news-meta">
+            <span class="badge badge-aurora">{g.category}</span>
+            <span>{g.readTime}</span>
+          </div>
+          <h3><a href={`/guides/${g.slug}/`}>{g.title}</a></h3>
+          <p class="news-excerpt">{g.excerpt}</p>
+        </div>
+      </article>
+    ))}
+  </div>
+</BaseLayout>

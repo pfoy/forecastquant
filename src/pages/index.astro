@@ -1,0 +1,161 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_NAME, CALCULATORS } from '../config';
+import { getAllNews, getAllGuides, formatShortDate } from '../lib/content';
+import alertsData from '../data/alerts.json';
+import quakesData from '../data/earthquakes.json';
+import swData from '../data/space_weather.json';
+import citiesData from '../data/us_cities.json';
+
+const news = getAllNews();
+const lead = news[0];
+const rail = news.slice(1, 5);
+const guides = getAllGuides().slice(0, 3);
+const topSevereAlerts = alertsData.alerts.filter((a) => a.severity === 'Severe' || a.severity === 'Extreme').slice(0, 6);
+const topQuakes = [...quakesData.earthquakes].sort((a, b) => b.mag - a.mag).slice(0, 6);
+---
+
+<BaseLayout title={SITE_NAME}>
+  <div class="hero-grid">
+    {lead && (
+      <article class="hero-lead">
+        <a href={`/news/${lead.slug}/`}>
+          <img src={lead.image} alt={lead.imageAlt} width="1200" height="675" />
+        </a>
+        <div class="hero-lead-body">
+          <div class="news-meta">
+            <span class="badge badge-severe">{lead.category}</span>
+            <span>{formatShortDate(lead.publishedAt)}</span>
+            <span>&middot;</span>
+            <span>{lead.readTime}</span>
+          </div>
+          <h1><a href={`/news/${lead.slug}/`}>{lead.title}</a></h1>
+          <p class="news-excerpt">{lead.excerpt}</p>
+        </div>
+      </article>
+    )}
+
+    <div class="hero-rail">
+      <div class="kpi-card" style="background:#0c1729;color:#ffffff;border-color:#1f3354;">
+        <div class="kpi-label" style="color:#93afd6;">Live Geophysical Desk</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px;">
+          <div>
+            <div style="font-size:11px;color:#8aa3c7;font-family:var(--font-mono);">NWS SEVERE</div>
+            <div style="font-size:1.35rem;font-weight:700;font-family:var(--font-mono);color:#f87171;">{alertsData.severityCounts.Severe}</div>
+          </div>
+          <div>
+            <div style="font-size:11px;color:#8aa3c7;font-family:var(--font-mono);">PEAK QUAKE 7D</div>
+            <div style="font-size:1.35rem;font-weight:700;font-family:var(--font-mono);color:#fbbf24;">M{quakesData.maxQuake?.mag}</div>
+          </div>
+          <div>
+            <div style="font-size:11px;color:#8aa3c7;font-family:var(--font-mono);">SWPC KP / WIND</div>
+            <div style="font-size:1.15rem;font-weight:700;font-family:var(--font-mono);color:#38bdf8;">{swData.latestKp} / {swData.solarWindSpeedKms} km/s</div>
+          </div>
+          <div>
+            <div style="font-size:11px;color:#8aa3c7;font-family:var(--font-mono);">US 20-CITY HDD</div>
+            <div style="font-size:1.15rem;font-weight:700;font-family:var(--font-mono);color:#34d399;">{citiesData.avgHdd} HDD</div>
+          </div>
+        </div>
+      </div>
+
+      {rail.map((item) => (
+        <article class="rail-item">
+          <div class="news-meta">
+            <span class="badge badge-accent">{item.category}</span>
+            <span>{formatShortDate(item.publishedAt)}</span>
+          </div>
+          <h3><a href={`/news/${item.slug}/`}>{item.title}</a></h3>
+        </article>
+      ))}
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Live US Severe Weather &amp; Global Seismic Boards</h2>
+    <a href="/alerts/" class="section-link">Full Alerts Board &rarr;</a>
+  </div>
+  <div class="grid-2">
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Severe NWS Bulletin</th>
+            <th>Zone</th>
+            <th>Office</th>
+          </tr>
+        </thead>
+        <tbody>
+          {topSevereAlerts.map((a) => (
+            <tr>
+              <td>
+                <span class="badge badge-severe" style="margin-right:6px;">{a.severity}</span>
+                <strong>{a.event}</strong>
+                <div style="font-size:12px;color:var(--ink-muted);margin-top:2px;">{a.area.slice(0, 72)}</div>
+              </td>
+              <td class="mono">{a.states.slice(0, 2).join(', ') || 'US'}</td>
+              <td style="font-size:12.5px;color:var(--ink-secondary);">{a.sender.replace('NWS ', '')}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Mag</th>
+            <th>Strongest 7-Day USGS Quakes</th>
+            <th class="num">Depth</th>
+          </tr>
+        </thead>
+        <tbody>
+          {topQuakes.map((q) => (
+            <tr>
+              <td><span class:list={['badge', q.mag >= 6 ? 'badge-severe' : 'badge-moderate']}>M{q.mag.toFixed(1)}</span></td>
+              <td style="font-weight:600;"><a href="/earthquakes/">{q.place}</a></td>
+              <td class="num">{q.depthKm.toFixed(0)} km</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Interactive Weather &amp; Geophysics Calculators</h2>
+    <a href="/calculators/" class="section-link">All 5 Calculators &rarr;</a>
+  </div>
+  <div class="grid-3">
+    {CALCULATORS.slice(0, 3).map((c) => (
+      <div class="card">
+        <span class="badge badge-cyan" style="margin-bottom:8px;">{c.category}</span>
+        <h3><a href={`/calculators/${c.slug}/`} style="color:var(--ink);">{c.shortTitle}</a></h3>
+        <p style="font-size:14px;color:var(--ink-secondary);margin:6px 0 12px;">{c.description}</p>
+        <a href={`/calculators/${c.slug}/`} class="section-link">Open Tool &rarr;</a>
+      </div>
+    ))}
+  </div>
+
+  <div class="section-head">
+    <h2>Meteorology &amp; Risk Reference Guides</h2>
+    <a href="/guides/" class="section-link">All 6 Guides &rarr;</a>
+  </div>
+  <div class="grid-3">
+    {guides.map((g) => (
+      <article class="news-card">
+        <a href={`/guides/${g.slug}/`}>
+          <img src={g.image} alt={g.imageAlt} width="1200" height="675" loading="lazy" />
+        </a>
+        <div class="news-card-body">
+          <div class="news-meta">
+            <span class="badge badge-aurora">{g.category}</span>
+            <span>{g.readTime}</span>
+          </div>
+          <h3><a href={`/guides/${g.slug}/`}>{g.title}</a></h3>
+          <p class="news-excerpt">{g.excerpt}</p>
+        </div>
+      </article>
+    ))}
+  </div>
+</BaseLayout>
