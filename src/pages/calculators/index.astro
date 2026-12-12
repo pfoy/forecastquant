@@ -1,6 +1,9 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { CALCULATORS } from '../../config';
+import { PRIMARY_SOURCES } from '../../data/facts';
+
+const sources = Object.values(PRIMARY_SOURCES);
 ---
 
 <BaseLayout
@@ -11,7 +14,7 @@ import { CALCULATORS } from '../../config';
     <p class="eyebrow">Interactive Weather &amp; Geophysics Toolkit</p>
     <h1>ForecastQuant Calculators</h1>
     <p class="lead">
-      Browser-native engineering calculators built on official NOAA National Weather Service, SWPC geomagnetic, Saffir-Simpson, and USGS Moment Magnitude equations.
+      Browser-native engineering calculators built directly on verified NOAA National Weather Service, NOAA SWPC geomagnetic, National Hurricane Center Saffir-Simpson, NOAA NCEI degree-day, and USGS Moment Magnitude equations. Every tool includes exact governing equations, worked numerical examples, and primary `.gov` documentation links.
     </p>
   </div>
 
@@ -26,5 +29,42 @@ import { CALCULATORS } from '../../config';
         <a href={`/calculators/${c.slug}/`} class="section-link">Launch Calculator &rarr;</a>
       </div>
     ))}
+  </div>
+
+  <div class="prose" style="margin-top:36px;max-width:none;">
+    <h2>How ForecastQuant Engineering Calculators Are Built &amp; Verified</h2>
+    <p>
+      Every calculator in the ForecastQuant suite runs locally in your browser with zero external tracking scripts and implements published operational formulas from federal atmospheric and geophysical agencies. Rather than relying on simplified rules of thumb alone, each tool exposes exact underlying equations, boundary conditions, and operational limitations:
+    </p>
+    <ul>
+      <li><strong>Thermal Risk &amp; Thermodynamics:</strong> Our <a href="/calculators/wind-chill-heat-index/">Wind Chill &amp; Heat Index Calculator</a> implements both the 2001 NWS Wind Chill equation and the full 9-term Rothfusz Heat Index regression including NOAA WPC low-humidity (&lt;13% RH) and high-humidity (&gt;85% RH) boundary adjustments. Our <a href="/calculators/dew-point-cloud-base/">Dew Point &amp; Cloud Base Calculator</a> applies Alduchov-Eskridge Magnus-Tetens saturation coefficients alongside Espy's Lifted Condensation Level (LCL) lapse rate.</li>
+      <li><strong>Severe Storms &amp; Acoustics:</strong> The <a href="/calculators/hurricane-wind-pressure/">Storm Wind &amp; Surge Calculator</a> maps 1-minute sustained wind speeds across mph, knots, and km/h to official NOAA NHC Saffir-Simpson categories and computes squared dynamic wind pressure (<code>0.00256 &times; V<sup>2</sup></code> psf). The <a href="/calculators/lightning-distance/">Lightning Distance Calculator</a> corrects the speed of sound for ambient air temperature and pairs a live tap stopwatch with the NOAA 30-30 safety rule.</li>
+      <li><strong>Space Weather, Energy &amp; Seismology:</strong> Our <a href="/calculators/aurora-visibility/">Aurora Kp Latitude Calculator</a> combines live NOAA SWPC Planetary Kp telemetry with cloud-cover and lunar illumination penalties. Our <a href="/calculators/degree-days/">HDD / CDD Calculator</a> models official NOAA NCEI 65&deg;F base heating and cooling demand, while the <a href="/calculators/earthquake-energy/">Earthquake Energy Calculator</a> computes USGS Moment Magnitude amplitude ratios, 31.62x energy steps, radiated joules, and TNT yield.</li>
+    </ul>
+
+    <h2>Verified Primary-Source Standards Registry</h2>
+    <p>
+      All thresholds, coefficients, and scale definitions used across ForecastQuant calculators are audited against official primary agency publications:
+    </p>
+    <div class="table-wrap" style="margin-bottom:24px;">
+      <table>
+        <thead>
+          <tr>
+            <th>Agency</th>
+            <th>Primary Reference Document</th>
+            <th>Last Verified</th>
+          </tr>
+        </thead>
+        <tbody>
+          {sources.map((s) => (
+            <tr>
+              <td style="font-weight:700;white-space:nowrap;">{s.agency}</td>
+              <td><a href={s.sourceUrl} target="_blank" rel="noopener noreferrer">{s.document}</a></td>
+              <td class="mono">{s.verifiedDate}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
   </div>
 </BaseLayout>

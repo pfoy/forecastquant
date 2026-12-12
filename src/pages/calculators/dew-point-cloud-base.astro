@@ -1,29 +1,64 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { SITE_URL } from '../../config';
+import { PRIMARY_SOURCES } from '../../data/facts';
 
-const calcSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'WebApplication',
-  name: 'Dew Point & Cloud Base (LCL) Calculator',
-  url: `${SITE_URL}/calculators/dew-point-cloud-base/`,
-  applicationCategory: 'UtilityApplication',
-  operatingSystem: 'Any',
-  description:
-    'Calculate exact meteorological dew point temperature, vapor pressure, mugginess comfort tier, and cumulus cloud base altitude (Lifted Condensation Level) from air temperature and relative humidity.',
-};
+const src = PRIMARY_SOURCES.nwsDewPoint;
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'Dew Point & Cloud Base (LCL) Calculator',
+    url: `${SITE_URL}/calculators/dew-point-cloud-base/`,
+    applicationCategory: 'UtilityApplication',
+    operatingSystem: 'Any',
+    description:
+      'Calculate exact meteorological dew point temperature (Magnus-Tetens formula), actual vapor pressure, mugginess comfort tier, and cumulus cloud base altitude (Lifted Condensation Level) from air temperature and relative humidity.',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      {
+        '@type': 'Question',
+        name: 'Why is dew point a better measure of humidity than relative humidity?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Relative humidity is a temperature-dependent percentage that changes dramatically as air warms or cools throughout the day. Dew point directly measures absolute atmospheric moisture content: a dew point above 65 F feels muggy regardless of whether the air temperature is 75 F or 95 F.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'How do pilots and meteorologists estimate cumulus cloud base height from dew point?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Using Espy approximation for the Lifted Condensation Level (LCL), subtract dew point from air temperature in Fahrenheit, divide by 4.4, and multiply by 1,000 to obtain cloud base height in feet above ground level (AGL).',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'What temperature-dew point spread signals imminent fog formation?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'When the temperature-dew point spread narrows to 4 degrees Fahrenheit (2.2 degrees Celsius) or less under light winds and clear skies, radiative cooling typically reaches saturation and forms radiation fog.',
+        },
+      },
+    ],
+  },
+];
 ---
 
 <BaseLayout
   title="Dew Point & Cloud Base (LCL) Calculator"
   description="Compute meteorological dew point temperature (Magnus-Tetens formula), saturation vapor pressure, fog spread, and cumulus cloud base height (Lifted Condensation Level) in feet and meters."
-  jsonLd={calcSchema}
+  jsonLd={schemas}
 >
   <div class="page-header">
     <p class="eyebrow">Atmospheric Thermodynamics Calculator</p>
     <h1>Dew Point &amp; Cloud Base (LCL) Calculator</h1>
     <p class="lead">
-      Calculate dew point temperature using the Magnus-Tetens formula and estimate convective cumulus cloud base altitude (Lifted Condensation Level) using Espy's aviation lapse-rate equation.
+      Calculate dew point temperature using the Magnus-Tetens saturation vapor pressure formula and estimate convective cumulus cloud base altitude (Lifted Condensation Level) using Espy's aviation lapse-rate equation.
     </p>
   </div>
 
@@ -43,7 +78,7 @@ const calcSchema = {
         <input id="elevFt" type="number" value="500" min="0" max="14000" step="100" />
       </div>
       <p style="font-size:12.5px;color:var(--ink-muted);margin:12px 0 0;">
-        Aviation pilots and storm chasers track the temperature-dew point spread to diagnose fog formation (spread under 4 F) and thunderstorm cloud bases (low LCL favors tornado genesis).
+        Aviation pilots and storm forecasters track the temperature-dew point spread to diagnose radiation fog (spread under 4 F) and thunderstorm cloud bases (low LCL favors tornado genesis).
       </p>
     </div>
 
@@ -77,54 +112,104 @@ const calcSchema = {
     </div>
   </div>
 
-  <div class="card" style="margin-top:24px;">
-    <h3 style="margin-bottom:10px;">NOAA Dew Point Comfort &amp; Severe Weather Reference</h3>
-    <div class="table-wrap">
+  <div class="prose" style="margin-top:32px;max-width:none;">
+    <h2>Governing Atmospheric Thermodynamics Equations</h2>
+    <p>
+      To find the exact temperature at which moist air reaches 100% saturation (dew point, T<sub>d</sub>) and the altitude where a rising convective thermal condenses into visible cumulus clouds (Lifted Condensation Level, LCL), this calculator solves three standard meteorological equations:
+    </p>
+    <ul>
+      <li><strong>Magnus-Tetens Dew Point Formula (Alduchov-Eskridge coefficients):</strong> Convert air temperature to Celsius (<code>T<sub>c</sub> = (T<sub>f</sub> - 32) &times; 5/9</code>), then compute <code>&gamma; = ln(RH / 100) + (17.625 &times; T<sub>c</sub>) / (243.04 + T<sub>c</sub>)</code> and <code>T<sub>dc</sub> = (243.04 &times; &gamma;) / (17.625 - &gamma;)</code>. Across -40&deg;C to +50&deg;C, this approximation stays within 0.4&deg;C of exact Clausius-Clapeyron integration.</li>
+      <li><strong>Espy's Cloud Base (LCL) Equation:</strong> A dry rising air parcel cools adiabatically at roughly <code>5.4&deg;F per 1,000 ft</code> (9.8&deg;C/km), while its dew point falls at roughly <code>1.0&deg;F per 1,000 ft</code> (1.8&deg;C/km). Their convergence rate is <code>4.4&deg;F per 1,000 ft</code>, giving <code>LCL<sub>AGL</sub> = [(T<sub>f</sub> - T<sub>df</sub>) / 4.4] &times; 1,000 ft</code>. Adding station elevation yields cloud base height above Mean Sea Level (MSL).</li>
+      <li><strong>Saturation &amp; Actual Vapor Pressure (hPa):</strong> <code>e<sub>s</sub> = 6.1094 &times; exp[(17.625 &times; T<sub>c</sub>) / (T<sub>c</sub> + 243.04)]</code> and actual vapor pressure <code>e<sub>a</sub> = e<sub>s</sub> &times; (RH / 100)</code>.</li>
+    </ul>
+
+    <h2>Worked Quantitative Examples</h2>
+    <div class="grid-2" style="margin:16px 0 24px;">
+      <div class="card">
+        <h3 style="margin-top:0;">Example 1: Southern Plains Supercell Setup (84&deg;F, 65% RH)</h3>
+        <p style="font-size:14px;color:var(--ink-secondary);">
+          Evaluating a classic spring Oklahoma afternoon at 1,200 ft station elevation ahead of a dryline:
+        </p>
+        <ul style="font-size:13.5px;margin-bottom:0;">
+          <li><strong>Convert to Celsius:</strong> <code>T<sub>c</sub> = 28.89&deg;C</code>.</li>
+          <li><strong>Magnus Dew Point:</strong> <code>T<sub>dc</sub> = 21.6&deg;C = 70.9&deg;F</code> (rich tropical storm fuel).</li>
+          <li><strong>Temp-Dew Point Spread:</strong> <code>84.0 - 70.9 = 13.1&deg;F</code>.</li>
+          <li><strong>Cloud Base (LCL):</strong> <code>(13.1 / 4.4) &times; 1,000 = 2,977 ft AGL</code> (907 m AGL, 4,177 ft MSL), sitting below the 1,000 m low-LCL threshold associated with elevated tornado potential in rotating supercells.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0;">Example 2: High-Base Desert Monsoon (98&deg;F, 22% RH)</h3>
+        <p style="font-size:14px;color:var(--ink-secondary);">
+          Evaluating an afternoon in Denver or Phoenix at 5,280 ft elevation before high-based dry microbursts:
+        </p>
+        <ul style="font-size:13.5px;margin-bottom:0;">
+          <li><strong>Convert to Celsius:</strong> <code>T<sub>c</sub> = 36.67&deg;C</code>.</li>
+          <li><strong>Magnus Dew Point:</strong> <code>T<sub>dc</sub> = 11.4&deg;C = 52.6&deg;F</code>.</li>
+          <li><strong>Temp-Dew Point Spread:</strong> <code>98.0 - 52.6 = 45.4&deg;F</code>.</li>
+          <li><strong>Cloud Base (LCL):</strong> <code>(45.4 / 4.4) &times; 1,000 = 10,318 ft AGL</code> (15,598 ft MSL). Deep dry sub-cloud air causes rain to evaporate (virga), accelerating 60+ mph downdraft microbursts.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>NOAA Dew Point Comfort &amp; Severe Weather Reference</h2>
+    <div class="table-wrap" style="margin-bottom:24px;">
       <table>
         <thead>
           <tr>
             <th>Dew Point (&deg;F)</th>
             <th>Human Comfort Tier</th>
-            <th>Meteorological Implication</th>
+            <th>Meteorological &amp; Aviation Implication</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <td class="mono">&lt; 50 &deg;F</td>
             <td>Crisp &amp; Dry</td>
-            <td>Elevated wildfire potential when paired with gusty winds; high cloud bases.</td>
+            <td>Elevated wildfire potential when paired with gusty winds; high cumulus cloud bases above 8,000 ft AGL.</td>
           </tr>
           <tr>
             <td class="mono">50 - 59 &deg;F</td>
             <td>Comfortable</td>
-            <td>Ideal evaporative cooling; modest boundary-layer instability.</td>
+            <td>Efficient human sweat evaporation; modest boundary-layer convective instability.</td>
           </tr>
           <tr>
             <td class="mono">60 - 64 &deg;F</td>
             <td>Slightly Humid</td>
-            <td>Sufficient low-level moisture for afternoon convective storms.</td>
+            <td>Sufficient low-level moisture for afternoon showers and isolated severe thunderstorms.</td>
           </tr>
           <tr>
             <td class="mono">65 - 69 &deg;F</td>
             <td>Muggy</td>
-            <td>Strong CAPE fuel for severe thunderstorms and supercells.</td>
+            <td>Strong Convective Available Potential Energy (CAPE) fuel for rotating supercells and large hail.</td>
           </tr>
           <tr>
             <td class="mono">70 - 74 &deg;F</td>
             <td>Very Humid / Oppressive</td>
-            <td>Low LCL cloud bases; heightened heat index and flash flood efficiency.</td>
+            <td>Low LCL cloud bases (often under 1,000 m AGL); heightened heat index and flash flood efficiency.</td>
           </tr>
           <tr>
             <td class="mono">&ge; 75 &deg;F</td>
             <td>Extreme Tropical Moisture</td>
-            <td>Dangerous wet-bulb heat stress; extreme rainfall rate potential.</td>
+            <td>Dangerous wet-bulb heat stress; extreme hourly rainfall rates in slow-moving tropical rainbands.</td>
           </tr>
         </tbody>
       </table>
     </div>
-    <p style="font-size:13.5px;color:var(--ink-secondary);margin:14px 0 0;">
-      Want the full physics behind Magnus-Tetens saturation and thunderstorm cloud bases? Read our <a href="/guides/dew-point-vs-relative-humidity-and-cloud-base-physics/">Dew Point vs. Relative Humidity &amp; Cloud Base Guide</a>.
+
+    <h2>When Espy's Cloud Base Formula Does Not Apply</h2>
+    <p>
+      Espy's LCL formula assumes a well-mixed convective boundary layer heated from the ground up (fair-weather cumulus or afternoon thunderstorms). It does <strong>not</strong> predict the base of stratiform clouds formed by warm frontal overrunning, marine stratus layers trapped beneath coastal inversions, or mid-level altostratus decks decoupled from surface air. In stable morning inversions, pilots consult local METAR ceiling observations and Skew-T upper-air soundings instead of surface LCL estimates.
     </p>
+
+    <div class="card" style="margin-top:24px;">
+      <h3 style="margin-top:0;margin-bottom:8px;">Primary Source &amp; Related Guides</h3>
+      <p style="font-size:13.5px;color:var(--ink-secondary);margin-bottom:10px;">
+        <strong>Primary Source:</strong> {src.agency}, <a href={src.sourceUrl} target="_blank" rel="noopener noreferrer">{src.document}</a> (verified {src.verifiedDate}).
+      </p>
+      <p style="font-size:13.5px;margin:0;">
+        Read our <a href="/guides/dew-point-vs-relative-humidity-and-cloud-base-physics/">Dew Point vs. Relative Humidity &amp; Cloud Base Guide</a>, test heat stress on our <a href="/calculators/wind-chill-heat-index/">Wind Chill &amp; Heat Index Calculator</a>, or track live city humidity on our <a href="/cities/">20-City US Weather Board</a>.
+      </p>
+    </div>
   </div>
 
   <script is:inline>

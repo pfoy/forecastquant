@@ -1,29 +1,64 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { SITE_URL } from '../../config';
+import { PRIMARY_SOURCES } from '../../data/facts';
 
-const calcSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'WebApplication',
-  name: 'Lightning Distance & Flash-to-Bang Calculator',
-  url: `${SITE_URL}/calculators/lightning-distance/`,
-  applicationCategory: 'UtilityApplication',
-  operatingSystem: 'Any',
-  description:
-    'Calculate exact lightning strike distance in miles and kilometers using temperature-corrected speed of sound, an interactive flash-to-bang timer, and the NOAA 30-30 thunderstorm safety rule.',
-};
+const src = PRIMARY_SOURCES.nwsLightning;
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'Lightning Distance & Flash-to-Bang Calculator',
+    url: `${SITE_URL}/calculators/lightning-distance/`,
+    applicationCategory: 'UtilityApplication',
+    operatingSystem: 'Any',
+    description:
+      'Calculate exact lightning strike distance in miles and kilometers using temperature-corrected speed of sound, an interactive flash-to-bang timer, and the NOAA 30-30 thunderstorm safety rule.',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      {
+        '@type': 'Question',
+        name: 'How many seconds per mile is lightning and thunder?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'At typical summer air temperatures near 70 to 80 F, thunder travels at roughly 343 to 347 meters per second (768 to 776 mph), covering 1 mile in about 4.65 to 4.70 seconds and 1 kilometer in about 2.9 seconds. Dividing counted seconds by 5 gives a fast, safe approximation in miles.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'What is the NOAA 30-30 Lightning Safety Rule?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'If the flash-to-bang time between lightning and thunder is 30 seconds or less (roughly 6 miles or closer), seek shelter inside a substantial enclosed building or hard-top metal vehicle immediately, and wait at least 30 minutes after the last thunder before resuming outdoor activities.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Why can you sometimes see lightning flashes without hearing any thunder?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Thunder rarely travels audibly past 10 to 15 miles because air cools with altitude, refracting sound waves upward over the heads of distant observers. So-called heat lightning is simply a normal thunderstorm located beyond the 15-mile acoustic horizon.',
+        },
+      },
+    ],
+  },
+];
 ---
 
 <BaseLayout
   title="Lightning Distance & Flash-to-Bang Calculator"
   description="Measure how far away a lightning strike is in miles and kilometers using temperature-adjusted speed of sound, a live flash-to-thunder stopwatch, and NOAA 30-30 safety thresholds."
-  jsonLd={calcSchema}
+  jsonLd={schemas}
 >
   <div class="page-header">
     <p class="eyebrow">Severe Thunderstorm Acoustics Calculator</p>
     <h1>Lightning Distance &amp; Flash-to-Bang Calculator</h1>
     <p class="lead">
-      Enter the seconds between seeing a lightning flash and hearing thunder, or use the live tap timer below. Calculations adjust the speed of sound for ambient air temperature.
+      Enter the seconds between seeing a lightning flash and hearing thunder, or use the live tap timer below. Calculations adjust the local speed of sound for ambient air temperature and map your strike range to official NOAA National Weather Service shelter thresholds.
     </p>
   </div>
 
@@ -47,7 +82,7 @@ const calcSchema = {
         </span>
       </div>
       <p style="font-size:12.5px;color:var(--ink-muted);margin:14px 0 0;">
-        Rule of thumb: 5 seconds equals roughly 1 mile (3 seconds equals roughly 1 km). Under the NOAA 30-30 Rule, seek shelter immediately whenever the delay is 30 seconds or less.
+        Rule of thumb: 5 seconds equals roughly 1 mile (3 seconds equals roughly 1 km). Under NOAA guidance, when thunder roars, go indoors immediately.
       </p>
     </div>
 
@@ -68,7 +103,7 @@ const calcSchema = {
       </div>
       <div class="result-row">
         <span>NOAA 30-30 Safety Tier</span>
-        <span id="out-safety">Immediate Shelter Required</span>
+        <span id="out-safety">NOAA 30-30 Shelter Now</span>
       </div>
       <div class="result-row">
         <span>Est. Storm Arrival (30 mph)</span>
@@ -77,44 +112,92 @@ const calcSchema = {
     </div>
   </div>
 
-  <div class="card" style="margin-top:24px;">
-    <h3 style="margin-bottom:10px;">NOAA Lightning Distance &amp; Shelter Thresholds</h3>
-    <div class="table-wrap">
+  <div class="prose" style="margin-top:32px;max-width:none;">
+    <h2>Governing Thunderstorm Acoustics Equations</h2>
+    <p>
+      A cloud-to-ground lightning channel superheats the surrounding air column to roughly 50,000&deg;F (28,000&deg;C) in microseconds, creating a supersonic shockwave that rapidly decays into an acoustic pressure wave (thunder). Because light travels at <code>299,792 km/s</code>, the flash reaches your eye instantaneously across tropospheric distances, whereas the sound wave lags behind at the local speed of sound:
+    </p>
+    <ul>
+      <li><strong>Temperature-Adjusted Speed of Sound:</strong> <code>c = 331.3 &times; sqrt(1 + T<sub>c</sub> / 273.15)</code> in meters per second, where <code>T<sub>c</sub> = (T<sub>f</sub> - 32) &times; 5/9</code>. At freezing (32&deg;F / 0&deg;C), thunder travels at <code>331.3 m/s</code> (741 mph). On a hot 90&deg;F (32.2&deg;C) summer afternoon, sound accelerates to <code>350.3 m/s</code> (784 mph), nearly 6% faster.</li>
+      <li><strong>Strike Distance:</strong> <code>d<sub>meters</sub> = t<sub>sec</sub> &times; c</code>, converted to kilometers (<code>d<sub>meters</sub> / 1,000</code>) and statute miles (<code>d<sub>meters</sub> / 1,609.344</code>).</li>
+      <li><strong>Storm Approach ETA:</strong> Assuming a representative mid-latitude thunderstorm forward translation speed of 30 mph, estimated arrival time is <code>(d<sub>miles</sub> / 30) &times; 60 minutes</code>.</li>
+    </ul>
+
+    <h2>Worked Quantitative Examples</h2>
+    <div class="grid-2" style="margin:16px 0 24px;">
+      <div class="card">
+        <h3 style="margin-top:0;">Example 1: Summer Afternoon Storm (15 sec delay at 85&deg;F)</h3>
+        <p style="font-size:14px;color:var(--ink-secondary);">
+          Suppose you count 15 seconds between a bright bolt and the first sharp crack of thunder on an 85&deg;F (29.4&deg;C) afternoon:
+        </p>
+        <ul style="font-size:13.5px;margin-bottom:0;">
+          <li><strong>Speed of Sound:</strong> <code>331.3 &times; sqrt(1 + 29.44 / 273.15) = 348.7 m/s</code> (780 mph).</li>
+          <li><strong>Strike Distance:</strong> <code>15 &times; 348.7 = 5,231 m = 5.23 km = 3.25 miles</code>.</li>
+          <li><strong>Safety Action:</strong> Well inside the 6-mile (30-second) NOAA shelter zone; next strike can easily hit your location.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0;">Example 2: Winter Thundersnow (15 sec delay at 25&deg;F)</h3>
+        <p style="font-size:14px;color:var(--ink-secondary);">
+          Comparing the exact same 15-second flash-to-bang delay during a heavy winter lake-effect thundersnow band at 25&deg;F (-3.9&deg;C):
+        </p>
+        <ul style="font-size:13.5px;margin-bottom:0;">
+          <li><strong>Speed of Sound:</strong> <code>331.3 &times; sqrt(1 - 3.89 / 273.15) = 328.9 m/s</code> (736 mph).</li>
+          <li><strong>Strike Distance:</strong> <code>15 &times; 328.9 = 4,934 m = 4.93 km = 3.07 miles</code>.</li>
+          <li><strong>Comparison:</strong> Cold winter air makes the bolt roughly <strong>0.18 miles (950 feet) closer</strong> than an identical 15-second count in summer heat.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>NOAA Lightning Distance &amp; Shelter Thresholds</h2>
+    <div class="table-wrap" style="margin-bottom:24px;">
       <table>
         <thead>
           <tr>
             <th>Flash-to-Bang Delay</th>
             <th>Approx. Distance</th>
-            <th>Safety Action</th>
+            <th>Recommended Safety Action</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <td class="mono">0 - 10 sec</td>
             <td>0 to 2 miles</td>
-            <td>Extreme overhead strike hazard. Stay inside a fully enclosed building or hard-top metal vehicle.</td>
+            <td>Extreme overhead strike hazard. Remain inside a fully enclosed building with plumbing/wiring or a hard-top metal vehicle.</td>
           </tr>
           <tr>
             <td class="mono">11 - 30 sec</td>
             <td>2 to 6 miles</td>
-            <td>NOAA 30-30 danger zone. Suspend outdoor sports immediately and move indoors.</td>
+            <td>NOAA 30-30 danger zone. Suspend outdoor sports, boating, and construction immediately and move indoors.</td>
           </tr>
           <tr>
             <td class="mono">31 - 50 sec</td>
             <td>6 to 10 miles</td>
-            <td>Approaching storm or bolt-from-the-blue reach. Prepare to clear open fields, beaches, and ridges.</td>
+            <td>Approaching storm or bolt-from-the-blue reach. Clear open fields, beaches, golf courses, and exposed mountain ridges.</td>
           </tr>
           <tr>
             <td class="mono">&gt; 50 sec</td>
             <td>&gt; 10 miles</td>
-            <td>Distant thunder; monitor live <a href="/alerts/">NWS alerts</a> and wait 30 minutes after the last thunder before resuming outdoor activity.</td>
+            <td>Distant thunder; monitor live <a href="/alerts/">NWS severe alerts</a> and wait 30 full minutes after the final rumble before resuming outdoor activity.</td>
           </tr>
         </tbody>
       </table>
     </div>
-    <p style="font-size:13.5px;color:var(--ink-secondary);margin:14px 0 0;">
-      Learn why thunder bends upward with altitude and how bolts strike 10 miles ahead of rain cores in our <a href="/guides/lightning-distance-flash-to-bang-and-thunderstorm-safety/">Lightning Distance &amp; Thunderstorm Acoustics Guide</a>.
+
+    <h2>Why Bolts Strike Miles Ahead of the Rain Core</h2>
+    <p>
+      Many lightning casualties occur before rain begins or after rain has stopped. Positive cloud-to-ground discharges originating from the upper icy anvil of a thunderstorm can travel horizontally through clear air and strike ground <strong>6 to 10 miles (and occasionally 15+ miles)</strong> away from the rain shaft, a phenomenon known as a bolt from the blue. Furthermore, because flash-to-bang measures the shortest slant distance from the nearest point of the lightning channel (not necessarily the ground impact point), high-altitude cloud-to-cloud spider lightning overhead can produce a 10-second rumble even when no rain is falling nearby.
     </p>
+
+    <div class="card" style="margin-top:24px;">
+      <h3 style="margin-top:0;margin-bottom:8px;">Primary Source &amp; Related Guides</h3>
+      <p style="font-size:13.5px;color:var(--ink-secondary);margin-bottom:10px;">
+        <strong>Primary Source:</strong> {src.agency}, <a href={src.sourceUrl} target="_blank" rel="noopener noreferrer">{src.document}</a> (verified {src.verifiedDate}).
+      </p>
+      <p style="font-size:13.5px;margin:0;">
+        Read our <a href="/guides/lightning-distance-flash-to-bang-and-thunderstorm-safety/">Lightning Distance &amp; Thunderstorm Acoustics Guide</a>, estimate storm cloud bases with our <a href="/calculators/dew-point-cloud-base/">Dew Point &amp; Cloud Base Calculator</a>, or track live thunderstorm warnings on our <a href="/states/florida/">Florida</a> and <a href="/states/texas/">Texas</a> hubs.
+      </p>
+    </div>
   </div>
 
   <script is:inline>

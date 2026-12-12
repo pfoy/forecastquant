@@ -1,17 +1,65 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_URL } from '../../config';
 import swData from '../../data/space_weather.json';
+import { PRIMARY_SOURCES, NOAA_G_SCALES } from '../../data/facts';
+
+const src = PRIMARY_SOURCES.swpcScales;
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'Aurora Viewing Probability & Kp Latitude Calculator',
+    url: `${SITE_URL}/calculators/aurora-visibility/`,
+    applicationCategory: 'UtilityApplication',
+    operatingSystem: 'Any',
+    description:
+      'Estimate Northern Lights horizon and zenith visibility from your geographic latitude, NOAA Planetary Kp index, sky cloud cover, and lunar illumination.',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      {
+        '@type': 'Question',
+        name: 'What Kp index do you need to see the Northern Lights in the northern United States?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Under clear dark skies, northern-tier US states such as Minnesota, Michigan, Montana, Washington, and northern New York can spot horizon auroras starting around Kp 4 to Kp 5 (NOAA G1 Minor Storm). Overhead displays in those states typically require Kp 6 to Kp 7 (G2 to G3).',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Why is North America better for seeing aurora at lower geographic latitudes than Europe?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Earth geomagnetic North Pole is tilted toward northern Canada, giving North American cities higher geomagnetic latitudes than European cities at the same geographic latitude. For example, Minneapolis at 45 degrees geographic north sits near 55 degrees geomagnetic north.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Can auroras appear even when the 3-hour Kp index is still low?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Yes. Because Planetary Kp is a 3-hour average, sudden geomagnetic substorms triggered by a sharp southward flip in the Interplanetary Magnetic Field (IMF Bz below -10 nT) can produce bright auroras 30 to 90 minutes before the official 3-hour Kp number updates.',
+        },
+      },
+    ],
+  },
+];
 ---
 
 <BaseLayout
   title="Aurora Viewing Probability & Kp Latitude Calculator"
-  description="Estimate Northern Lights visibility from your latitude, NOAA Planetary Kp index, sky cloud cover, and lunar illumination."
+  description="Estimate Northern Lights horizon and overhead visibility from your latitude, NOAA SWPC Planetary Kp index, cloud cover, and moon illumination, backed by official G1 to G5 scales."
+  jsonLd={schemas}
 >
   <div class="page-header">
     <p class="eyebrow">Space Weather Calculator</p>
     <h1>Aurora Viewing &amp; Kp Latitude Calculator</h1>
     <p class="lead">
-      Current live NOAA Planetary Kp is {swData.latestKp} (24h peak Kp {swData.max24hKp}). Test any latitude and storm tier to estimate whether the auroral oval reaches your northern horizon or zenith.
+      Current live NOAA SWPC Planetary Kp is {swData.latestKp} (24-hour peak Kp {swData.max24hKp}, solar wind {swData.solarWindSpeedKms ?? 438} km/s). Test any observer latitude, Kp storm level, cloud fraction, and moon phase below to model whether the auroral oval reaches your northern horizon or zenith.
     </p>
   </div>
 
@@ -34,6 +82,9 @@ import swData from '../../data/space_weather.json';
         <label for="moon">Moon Illumination (%)</label>
         <input id="moon" type="number" value="25" min="0" max="100" step="5" />
       </div>
+      <p style="font-size:12.5px;color:var(--ink-muted);margin:12px 0 0;">
+        Track real-time DSCOVR solar wind speed, IMF Bz polarity, and 3-day storm probabilities on our <a href="/space-weather/">Live Space Weather Board</a>.
+      </p>
     </div>
 
     <div class="result-panel">
@@ -45,7 +96,7 @@ import swData from '../../data/space_weather.json';
       </div>
       <div class="result-row">
         <span>Minimum Horizon Latitude</span>
-        <span id="out-minlat">47.5&deg; N</span>
+        <span id="out-minlat">47.6&deg; N</span>
       </div>
       <div class="result-row">
         <span>Viewing Geometry</span>
@@ -55,6 +106,90 @@ import swData from '../../data/space_weather.json';
         <span>Verdict</span>
         <span id="out-verdict">Good Chance (Dark Sky Site)</span>
       </div>
+    </div>
+  </div>
+
+  <div class="prose" style="margin-top:32px;max-width:none;">
+    <h2>How the Aurora Horizon &amp; Visibility Model Works</h2>
+    <p>
+      Auroras occur roughly 100 km (green 557.7 nm atomic oxygen emission) to 250 to 400 km (red 630.0 nm upper-thermosphere oxygen emission) above Earth's surface. Because the emission curtain sits hundreds of kilometers aloft, observers located 400 to 700 km equatorward of the actual auroral oval can still see bright arcs and tall vertical pillars above their northern horizon, provided the horizon is free of clouds and city light domes.
+    </p>
+    <ul>
+      <li><strong>Equatorward Horizon Boundary:</strong> In North America, the approximate minimum geographic latitude for horizon visibility starts near <code>66.5&deg; N</code> at Kp 0 and expands equatorward by roughly <code>3.15&deg;</code> per whole Kp step: <code>Lat<sub>horizon</sub> = max(36, 66.5 - 3.15 &times; Kp)</code>.</li>
+      <li><strong>Overhead (Zenith) Boundary:</strong> Directly overhead coronal curtains typically sit roughly <code>5.5&deg;</code> poleward of the horizon view line (<code>Lat<sub>overhead</sub> = Lat<sub>horizon</sub> + 5.5&deg;</code>).</li>
+      <li><strong>Sky Transparency Penalty:</strong> Even an extreme G4 geomagnetic storm is invisible through thick overcast stratus. The calculator applies an optical clarity multiplier of <code>(1 - 0.85 &times; Clouds/100) &times; (1 - 0.20 &times; Moon/100)</code> so you can weigh sky conditions realistically before driving to a dark-sky site.</li>
+    </ul>
+
+    <h2>Worked Quantitative Examples</h2>
+    <div class="grid-2" style="margin:16px 0 24px;">
+      <div class="card">
+        <h3 style="margin-top:0;">Example 1: Seattle (47.6&deg; N) During a G2 Storm (Kp 6)</h3>
+        <p style="font-size:14px;color:var(--ink-secondary);">
+          Suppose NOAA SWPC issues a G2 Moderate Geomagnetic Storm Warning (Kp 6), skies are 20% partly cloudy, and a crescent moon is 25% illuminated:
+        </p>
+        <ul style="font-size:13.5px;margin-bottom:0;">
+          <li><strong>Horizon Boundary:</strong> <code>66.5 - 3.15(6) = 47.6&deg; N</code>.</li>
+          <li><strong>Overhead Boundary:</strong> <code>47.6 + 5.5 = 53.1&deg; N</code>.</li>
+          <li><strong>Geometry:</strong> At 47.6&deg; N, the observer sits right on the low northern horizon line (base probability 45%).</li>
+          <li><strong>Sky Factor:</strong> <code>(1 - 0.17) &times; (1 - 0.05) = 0.7885</code>, yielding a <strong>35% to 45%</strong> chance on the northern horizon; driving east of the Cascades to darker skies boosts camera detection significantly.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0;">Example 2: Minneapolis (45.0&deg; N) During a G3 Storm (Kp 7)</h3>
+        <p style="font-size:14px;color:var(--ink-secondary);">
+          During a Strong G3 geomagnetic storm (Kp 7) under clear skies (10% clouds) and a near-new moon (10% illumination):
+        </p>
+        <ul style="font-size:13.5px;margin-bottom:0;">
+          <li><strong>Horizon Boundary:</strong> <code>66.5 - 3.15(7) = 44.45&deg; N</code>.</li>
+          <li><strong>Overhead Boundary:</strong> <code>44.45 + 5.5 = 49.95&deg; N</code>.</li>
+          <li><strong>Geometry:</strong> At 45.0&deg; N, the auroral oval clears the northern horizon into the lower northern sky (base probability ~50%).</li>
+          <li><strong>Sky Factor:</strong> <code>(1 - 0.085) &times; (1 - 0.02) = 0.897</code>, giving strong photographic and naked-eye aurora potential north of the Twin Cities metro glow.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>Official NOAA SWPC Geomagnetic Storm Scales (G0 to G5)</h2>
+    <div class="table-wrap" style="margin-bottom:24px;">
+      <table>
+        <thead>
+          <tr>
+            <th>NOAA Scale</th>
+            <th>Planetary Kp</th>
+            <th>Approx. Geomag Latitude</th>
+            <th>Operational &amp; Aurora Impacts</th>
+          </tr>
+        </thead>
+        <tbody>
+          {NOAA_G_SCALES.map((row) => (
+            <tr>
+              <td style="font-weight:700;">{row.scale}</td>
+              <td class="mono" style="font-weight:700;">{row.kp}</td>
+              <td class="mono">{row.geomagLat}</td>
+              <td>{row.impacts}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Three Real-Time Telemetry Metrics That Beat Kp Alone</h2>
+    <p>
+      Experienced aurora forecasters never rely solely on the 3-hour Planetary Kp index. Instead, they monitor real-time solar wind plasma arriving at the DSCOVR spacecraft at Lagrange Point L1 (roughly 1.5 million km upstream from Earth), which provides 15 to 45 minutes of advance lead time before particles strike the magnetosphere:
+    </p>
+    <ul>
+      <li><strong>Southward IMF B<sub>z</sub> (Most Critical):</strong> When the north-south component of the Interplanetary Magnetic Field turns negative (below -5 nT, and especially -10 to -25 nT), it magnetically reconnects with Earth's northward magnetopause and transfers energy rapidly into the nightside auroral oval.</li>
+      <li><strong>Solar Wind Bulk Speed:</strong> Background solar wind flows near 350 to 400 km/s. High-speed coronal hole streams (500 to 700 km/s) and Coronal Mass Ejections (700 to 1,500+ km/s) compress the magnetosphere and push auroral arcs dramatically southward.</li>
+      <li><strong>Hemispheric Power (GW):</strong> NOAA's OVATION Prime model integrates particle flux into gigawatts (GW). Values above 50 GW signal active high-latitude displays, while values exceeding 100 to 200 GW accompany bright mid-latitude storms.</li>
+    </ul>
+
+    <div class="card" style="margin-top:24px;">
+      <h3 style="margin-top:0;margin-bottom:8px;">Primary Source &amp; Related State Aurora Thresholds</h3>
+      <p style="font-size:13.5px;color:var(--ink-secondary);margin-bottom:10px;">
+        <strong>Primary Source:</strong> {src.agency}, <a href={src.sourceUrl} target="_blank" rel="noopener noreferrer">{src.document}</a> (verified {src.verifiedDate}).
+      </p>
+      <p style="font-size:13.5px;margin:0;">
+        Check live DSCOVR telemetry on our <a href="/space-weather/">Space Weather Dashboard</a>, read our <a href="/guides/kp-index-and-imf-bz-guide-to-forecasting-northern-lights/">Kp Index &amp; IMF Bz Forecasting Guide</a>, or check state-specific Kp thresholds for <a href="/states/alaska/">Alaska</a>, <a href="/states/minnesota/">Minnesota</a>, <a href="/states/michigan/">Michigan</a>, and <a href="/states/montana/">Montana</a>.
+      </p>
     </div>
   </div>
 
@@ -70,7 +205,7 @@ import swData from '../../data/space_weather.json';
       const clouds = Math.min(100, Math.max(0, parseFloat(cloudsEl.value) || 0));
       const moon = Math.min(100, Math.max(0, parseFloat(moonEl.value) || 0));
 
-      // Approximate North American equatorward horizon boundary: Kp 0 -> 66.5 deg, drops ~3.1 deg per Kp
+      // Approximate North American equatorward horizon boundary: Kp 0 -> 66.5 deg, drops ~3.15 deg per Kp
       const horizonLat = Math.max(36, 66.5 - kp * 3.15);
       const overheadLat = horizonLat + 5.5;
 

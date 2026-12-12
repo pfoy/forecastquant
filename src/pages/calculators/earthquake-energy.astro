@@ -1,16 +1,64 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_URL } from '../../config';
+import { PRIMARY_SOURCES, USGS_MAGNITUDE_STEPS } from '../../data/facts';
+
+const src = PRIMARY_SOURCES.usgsMagnitude;
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'Earthquake Magnitude & Seismic Energy Release Calculator',
+    url: `${SITE_URL}/calculators/earthquake-energy/`,
+    applicationCategory: 'UtilityApplication',
+    operatingSystem: 'Any',
+    description:
+      'Compare any two USGS Moment Magnitudes (Mw) to compute seismic wave amplitude ratios, energy release multipliers, radiated joules, and metric tons of TNT equivalent.',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      {
+        '@type': 'Question',
+        name: 'How much more energy does a magnitude 7.0 earthquake release than a 6.0?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'A magnitude 7.0 earthquake releases 10^1.5, or approximately 31.62 times (often rounded to 32 times) more seismic energy than a magnitude 6.0 earthquake, while producing 10 times larger recorded wave amplitude on a seismogram.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Why does the USGS use Moment Magnitude (Mw) instead of the Richter scale?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'The original 1935 Richter local magnitude (ML) scale saturates above magnitude 6.5 and underestimates giant fault ruptures. Moment Magnitude (Mw) measures physical seismic moment (rock rigidity times fault rupture area times average slip), staying accurate up to M9.5+.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Why can a shallow M5.5 earthquake feel stronger than a deep M6.4 event?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Surface shaking intensity (Modified Mercalli Intensity) depends heavily on focal depth and local soil amplification. A shallow 10 km crustal rupture sends seismic waves directly into surface structures, whereas a 500 km deep subduction slab quake attenuates across hundreds of kilometers of mantle rock.',
+        },
+      },
+    ],
+  },
+];
 ---
 
 <BaseLayout
   title="Earthquake Magnitude & Seismic Energy Release Calculator"
-  description="Compare any two USGS Moment Magnitudes (Mw) to compute seismic wave amplitude ratios, energy release multipliers, and metric tons of TNT equivalent."
+  description="Compare any two USGS Moment Magnitudes (Mw) to compute seismic wave amplitude ratios, 31.62x energy release multipliers, radiated joules, and metric tons of TNT equivalent."
+  jsonLd={schemas}
 >
   <div class="page-header">
     <p class="eyebrow">Seismology Calculator</p>
     <h1>Earthquake Magnitude &amp; Energy Release Calculator</h1>
     <p class="lead">
-      Because the Moment Magnitude scale is logarithmic, each +1.0 step multiplies shaking amplitude by 10x and total seismic energy release by 31.62x (<code>10<sup>1.5</sup></code>).
+      Because the USGS Moment Magnitude scale (M<sub>w</sub>) is base-10 logarithmic, each +1.0 step multiplies recorded seismic wave amplitude by 10x and total radiated seismic energy by 31.62x (<code>10<sup>1.5</sup></code>). Compare any two earthquakes below to quantify amplitude ratio, energy multiplier, joules, and TNT equivalent yield.
     </p>
   </div>
 
@@ -25,6 +73,9 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         <label for="magB">Reference Earthquake Magnitude (M<sub>w</sub>)</label>
         <input id="magB" type="number" value="4.5" min="1.0" max="9.5" step="0.1" />
       </div>
+      <p style="font-size:12.5px;color:var(--ink-muted);margin:12px 0 0;">
+        Live 7-day global M4.5+ ruptures from the USGS Earthquake Hazards Program are tracked continuously on our <a href="/earthquakes/">Global Earthquake Monitor</a>.
+      </p>
     </div>
 
     <div class="result-panel">
@@ -46,6 +97,100 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         <span>TNT Equivalent Yield</span>
         <span id="out-tnt">60,017 metric tons</span>
       </div>
+    </div>
+  </div>
+
+  <div class="prose" style="margin-top:32px;max-width:none;">
+    <h2>Governing Seismology Equations</h2>
+    <p>
+      Modern earthquake catalogs maintained by the U.S. Geological Survey (USGS) report <strong>Moment Magnitude (M<sub>w</sub>)</strong>, derived from physical seismic moment (M<sub>0</sub> = &mu; &times; A &times; D), where &mu; is rock shear modulus, A is the ruptured fault plane area, and D is average slip displacement. To compare any two earthquakes with magnitudes M<sub>A</sub> and M<sub>B</sub>, seismologists evaluate the magnitude difference &Delta;M = |M<sub>A</sub> - M<sub>B</sub>| across two exponential relations:
+    </p>
+    <ul>
+      <li><strong>Seismic Wave Amplitude Ratio:</strong> <code>Amplitude Ratio = 10<sup>&Delta;M</sup></code>. A +1.0 step produces 10x larger peak trace amplitude on a standard seismogram; a +2.0 step produces 100x larger wave amplitude.</li>
+      <li><strong>Radiated Energy Multiplier:</strong> <code>Energy Ratio = 10<sup>1.5 &times; &Delta;M</sup></code>. Because elastic strain energy scales faster than linear wave displacement, a +1.0 step multiplies radiated energy by <code>10<sup>1.5</sup> = 31.6228x</code> (commonly rounded by USGS to 32x).</li>
+      <li><strong>Gutenberg-Richter Radiated Energy (Joules):</strong> <code>log<sub>10</sub>(E) = 1.5 &times; M<sub>w</sub> + 4.8</code>, so <code>E = 10<sup>1.5M + 4.8</sup></code> joules. Dividing joules by <code>4.184 &times; 10<sup>9</sup> J</code> (the standard thermochemical energy of 1 metric ton of TNT) converts seismic release into familiar explosive yield equivalents.</li>
+    </ul>
+
+    <h2>Worked Quantitative Examples</h2>
+    <div class="grid-2" style="margin:16px 0 24px;">
+      <div class="card">
+        <h3 style="margin-top:0;">Example 1: M6.4 vs. M4.5 (Default Comparison)</h3>
+        <p style="font-size:14px;color:var(--ink-secondary);">
+          Suppose a M6.4 regional rupture strikes and you want to compare it against a routine M4.5 threshold quake on the USGS global feed:
+        </p>
+        <ul style="font-size:13.5px;margin-bottom:0;">
+          <li><strong>Step 1 (&Delta;M):</strong> <code>6.4 - 4.5 = 1.9</code> magnitude units.</li>
+          <li><strong>Step 2 (Wave Amplitude):</strong> <code>10<sup>1.9</sup> = 79.43x</code> larger wave amplitude.</li>
+          <li><strong>Step 3 (Energy Multiplier):</strong> <code>10<sup>1.5 &times; 1.9</sup> = 10<sup>2.85</sup> = 707.9x</code> more radiated energy.</li>
+          <li><strong>Step 4 (Joules &amp; TNT):</strong> <code>10<sup>1.5(6.4) + 4.8</sup> = 10<sup>14.4</sup> = 2.51 &times; 10<sup>14</sup> J</code>, equal to roughly <strong>60,017 metric tons of TNT</strong>.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0;">Example 2: M9.0 Megathrust vs. M7.0 Major Quake</h3>
+        <p style="font-size:14px;color:var(--ink-secondary);">
+          Comparing a M9.0 subduction megathrust event (such as Cascadia or Tohoku) against a M7.0 crustal earthquake reveals why megathrust hazards sit in a separate engineering class:
+        </p>
+        <ul style="font-size:13.5px;margin-bottom:0;">
+          <li><strong>Step 1 (&Delta;M):</strong> <code>9.0 - 7.0 = 2.0</code> magnitude units.</li>
+          <li><strong>Step 2 (Wave Amplitude):</strong> <code>10<sup>2.0</sup> = 100x</code> larger wave amplitude.</li>
+          <li><strong>Step 3 (Energy Multiplier):</strong> <code>10<sup>1.5 &times; 2.0</sup> = 10<sup>3.0</sup> = 1,000x</code> more energy released.</li>
+          <li><strong>Step 4 (Joules &amp; TNT):</strong> <code>10<sup>1.5(9.0) + 4.8</sup> = 10<sup>18.3</sup> = 2.00 &times; 10<sup>18</sup> J</code>, equal to roughly <strong>477 million metric tons of TNT</strong>.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>Official USGS Logarithmic Magnitude Scaling Table</h2>
+    <div class="table-wrap" style="margin-bottom:24px;">
+      <table>
+        <thead>
+          <tr>
+            <th>Magnitude Step (&Delta;M)</th>
+            <th>Seismogram Amplitude Multiplier</th>
+            <th>Radiated Energy Multiplier</th>
+            <th>Reference Pair</th>
+          </tr>
+        </thead>
+        <tbody>
+          {USGS_MAGNITUDE_STEPS.map((row) => (
+            <tr>
+              <td class="mono" style="font-weight:700;">{row.deltaM}</td>
+              <td class="mono">{row.amplitudeFactor}</td>
+              <td class="mono" style="font-weight:700;">{row.energyFactor}</td>
+              <td>{row.example}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Why Magnitude Alone Does Not Predict Surface Damage</h2>
+    <p>
+      Energy release measures total fault work at the hypocenter, not the ground shaking experienced at a specific city. Three physical variables can make a smaller-magnitude earthquake far more destructive than a larger one:
+    </p>
+    <ul>
+      <li><strong>Focal Depth (Hypocenter Depth):</strong> USGS classifies earthquakes as shallow (0 to 70 km), intermediate (70 to 300 km), or deep-focus (300 to 700 km). A shallow 8 km crustal quake under a metropolitan basin delivers intense Peak Ground Acceleration (PGA), while a 550 km deep subduction slab rupture beneath Fiji or Tonga loses most high-frequency energy before reaching the surface.</li>
+      <li><strong>Basin Amplification &amp; Liquefaction:</strong> Loose alluvial sediments, reclaimed coastal fill, and river delta clays amplify seismic shear waves and can liquefy under cyclic shaking, causing severe structural failure even 50 to 100 km from the epicenter.</li>
+      <li><strong>Rupture Directivity &amp; Building Codes:</strong> Fault ruptures propagate at roughly 2.5 to 3.0 km/s. Communities located in the forward direction of rupture experience a concentrated Doppler-like velocity pulse, which challenges unreinforced masonry far more than modern seismic-code steel frames.</li>
+    </ul>
+
+    <h2>Frequently Asked Questions</h2>
+    <h3>How many M5.0 earthquakes equal the energy of one M7.0 earthquake?</h3>
+    <p>
+      Because &Delta;M = 2.0 yields an energy ratio of <code>10<sup>3.0</sup> = 1,000</code>, it takes 1,000 magnitude 5.0 earthquakes to release the same total seismic energy as a single magnitude 7.0 rupture. This is why frequent small tremors along active faults do not meaningfully relieve the elastic strain required to prevent a major earthquake.
+    </p>
+    <h3>Does the Gutenberg-Richter energy formula equal total tectonic energy?</h3>
+    <p>
+      No. Radiated seismic wave energy represents only a fraction (typically 5% to 15%) of total strain energy released along the fault; the remainder converts into frictional heat along the sliding rock interface and fracture energy creating new rock cracks.
+    </p>
+
+    <div class="card" style="margin-top:24px;">
+      <h3 style="margin-top:0;margin-bottom:8px;">Primary Source &amp; Related Tools</h3>
+      <p style="font-size:13.5px;color:var(--ink-secondary);margin-bottom:10px;">
+        <strong>Primary Source:</strong> {src.agency}, <a href={src.sourceUrl} target="_blank" rel="noopener noreferrer">{src.document}</a> (verified {src.verifiedDate}).
+      </p>
+      <p style="font-size:13.5px;margin:0;">
+        Explore live seismic events on our <a href="/earthquakes/">Global M4.5+ Earthquake Monitor</a>, read our <a href="/guides/usgs-moment-magnitude-scale-and-earthquake-depth-explained/">Moment Magnitude &amp; Focal Depth Guide</a>, or inspect regional seismic profiles on our <a href="/states/california/">California</a>, <a href="/states/alaska/">Alaska</a>, and <a href="/states/washington/">Washington</a> hubs.
+      </p>
     </div>
   </div>
 

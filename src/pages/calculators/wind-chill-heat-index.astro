@@ -1,16 +1,65 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_URL } from '../../config';
+import { PRIMARY_SOURCES, NWS_HEAT_INDEX_TIERS, NWS_WIND_CHILL_FROSTBITE } from '../../data/facts';
+
+const wcSrc = PRIMARY_SOURCES.nwsWindChill;
+const hiSrc = PRIMARY_SOURCES.nwsHeatIndex;
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'Wind Chill & Heat Index Calculator (Official NWS)',
+    url: `${SITE_URL}/calculators/wind-chill-heat-index/`,
+    applicationCategory: 'UtilityApplication',
+    operatingSystem: 'Any',
+    description:
+      'Calculate official NOAA National Weather Service Wind Chill (frostbite timing) and Rothfusz Heat Index (with low-humidity and high-humidity adjustments) from air temperature, wind speed, and relative humidity.',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      {
+        '@type': 'Question',
+        name: 'At what temperature and wind speed does NOAA Wind Chill apply?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'The official 2001 NOAA National Weather Service Wind Chill formula applies when air temperature is at or below 50 degrees Fahrenheit and sustained wind speed is above 3 mph.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Can wind chill freeze water pipes or car radiators below air temperature?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'No. Wind chill only accelerates the rate at which an object cools toward ambient air temperature. If the air temperature is 35 F with a 25 F wind chill, exposed water pipes will not freeze because their temperature cannot drop below 35 F.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Does the NWS Heat Index account for direct sunlight?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'No. The NOAA Rothfusz Heat Index is calculated for shady, light-wind conditions. Exposure to full direct midday sunshine can increase effective heat index stress by up to 15 degrees Fahrenheit.',
+        },
+      },
+    ],
+  },
+];
 ---
 
 <BaseLayout
   title="Wind Chill & Heat Index Calculator (Official NWS)"
-  description="Calculate official NOAA National Weather Service Wind Chill (frostbite timing) and Rothfusz Heat Index (heat exhaustion risk) from temperature, wind speed, and relative humidity."
+  description="Calculate official NOAA National Weather Service Wind Chill (frostbite timing) and Rothfusz Heat Index (with low-RH and high-RH adjustments) from temperature, wind speed, and relative humidity."
+  jsonLd={schemas}
 >
   <div class="page-header">
     <p class="eyebrow">Thermal Risk Calculator</p>
     <h1>Wind Chill &amp; Heat Index Calculator</h1>
     <p class="lead">
-      Uses the official NOAA National Weather Service wind chill equation (applicable at 50 F or below with wind above 3 mph) and the Rothfusz multiple-regression Heat Index equation (applicable at 80 F or above).
+      Implements the official 2001 NOAA National Weather Service Wind Chill equation (valid at or below 50 F with wind above 3 mph) and the complete NOAA WPC Rothfusz Heat Index regression with low-humidity and high-humidity corrections (valid at 80 F or above).
     </p>
   </div>
 
@@ -30,7 +79,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         <input id="rh" type="number" value="60" min="5" max="100" step="1" />
       </div>
       <p style="font-size:12.5px;color:var(--ink-muted);margin:12px 0 0;">
-        Switch air temperature above 80 F to automatically evaluate Heat Index, or at/below 50 F to evaluate Wind Chill and exposed-skin frostbite thresholds.
+        Switch air temperature to 80 F or higher to evaluate Rothfusz Heat Index, or 50 F and below with 3+ mph wind to evaluate NWS Wind Chill and frostbite timelines.
       </p>
     </div>
 
@@ -39,7 +88,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       <div class="result-big" id="out-feels">8.2 &deg;F</div>
       <div class="result-row">
         <span>Active NWS Regime</span>
-        <span id="out-mode">Wind Chill</span>
+        <span id="out-mode">NWS Wind Chill</span>
       </div>
       <div class="result-row">
         <span>Delta vs. Air Temp</span>
@@ -53,6 +102,111 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         <span>Hazard Assessment</span>
         <span id="out-risk">Cold Exposure Advisory</span>
       </div>
+    </div>
+  </div>
+
+  <div class="prose" style="margin-top:32px;max-width:none;">
+    <h2>Official NOAA NWS Equations</h2>
+    <p>
+      Human thermal comfort depends on convective heat transfer in cold wind and evaporative cooling capacity in humid heat. NOAA uses two distinct operational equations depending on the ambient temperature regime:
+    </p>
+    <ul>
+      <li><strong>2001 NWS Wind Chill Index (T &le; 50&deg;F, V &ge; 3 mph):</strong> <code>WC = 35.74 + 0.6215T - 35.75(V<sup>0.16</sup>) + 0.4275T(V<sup>0.16</sup>)</code>, where T is air temperature in &deg;F and V is wind speed in mph measured at standard 33-foot anemometer height and scaled internally to 5-foot human face height at a 3 mph walking pace.</li>
+      <li><strong>Rothfusz Heat Index Regression (T &ge; 80&deg;F):</strong> First, NOAA evaluates Steadman's simple formula <code>HI<sub>simple</sub> = 0.5 &times; [T + 61.0 + (T - 68.0) &times; 1.2 + RH &times; 0.094]</code>. When the average of HI<sub>simple</sub> and T equals or exceeds 80&deg;F, NOAA applies the full 9-term Rothfusz polynomial: <code>HI = -42.379 + 2.04901523T + 10.14333127R - 0.22475541TR - 0.00683783T<sup>2</sup> - 0.05481717R<sup>2</sup> + 0.00122874T<sup>2</sup>R + 0.00085282TR<sup>2</sup> - 0.00000199T<sup>2</sup>R<sup>2</sup></code>.</li>
+      <li><strong>Official NOAA WPC Boundary Adjustments:</strong> If <code>RH &lt; 13%</code> and T is between 80&deg;F and 112&deg;F, subtract <code>[(13 - RH) / 4] &times; sqrt[(17 - |T - 95|) / 17]</code>. If <code>RH &gt; 85%</code> and T is between 80&deg;F and 87&deg;F, add <code>[(RH - 85) / 10] &times; [(87 - T) / 5]</code>.</li>
+    </ul>
+
+    <h2>Worked Quantitative Examples</h2>
+    <div class="grid-2" style="margin:16px 0 24px;">
+      <div class="card">
+        <h3 style="margin-top:0;">Example 1: Minneapolis Winter Gale (0&deg;F, 25 mph Wind)</h3>
+        <p style="font-size:14px;color:var(--ink-secondary);">
+          Evaluating a classic Upper Midwest Arctic cold front at 0&deg;F with 25 mph sustained northwest winds:
+        </p>
+        <ul style="font-size:13.5px;margin-bottom:0;">
+          <li><strong>Step 1 (V<sup>0.16</sup>):</strong> <code>25<sup>0.16</sup> = 1.6736</code>.</li>
+          <li><strong>Step 2 (Substitute T = 0):</strong> <code>WC = 35.74 + 0 - 35.75(1.6736) + 0 = 35.74 - 59.83 = -24.1&deg;F</code>.</li>
+          <li><strong>Hazard Result:</strong> A -24.1&deg;F wind chill drops below the -18&deg;F NWS threshold, meaning exposed facial skin can develop <strong>frostbite within 30 minutes</strong>.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0;">Example 2: Houston Humid Heatwave (94&deg;F, 65% RH)</h3>
+        <p style="font-size:14px;color:var(--ink-secondary);">
+          Evaluating a Gulf Coast summer afternoon at 94&deg;F air temperature and 65% relative humidity:
+        </p>
+        <ul style="font-size:13.5px;margin-bottom:0;">
+          <li><strong>Step 1 (Simple Check):</strong> <code>0.5 &times; (94 + 61 + 31.2 + 6.11) = 96.2&deg;F</code> (&ge; 80&deg;F, so use full Rothfusz polynomial).</li>
+          <li><strong>Step 2 (Rothfusz Polynomial):</strong> Evaluating all 9 regression terms yields <code>HI = 112.9&deg;F</code> (+18.9&deg;F above actual dry-bulb temperature).</li>
+          <li><strong>Hazard Result:</strong> At 112.9&deg;F in shade (NWS <strong>Danger</strong> tier), direct sun pushes effective stress above 125&deg;F, making heat exhaustion likely.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>Official NOAA Wind Chill Frostbite &amp; Heat Index Tiers</h2>
+    <div class="grid-2" style="margin-bottom:24px;">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Wind Chill (&deg;F)</th>
+              <th>NWS Cold Tier</th>
+              <th>Frostbite Guidance</th>
+            </tr>
+          </thead>
+          <tbody>
+            {NWS_WIND_CHILL_FROSTBITE.map((row) => (
+              <tr>
+                <td class="mono" style="font-weight:700;white-space:nowrap;">{row.range}</td>
+                <td style="font-weight:600;">{row.tier}</td>
+                <td>{row.frostbite}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Heat Index (&deg;F)</th>
+              <th>NWS Heat Tier</th>
+              <th>Physiological Risk</th>
+            </tr>
+          </thead>
+          <tbody>
+            {NWS_HEAT_INDEX_TIERS.map((row) => (
+              <tr>
+                <td class="mono" style="font-weight:700;white-space:nowrap;">{row.range}</td>
+                <td style="font-weight:600;">{row.tier}</td>
+                <td>{row.guidance}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <h2>Operational Limitations &amp; Common Misconceptions</h2>
+    <p>
+      Both NWS indices carry critical physical boundaries that emergency planners, athletes, and homeowners should keep in mind:
+    </p>
+    <ul>
+      <li><strong>Inanimate Objects Never Cool Below Air Temperature:</strong> Wind chill measures biological heat-loss rate from warm-blooded skin, not thermodynamics of plumbing or engines. Wind speeds up how fast a pipe cools to ambient temperature, but a 34&deg;F breeze with a 22&deg;F wind chill cannot freeze water.</li>
+      <li><strong>Sunlight &amp; Radiant Heat Load:</strong> The Rothfusz Heat Index assumes shaded conditions and light breeze. Working on dark asphalt or open sports turf under full midday sun adds 10&deg;F to 15&deg;F of radiant heat stress that is better captured by Wet-Bulb Globe Temperature (WBGT).</li>
+      <li><strong>Dry Desert Heat vs. Humid Heat:</strong> At 105&deg;F and 10% relative humidity (typical of Phoenix or Las Vegas), rapid sweat evaporation makes the shaded Heat Index read slightly below air temperature (~100&deg;F), yet dehydration and solar heat load remain life-threatening.</li>
+    </ul>
+
+    <div class="card" style="margin-top:24px;">
+      <h3 style="margin-top:0;margin-bottom:8px;">Primary Sources &amp; Related Tools</h3>
+      <p style="font-size:13.5px;color:var(--ink-secondary);margin-bottom:6px;">
+        <strong>Wind Chill Source:</strong> {wcSrc.agency}, <a href={wcSrc.sourceUrl} target="_blank" rel="noopener noreferrer">{wcSrc.document}</a> (verified {wcSrc.verifiedDate}).
+      </p>
+      <p style="font-size:13.5px;color:var(--ink-secondary);margin-bottom:10px;">
+        <strong>Heat Index Source:</strong> {hiSrc.agency}, <a href={hiSrc.sourceUrl} target="_blank" rel="noopener noreferrer">{hiSrc.document}</a> (verified {hiSrc.verifiedDate}).
+      </p>
+      <p style="font-size:13.5px;margin:0;">
+        Read our <a href="/guides/wind-chill-and-heat-index-equations-explained/">Apparent Temperature Physics Guide</a>, check <a href="/calculators/dew-point-cloud-base/">Dew Point &amp; Cloud Base</a>, or inspect live feels-like temperatures on our <a href="/cities/">20-City US Weather Board</a>.
+      </p>
     </div>
   </div>
 
@@ -73,7 +227,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       if (T <= 50 && V >= 3) {
         mode = 'NWS Wind Chill';
         feels = 35.74 + 0.6215 * T - 35.75 * Math.pow(V, 0.16) + 0.4275 * T * Math.pow(V, 0.16);
-        if (feels <= -35) risk = 'Extreme: Frostbite in 10 min';
+        if (feels <= -55) risk = 'Life-Threatening: Frostbite in 5 min';
+        else if (feels <= -35) risk = 'Extreme: Frostbite in 10 min';
         else if (feels <= -18) risk = 'High: Frostbite in 30 min';
         else if (feels <= 0) risk = 'Elevated Cold / Hypothermia Risk';
         else risk = 'Cold Exposure Advisory';
@@ -91,6 +246,11 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
             0.00122874 * T * T * R +
             0.00085282 * T * R * R -
             0.00000199 * T * T * R * R;
+          if (R < 13 && T >= 80 && T <= 112) {
+            hi -= ((13 - R) / 4) * Math.sqrt((17 - Math.abs(T - 95)) / 17);
+          } else if (R > 85 && T >= 80 && T <= 87) {
+            hi += ((R - 85) / 10) * ((87 - T) / 5);
+          }
         }
         feels = hi;
         if (feels >= 125) risk = 'Extreme Danger: Heat Stroke Imminent';

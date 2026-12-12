@@ -1,16 +1,64 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_URL } from '../../config';
+import { PRIMARY_SOURCES, NOAA_DEGREE_DAY_BASE_F, NOAA_DEGREE_DAY_BASE_C } from '../../data/facts';
+
+const src = PRIMARY_SOURCES.nceiDegreeDays;
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'Heating & Cooling Degree Days (HDD / CDD) Utility Calculator',
+    url: `${SITE_URL}/calculators/degree-days/`,
+    applicationCategory: 'UtilityApplication',
+    operatingSystem: 'Any',
+    description:
+      'Calculate official NOAA 65 F base Heating Degree Days (HDD) and Cooling Degree Days (CDD) and convert cumulative thermal demand into estimated heating or cooling utility bills.',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      {
+        '@type': 'Question',
+        name: 'Why do NOAA Heating and Cooling Degree Days use 65 degrees Fahrenheit as the base?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'NOAA NCEI uses 65 F (18.3 C) as the standard US balance point because internal heat gains from occupants, lighting, and appliances typically maintain a comfortable 70 F indoor temperature without running a furnace or air conditioner when outdoor daily mean temperature sits near 65 F.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'How are daily HDD and CDD calculated from high and low temperatures?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'NOAA computes the daily mean temperature as (Daily High + Daily Low) / 2. If the mean is below 65 F, HDD = 65 - Mean and CDD = 0. If the mean is above 65 F, CDD = Mean - 65 and HDD = 0.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Can a single day have both Heating Degree Days and Cooling Degree Days?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'No. Because both metrics are calculated from the single daily mean temperature relative to 65 F, a given calendar day produces either HDD, CDD, or zero of both (when the mean is exactly 65 F).',
+        },
+      },
+    ],
+  },
+];
 ---
 
 <BaseLayout
   title="Heating & Cooling Degree Days (HDD / CDD) Utility Calculator"
-  description="Calculate official NOAA 65 F base Heating Degree Days (HDD) and Cooling Degree Days (CDD) and convert monthly thermal load into estimated electricity or gas costs."
+  description="Calculate official NOAA 65 F base Heating Degree Days (HDD) and Cooling Degree Days (CDD) and convert monthly thermal load into estimated electricity or natural gas utility costs."
+  jsonLd={schemas}
 >
   <div class="page-header">
     <p class="eyebrow">Energy Weather Calculator</p>
     <h1>Heating &amp; Cooling Degree Days (HDD / CDD)</h1>
     <p class="lead">
-      Utilities, natural gas traders, and HVAC engineers measure weather-driven energy load using the 65 F NOAA degree-day base. Enter daily highs and lows to model monthly demand and bill impact.
+      Utilities, natural gas trading desks, and HVAC engineers measure weather-driven energy load using the official NOAA NCEI {NOAA_DEGREE_DAY_BASE_F} F ({NOAA_DEGREE_DAY_BASE_C} C) degree-day base. Enter daily high and low temperatures below to compute daily degree days, billing-period cumulative load, and estimated weather-driven utility cost.
     </p>
   </div>
 
@@ -33,6 +81,9 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         <label for="costPerDD">Household Energy Sensitivity ($ per Degree Day)</label>
         <input id="costPerDD" type="number" value="0.22" min="0.05" max="2.0" step="0.01" />
       </div>
+      <p style="font-size:12.5px;color:var(--ink-muted);margin:12px 0 0;">
+        Compare live daily HDD and CDD readings across 20 major US metros on our <a href="/cities/">20-City US Weather &amp; Degree-Day Board</a>.
+      </p>
     </div>
 
     <div class="result-panel">
@@ -54,6 +105,110 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         <span>Grid Demand Regime</span>
         <span id="out-regime">Heavy Winter Heating Load</span>
       </div>
+    </div>
+  </div>
+
+  <div class="prose" style="margin-top:32px;max-width:none;">
+    <h2>Official NOAA NCEI Degree-Day Equations</h2>
+    <p>
+      The NOAA National Centers for Environmental Information (NCEI) defines Heating Degree Days (HDD) and Cooling Degree Days (CDD) from a station's 24-hour maximum temperature (T<sub>max</sub>) and minimum temperature (T<sub>min</sub>) relative to the standard <strong>65&deg;F (18.3&deg;C)</strong> balance point:
+    </p>
+    <ul>
+      <li><strong>Daily Mean Temperature:</strong> <code>T<sub>mean</sub> = (T<sub>max</sub> + T<sub>min</sub>) / 2</code>.</li>
+      <li><strong>Heating Degree Days (HDD):</strong> <code>HDD = max(0, 65 - T<sub>mean</sub>)</code>. Higher HDD values indicate colder weather and greater residential and commercial heating demand.</li>
+      <li><strong>Cooling Degree Days (CDD):</strong> <code>CDD = max(0, T<sub>mean</sub> - 65)</code>. Higher CDD values indicate hotter weather and heavier central air-conditioning electricity load.</li>
+      <li><strong>Cumulative Billing Load:</strong> Degree days sum linearly across days, billing cycles, or entire seasons: <code>Cumulative DD = &Sigma; Daily DD</code>. Multiplying cumulative degree days by a building's weather sensitivity factor ($/DD) estimates the weather-driven portion of a monthly utility bill (excluding fixed meter fees and baseload water heating or appliances).</li>
+    </ul>
+
+    <h2>Worked Quantitative Examples</h2>
+    <div class="grid-2" style="margin:16px 0 24px;">
+      <div class="card">
+        <h3 style="margin-top:0;">Example 1: Chicago Winter Heating Month</h3>
+        <p style="font-size:14px;color:var(--ink-secondary);">
+          Consider a 30-day winter billing period averaging a daily high of 34&deg;F and low of 18&deg;F for a home with a heating sensitivity of $0.25 per HDD:
+        </p>
+        <ul style="font-size:13.5px;margin-bottom:0;">
+          <li><strong>Daily Mean:</strong> <code>(34 + 18) / 2 = 26.0&deg;F</code>.</li>
+          <li><strong>Daily HDD:</strong> <code>65 - 26.0 = 39.0 HDD</code> (0 CDD).</li>
+          <li><strong>30-Day Cumulative Load:</strong> <code>39.0 &times; 30 = 1,170 HDD</code>.</li>
+          <li><strong>Estimated Heating Cost:</strong> <code>1,170 &times; $0.25 = $292.50</code> in weather-driven furnace or heat-pump energy cost.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0;">Example 2: Phoenix Summer Cooling Month</h3>
+        <p style="font-size:14px;color:var(--ink-secondary);">
+          Consider a 30-day July billing period in Phoenix averaging a high of 108&deg;F and overnight low of 84&deg;F with an AC electricity sensitivity of $0.30 per CDD:
+        </p>
+        <ul style="font-size:13.5px;margin-bottom:0;">
+          <li><strong>Daily Mean:</strong> <code>(108 + 84) / 2 = 96.0&deg;F</code>.</li>
+          <li><strong>Daily CDD:</strong> <code>96.0 - 65 = 31.0 CDD</code> (0 HDD).</li>
+          <li><strong>30-Day Cumulative Load:</strong> <code>31.0 &times; 30 = 930 CDD</code>.</li>
+          <li><strong>Estimated Cooling Cost:</strong> <code>930 &times; $0.30 = $279.00</code> in weather-driven air-conditioning load.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>Degree-Day Grid Demand Regimes &amp; Energy Market Benchmarks</h2>
+    <div class="table-wrap" style="margin-bottom:24px;">
+      <table>
+        <thead>
+          <tr>
+            <th>Daily Degree-Day Band</th>
+            <th>Demand Regime</th>
+            <th>Utility &amp; Commodity Impact</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="mono" style="font-weight:700;">&ge; 35 HDD/day</td>
+            <td>Extreme Arctic Heating Demand</td>
+            <td>Rapid natural gas storage withdrawals, peaking unit dispatch, and elevated electric heat-pump auxiliary strip load.</td>
+          </tr>
+          <tr>
+            <td class="mono" style="font-weight:700;">20 - 34 HDD/day</td>
+            <td>Heavy Winter Heating Load</td>
+            <td>Core winter demand across Midwest, Northeast, and Mountain West utilities; strong Henry Hub gas sensitivity.</td>
+          </tr>
+          <tr>
+            <td class="mono" style="font-weight:700;">8 - 19 HDD/day</td>
+            <td>Moderate Heating Load</td>
+            <td>Late autumn and early spring heating cycles; overnight furnace runtime with mild daytime recovery.</td>
+          </tr>
+          <tr>
+            <td class="mono" style="font-weight:700;">&lt; 8 HDD &amp; &lt; 8 CDD</td>
+            <td>Mild Shoulder Season</td>
+            <td>Minimal HVAC load; power grids schedule generator maintenance and natural gas operators inject into storage.</td>
+          </tr>
+          <tr>
+            <td class="mono" style="font-weight:700;">8 - 17 CDD/day</td>
+            <td>Moderate Cooling Load</td>
+            <td>Steady daytime AC demand across Southern and Mid-Atlantic metros; moderate natural gas power burn.</td>
+          </tr>
+          <tr>
+            <td class="mono" style="font-weight:700;">&ge; 18 CDD/day</td>
+            <td>Peak Summer AC Grid Stress</td>
+            <td>Afternoon load spikes in ERCOT, CAISO, and Southeast grids; elevated wholesale power prices and conservation alerts.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>How to Calibrate Your Own Household $/Degree-Day Factor</h2>
+    <p>
+      Every building envelope has a unique thermal slope depending on square footage, attic insulation (R-value), window glazing, furnace AFUE efficiency, or heat-pump COP. To calculate your exact personal sensitivity, take a winter gas or electric bill, subtract a mild shoulder-season bill (such as May or October when HDD and CDD are near zero) to isolate pure HVAC cost, and divide that dollar difference by the total monthly HDD reported for your city. Most US single-family homes fall between <strong>$0.12 and $0.35 per degree day</strong>.
+    </p>
+    <p>
+      Note that standard 65&deg;F degree days omit wind infiltration and solar insolation. On a sunny 30&deg;F winter day with calm winds, south-facing windows reduce heating runtime compared to an overcast 30&deg;F day with 25 mph gusts, even though both days log identical HDD.
+    </p>
+
+    <div class="card" style="margin-top:24px;">
+      <h3 style="margin-top:0;margin-bottom:8px;">Primary Source &amp; Related Trackers</h3>
+      <p style="font-size:13.5px;color:var(--ink-secondary);margin-bottom:10px;">
+        <strong>Primary Source:</strong> {src.agency}, <a href={src.sourceUrl} target="_blank" rel="noopener noreferrer">{src.document}</a> (verified {src.verifiedDate}).
+      </p>
+      <p style="font-size:13.5px;margin:0;">
+        Monitor live US degree-day telemetry on our <a href="/cities/">20-City US Weather Board</a>, read our <a href="/guides/heating-and-cooling-degree-days-hdd-cdd-explained/">HDD / CDD Energy Markets Guide</a>, or compare state weather hubs across <a href="/states/illinois/">Illinois</a>, <a href="/states/texas/">Texas</a>, and <a href="/states/minnesota/">Minnesota</a>.
+      </p>
     </div>
   </div>
 

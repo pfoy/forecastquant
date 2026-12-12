@@ -1,16 +1,64 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_URL } from '../../config';
+import { PRIMARY_SOURCES, SAFFIR_SIMPSON_SCALE } from '../../data/facts';
+
+const src = PRIMARY_SOURCES.nhcSaffirSimpson;
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'Hurricane Wind, Barometric Pressure & Kinetic Force Calculator',
+    url: `${SITE_URL}/calculators/hurricane-wind-pressure/`,
+    applicationCategory: 'UtilityApplication',
+    operatingSystem: 'Any',
+    description:
+      'Convert 1-minute sustained storm wind speeds across mph, knots, and km/h, map official NOAA NHC Saffir-Simpson categories, and calculate squared aerodynamic wind pressure in psf.',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      {
+        '@type': 'Question',
+        name: 'How much stronger is wind pressure in a Category 5 hurricane than a Category 1 hurricane?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Because aerodynamic wind pressure scales with the square of wind velocity (P = 0.00256 * V^2 in psf), Category 5 winds at 157 mph generate 63.1 psf of dynamic pressure compared to 14.0 psf at the 74 mph Category 1 threshold, which is 4.5 times greater structural wind force.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Does the Saffir-Simpson Hurricane Wind Scale measure storm surge or rainfall?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'No. The NOAA National Hurricane Center Saffir-Simpson scale classifies storms strictly by 1-minute maximum sustained wind speed at 10 meters height. Storm surge, inland flooding, and tornadoes depend on storm size, forward speed, and coastal shelf bathymetry.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'How do you convert knots to miles per hour for hurricane advisories?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Multiply knots (nautical miles per hour) by 1.15078 to get statute miles per hour (mph), or multiply knots by 1.852 to get kilometers per hour (km/h).',
+        },
+      },
+    ],
+  },
+];
 ---
 
 <BaseLayout
-  title="Hurricane Wind, Barometric Pressure & Surge Calculator"
-  description="Convert storm sustained wind speeds across mph, knots, and km/h, map Saffir-Simpson categories, kinetic wind pressure (psf), and typical central pressure."
+  title="Hurricane Wind, Barometric Pressure & Kinetic Force Calculator"
+  description="Convert storm sustained wind speeds across mph, knots, and km/h, map official NOAA NHC Saffir-Simpson categories, compute squared kinetic wind pressure (psf), and view central pressure benchmarks."
+  jsonLd={schemas}
 >
   <div class="page-header">
     <p class="eyebrow">Severe Storm Physics Calculator</p>
     <h1>Storm Wind, Pressure &amp; Kinetic Force Calculator</h1>
     <p class="lead">
-      Wind load scales with the square of velocity (<code>P = 0.00256 &times; V<sup>2</sup></code> in psf). Enter 1-minute sustained wind speed to see Saffir-Simpson classification, structural wind pressure, and typical central barometric pressure.
+      Aerodynamic wind load scales with the square of velocity (<code>P = 0.00256 &times; V<sup>2</sup></code> in pounds per square foot at standard sea-level air density). Enter 1-minute sustained wind speed in mph, knots, or km/h to compute official NOAA NHC Saffir-Simpson category, structural wind pressure, and typical central barometric pressure.
     </p>
   </div>
 
@@ -29,6 +77,9 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
           <option value="kmh">Kilometers per Hour (km/h)</option>
         </select>
       </div>
+      <p style="font-size:12.5px;color:var(--ink-muted);margin:12px 0 0;">
+        Check active US coastal gale, storm, and hurricane bulletins on our <a href="/alerts/">Live NOAA NWS Alerts Board</a>.
+      </p>
     </div>
 
     <div class="result-panel">
@@ -50,6 +101,89 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         <span>Typical Central Pressure</span>
         <span id="out-pres">945 to 964 hPa</span>
       </div>
+    </div>
+  </div>
+
+  <div class="prose" style="margin-top:32px;max-width:none;">
+    <h2>Aerodynamic Wind Pressure &amp; Unit Conversion Formulas</h2>
+    <p>
+      Structural engineers and meteorologists calculate stagnation (dynamic) wind pressure from Bernoulli's principle: <code>q = 0.5 &times; &rho; &times; V<sup>2</sup></code>, where &rho; is standard sea-level air density (<code>1.225 kg/m<sup>3</sup></code> or <code>0.002377 slugs/ft<sup>3</sup></code>). Converting velocity into statute miles per hour (mph) and pressure into pounds per square foot (psf) yields the widely used ASCE 7 velocity-pressure constant:
+    </p>
+    <ul>
+      <li><strong>Dynamic Wind Pressure (psf):</strong> <code>P<sub>psf</sub> = 0.00256 &times; V<sub>mph</sub><sup>2</sup></code>. Doubling wind speed quadruples lateral force on walls, roof decking, and utility poles.</li>
+      <li><strong>Relative Force Multiplier:</strong> Comparing any wind speed V against a baseline 50 mph marine gale gives <code>Multiplier = (V / 50)<sup>2</sup></code>.</li>
+      <li><strong>Exact Unit Conversions:</strong> <code>1 knot = 1.15078 mph = 1.852 km/h</code>, and <code>1 mph = 1.60934 km/h</code>. Note that NOAA NHC reports 1-minute sustained winds at 10 m elevation, whereas the World Meteorological Organization (WMO) and European agencies report 10-minute sustained averages (typically 10% to 12% lower than 1-minute values).</li>
+    </ul>
+
+    <h2>Worked Quantitative Examples</h2>
+    <div class="grid-2" style="margin:16px 0 24px;">
+      <div class="card">
+        <h3 style="margin-top:0;">Example 1: Category 1 (75 mph) vs. Category 3 (115 mph)</h3>
+        <p style="font-size:14px;color:var(--ink-secondary);">
+          Wind speed increases by only 53% from 75 mph to 115 mph, yet structural wind pressure more than doubles:
+        </p>
+        <ul style="font-size:13.5px;margin-bottom:0;">
+          <li><strong>At 75 mph (65 kt, Cat 1):</strong> <code>0.00256 &times; 75<sup>2</sup> = 14.4 psf</code> (2.25x a 50 mph gale).</li>
+          <li><strong>At 115 mph (100 kt, Cat 3):</strong> <code>0.00256 &times; 115<sup>2</sup> = 33.9 psf</code> (5.29x a 50 mph gale).</li>
+          <li><strong>Wall Load Delta:</strong> Across a 10 ft &times; 20 ft (200 sq ft) exterior wall, lateral force jumps from <strong>2,880 lbs</strong> to <strong>6,780 lbs</strong>.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0;">Example 2: Category 5 Threshold (157 mph / 137 kt)</h3>
+        <p style="font-size:14px;color:var(--ink-secondary);">
+          Evaluating the official NHC Category 5 threshold illustrates extreme aerodynamic uplift and lateral loading:
+        </p>
+        <ul style="font-size:13.5px;margin-bottom:0;">
+          <li><strong>Speed Conversion:</strong> <code>157 mph = 136.4 kt = 252.7 km/h</code>.</li>
+          <li><strong>Dynamic Pressure:</strong> <code>0.00256 &times; 157<sup>2</sup> = 63.1 psf</code>.</li>
+          <li><strong>Force Ratio vs. 50 mph Gale:</strong> <code>(157 / 50)<sup>2</sup> = 9.86x</code> nearly ten times the structural load of a 50 mph gale.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>Official NOAA NHC Saffir-Simpson Hurricane Wind Scale</h2>
+    <div class="table-wrap" style="margin-bottom:24px;">
+      <table>
+        <thead>
+          <tr>
+            <th>Classification</th>
+            <th>1-Min Sustained (mph)</th>
+            <th>Knots (kt)</th>
+            <th>km/h</th>
+            <th>Expected Wind Damage Profile</th>
+          </tr>
+        </thead>
+        <tbody>
+          {SAFFIR_SIMPSON_SCALE.map((row) => (
+            <tr>
+              <td style="font-weight:700;white-space:nowrap;">{row.category}</td>
+              <td class="mono">{row.mph}</td>
+              <td class="mono">{row.knots}</td>
+              <td class="mono">{row.kph}</td>
+              <td>{row.damage}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Why Storm Surge &amp; Central Pressure Break Category Rules</h2>
+    <p>
+      In 2010, NOAA NHC removed central pressure and storm-surge estimates from the Saffir-Simpson scale because real cyclones frequently violate simple 1-to-1 category mappings. Two key caveats apply to operational storm forecasting:
+    </p>
+    <ul>
+      <li><strong>Wind-Pressure Relationship Depends on Storm Size &amp; Latitude:</strong> A compact hurricane with a tiny eye can generate 145 mph winds at 945 hPa because its pressure gradient is tight across a few miles, whereas a huge late-season hybrid cyclone can reach 935 hPa with a much broader 85 to 105 mph wind field.</li>
+      <li><strong>Bathymetry Governs Coastal Surge:</strong> Storm surge height is driven by integrated wind stress over water, storm radius of maximum winds, forward speed, astronomical tide timing, and continental shelf slope. A wide Category 2 storm moving over the shallow Louisiana or Florida Gulf shelf can produce a taller, deadlier surge than a compact Category 4 cyclone hitting a steep deep-water coast.</li>
+    </ul>
+
+    <div class="card" style="margin-top:24px;">
+      <h3 style="margin-top:0;margin-bottom:8px;">Primary Source &amp; Related Guides</h3>
+      <p style="font-size:13.5px;color:var(--ink-secondary);margin-bottom:10px;">
+        <strong>Primary Source:</strong> {src.agency}, <a href={src.sourceUrl} target="_blank" rel="noopener noreferrer">{src.document}</a> (verified {src.verifiedDate}).
+      </p>
+      <p style="font-size:13.5px;margin:0;">
+        Read our <a href="/guides/saffir-simpson-hurricane-scale-and-squared-wind-pressure/">Saffir-Simpson &amp; Squared Wind Physics Guide</a> or monitor coastal hurricane hubs in <a href="/states/florida/">Florida</a>, <a href="/states/texas/">Texas</a>, <a href="/states/louisiana/">Louisiana</a>, and <a href="/states/north-carolina/">North Carolina</a>.
+      </p>
     </div>
   </div>
 
