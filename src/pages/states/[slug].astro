@@ -1,0 +1,234 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_URL } from '../../config';
+import { getAllStates, type StateHub } from '../../lib/content';
+import alertsData from '../../data/alerts.json';
+import citiesData from '../../data/us_cities.json';
+import swData from '../../data/space_weather.json';
+
+export function getStaticPaths() {
+  return getAllStates().map((state) => ({
+    params: { slug: state.slug },
+    props: { state },
+  }));
+}
+
+interface Props {
+  state: StateHub;
+}
+
+const { state } = Astro.props;
+const allStates = getAllStates();
+
+const stateAlerts = alertsData.alerts.filter((a) => a.states.includes(state.code));
+const severeCount = stateAlerts.filter((a) => a.severity === 'Severe' || a.severity === 'Extreme').length;
+const moderateCount = stateAlerts.filter((a) => a.severity === 'Moderate').length;
+
+const stateCities = citiesData.cities.filter((c) => c.state === state.code);
+const currentKp = Number(swData.latestKp ?? 0);
+const kpDelta = Math.max(0, +(state.auroraKpHorizon - currentKp).toFixed(2));
+const auroraStatus =
+  currentKp >= state.auroraKpOverhead
+    ? 'Overhead Aurora Possible'
+    : currentKp >= state.auroraKpHorizon
+      ? 'Horizon Aurora Possible'
+      : `Needs +${kpDelta} Kp for Horizon View`;
+
+const neighbors = state.neighborSlugs
+  .map((s) => allStates.find((st) => st.slug === s))
+  .filter((st): st is StateHub => Boolean(st));
+
+const pageSchema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: `${state.name} Weather Alerts, Climate Normals & Aurora Kp Threshold`,
+    description: `Live NOAA NWS severe weather alerts, annual HDD/CDD climate normals, seismic risk, and Northern Lights Kp visibility thresholds for ${state.name} (${state.code}).`,
+    url: `${SITE_URL}/states/${state.slug}/`,
+    dateModified: alertsData.fetchedAt,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+      { '@type': 'ListItem', position: 2, name: 'US States', item: `${SITE_URL}/states/` },
+      { '@type': 'ListItem', position: 3, name: state.name, item: `${SITE_URL}/states/${state.slug}/` },
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title={`${state.name} Severe Weather Alerts, Climate Risk & Aurora Kp`}
+  description={`Live NOAA NWS weather alerts for ${state.name} (${state.code}), annual HDD/CDD degree-day normals (${state.annualHdd} HDD / ${state.annualCdd} CDD), seismic hazards, and Kp ${state.auroraKpHorizon}+ aurora visibility guide.`}
+  jsonLd={pageSchema}
+>
+  <div class="page-header">
+    <p class="eyebrow"><a href="/states/">US State Hubs</a> / {state.region} / {state.code}</p>
+    <h1>{state.name} Weather &amp; Severe Alert Hub</h1>
+    <p class="lead">
+      Live NOAA National Weather Service bulletins, 30-year degree-day climate normals, geomagnetic aurora viewing thresholds, and primary meteorological hazards for {state.name}. Updated {alertsData.fetchedAt.replace('T', ' ').replace('Z', ' UTC')}.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Active NWS Alerts ({state.code})</div>
+      <div class="kpi-value" style={severeCount > 0 ? 'color:var(--severe);' : stateAlerts.length > 0 ? 'color:var(--moderate);' : 'color:var(--ok);'}>
+        {stateAlerts.length}
+      </div>
+      <div class="kpi-sub">{severeCount} Severe/Extreme &middot; {moderateCount} Moderate</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Aurora Kp Threshold</div>
+      <div class="kpi-value" style="color:var(--aurora);">Kp {state.auroraKpHorizon}+</div>
+      <div class="kpi-sub">Overhead: Kp {state.auroraKpOverhead} (Live Kp {swData.latestKp})</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Annual HDD / CDD Normal</div>
+      <div class="kpi-value" style="font-size:1.35rem;">{state.annualHdd.toLocaleString()} / {state.annualCdd.toLocaleString()}</div>
+      <div class="kpi-sub">65 F NOAA base &middot; {state.avgPrecipIn} in/yr rain</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Aurora Status Right Now</div>
+      <div class="kpi-value" style="font-size:1.05rem;color:var(--cyan);">{auroraStatus}</div>
+      <div class="kpi-sub">Geomag Lat {state.geomagLat}&deg;N</div>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Live NOAA NWS Alerts for {state.name} ({state.code})</h2>
+    <a href="/alerts/" class="section-link">All US Alerts &rarr;</a>
+  </div>
+
+  {stateAlerts.length > 0 ? (
+    <div class="table-wrap" style="margin-bottom:28px;">
+      <table>
+        <thead>
+          <tr>
+            <th>Severity</th>
+            <th>Hazard</th>
+            <th>Affected Area &amp; Summary</th>
+            <th>Issuing WFO</th>
+          </tr>
+        </thead>
+        <tbody>
+          {stateAlerts.map((a) => (
+            <tr>
+              <td>
+                <span class:list={['badge', a.severity === 'Severe' || a.severity === 'Extreme' ? 'badge-severe' : 'badge-moderate']}>
+                  {a.severity}
+                </span>
+              </td>
+              <td style="font-weight:700;min-width:160px;">{a.event}</td>
+              <td>
+                <div style="font-weight:600;margin-bottom:3px;">{a.area}</div>
+                <div style="font-size:12.5px;color:var(--ink-muted);">{a.summary}</div>
+              </td>
+              <td style="font-size:13px;color:var(--ink-secondary);min-width:135px;">{a.sender}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  ) : (
+    <div class="card" style="margin-bottom:28px;border-left:4px solid var(--ok);">
+      <h3 style="margin-bottom:6px;">No Active Severe or Moderate NWS Warnings in {state.name}</h3>
+      <p style="margin:0;font-size:14px;color:var(--ink-secondary);">
+        NOAA's Common Alerting Protocol feed currently reports zero Extreme, Severe, or Moderate land-zone alerts for {state.code}. Check the <a href="/alerts/">national alerts board</a> for offshore marine zones or adjacent states.
+      </p>
+    </div>
+  )}
+
+  {stateCities.length > 0 && (
+    <>
+      <div class="section-head">
+        <h2>Live {state.name} Metro Weather &amp; Degree Days</h2>
+        <a href="/cities/" class="section-link">20-City US Board &rarr;</a>
+      </div>
+      <div class="grid-2" style="margin-bottom:28px;">
+        {stateCities.map((c) => (
+          <div class="card">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+              <h3 style="margin:0;">{c.city}, {c.state}</h3>
+              <span class="badge badge-cyan">{c.tempF.toFixed(1)}&deg;F (Feels {c.feelsLikeF.toFixed(1)}&deg;F)</span>
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;font-size:13px;">
+              <div style="background:var(--surface-alt);padding:8px;border-radius:6px;">
+                <div style="font-size:11px;color:var(--ink-muted);">HIGH / LOW</div>
+                <div class="mono" style="font-weight:700;">{c.highF.toFixed(0)}&deg; / {c.lowF.toFixed(0)}&deg;F</div>
+              </div>
+              <div style="background:var(--surface-alt);padding:8px;border-radius:6px;">
+                <div style="font-size:11px;color:var(--ink-muted);">TODAY HDD / CDD</div>
+                <div class="mono" style="font-weight:700;">{c.hdd.toFixed(1)} / {c.cdd.toFixed(1)}</div>
+              </div>
+              <div style="background:var(--surface-alt);padding:8px;border-radius:6px;">
+                <div style="font-size:11px;color:var(--ink-muted);">WIND / PRESS</div>
+                <div class="mono" style="font-weight:700;">{c.windMph.toFixed(0)} mph / {c.pressureHpa.toFixed(0)}</div>
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+    </>
+  )}
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card">
+      <h2 style="font-size:1.25rem;margin-bottom:10px;">{state.name} Climate &amp; Geophysical Profile</h2>
+      <p style="font-size:14.5px;line-height:1.7;color:var(--ink-secondary);margin-top:0;">
+        {state.overview}
+      </p>
+      <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--border);font-size:13.5px;">
+        <div style="margin-bottom:6px;"><strong>Seismic Risk Profile:</strong> {state.seismicRisk}</div>
+        <div><strong>Primary NWS Forecast Offices:</strong> {state.wfos.join(', ')}</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 style="font-size:1.25rem;margin-bottom:10px;">Primary Seasonal Weather Hazards</h2>
+      <div style="display:flex;flex-direction:column;gap:12px;">
+        {state.primaryHazards.map((h) => (
+          <div style="padding-bottom:10px;border-bottom:1px solid var(--border);">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px;">
+              <strong style="font-size:14.5px;">{h.name}</strong>
+              <span class="badge badge-accent">{h.season}</span>
+            </div>
+            <p style="margin:0;font-size:13.5px;color:var(--ink-secondary);">{h.detail}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:28px;">
+    <h3 style="margin-bottom:10px;">Interactive Calculators for {state.name} Conditions</h3>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;">
+      <a href="/calculators/wind-chill-heat-index/" class="btn">Wind Chill &amp; Heat Index</a>
+      <a href="/calculators/aurora-visibility/" class="btn">Aurora Kp Visibility</a>
+      <a href="/calculators/degree-days/" class="btn">HDD / CDD Energy Cost</a>
+      <a href="/calculators/dew-point-cloud-base/" class="btn">Dew Point &amp; Cloud Base</a>
+    </div>
+  </div>
+
+  {neighbors.length > 0 && (
+    <div>
+      <div class="section-head">
+        <h2>Related Regional State Hubs</h2>
+        <a href="/states/" class="section-link">All State Hubs &rarr;</a>
+      </div>
+      <div class="grid-3">
+        {neighbors.map((n) => (
+          <a href={`/states/${n.slug}/`} class="card" style="color:var(--ink);text-decoration:none;display:block;">
+            <span class="badge badge-accent" style="margin-bottom:8px;">{n.region}</span>
+            <h3 style="margin:0 0 6px;">{n.name} ({n.code})</h3>
+            <p style="margin:0;font-size:13px;color:var(--ink-muted);">
+              {n.annualHdd.toLocaleString()} HDD &middot; {n.annualCdd.toLocaleString()} CDD &middot; Aurora Kp {n.auroraKpHorizon}+
+            </p>
+          </a>
+        ))}
+      </div>
+    </div>
+  )}
+</BaseLayout>

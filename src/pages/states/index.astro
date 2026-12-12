@@ -1,0 +1,112 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getAllStates } from '../../lib/content';
+import alertsData from '../../data/alerts.json';
+import swData from '../../data/space_weather.json';
+
+const states = getAllStates();
+const currentKp = Number(swData.latestKp ?? 0);
+
+const stateAlertStats = states.map((st) => {
+  const matching = alertsData.alerts.filter((a) => a.states.includes(st.code));
+  const severeCount = matching.filter((a) => a.severity === 'Severe' || a.severity === 'Extreme').length;
+  const auroraActive = currentKp >= st.auroraKpHorizon;
+  return {
+    ...st,
+    activeCount: matching.length,
+    severeCount,
+    auroraActive,
+  };
+});
+
+const totalTrackedStateAlerts = stateAlertStats.reduce((sum, s) => sum + s.activeCount, 0);
+const activeAuroraStates = stateAlertStats.filter((s) => s.auroraActive).length;
+---
+
+<BaseLayout
+  title="US State Weather, Severe Alerts & Aurora Hubs"
+  description="Live NOAA National Weather Service severe weather alerts, climate HDD/CDD normals, seismic risk profiles, and aurora Kp visibility thresholds by US state."
+>
+  <div class="page-header">
+    <p class="eyebrow">Programmatic Regional Weather &amp; Geophysics Directory</p>
+    <h1>US State Weather &amp; Severe Alert Hubs</h1>
+    <p class="lead">
+      Explore live NOAA NWS bulletins, 30-year Heating and Cooling Degree Day normals, regional storm hazards, and geomagnetic aurora Kp thresholds across major US states. Updated {alertsData.fetchedAt.replace('T', ' ').replace('Z', ' UTC')}.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">State Hubs Live</div>
+      <div class="kpi-value">{states.length}</div>
+      <div class="kpi-sub">Expanding to all 50 US states</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Tracked State Alerts</div>
+      <div class="kpi-value" style="color:var(--severe);">{totalTrackedStateAlerts}</div>
+      <div class="kpi-sub">From {alertsData.totalActive} national NWS bulletins</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Live Planetary Kp</div>
+      <div class="kpi-value" style="color:var(--aurora);">Kp {swData.latestKp}</div>
+      <div class="kpi-sub">{activeAuroraStates} hubs at or above horizon Kp</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">NWS Forecast Feed</div>
+      <div class="kpi-value" style="font-size:1.2rem;color:var(--ok);">Live CAP v1.2</div>
+      <div class="kpi-sub"><a href="/alerts/">View full national board &rarr;</a></div>
+    </div>
+  </div>
+
+  <div class="filter-bar">
+    <input id="state-filter" type="search" placeholder="Filter states by name, abbreviation (CA, TX, WA), or region..." />
+  </div>
+
+  <div class="grid-3" id="states-grid">
+    {stateAlertStats.map((st) => (
+      <div
+        class="card state-card"
+        data-search={`${st.name} ${st.code} ${st.region}`.toLowerCase()}
+        style="display:flex;flex-direction:column;justify-content:space-between;gap:14px;"
+      >
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+            <span class="badge badge-accent">{st.region}</span>
+            {st.activeCount > 0 ? (
+              <span class:list={['badge', st.severeCount > 0 ? 'badge-severe' : 'badge-moderate']}>
+                {st.activeCount} Active {st.activeCount === 1 ? 'Alert' : 'Alerts'}
+              </span>
+            ) : (
+              <span class="badge badge-ok">No Active Warnings</span>
+            )}
+          </div>
+          <h3 style="margin-bottom:6px;">
+            <a href={`/states/${st.slug}/`} style="color:var(--ink);">{st.name} ({st.code})</a>
+          </h3>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px;font-size:13px;">
+            <div style="background:var(--surface-alt);padding:8px 10px;border-radius:6px;">
+              <div style="font-size:11px;color:var(--ink-muted);text-transform:uppercase;">Annual HDD / CDD</div>
+              <div class="mono" style="font-weight:700;">{st.annualHdd.toLocaleString()} / {st.annualCdd.toLocaleString()}</div>
+            </div>
+            <div style="background:var(--surface-alt);padding:8px 10px;border-radius:6px;">
+              <div style="font-size:11px;color:var(--ink-muted);text-transform:uppercase;">Aurora Horizon Kp</div>
+              <div class="mono" style="font-weight:700;color:var(--aurora);">Kp {st.auroraKpHorizon}+ ({st.geomagLat}&deg;N)</div>
+            </div>
+          </div>
+        </div>
+        <a href={`/states/${st.slug}/`} class="section-link">Open {st.name} Weather Hub &rarr;</a>
+      </div>
+    ))}
+  </div>
+
+  <script is:inline>
+    const input = document.getElementById('state-filter');
+    const cards = Array.from(document.querySelectorAll('.state-card'));
+    input.addEventListener('input', () => {
+      const q = (input.value || '').trim().toLowerCase();
+      for (const c of cards) {
+        c.style.display = !q || (c.dataset.search || '').includes(q) ? 'flex' : 'none';
+      }
+    });
+  </script>
+</BaseLayout>

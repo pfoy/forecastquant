@@ -1,5 +1,32 @@
 import newsItems from '../data/news.json';
 import guideItems from '../data/guides.json';
+import stateItems from '../data/states.json';
+
+export interface StateHazard {
+  name: string;
+  season: string;
+  detail: string;
+}
+
+export interface StateHub {
+  code: string;
+  slug: string;
+  name: string;
+  region: string;
+  lat: number;
+  lon: number;
+  geomagLat: number;
+  auroraKpHorizon: number;
+  auroraKpOverhead: number;
+  annualHdd: number;
+  annualCdd: number;
+  avgPrecipIn: number;
+  seismicRisk: string;
+  wfos: string[];
+  primaryHazards: StateHazard[];
+  overview: string;
+  neighborSlugs: string[];
+}
 
 export interface NewsArticle {
   slug: string;
@@ -37,6 +64,14 @@ export function getAllNews(): NewsArticle[] {
 
 export function getAllGuides(): GuideArticle[] {
   return [...(guideItems as GuideArticle[])];
+}
+
+export function getAllStates(): StateHub[] {
+  return [...(stateItems as StateHub[])].sort((a, b) => a.name.localeCompare(b.name));
+}
+
+export function getStateByCode(code: string): StateHub | undefined {
+  return (stateItems as StateHub[]).find((s) => s.code === code);
 }
 
 export function formatShortDate(iso: string): string {
