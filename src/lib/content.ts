@@ -52,6 +52,8 @@ export interface GuideArticle {
   image: string;
   imageAlt: string;
   excerpt: string;
+  sourceKey?: string;
+  relatedCalculator?: { label: string; href: string };
   keyFacts: { label: string; value: string }[];
   sections: { heading: string; paragraphs: string[] }[];
 }

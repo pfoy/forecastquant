@@ -1,19 +1,21 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getAllGuides } from '../../lib/content';
+import { PRIMARY_SOURCES } from '../../data/facts';
 
 const guides = getAllGuides();
+const sources = Object.values(PRIMARY_SOURCES);
 ---
 
 <BaseLayout
   title="Meteorology, Aurora & Seismic Reference Guides"
-  description="Evergreen quantitative explainers on reading NOAA NWS alerts, Kp index aurora forecasting, Heating Degree Days, Saffir-Simpson wind physics, and USGS Moment Magnitude."
+  description="Evergreen quantitative explainers on reading NOAA NWS alerts, Kp index aurora forecasting, Heating Degree Days, Saffir-Simpson wind physics, dew point cloud bases, lightning acoustics, and USGS Moment Magnitude."
 >
   <div class="page-header">
     <p class="eyebrow">Quantitative Field Reference</p>
     <h1>Meteorology &amp; Geophysics Guides</h1>
     <p class="lead">
-      Clear mathematical explainers on the forecasting models, alert hierarchies, and geophysical scales behind ForecastQuant's live monitors.
+      In-depth mathematical explainers on the forecasting equations, operational alert hierarchies, atmospheric thermodynamics, and geophysical scales powering ForecastQuant's live monitors and interactive calculators.
     </p>
   </div>
 
@@ -33,5 +35,40 @@ const guides = getAllGuides();
         </div>
       </article>
     ))}
+  </div>
+
+  <div class="prose" style="margin-top:36px;max-width:none;">
+    <h2>How to Use the ForecastQuant Quantitative Curriculum</h2>
+    <p>
+      Each reference guide pairs operational meteorology and geophysics equations with worked numerical examples and live federal telemetry feeds. Whether you are evaluating a winter cold snap's natural gas impact, preparing for a coastal hurricane landfall, or tracking an incoming Coronal Mass Ejection (CME) at DSCOVR L1, our guides follow a four-pillar structure:
+    </p>
+    <ul>
+      <li><strong>Severe Weather &amp; Atmospheric Thermodynamics:</strong> Learn how NOAA's 122 Weather Forecast Offices escalate CAP v1.2 Advisories, Watches, and Warnings, why dew point outperforms relative humidity for storm fuel and Lifted Condensation Level (LCL) cloud-base estimates, and how temperature-corrected acoustics power the NOAA 30-30 lightning safety rule.</li>
+      <li><strong>Thermal &amp; Energy Weather Modeling:</strong> Master the 2001 NWS Wind Chill equation, the 9-term Rothfusz Heat Index regression (including low-humidity and high-humidity boundary corrections), and NOAA NCEI's 65&deg;F Heating and Cooling Degree Day (HDD/CDD) framework used by utilities and Henry Hub natural gas analysts.</li>
+      <li><strong>Space Weather &amp; Aurora Forecasting:</strong> Understand why 3-hour Planetary Kp lags real-time solar wind coupling, how southward IMF B<sub>z</sub> triggers magnetospheric reconnection, and why North American observers enjoy a geomagnetic latitude advantage over Europe.</li>
+      <li><strong>Seismology &amp; Severe Storm Physics:</strong> Explore why USGS Moment Magnitude (M<sub>w</sub>) replaced the saturating Richter scale, why a +1.0 step multiplies radiated energy by 31.62x, why focal depth and basin soil control shaking damage, and how squared wind pressure drives catastrophic Saffir-Simpson hurricane loads.</li>
+    </ul>
+
+    <h2>Primary Federal Documentation Cited Across Our Guides</h2>
+    <div class="table-wrap" style="margin-bottom:24px;">
+      <table>
+        <thead>
+          <tr>
+            <th>Agency</th>
+            <th>Reference Standard</th>
+            <th>Verified</th>
+          </tr>
+        </thead>
+        <tbody>
+          {sources.map((s) => (
+            <tr>
+              <td style="font-weight:700;white-space:nowrap;">{s.agency}</td>
+              <td><a href={s.sourceUrl} target="_blank" rel="noopener noreferrer">{s.document}</a></td>
+              <td class="mono">{s.verifiedDate}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
   </div>
 </BaseLayout>

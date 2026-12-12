@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { SITE_NAME, SITE_URL } from '../../config';
 import { getAllGuides, type GuideArticle } from '../../lib/content';
+import { PRIMARY_SOURCES } from '../../data/facts';
 
 export function getStaticPaths() {
   return getAllGuides().map((guide) => ({
@@ -15,16 +16,30 @@ interface Props {
 }
 
 const { guide } = Astro.props;
-const guideSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'Article',
-  headline: guide.title,
-  description: guide.excerpt,
-  datePublished: guide.updatedAt,
-  dateModified: guide.updatedAt,
-  image: [`${SITE_URL}${guide.image}`],
-  publisher: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL },
-};
+const primarySource = guide.sourceKey ? PRIMARY_SOURCES[guide.sourceKey] : undefined;
+const otherGuides = getAllGuides().filter((g) => g.slug !== guide.slug).slice(0, 3);
+
+const guideSchema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: guide.title,
+    description: guide.excerpt,
+    datePublished: guide.updatedAt,
+    dateModified: guide.updatedAt,
+    image: [`${SITE_URL}${guide.image}`],
+    publisher: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+      { '@type': 'ListItem', position: 2, name: 'Guides', item: `${SITE_URL}/guides/` },
+      { '@type': 'ListItem', position: 3, name: guide.title, item: `${SITE_URL}/guides/${guide.slug}/` },
+    ],
+  },
+];
 ---
 
 <BaseLayout
@@ -63,6 +78,39 @@ const guideSchema = {
           ))}
         </>
       ))}
+    </div>
+
+    <div class="card" style="margin-top:28px;">
+      <h3 style="margin-top:0;margin-bottom:8px;">Apply These Equations Live</h3>
+      {primarySource && (
+        <p style="font-size:13.5px;color:var(--ink-secondary);margin-bottom:10px;">
+          <strong>Primary Agency Reference:</strong> {primarySource.agency}, <a href={primarySource.sourceUrl} target="_blank" rel="noopener noreferrer">{primarySource.document}</a> (verified {primarySource.verifiedDate}).
+        </p>
+      )}
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+        {guide.relatedCalculator && (
+          <a href={guide.relatedCalculator.href} class="btn">{guide.relatedCalculator.label} &rarr;</a>
+        )}
+        <a href="/alerts/" class="section-link">Live NWS Alerts</a>
+        <a href="/space-weather/" class="section-link">Space Weather Board</a>
+        <a href="/earthquakes/" class="section-link">USGS Earthquake Monitor</a>
+      </div>
+    </div>
+
+    <div style="margin-top:32px;">
+      <div class="section-head">
+        <h2>More Quantitative Field Guides</h2>
+        <a href="/guides/" class="section-link">All Guides &rarr;</a>
+      </div>
+      <div class="grid-3">
+        {otherGuides.map((g) => (
+          <a href={`/guides/${g.slug}/`} class="card" style="color:var(--ink);text-decoration:none;display:block;">
+            <span class="badge badge-aurora" style="margin-bottom:8px;">{g.category}</span>
+            <h3 style="font-size:1rem;margin:0 0 6px;">{g.title}</h3>
+            <p style="margin:0;font-size:13px;color:var(--ink-muted);">{g.readTime}</p>
+          </a>
+        ))}
+      </div>
     </div>
   </article>
 </BaseLayout>

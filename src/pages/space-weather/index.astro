@@ -1,6 +1,9 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import swData from '../../data/space_weather.json';
+import { PRIMARY_SOURCES, NOAA_G_SCALES } from '../../data/facts';
+
+const src = PRIMARY_SOURCES.swpcScales;
 
 const kpColor = (kp: number) => {
   if (kp >= 6) return '#dc2626';
@@ -17,6 +20,9 @@ const bzVerdict =
       ? 'Mildly Southward (Modest Coupling)'
       : 'Northward (Suppressing Geomagnetic Storming)';
 
+const windSpeed = swData.solarWindSpeedKms ?? 438;
+const transitMin = Math.round(1500000 / (windSpeed * 60));
+
 const datasetSchema = {
   '@context': 'https://schema.org',
   '@type': 'Dataset',
@@ -29,14 +35,14 @@ const datasetSchema = {
 
 <BaseLayout
   title="Live Aurora & Space Weather Telemetry (Kp Index)"
-  description="Live NOAA SWPC Planetary Kp index, solar wind speed, IMF Bz orientation, 10.7cm solar flux, and 3-day geomagnetic storm forecast."
+  description="Live NOAA SWPC Planetary Kp index, solar wind speed, IMF Bz orientation, 10.7cm solar flux, 3-day geomagnetic storm forecast, and official G1 to G5 aurora latitude thresholds."
   jsonLd={datasetSchema}
 >
   <div class="page-header">
     <p class="eyebrow">Live NOAA Space Weather Prediction Center Feed</p>
     <h1>Aurora &amp; Space Weather Telemetry</h1>
     <p class="lead">
-      Real-time geomagnetic Kp index, solar wind velocity, interplanetary magnetic field (IMF Bt/Bz), and NOAA G/S/R storm scales. Updated {swData.fetchedAt.replace('T', ' ').replace('Z', ' UTC')}.
+      Real-time geomagnetic Kp index, solar wind velocity, interplanetary magnetic field (IMF Bt/Bz), and NOAA G/S/R storm scales sourced directly from NOAA SWPC. Updated {swData.fetchedAt.replace('T', ' ').replace('Z', ' UTC')}.
     </p>
   </div>
 
@@ -48,8 +54,8 @@ const datasetSchema = {
     </div>
     <div class="kpi-card">
       <div class="kpi-label">Solar Wind Velocity</div>
-      <div class="kpi-value">{swData.solarWindSpeedKms ?? 438} km/s</div>
-      <div class="kpi-sub">Ambient range: 300 to 450 km/s</div>
+      <div class="kpi-value">{windSpeed} km/s</div>
+      <div class="kpi-sub">L1 to Earth transit: ~{transitMin} min</div>
     </div>
     <div class="kpi-card">
       <div class="kpi-label">IMF Bt / Bz (GSM)</div>
@@ -87,7 +93,7 @@ const datasetSchema = {
   <div class="section-head">
     <h2>NOAA 3-Day Space Weather Scales (R / S / G)</h2>
   </div>
-  <div class="table-wrap">
+  <div class="table-wrap" style="margin-bottom:28px;">
     <table>
       <thead>
         <tr>
@@ -108,5 +114,60 @@ const datasetSchema = {
         ))}
       </tbody>
     </table>
+  </div>
+
+  <div class="prose" style="max-width:none;">
+    <h2>Official NOAA SWPC Geomagnetic Storm Scales &amp; Aurora Reach</h2>
+    <p>
+      The NOAA Space Weather Prediction Center (SWPC) maps 3-hour Planetary Kp index values into five storm categories (G1 through G5) to communicate power grid, spacecraft drag, HF radio, and aurora viewing impacts across North America and Europe:
+    </p>
+    <div class="table-wrap" style="margin-bottom:24px;">
+      <table>
+        <thead>
+          <tr>
+            <th>NOAA Scale</th>
+            <th>Planetary Kp</th>
+            <th>Approx. Geomag Latitude</th>
+            <th>Operational &amp; Aurora Impacts</th>
+          </tr>
+        </thead>
+        <tbody>
+          {NOAA_G_SCALES.map((row) => (
+            <tr>
+              <td style="font-weight:700;white-space:nowrap;">{row.scale}</td>
+              <td class="mono" style="font-weight:700;">{row.kp}</td>
+              <td class="mono">{row.geomagLat}</td>
+              <td>{row.impacts}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <h2>How to Interpret Live Solar Wind, IMF Bz, and F10.7 Telemetry</h2>
+    <p>
+      Combining all four live KPIs at the top of this dashboard tells you both what geomagnetic storming is happening right now and what is arriving over the next 30 to 60 minutes:
+    </p>
+    <ul>
+      <li><strong>Planetary Kp Index (3-Hour Lagging Average):</strong> Aggregates ground magnetometer readings globally every 3 hours. Kp 5 (G1) is the official geomagnetic storm threshold. Because Kp averages over 180 minutes, rapid aurora substorms often erupt before Kp rises.</li>
+      <li><strong>Solar Wind Velocity &amp; L1 Transit Clock:</strong> Measured by the DSCOVR spacecraft roughly 1.5 million km sunward of Earth. At the current {windSpeed} km/s speed, incoming plasma takes approximately <strong>{transitMin} minutes</strong> to travel from L1 to Earth's magnetopause. Ambient wind sits between 300 and 450 km/s; coronal hole high-speed streams run 500 to 700 km/s; fast Coronal Mass Ejections (CMEs) exceed 700 to 1,500 km/s.</li>
+      <li><strong>IMF Total Field (Bt) &amp; North-South Orientation (Bz):</strong> Bt measures total interplanetary magnetic field strength in nanoteslas (nT); values above 10 to 15 nT signal compressed solar plasma. Bz measures whether that field tilts northward (+nT, deflecting energy) or southward (-nT, opening Earth's magnetosphere via magnetic reconnection). Sustained Bz below -5 nT is the primary trigger for mid-latitude aurora displays.</li>
+      <li><strong>F10.7 cm Solar Radio Flux (sfu):</strong> Tracks overall solar cycle ultraviolet and magnetic activity on a daily basis. Quiet solar minimum values hover near 65 to 75 solar flux units (sfu), whereas active solar maximum conditions exceed 140 to 220+ sfu and accompany frequent M-class and X-class solar flares (R1 to R5 Radio Blackouts).</li>
+    </ul>
+
+    <h2>Check State-Specific Aurora Kp Thresholds</h2>
+    <p>
+      Every US state has a different geomagnetic latitude and horizon viewing threshold. Explore live local Kp readiness on our top aurora-viewing state hubs: <a href="/states/alaska/">Alaska (Kp 1+)</a>, <a href="/states/minnesota/">Minnesota (Kp 4+)</a>, <a href="/states/michigan/">Michigan (Kp 4+)</a>, <a href="/states/montana/">Montana (Kp 4+)</a>, <a href="/states/wisconsin/">Wisconsin (Kp 4+)</a>, <a href="/states/washington/">Washington (Kp 5+)</a>, <a href="/states/new-york/">New York (Kp 5+)</a>, and <a href="/states/massachusetts/">Massachusetts (Kp 5+)</a>.
+    </p>
+
+    <div class="card" style="margin-top:24px;">
+      <h3 style="margin-top:0;margin-bottom:8px;">Primary Agency Source &amp; Interactive Tools</h3>
+      <p style="font-size:13.5px;color:var(--ink-secondary);margin-bottom:10px;">
+        <strong>Primary Source:</strong> {src.agency}, <a href={src.sourceUrl} target="_blank" rel="noopener noreferrer">{src.document}</a> (verified {src.verifiedDate}).
+      </p>
+      <p style="font-size:13.5px;margin:0;">
+        Model exact cloud-cover and moon-phase viewing odds with our <a href="/calculators/aurora-visibility/">Aurora Kp Visibility Calculator</a> or read our <a href="/guides/kp-index-and-imf-bz-guide-to-forecasting-northern-lights/">Kp Index &amp; IMF Bz Forecasting Guide</a>.
+      </p>
+    </div>
   </div>
 </BaseLayout>
