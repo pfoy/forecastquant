@@ -1,0 +1,179 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_URL } from '../../config';
+
+const calcSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: 'Lightning Distance & Flash-to-Bang Calculator',
+  url: `${SITE_URL}/calculators/lightning-distance/`,
+  applicationCategory: 'UtilityApplication',
+  operatingSystem: 'Any',
+  description:
+    'Calculate exact lightning strike distance in miles and kilometers using temperature-corrected speed of sound, an interactive flash-to-bang timer, and the NOAA 30-30 thunderstorm safety rule.',
+};
+---
+
+<BaseLayout
+  title="Lightning Distance & Flash-to-Bang Calculator"
+  description="Measure how far away a lightning strike is in miles and kilometers using temperature-adjusted speed of sound, a live flash-to-thunder stopwatch, and NOAA 30-30 safety thresholds."
+  jsonLd={calcSchema}
+>
+  <div class="page-header">
+    <p class="eyebrow">Severe Thunderstorm Acoustics Calculator</p>
+    <h1>Lightning Distance &amp; Flash-to-Bang Calculator</h1>
+    <p class="lead">
+      Enter the seconds between seeing a lightning flash and hearing thunder, or use the live tap timer below. Calculations adjust the speed of sound for ambient air temperature.
+    </p>
+  </div>
+
+  <div class="calc-grid">
+    <div class="card">
+      <h3 style="margin-bottom:14px;">Flash-to-Bang &amp; Temperature Inputs</h3>
+      <div class="field">
+        <label for="seconds">Seconds Between Flash &amp; Thunder</label>
+        <input id="seconds" type="number" value="15" min="0" max="120" step="0.1" />
+      </div>
+      <div class="field">
+        <label for="tempF">Air Temperature (&deg;F)</label>
+        <input id="tempF" type="number" value="75" min="-30" max="120" step="1" />
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;">
+        <button id="timer-btn" type="button" class="btn" style="cursor:pointer;border:none;">
+          Start Timer on Flash
+        </button>
+        <span id="timer-status" class="mono" style="font-size:13px;color:var(--ink-muted);align-self:center;">
+          Ready
+        </span>
+      </div>
+      <p style="font-size:12.5px;color:var(--ink-muted);margin:14px 0 0;">
+        Rule of thumb: 5 seconds equals roughly 1 mile (3 seconds equals roughly 1 km). Under the NOAA 30-30 Rule, seek shelter immediately whenever the delay is 30 seconds or less.
+      </p>
+    </div>
+
+    <div class="result-panel">
+      <div class="kpi-label">Estimated Strike Distance</div>
+      <div class="result-big" id="out-miles">3.21 miles</div>
+      <div class="result-row">
+        <span>Distance (Kilometers)</span>
+        <span id="out-km">5.17 km</span>
+      </div>
+      <div class="result-row">
+        <span>Distance (Feet / Meters)</span>
+        <span id="out-ft">16,950 ft (5,166 m)</span>
+      </div>
+      <div class="result-row">
+        <span>Speed of Sound at Temp</span>
+        <span id="out-speed">344.4 m/s (770 mph)</span>
+      </div>
+      <div class="result-row">
+        <span>NOAA 30-30 Safety Tier</span>
+        <span id="out-safety">Immediate Shelter Required</span>
+      </div>
+      <div class="result-row">
+        <span>Est. Storm Arrival (30 mph)</span>
+        <span id="out-eta">~6 minutes</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:24px;">
+    <h3 style="margin-bottom:10px;">NOAA Lightning Distance &amp; Shelter Thresholds</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Flash-to-Bang Delay</th>
+            <th>Approx. Distance</th>
+            <th>Safety Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="mono">0 - 10 sec</td>
+            <td>0 to 2 miles</td>
+            <td>Extreme overhead strike hazard. Stay inside a fully enclosed building or hard-top metal vehicle.</td>
+          </tr>
+          <tr>
+            <td class="mono">11 - 30 sec</td>
+            <td>2 to 6 miles</td>
+            <td>NOAA 30-30 danger zone. Suspend outdoor sports immediately and move indoors.</td>
+          </tr>
+          <tr>
+            <td class="mono">31 - 50 sec</td>
+            <td>6 to 10 miles</td>
+            <td>Approaching storm or bolt-from-the-blue reach. Prepare to clear open fields, beaches, and ridges.</td>
+          </tr>
+          <tr>
+            <td class="mono">&gt; 50 sec</td>
+            <td>&gt; 10 miles</td>
+            <td>Distant thunder; monitor live <a href="/alerts/">NWS alerts</a> and wait 30 minutes after the last thunder before resuming outdoor activity.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:13.5px;color:var(--ink-secondary);margin:14px 0 0;">
+      Learn why thunder bends upward with altitude and how bolts strike 10 miles ahead of rain cores in our <a href="/guides/lightning-distance-flash-to-bang-and-thunderstorm-safety/">Lightning Distance &amp; Thunderstorm Acoustics Guide</a>.
+    </p>
+  </div>
+
+  <script is:inline>
+    const secEl = document.getElementById('seconds');
+    const tempEl = document.getElementById('tempF');
+    const timerBtn = document.getElementById('timer-btn');
+    const timerStatus = document.getElementById('timer-status');
+
+    let timerStart = null;
+    let timerInterval = null;
+
+    function calcLightning() {
+      const sec = Math.max(0, parseFloat(secEl.value) || 0);
+      const tf = parseFloat(tempEl.value);
+      const tc = Number.isNaN(tf) ? 20 : (tf - 32) * (5 / 9);
+
+      const speedMs = 331.3 * Math.sqrt(Math.max(0.5, 1 + tc / 273.15));
+      const speedMph = speedMs * 2.23694;
+      const distM = sec * speedMs;
+      const distKm = distM / 1000;
+      const distMiles = distM / 1609.344;
+      const distFt = distM * 3.28084;
+      const etaMin = Math.round((distMiles / 30) * 60);
+
+      let safety = 'Distant Storm (Monitor Sky)';
+      if (sec <= 10) safety = 'Overhead Danger (Stay Indoors)';
+      else if (sec <= 30) safety = 'NOAA 30-30 Shelter Now';
+      else if (sec <= 50) safety = 'Approaching Strike Reach';
+
+      document.getElementById('out-miles').textContent = distMiles.toFixed(2) + ' miles';
+      document.getElementById('out-km').textContent = distKm.toFixed(2) + ' km';
+      document.getElementById('out-ft').textContent =
+        Math.round(distFt).toLocaleString() + ' ft (' + Math.round(distM).toLocaleString() + ' m)';
+      document.getElementById('out-speed').textContent =
+        speedMs.toFixed(1) + ' m/s (' + Math.round(speedMph) + ' mph)';
+      document.getElementById('out-safety').textContent = safety;
+      document.getElementById('out-eta').textContent = etaMin <= 1 ? '< 1 minute' : '~' + etaMin + ' minutes';
+    }
+
+    timerBtn.addEventListener('click', () => {
+      if (timerStart === null) {
+        timerStart = performance.now();
+        timerBtn.textContent = 'Stop on Thunder!';
+        timerInterval = setInterval(() => {
+          const elapsed = (performance.now() - timerStart) / 1000;
+          timerStatus.textContent = elapsed.toFixed(1) + ' s counting...';
+        }, 100);
+      } else {
+        const elapsed = (performance.now() - timerStart) / 1000;
+        clearInterval(timerInterval);
+        timerStart = null;
+        timerBtn.textContent = 'Start Timer on Flash';
+        secEl.value = elapsed.toFixed(1);
+        timerStatus.textContent = 'Captured ' + elapsed.toFixed(1) + ' s';
+        calcLightning();
+      }
+    });
+
+    [secEl, tempEl].forEach((el) => el.addEventListener('input', calcLightning));
+    calcLightning();
+  </script>
+</BaseLayout>

@@ -66,4 +66,12 @@ export const CALCULATORS = [
     description:
       'Compute meteorological dew point (Magnus-Tetens), vapor pressure, fog spread, and convective cumulus cloud base height (LCL).',
   },
+  {
+    slug: 'lightning-distance',
+    title: 'Lightning Distance & Flash-to-Bang Calculator',
+    shortTitle: 'Lightning Distance',
+    category: 'Severe Storms',
+    description:
+      'Measure lightning strike distance in miles and km with temperature-adjusted speed of sound, a live flash-to-thunder timer, and NOAA 30-30 rules.',
+  },
 ];
