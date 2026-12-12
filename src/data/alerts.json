@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-12T11:42:26Z",
+  "fetchedAt": "2026-12-12T11:55:11Z",
   "source": "NOAA National Weather Service API (api.weather.gov)",
-  "totalActive": 392,
+  "totalActive": 390,
   "severityCounts": {
     "Extreme": 0,
     "Severe": 105,
-    "Moderate": 287
+    "Moderate": 285
   },
   "topEvents": [
     {
@@ -22,7 +22,7 @@
     },
     {
       "event": "Winter Weather Advisory",
-      "count": 27
+      "count": 25
     },
     {
       "event": "Gale Watch",
@@ -45,15 +45,15 @@
       "count": 9
     },
     {
+      "event": "Winter Storm Watch",
+      "count": 6
+    },
+    {
       "event": "High Wind Watch",
       "count": 6
     },
     {
       "event": "Freeze Watch",
-      "count": 6
-    },
-    {
-      "event": "Winter Storm Watch",
       "count": 6
     }
   ],
@@ -80,7 +80,7 @@
     },
     {
       "state": "MT",
-      "count": 13
+      "count": 11
     },
     {
       "state": "GM",
@@ -103,11 +103,11 @@
       "count": 5
     },
     {
-      "state": "NV",
+      "state": "WA",
       "count": 4
     },
     {
-      "state": "WA",
+      "state": "NV",
       "count": 4
     },
     {
@@ -121,20 +121,36 @@
   ],
   "alerts": [
     {
-      "id": "urn:oid:2.49.0.1.840.0.9b2464269f69965eb3577e528ef5c3f0eea614f3.002.2",
-      "event": "High Wind Warning",
+      "id": "urn:oid:2.49.0.1.840.0.13cdcf1419d8157534fb366e2da7e38b3dd61b72.002.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Western Chelan County",
+      "states": [
+        "WA"
+      ],
+      "headline": "Winter Storm Watch issued December 12 at 3:46AM PST until December 14 at 4:00AM PST by NWS Spokane WA",
+      "sender": "NWS Spokane WA",
+      "effective": "2026-12-12T03:46:00-08:00",
+      "expires": "2026-12-12T17:00:00-08:00",
+      "summary": "* WHAT...Heavy snow possible. Total snow accumulations between 7 and 15 inches possible.  * WHERE...Holden Village, Stehekin, and Stevens Pass.  * WHEN...From this evening through late Sunday night.  * IMPACTS...Winter travel conditions.  * ADDITIONAL DETAILS...Stevens Pass has a 50% chance for snowfall rates of 1-2 inches per hour..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.9b2464269f69965eb3577e528ef5c3f0eea614f3.003.1",
+      "event": "Freeze Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Western Santa Monica Mountains Recreational Area; Eastern Santa Monica Mountains Recreational Area; Santa Susana Mountains; Western San Gabriel Mountains and Hi...",
+      "area": "Cuyama Valley",
       "states": [
         "CA"
       ],
-      "headline": "High Wind Warning issued December 12 at 3:16AM PST until December 13 at 2:00PM PST by NWS Los Angeles/Oxnard CA",
+      "headline": "Freeze Warning issued December 12 at 3:16AM PST until December 12 at 8:00AM PST by NWS Los Angeles/Oxnard CA",
       "sender": "NWS Los Angeles/Oxnard CA",
       "effective": "2026-12-12T03:16:00-08:00",
-      "expires": "2026-12-12T15:30:00-08:00",
-      "summary": "* WHAT...Northeast winds 30 to 45 mph with gusts up to 60 mph possible.  * WHERE...Eastern San Gabriel Mountains, Eastern Santa Monica Mountains Recreational Area, Santa Susana Mountains, Western San Gabriel Mountains and Highway 14 Corridor, and Western Santa Monica Mountains Recreational Area.  * WHEN...From 8 PM this evening to 2 PM..."
+      "expires": "2026-12-12T08:00:00-08:00",
+      "summary": "* WHAT...Sub-freezing temperatures as low as 28 expected.  * WHERE...Cuyama Valley.  * WHEN...Until 8 AM PST this morning.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.9b2464269f69965eb3577e528ef5c3f0eea614f3.004.1",
@@ -153,20 +169,20 @@
       "summary": "* WHAT...Northeast winds 25 to 40 mph with gusts up to 60 mph.  * WHERE...Santa Barbara County Interior Mountains and Santa Ynez Mountains Eastern Range.  * WHEN...Until 8 AM PST this morning.  * IMPACTS...Damaging winds will blow down trees and power lines. Widespread power outages are expected. Travel will be difficult, especially for..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.9b2464269f69965eb3577e528ef5c3f0eea614f3.003.1",
-      "event": "Freeze Warning",
+      "id": "urn:oid:2.49.0.1.840.0.9b2464269f69965eb3577e528ef5c3f0eea614f3.002.2",
+      "event": "High Wind Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Cuyama Valley",
+      "area": "Western Santa Monica Mountains Recreational Area; Eastern Santa Monica Mountains Recreational Area; Santa Susana Mountains; Western San Gabriel Mountains and Hi...",
       "states": [
         "CA"
       ],
-      "headline": "Freeze Warning issued December 12 at 3:16AM PST until December 12 at 8:00AM PST by NWS Los Angeles/Oxnard CA",
+      "headline": "High Wind Warning issued December 12 at 3:16AM PST until December 13 at 2:00PM PST by NWS Los Angeles/Oxnard CA",
       "sender": "NWS Los Angeles/Oxnard CA",
       "effective": "2026-12-12T03:16:00-08:00",
-      "expires": "2026-12-12T08:00:00-08:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 28 expected.  * WHERE...Cuyama Valley.  * WHEN...Until 8 AM PST this morning.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing."
+      "expires": "2026-12-12T15:30:00-08:00",
+      "summary": "* WHAT...Northeast winds 30 to 45 mph with gusts up to 60 mph possible.  * WHERE...Eastern San Gabriel Mountains, Eastern Santa Monica Mountains Recreational Area, Santa Susana Mountains, Western San Gabriel Mountains and Highway 14 Corridor, and Western Santa Monica Mountains Recreational Area.  * WHEN...From 8 PM this evening to 2 PM..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.1e43fe6462b5c198e20fc33d011564a9bfa6d252.001.1",
@@ -297,6 +313,38 @@
       "summary": "* WHAT...West winds 30 to 40 mph with gusts up to 65 mph possible.  * WHERE...North Snowy Range Foothills including Arlington and Elk Mountain along Interstate 80.  * WHEN...From late tonight through late Sunday night.  * IMPACTS...Mainly to transportation. Strong cross winds will be hazardous to light weight or high profile vehicles,..."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.d6df68e454e2046111b28fbeed12b1b6af0ca690.001.2",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Icy Cape to Cape Suckling out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 11 at 11:42PM AKST until December 12 at 3:00PM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-11T23:42:00-09:00",
+      "expires": "2026-12-12T07:45:00-09:00",
+      "summary": "* WHAT...East winds 35 to 55 kt with gusts up to 75 kt and seas 18 to 23 ft expected.  * WHERE...Icy Cape to Cape Suckling out to 15 NM.  * WHEN...Until 3 PM AKST Saturday.  * IMPACTS...Storm force winds and hazardous seas will capsize or damage vessels and reduce visibility."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d6df68e454e2046111b28fbeed12b1b6af0ca690.006.2",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Clarence Strait",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 11 at 11:42PM AKST until December 12 at 3:00PM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-11T23:42:00-09:00",
+      "expires": "2026-12-12T07:45:00-09:00",
+      "summary": "* WHAT...For the Gale Warning, southeast winds 20 to 30 kt with gusts up to 40 kt expected. For the Storm Warning, southeast winds 40 to 50 kt with gusts up to 55 kt and seas 11 to 16 ft expected.  * WHERE...Clarence Strait.  * WHEN...For the Gale Warning, until 6 AM AKST Saturday. For the Storm Warning, from 6 AM to 3 PM AKST Saturday. ..."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.d6df68e454e2046111b28fbeed12b1b6af0ca690.005.2",
       "event": "Storm Warning",
       "severity": "Severe",
@@ -327,38 +375,6 @@
       "effective": "2026-12-11T23:42:00-09:00",
       "expires": "2026-12-12T07:45:00-09:00",
       "summary": "* WHAT...Southeast winds 35 to 55 kt with gusts up to 65 kt and seas 18 to 23 ft expected.  * WHERE...Icy Cape to Cape Suckling from 15 to 80 NM.  * WHEN...Until noon AKST Saturday.  * IMPACTS...Storm force winds and hazardous seas will capsize or damage vessels and reduce visibility."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.d6df68e454e2046111b28fbeed12b1b6af0ca690.006.2",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Clarence Strait",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 11 at 11:42PM AKST until December 12 at 3:00PM AKST by NWS Juneau AK",
-      "sender": "NWS Juneau AK",
-      "effective": "2026-12-11T23:42:00-09:00",
-      "expires": "2026-12-12T07:45:00-09:00",
-      "summary": "* WHAT...For the Gale Warning, southeast winds 20 to 30 kt with gusts up to 40 kt expected. For the Storm Warning, southeast winds 40 to 50 kt with gusts up to 55 kt and seas 11 to 16 ft expected.  * WHERE...Clarence Strait.  * WHEN...For the Gale Warning, until 6 AM AKST Saturday. For the Storm Warning, from 6 AM to 3 PM AKST Saturday. ..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.d6df68e454e2046111b28fbeed12b1b6af0ca690.001.2",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Icy Cape to Cape Suckling out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 11 at 11:42PM AKST until December 12 at 3:00PM AKST by NWS Juneau AK",
-      "sender": "NWS Juneau AK",
-      "effective": "2026-12-11T23:42:00-09:00",
-      "expires": "2026-12-12T07:45:00-09:00",
-      "summary": "* WHAT...East winds 35 to 55 kt with gusts up to 75 kt and seas 18 to 23 ft expected.  * WHERE...Icy Cape to Cape Suckling out to 15 NM.  * WHEN...Until 3 PM AKST Saturday.  * IMPACTS...Storm force winds and hazardous seas will capsize or damage vessels and reduce visibility."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.d6df68e454e2046111b28fbeed12b1b6af0ca690.013.1",
@@ -393,22 +409,6 @@
       "summary": "* WHAT...Sub-freezing temperatures as low as 31 possible.  * WHERE...Las Vegas Valley and Northeast Clark County.  * WHEN...From this evening through Sunday morning.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing.  * ADDITIONAL DETAILS...For the Las..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.710504fab99db70f58b43ccdb8d955899266e8c2.003.1",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Western Chelan County",
-      "states": [
-        "WA"
-      ],
-      "headline": "Winter Storm Watch issued December 11 at 11:55PM PST until December 14 at 4:00AM PST by NWS Spokane WA",
-      "sender": "NWS Spokane WA",
-      "effective": "2026-12-11T23:55:00-08:00",
-      "expires": "2026-12-12T13:00:00-08:00",
-      "summary": "* WHAT...Heavy snow possible. Total snow accumulations between 7 and 15 inches possible.  * WHERE...Holden Village, Stehekin, and Stevens Pass.  * WHEN...From Saturday evening through late Sunday night.  * IMPACTS...Winter travel conditions.  * ADDITIONAL DETAILS...Stevens Pass has a 50% chance for snowfall rates of 1-2 inches per hour..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.5131b583a7ba72e10bf3230ef55c0b39264709e4.001.1",
       "event": "High Wind Watch",
       "severity": "Severe",
@@ -439,6 +439,22 @@
       "effective": "2026-12-12T00:30:00-07:00",
       "expires": "2026-12-12T15:30:00-07:00",
       "summary": "* WHAT...West to northwesterly winds 35 to 50 mph with gusts up to 75 mph possible.  * WHERE...East Glacier Park Region Zone, and Northern High Plains, Southern High Plains, and Southern Rocky Mountain Front.  * WHEN...From late tonight through Sunday afternoon.  * IMPACTS...Isolated power outages are possible. Travel could be difficult,..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.65e240684e69420575c42e68d51a71ca95072919.004.1",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Tonto Basin; Pinal/Superstition Mountains; San Carlos; Dripping Springs",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Freeze Watch issued December 12 at 12:10AM MST until December 14 at 9:00AM MST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2026-12-12T00:10:00-07:00",
+      "expires": "2026-12-12T15:00:00-07:00",
+      "summary": "* WHAT...Sub-freezing temperatures as low as 26 possible.  * WHERE...Dripping Springs, Pinal/Superstition Mountains, San Carlos, and Tonto Basin.  * WHEN...From late Sunday night through Monday morning.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.65e240684e69420575c42e68d51a71ca95072919.003.1",
@@ -473,22 +489,6 @@
       "summary": "* WHAT...Sub-freezing temperatures as low as 30 possible.  * WHERE...Northwest Pinal County.  * WHEN...From late Sunday night through Monday morning.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.65e240684e69420575c42e68d51a71ca95072919.004.1",
-      "event": "Freeze Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Tonto Basin; Pinal/Superstition Mountains; San Carlos; Dripping Springs",
-      "states": [
-        "AZ"
-      ],
-      "headline": "Freeze Watch issued December 12 at 12:10AM MST until December 14 at 9:00AM MST by NWS Phoenix AZ",
-      "sender": "NWS Phoenix AZ",
-      "effective": "2026-12-12T00:10:00-07:00",
-      "expires": "2026-12-12T15:00:00-07:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 26 possible.  * WHERE...Dripping Springs, Pinal/Superstition Mountains, San Carlos, and Tonto Basin.  * WHEN...From late Sunday night through Monday morning.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.c8415b8bd8537db9a33821eb45549436c29ecb6e.004.1",
       "event": "Storm Warning",
       "severity": "Severe",
@@ -521,22 +521,6 @@
       "summary": "Coastal waters forecast for the Northern Gulf of Alaska Coast up to 100 nm out including Kodiak Island and Cook Inlet.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...E wind 45 kt. Seas 12 ft. Rain and..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.c8415b8bd8537db9a33821eb45549436c29ecb6e.002.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Cape Suckling to Gravel Point out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 11 at 9:52PM AKST until December 12 at 5:00PM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-11T21:52:00-09:00",
-      "expires": "2026-12-12T10:15:00-09:00",
-      "summary": "Coastal waters forecast for the Northern Gulf of Alaska Coast up to 100 nm out including Kodiak Island and Cook Inlet.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...E wind 40 kt increasing to 55 kt..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.c8415b8bd8537db9a33821eb45549436c29ecb6e.003.1",
       "event": "Storm Warning",
       "severity": "Severe",
@@ -551,6 +535,22 @@
       "effective": "2026-12-11T21:52:00-09:00",
       "expires": "2026-12-12T10:15:00-09:00",
       "summary": "Coastal waters forecast for the Northern Gulf of Alaska Coast up to 100 nm out including Kodiak Island and Cook Inlet.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...SE wind 40 kt becoming E 50 kt..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.c8415b8bd8537db9a33821eb45549436c29ecb6e.002.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Cape Suckling to Gravel Point out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 11 at 9:52PM AKST until December 12 at 5:00PM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-11T21:52:00-09:00",
+      "expires": "2026-12-12T10:15:00-09:00",
+      "summary": "Coastal waters forecast for the Northern Gulf of Alaska Coast up to 100 nm out including Kodiak Island and Cook Inlet.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...E wind 40 kt increasing to 55 kt..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.8ec0847224f10f7dd64dda2495e781da42c1cb9c.001.2",
@@ -569,22 +569,6 @@
       "summary": "* WHAT...For the Small Craft Advisory, northwest winds 10 to 20 kt with gusts up to 25 kt and seas 3 to 6 feet. For the Storm Watch, south winds 35 to 45 kt with gusts up to 55 kt and seas 15 to 20 feet possible.  * WHERE...Sandy Hook NJ to Montauk Point NY out 20 nm.  * WHEN...For the Small Craft Advisory, until 1 PM EST this afternoon...."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.8ec0847224f10f7dd64dda2495e781da42c1cb9c.004.1",
-      "event": "Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Long Island Sound East of the Mouth of the Connecticut River; Peconic and Gardiners Bays",
-      "states": [
-        "AN"
-      ],
-      "headline": "Storm Watch issued December 12 at 1:28AM EST until December 15 at 6:00AM EST by NWS Upton NY",
-      "sender": "NWS Upton NY",
-      "effective": "2026-12-12T01:28:00-05:00",
-      "expires": "2026-12-12T14:30:00-05:00",
-      "summary": "* WHAT...South winds 30 to 40 kt with gusts up to 50 kt and seas 7 to 10 feet possible on Long Island Sound.  * WHERE...Long Island Sound east of Orient Point and the Connecticut River, and Peconic and Gardiners Bays.  * WHEN...From Monday afternoon through late Monday night.  * IMPACTS...Storm force winds and hazardous seas could..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.8ec0847224f10f7dd64dda2495e781da42c1cb9c.003.1",
       "event": "Storm Watch",
       "severity": "Severe",
@@ -599,6 +583,22 @@
       "effective": "2026-12-12T01:28:00-05:00",
       "expires": "2026-12-12T14:30:00-05:00",
       "summary": "* WHAT...South winds 35 to 45 kt with gusts up to 55 kt and seas 18 to 23 feet possible.  * WHERE...Waters from Sandy Hook NJ to Montauk Point NY from 20 to 60 nm.  * WHEN...From Monday afternoon through late Monday night.  * IMPACTS...Storm force winds and hazardous seas could capsize or damage vessels and reduce visibility."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.8ec0847224f10f7dd64dda2495e781da42c1cb9c.004.1",
+      "event": "Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Long Island Sound East of the Mouth of the Connecticut River; Peconic and Gardiners Bays",
+      "states": [
+        "AN"
+      ],
+      "headline": "Storm Watch issued December 12 at 1:28AM EST until December 15 at 6:00AM EST by NWS Upton NY",
+      "sender": "NWS Upton NY",
+      "effective": "2026-12-12T01:28:00-05:00",
+      "expires": "2026-12-12T14:30:00-05:00",
+      "summary": "* WHAT...South winds 30 to 40 kt with gusts up to 50 kt and seas 7 to 10 feet possible on Long Island Sound.  * WHERE...Long Island Sound east of Orient Point and the Connecticut River, and Peconic and Gardiners Bays.  * WHEN...From Monday afternoon through late Monday night.  * IMPACTS...Storm force winds and hazardous seas could..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.5279550abb814fd79963286090451802a0e90876.001.1",
@@ -617,22 +617,6 @@
       "summary": "* WHAT...West winds 30 to 40 mph with gusts up to 60 mph possible.  * WHERE...Judith Gap, Southern Wheatland, Melville Foothills, and Northern Sweet Grass.  * WHEN...From late Saturday night through Sunday evening.  * IMPACTS...Strong crosswinds could make travel difficult along Highway 191 from Big Timber to Harlowton and Judith Gap."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.5ca276f38b7a90d1fb0f2855b27f1671d8eba7b0.004.1",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Cascades of Whatcom and Skagit Counties",
-      "states": [
-        "WA"
-      ],
-      "headline": "Winter Storm Watch issued December 11 at 9:58PM PST until December 13 at 10:00PM PST by NWS Seattle WA",
-      "sender": "NWS Seattle WA",
-      "effective": "2026-12-11T21:58:00-08:00",
-      "expires": "2026-12-12T06:00:00-08:00",
-      "summary": "* WHAT...Heavy snow possible. Total snow accumulations between 8 and 16 inches possible.  * WHERE...Cascades of Whatcom and Skagit Counties.  * WHEN...From Saturday evening through Sunday evening.  * IMPACTS...Travel could be very difficult to impossible."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.5ca276f38b7a90d1fb0f2855b27f1671d8eba7b0.001.2",
       "event": "Winter Storm Watch",
       "severity": "Severe",
@@ -649,36 +633,20 @@
       "summary": "* WHAT...For the Winter Storm Warning, Additional light snow accumulations up to 2 inches. For the Winter Storm Watch, heavy snow possible. Total snow accumulations between 8 and 15 inches possible.  * WHERE...Cascades of Snohomish and Northern King Counties.  * WHEN...From Saturday evening through Sunday evening.  * IMPACTS...Travel..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.21d6c260aa21b5c8c70a6500d91cba252f8a3991.001.2",
-      "event": "Storm Watch",
+      "id": "urn:oid:2.49.0.1.840.0.5ca276f38b7a90d1fb0f2855b27f1671d8eba7b0.004.1",
+      "event": "Winter Storm Watch",
       "severity": "Severe",
       "urgency": "Future",
       "certainty": "Possible",
-      "area": "Coastal waters from Provincetown MA to Chatham MA to Nantucket MA out 20 NM; Coastal Waters extending out to 25 NM South of Marthas Vineyard and Nantucket; Coas...",
+      "area": "Cascades of Whatcom and Skagit Counties",
       "states": [
-        "AN"
+        "WA"
       ],
-      "headline": "Storm Watch issued December 12 at 12:52AM EST until December 15 at 10:00AM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-12T00:52:00-05:00",
-      "expires": "2026-12-12T16:00:00-05:00",
-      "summary": "* WHAT...For the Small Craft Advisory, northwest winds 10 to 20 kt with gusts up to 25 kt and seas 4 to 6 feet. For the Storm Watch, south winds 30 to 40 kt with gusts up to 50 kt and seas 18 to 23 feet possible.  * WHERE...In Massachusetts coastal waters, Coastal waters from Provincetown MA to Chatham MA to Nantucket MA out 20 NM and..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.21d6c260aa21b5c8c70a6500d91cba252f8a3991.002.2",
-      "event": "Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Cape Cod Bay; Nantucket Sound; Vineyard Sound; Buzzards Bay; Massachusetts Bay and Ipswich Bay",
-      "states": [
-        "AN"
-      ],
-      "headline": "Storm Watch issued December 12 at 12:52AM EST until December 15 at 10:00AM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-12T00:52:00-05:00",
-      "expires": "2026-12-12T16:00:00-05:00",
-      "summary": "* WHAT...For the Small Craft Advisory, northwest winds 10 to 20 kt with gusts up to 25 kt and seas 2 to 4 feet. For the Storm Watch, south winds 30 to 40 kt with gusts up to 50 kt and seas 6 to 11 feet possible.  * WHERE...Cape Cod Bay, Nantucket Sound, Vineyard Sound, Buzzards Bay and Massachusetts Bay and Ipswich Bay.  * WHEN...For the..."
+      "headline": "Winter Storm Watch issued December 11 at 9:58PM PST until December 13 at 10:00PM PST by NWS Seattle WA",
+      "sender": "NWS Seattle WA",
+      "effective": "2026-12-11T21:58:00-08:00",
+      "expires": "2026-12-12T06:00:00-08:00",
+      "summary": "* WHAT...Heavy snow possible. Total snow accumulations between 8 and 16 inches possible.  * WHERE...Cascades of Whatcom and Skagit Counties.  * WHEN...From Saturday evening through Sunday evening.  * IMPACTS...Travel could be very difficult to impossible."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.21d6c260aa21b5c8c70a6500d91cba252f8a3991.003.2",
@@ -713,21 +681,36 @@
       "summary": "* WHAT...South winds 30 to 40 kt with gusts up to 55 kt and seas 18 to 23 feet possible.  * WHERE...Portions of Atlantic coastal waters and Rhode Island coastal waters.  * WHEN...From Monday afternoon through Tuesday morning.  * IMPACTS...Storm force winds and hazardous seas could capsize or damage vessels and reduce visibility."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.3223b95ed249fa12d8f299dd1ce58a0156986901.001.1",
-      "event": "High Wind Warning",
+      "id": "urn:oid:2.49.0.1.840.0.21d6c260aa21b5c8c70a6500d91cba252f8a3991.001.2",
+      "event": "Storm Watch",
       "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Guadalupe Mountains of Eddy County; Guadalupe Mountains Above 7000 Feet; Guadalupe and Delaware Mountains",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Coastal waters from Provincetown MA to Chatham MA to Nantucket MA out 20 NM; Coastal Waters extending out to 25 NM South of Marthas Vineyard and Nantucket; Coas...",
       "states": [
-        "NM",
-        "TX"
+        "AN"
       ],
-      "headline": "High Wind Warning issued December 11 at 10:43PM MST until December 12 at 5:00PM MST by NWS Midland/Odessa TX",
-      "sender": "NWS Midland/Odessa TX",
-      "effective": "2026-12-11T22:43:00-07:00",
-      "expires": "2026-12-12T17:00:00-07:00",
-      "summary": "* WHAT...Southwest winds 35 to 45 mph with gusts up to 65 mph.  * WHERE...Guadalupe Mountains of west Texas and Southeast New Mexico.  * WHEN...Until 5 PM MST /6 PM CST/ Saturday.  * IMPACTS...Gusty winds may blow around unsecured objects. Severe turbulence near the mountains will be hazardous for low flying light aircraft."
+      "headline": "Storm Watch issued December 12 at 12:52AM EST until December 15 at 10:00AM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-12T00:52:00-05:00",
+      "expires": "2026-12-12T16:00:00-05:00",
+      "summary": "* WHAT...For the Small Craft Advisory, northwest winds 10 to 20 kt with gusts up to 25 kt and seas 4 to 6 feet. For the Storm Watch, south winds 30 to 40 kt with gusts up to 50 kt and seas 18 to 23 feet possible.  * WHERE...In Massachusetts coastal waters, Coastal waters from Provincetown MA to Chatham MA to Nantucket MA out 20 NM and..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.21d6c260aa21b5c8c70a6500d91cba252f8a3991.002.2",
+      "event": "Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Cape Cod Bay; Nantucket Sound; Vineyard Sound; Buzzards Bay; Massachusetts Bay and Ipswich Bay",
+      "states": [
+        "AN"
+      ],
+      "headline": "Storm Watch issued December 12 at 12:52AM EST until December 15 at 10:00AM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-12T00:52:00-05:00",
+      "expires": "2026-12-12T16:00:00-05:00",
+      "summary": "* WHAT...For the Small Craft Advisory, northwest winds 10 to 20 kt with gusts up to 25 kt and seas 2 to 4 feet. For the Storm Watch, south winds 30 to 40 kt with gusts up to 50 kt and seas 6 to 11 feet possible.  * WHERE...Cape Cod Bay, Nantucket Sound, Vineyard Sound, Buzzards Bay and Massachusetts Bay and Ipswich Bay.  * WHEN...For the..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.3223b95ed249fa12d8f299dd1ce58a0156986901.002.1",
@@ -746,6 +729,23 @@
       "summary": "* WHAT...First freeze of the season. Sub-freezing temperatures as low as 30 possible.  * WHERE...Lower Brewster County, and Presidio Valley.  * WHEN...From late Sunday night through Monday morning.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.3223b95ed249fa12d8f299dd1ce58a0156986901.001.1",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Guadalupe Mountains of Eddy County; Guadalupe Mountains Above 7000 Feet; Guadalupe and Delaware Mountains",
+      "states": [
+        "NM",
+        "TX"
+      ],
+      "headline": "High Wind Warning issued December 11 at 10:43PM MST until December 12 at 5:00PM MST by NWS Midland/Odessa TX",
+      "sender": "NWS Midland/Odessa TX",
+      "effective": "2026-12-11T22:43:00-07:00",
+      "expires": "2026-12-12T17:00:00-07:00",
+      "summary": "* WHAT...Southwest winds 35 to 45 mph with gusts up to 65 mph.  * WHERE...Guadalupe Mountains of west Texas and Southeast New Mexico.  * WHEN...Until 5 PM MST /6 PM CST/ Saturday.  * IMPACTS...Gusty winds may blow around unsecured objects. Severe turbulence near the mountains will be hazardous for low flying light aircraft."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.f0f0c8229ca9138892a76e627dec412af1712643.001.1",
       "event": "Winter Storm Warning",
       "severity": "Severe",
@@ -760,22 +760,6 @@
       "effective": "2026-12-11T20:39:00-09:00",
       "expires": "2026-12-12T07:00:00-09:00",
       "summary": "* WHAT...Heavy snow and blowing snow expected. Total snow accumulations of 4 to 8 inches. Northeasterly wind gusts as high as 40 mph, locally higher at Point Hope. Visibilities may drop to 1/4 mile or less at times.  * WHERE...Northwest Arctic Coastline.  * WHEN...From 3 PM Saturday to 3 AM AKST Monday.  * IMPACTS...Travel could be very..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.d874efe5bbee187b2de9d3fd6d195bcb8a1ae74b.003.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Lower Yukon and Innoko Valleys; Upper Kuskokwim Valley",
-      "states": [
-        "AK"
-      ],
-      "headline": "Winter Storm Warning issued December 11 at 8:37PM AKST until December 12 at 9:00AM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2026-12-11T20:37:00-09:00",
-      "expires": "2026-12-12T07:00:00-09:00",
-      "summary": "* WHAT...Heavy snow expected. Total snow accumulations of 7 to 12 inches.  * WHERE...Lower Yukon Valley and Upper Kuskokwim Valley.  * WHEN...Until 9 AM AKST Saturday.  * IMPACTS...Travel could be very difficult.  * ADDITIONAL DETAILS...The heaviest snowfall will diminishing through the night. In the Lower Yukon, winds will be breezy..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.d874efe5bbee187b2de9d3fd6d195bcb8a1ae74b.001.1",
@@ -808,6 +792,22 @@
       "effective": "2026-12-11T20:37:00-09:00",
       "expires": "2026-12-12T07:00:00-09:00",
       "summary": "* WHAT...Heavy snow and blowing snow expected. Total snow accumulations of 6 and 10 inches. Winds could gust as high as 60 mph. When snow is falling visibility is expected to drop to 1/4 mile or less at times.  * WHERE...Wales, Diomede, and Shishmaref.  * WHEN...From 9 AM Saturday to 3 PM AKST Monday.  * IMPACTS...Travel could be very..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d874efe5bbee187b2de9d3fd6d195bcb8a1ae74b.003.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Lower Yukon and Innoko Valleys; Upper Kuskokwim Valley",
+      "states": [
+        "AK"
+      ],
+      "headline": "Winter Storm Warning issued December 11 at 8:37PM AKST until December 12 at 9:00AM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2026-12-11T20:37:00-09:00",
+      "expires": "2026-12-12T07:00:00-09:00",
+      "summary": "* WHAT...Heavy snow expected. Total snow accumulations of 7 to 12 inches.  * WHERE...Lower Yukon Valley and Upper Kuskokwim Valley.  * WHEN...Until 9 AM AKST Saturday.  * IMPACTS...Travel could be very difficult.  * ADDITIONAL DETAILS...The heaviest snowfall will diminishing through the night. In the Lower Yukon, winds will be breezy..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.d874efe5bbee187b2de9d3fd6d195bcb8a1ae74b.002.1",
@@ -1804,6 +1804,70 @@
       "summary": "* WHAT...Flooding caused by upstream dam release continues.  * WHERE...Maricopa County in south central Arizona...  * WHEN...Until 1100 AM MST Saturday.  * IMPACTS...Flooding of low water crossings across the Salt River upstream of Tempe Town Lake is occurring.  * ADDITIONAL DETAILS... - At 1030 AM MST, water releases from Granite Reef..."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.13cdcf1419d8157534fb366e2da7e38b3dd61b72.001.1",
+      "event": "Winter Weather Advisory",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Lewis and Southern Nez Perce Counties",
+      "states": [
+        "ID"
+      ],
+      "headline": "Winter Weather Advisory issued December 12 at 3:46AM PST until December 12 at 4:00AM PST by NWS Spokane WA",
+      "sender": "NWS Spokane WA",
+      "effective": "2026-12-12T03:46:00-08:00",
+      "expires": "2026-12-12T05:00:00-08:00",
+      "summary": "The threat has ended."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.beb0da96cba296d3b8e48de1e7c3b5b7040497ab.002.2",
+      "event": "Gale Watch",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Waters from Baffin Bay to Port Aransas from 20 to 60 NM; Waters from Port Aransas to Matagorda Ship Channel from 20 to 60 NM",
+      "states": [
+        "GM"
+      ],
+      "headline": "Gale Watch issued December 12 at 5:45AM CST until December 14 at 12:00PM CST by NWS Corpus Christi TX",
+      "sender": "NWS Corpus Christi TX",
+      "effective": "2026-12-12T05:45:00-06:00",
+      "expires": "2026-12-12T16:00:00-06:00",
+      "summary": "* WHAT...For the Small Craft Advisory, south winds around 20 knots with gusts up to 25 knots and seas 5 to 7 feet. For the Gale Watch, north winds 25 to 30 knots with gusts up to 35 knots and seas 8 to 10 feet possible.  * WHERE...Waters from Baffin Bay to Port Aransas from 20 to 60 NM and Waters from Port Aransas to Matagorda Ship..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.beb0da96cba296d3b8e48de1e7c3b5b7040497ab.001.2",
+      "event": "Gale Watch",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Coastal waters from Baffin Bay to Port Aransas out 20 NM; Coastal waters from Port Aransas to Matagorda Ship Channel out 20 NM",
+      "states": [
+        "GM"
+      ],
+      "headline": "Gale Watch issued December 12 at 5:45AM CST until December 14 at 12:00PM CST by NWS Corpus Christi TX",
+      "sender": "NWS Corpus Christi TX",
+      "effective": "2026-12-12T05:45:00-06:00",
+      "expires": "2026-12-12T16:00:00-06:00",
+      "summary": "...GALE WATCH REMAINS IN EFFECT FROM LATE SUNDAY NIGHT THROUGH MONDAY MORNING...   * WHAT...For the Gale Watch, northwest winds 20 to 30 knots with gusts up to 35 knots and seas 5 to 8 feet possible.  * WHERE...Coastal waters from Baffin Bay to Port Aransas out 20 NM and Coastal waters from Port Aransas to Matagorda Ship Channel out 20..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.8299343d143029159ebfcec0188f55af9d4e581c.001.1",
+      "event": "Winter Weather Advisory",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "East Glacier Park Region; Southern Rocky Mountain Front; Upper Blackfoot and MacDonald Pass; Big Belt, Bridger and Castle Mountains; Elkhorn and Boulder Mountai...",
+      "states": [
+        "MT"
+      ],
+      "headline": "Winter Weather Advisory issued December 12 at 4:43AM MST until December 12 at 5:00AM MST by NWS Great Falls MT",
+      "sender": "NWS Great Falls MT",
+      "effective": "2026-12-12T04:43:00-07:00",
+      "expires": "2026-12-12T05:45:00-07:00",
+      "summary": "Light snow showers will continue into the morning with no additional impacts expected. Roads may still be hazardous even after precipitation has ended."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.06cc00d0f0279b39322339f0e93c3a1db6800e15.004.1",
       "event": "Gale Watch",
       "severity": "Moderate",
@@ -1818,22 +1882,6 @@
       "effective": "2026-12-12T06:30:00-05:00",
       "expires": "2026-12-12T14:30:00-05:00",
       "summary": "* WHAT...Southeast winds 25 kt with gusts up to 35 kt and waves 3 ft possible.  * WHERE...Currituck Sound.  * WHEN...From Monday morning through Monday evening.  * IMPACTS...Strong winds can cause hazardous waves which could capsize or damage vessels and reduce visibility."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.06cc00d0f0279b39322339f0e93c3a1db6800e15.003.2",
-      "event": "Gale Watch",
-      "severity": "Moderate",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Coastal Waters from Cape Charles Light to Virginia-North Carolina border out 20 NM; Coastal waters from NC VA border to Currituck Beach Light NC out 20 NM",
-      "states": [
-        "AN"
-      ],
-      "headline": "Gale Watch issued December 12 at 6:30AM EST until December 14 at 7:00PM EST by NWS Wakefield VA",
-      "sender": "NWS Wakefield VA",
-      "effective": "2026-12-12T06:30:00-05:00",
-      "expires": "2026-12-12T14:30:00-05:00",
-      "summary": "* WHAT...For the Small Craft Advisory, northwest winds 15 to 20 kt with gusts up to 25 kt and seas 4 to 5 ft. For the Gale Watch, southeast winds 30 kt with gusts up to 40 kt and seas 8 to 12 ft possible.  * WHERE...Coastal Waters from Cape Charles Light to Virginia- North Carolina border out 20 NM and Coastal waters from NC VA border to..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.06cc00d0f0279b39322339f0e93c3a1db6800e15.006.1",
@@ -1900,20 +1948,20 @@
       "summary": "* WHAT...For the Gale Watch, southeast winds 25 to 30 kt with gusts up to 35 to 40 kt and waves 4 to 7 ft possible.  * WHERE...Chesapeake Bay from Smith Point to Windmill Point VA, Chesapeake Bay from Windmill Point to New Point Comfort VA, Chesapeake Bay from New Point Comfort to Little Creek VA and Chesapeake Bay from Little Creek VA..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.9b2464269f69965eb3577e528ef5c3f0eea614f3.005.1",
-      "event": "Wind Advisory",
+      "id": "urn:oid:2.49.0.1.840.0.06cc00d0f0279b39322339f0e93c3a1db6800e15.003.2",
+      "event": "Gale Watch",
       "severity": "Moderate",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Santa Lucia Mountains; Santa Barbara County Southwestern Coast; Santa Ynez Mountains Western Range",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Coastal Waters from Cape Charles Light to Virginia-North Carolina border out 20 NM; Coastal waters from NC VA border to Currituck Beach Light NC out 20 NM",
       "states": [
-        "CA"
+        "AN"
       ],
-      "headline": "Wind Advisory issued December 12 at 3:16AM PST until December 12 at 10:00AM PST by NWS Los Angeles/Oxnard CA",
-      "sender": "NWS Los Angeles/Oxnard CA",
-      "effective": "2026-12-12T03:16:00-08:00",
-      "expires": "2026-12-12T10:00:00-08:00",
-      "summary": "* WHAT...North winds 25 to 35 mph with gusts up to 50 mph.  * WHERE...Santa Barbara County Southwestern Coast, Santa Lucia Mountains, and Santa Ynez Mountains Western Range.  * WHEN...Until 10 AM PST this morning.  * IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs could be blown down and a few power outages may..."
+      "headline": "Gale Watch issued December 12 at 6:30AM EST until December 14 at 7:00PM EST by NWS Wakefield VA",
+      "sender": "NWS Wakefield VA",
+      "effective": "2026-12-12T06:30:00-05:00",
+      "expires": "2026-12-12T14:30:00-05:00",
+      "summary": "* WHAT...For the Small Craft Advisory, northwest winds 15 to 20 kt with gusts up to 25 kt and seas 4 to 5 ft. For the Gale Watch, southeast winds 30 kt with gusts up to 40 kt and seas 8 to 12 ft possible.  * WHERE...Coastal Waters from Cape Charles Light to Virginia- North Carolina border out 20 NM and Coastal waters from NC VA border to..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.9b2464269f69965eb3577e528ef5c3f0eea614f3.006.1",
@@ -1932,6 +1980,22 @@
       "summary": "* WHAT...Northeast winds 25 to 35 mph with gusts up to 50 mph expected.  * WHERE...Calabasas and Agoura Hills, Central Ventura County Valleys, Malibu Coast, Santa Clarita Valley, Southeastern Ventura County Valleys, Ventura County Beaches, Ventura County Inland Coast, and Western San Fernando Valley.  * WHEN...From 7 PM this evening to 9..."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.9b2464269f69965eb3577e528ef5c3f0eea614f3.005.1",
+      "event": "Wind Advisory",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Santa Lucia Mountains; Santa Barbara County Southwestern Coast; Santa Ynez Mountains Western Range",
+      "states": [
+        "CA"
+      ],
+      "headline": "Wind Advisory issued December 12 at 3:16AM PST until December 12 at 10:00AM PST by NWS Los Angeles/Oxnard CA",
+      "sender": "NWS Los Angeles/Oxnard CA",
+      "effective": "2026-12-12T03:16:00-08:00",
+      "expires": "2026-12-12T10:00:00-08:00",
+      "summary": "* WHAT...North winds 25 to 35 mph with gusts up to 50 mph.  * WHERE...Santa Barbara County Southwestern Coast, Santa Lucia Mountains, and Santa Ynez Mountains Western Range.  * WHEN...Until 10 AM PST this morning.  * IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs could be blown down and a few power outages may..."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.2fd6fa59a1c89f481e1b7fcacfd04f9a66a62cce.001.1",
       "event": "Wind Advisory",
       "severity": "Moderate",
@@ -1946,54 +2010,6 @@
       "effective": "2026-12-12T04:59:00-06:00",
       "expires": "2026-12-12T13:00:00-06:00",
       "summary": "* WHAT...West winds 30 to 35 mph with gusts up to 45 mph expected.  * WHERE...Benson, Cavalier, Eddy, Nelson, Ramsey, Towner, Western Walsh, and Griggs Counties.  * WHEN...Until midnight CST tonight.  * IMPACTS...Gusty winds may blow around unsecured objects. Strong cross winds may be hazardous to light weight or high profile vehicles,..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.1e43fe6462b5c198e20fc33d011564a9bfa6d252.002.1",
-      "event": "Wind Advisory",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Glacier Bay; City and Borough of Juneau",
-      "states": [
-        "AK"
-      ],
-      "headline": "Wind Advisory issued December 12 at 1:50AM AKST until December 12 at 12:00PM AKST by NWS Juneau AK",
-      "sender": "NWS Juneau AK",
-      "effective": "2026-12-12T01:50:00-09:00",
-      "expires": "2026-12-12T10:00:00-09:00",
-      "summary": "* WHAT...East winds 20 to 30 mph with gusts up to 45 mph expected.  * WHERE...City and Borough of Juneau and Glacier Bay.  * WHEN...Until noon AKST today.  * IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs could be blown down and a few power outages may result.  * ADDITIONAL DETAILS...A strong front is expected to..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.1e43fe6462b5c198e20fc33d011564a9bfa6d252.004.1",
-      "event": "Wind Advisory",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "City and Borough of Sitka",
-      "states": [
-        "AK"
-      ],
-      "headline": "Wind Advisory issued December 12 at 1:50AM AKST until December 12 at 12:00PM AKST by NWS Juneau AK",
-      "sender": "NWS Juneau AK",
-      "effective": "2026-12-12T01:50:00-09:00",
-      "expires": "2026-12-12T10:00:00-09:00",
-      "summary": "* WHAT...Southeast winds 25 to 35 mph with gusts up to 50 mph expected.  * WHERE...City and Borough of Sitka.  * WHEN...Until noon AKST today.  * IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs could be blown down and a few power outages may result.  * ADDITIONAL DETAILS...There will be a significant wind shift to..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.1e43fe6462b5c198e20fc33d011564a9bfa6d252.003.1",
-      "event": "Wind Advisory",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Eastern Chichagof Island; Cape Fairweather to Lisianski Strait; Admiralty Island",
-      "states": [
-        "AK"
-      ],
-      "headline": "Wind Advisory issued December 12 at 1:50AM AKST until December 12 at 12:00PM AKST by NWS Juneau AK",
-      "sender": "NWS Juneau AK",
-      "effective": "2026-12-12T01:50:00-09:00",
-      "expires": "2026-12-12T10:00:00-09:00",
-      "summary": "* WHAT...East winds 15 to 25 mph with gusts up to 50 mph expected.  * WHERE...Admiralty Island, Cape Fairweather to Lisianski Strait, and Eastern Chichagof Island.  * WHEN...Until noon AKST today.  * IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs could be blown down and a few power outages may result.  * ADDITIONAL..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.1e43fe6462b5c198e20fc33d011564a9bfa6d252.005.1",
@@ -2012,36 +2028,20 @@
       "summary": "* WHAT...Southeast winds 20 to 30 mph with gusts up to 55 mph expected.  * WHERE...Annette Island, Ketchikan Gateway Borough, Prince of Wales Island, and Western Kupreanof Island and Kuiu Island.  * WHEN...Until 3 PM AKST this afternoon.  * IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs could be blown down and a few..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.630cef606942e48d4d7735d8e623c2acda1435e4.001.2",
-      "event": "Gale Watch",
+      "id": "urn:oid:2.49.0.1.840.0.1e43fe6462b5c198e20fc33d011564a9bfa6d252.002.1",
+      "event": "Wind Advisory",
       "severity": "Moderate",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Delaware Bay waters north of East Point NJ to Slaughter Beach DE; Delaware Bay waters south of East Point NJ to Slaughter Beach DE",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Glacier Bay; City and Borough of Juneau",
       "states": [
-        "AN"
+        "AK"
       ],
-      "headline": "Gale Watch issued December 12 at 5:50AM EST until December 14 at 11:00PM EST by NWS Mount Holly NJ",
-      "sender": "NWS Mount Holly NJ",
-      "effective": "2026-12-12T05:50:00-05:00",
-      "expires": "2026-12-12T19:00:00-05:00",
-      "summary": "* WHAT...Southeast winds 25 to 35 kt with gusts up to 40 kt and extremely rough waters possible.  * WHERE...Delaware Bay waters north of East Point NJ to Slaughter Beach DE and Delaware Bay waters south of East Point NJ to Slaughter Beach DE.  * WHEN...From Monday afternoon through Monday evening.  * IMPACTS...Strong winds can cause..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.630cef606942e48d4d7735d8e623c2acda1435e4.003.2",
-      "event": "Gale Watch",
-      "severity": "Moderate",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Coastal waters from Manasquan Inlet to Little Egg Inlet NJ out 20 NM; Coastal waters from Little Egg Inlet to Great Egg Inlet NJ out 20 NM; Coastal waters from ...",
-      "states": [
-        "AN"
-      ],
-      "headline": "Gale Watch issued December 12 at 5:50AM EST until December 15 at 3:00AM EST by NWS Mount Holly NJ",
-      "sender": "NWS Mount Holly NJ",
-      "effective": "2026-12-12T05:50:00-05:00",
-      "expires": "2026-12-12T19:00:00-05:00",
-      "summary": "* WHAT...For the Small Craft Advisory, northwest winds 15 to 20 kt with gusts up to 25 kt and seas 3 to 5 ft. For the Gale Watch, south winds 25 to 35 kt with gusts up to 45 kt and seas 8 to 14 ft possible.  * WHERE...Coastal waters from Manasquan Inlet to Little Egg Inlet NJ out 20 NM, Coastal waters from Little Egg Inlet to Great Egg..."
+      "headline": "Wind Advisory issued December 12 at 1:50AM AKST until December 12 at 12:00PM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-12T01:50:00-09:00",
+      "expires": "2026-12-12T10:00:00-09:00",
+      "summary": "* WHAT...East winds 20 to 30 mph with gusts up to 45 mph expected.  * WHERE...City and Borough of Juneau and Glacier Bay.  * WHEN...Until noon AKST today.  * IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs could be blown down and a few power outages may result.  * ADDITIONAL DETAILS...A strong front is expected to..."
     }
   ]
 }
