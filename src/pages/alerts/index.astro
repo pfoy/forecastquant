@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import alertsData from '../../data/alerts.json';
+import { getStateByCode } from '../../lib/content';
 
 const MARINE_CODES = new Set(['PK', 'PZ', 'LS', 'LM', 'LH', 'LE', 'LO', 'AM', 'AN', 'GM', 'PH', 'PM', 'PS']);
 const stateCodeLabel = (code: string) => {
@@ -77,14 +78,21 @@ const datasetSchema = {
     <div class="card">
       <h3 style="margin-bottom:12px;">Busiest Forecast Zones &amp; States</h3>
       <div style="display:flex;flex-wrap:wrap;gap:8px;">
-        {alertsData.topStates.map((st) => (
-          <span class:list={['badge', MARINE_CODES.has(st.state) ? 'badge-cyan' : 'badge-accent']}>
-            {stateCodeLabel(st.state)}: {st.count}
-          </span>
-        ))}
+        {alertsData.topStates.map((st) => {
+          const hub = getStateByCode(st.state);
+          return hub ? (
+            <a href={`/states/${hub.slug}/`} class="badge badge-accent" style="text-decoration:none;">
+              {hub.name} ({st.state}): {st.count}
+            </a>
+          ) : (
+            <span class:list={['badge', MARINE_CODES.has(st.state) ? 'badge-cyan' : 'badge-accent']}>
+              {stateCodeLabel(st.state)}: {st.count}
+            </span>
+          );
+        })}
       </div>
       <p style="font-size:13px;color:var(--ink-muted);margin:14px 0 0;">
-        Two-letter state abbreviations reflect NWS UGC forecast zones. Blue-cyan badges denote offshore marine or Great Lakes forecast waters.
+        Two-letter state abbreviations reflect NWS UGC forecast zones. Blue-cyan badges denote offshore marine or Great Lakes forecast waters. <a href="/states/">Browse all US State Weather Hubs &rarr;</a>
       </p>
     </div>
   </div>

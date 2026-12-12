@@ -1,0 +1,175 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_URL } from '../../config';
+
+const calcSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: 'Dew Point & Cloud Base (LCL) Calculator',
+  url: `${SITE_URL}/calculators/dew-point-cloud-base/`,
+  applicationCategory: 'UtilityApplication',
+  operatingSystem: 'Any',
+  description:
+    'Calculate exact meteorological dew point temperature, vapor pressure, mugginess comfort tier, and cumulus cloud base altitude (Lifted Condensation Level) from air temperature and relative humidity.',
+};
+---
+
+<BaseLayout
+  title="Dew Point & Cloud Base (LCL) Calculator"
+  description="Compute meteorological dew point temperature (Magnus-Tetens formula), saturation vapor pressure, fog spread, and cumulus cloud base height (Lifted Condensation Level) in feet and meters."
+  jsonLd={calcSchema}
+>
+  <div class="page-header">
+    <p class="eyebrow">Atmospheric Thermodynamics Calculator</p>
+    <h1>Dew Point &amp; Cloud Base (LCL) Calculator</h1>
+    <p class="lead">
+      Calculate dew point temperature using the Magnus-Tetens formula and estimate convective cumulus cloud base altitude (Lifted Condensation Level) using Espy's aviation lapse-rate equation.
+    </p>
+  </div>
+
+  <div class="calc-grid">
+    <div class="card">
+      <h3 style="margin-bottom:14px;">Surface Air Inputs</h3>
+      <div class="field">
+        <label for="tempF">Air Temperature (&deg;F)</label>
+        <input id="tempF" type="number" value="76" min="-40" max="135" step="0.5" />
+      </div>
+      <div class="field">
+        <label for="rh">Relative Humidity (%)</label>
+        <input id="rh" type="number" value="62" min="1" max="100" step="1" />
+      </div>
+      <div class="field">
+        <label for="elevFt">Station Elevation (feet MSL)</label>
+        <input id="elevFt" type="number" value="500" min="0" max="14000" step="100" />
+      </div>
+      <p style="font-size:12.5px;color:var(--ink-muted);margin:12px 0 0;">
+        Aviation pilots and storm chasers track the temperature-dew point spread to diagnose fog formation (spread under 4 F) and thunderstorm cloud bases (low LCL favors tornado genesis).
+      </p>
+    </div>
+
+    <div class="result-panel">
+      <div class="kpi-label">Dew Point Temperature</div>
+      <div class="result-big" id="out-dp">62.0 &deg;F</div>
+      <div class="result-row">
+        <span>Dew Point (Celsius)</span>
+        <span id="out-dpc">16.7 &deg;C</span>
+      </div>
+      <div class="result-row">
+        <span>Temp / Dew Point Spread</span>
+        <span id="out-spread">14.0 &deg;F</span>
+      </div>
+      <div class="result-row">
+        <span>Cloud Base (LCL AGL)</span>
+        <span id="out-lcl-agl">3,182 ft (970 m)</span>
+      </div>
+      <div class="result-row">
+        <span>Cloud Base (MSL)</span>
+        <span id="out-lcl-msl">3,682 ft MSL</span>
+      </div>
+      <div class="result-row">
+        <span>Comfort &amp; Moisture Tier</span>
+        <span id="out-tier">Noticeably Humid</span>
+      </div>
+      <div class="result-row">
+        <span>Actual Vapor Pressure</span>
+        <span id="out-vp">19.0 hPa</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:24px;">
+    <h3 style="margin-bottom:10px;">NOAA Dew Point Comfort &amp; Severe Weather Reference</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Dew Point (&deg;F)</th>
+            <th>Human Comfort Tier</th>
+            <th>Meteorological Implication</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="mono">&lt; 50 &deg;F</td>
+            <td>Crisp &amp; Dry</td>
+            <td>Elevated wildfire potential when paired with gusty winds; high cloud bases.</td>
+          </tr>
+          <tr>
+            <td class="mono">50 - 59 &deg;F</td>
+            <td>Comfortable</td>
+            <td>Ideal evaporative cooling; modest boundary-layer instability.</td>
+          </tr>
+          <tr>
+            <td class="mono">60 - 64 &deg;F</td>
+            <td>Slightly Humid</td>
+            <td>Sufficient low-level moisture for afternoon convective storms.</td>
+          </tr>
+          <tr>
+            <td class="mono">65 - 69 &deg;F</td>
+            <td>Muggy</td>
+            <td>Strong CAPE fuel for severe thunderstorms and supercells.</td>
+          </tr>
+          <tr>
+            <td class="mono">70 - 74 &deg;F</td>
+            <td>Very Humid / Oppressive</td>
+            <td>Low LCL cloud bases; heightened heat index and flash flood efficiency.</td>
+          </tr>
+          <tr>
+            <td class="mono">&ge; 75 &deg;F</td>
+            <td>Extreme Tropical Moisture</td>
+            <td>Dangerous wet-bulb heat stress; extreme rainfall rate potential.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:13.5px;color:var(--ink-secondary);margin:14px 0 0;">
+      Want the full physics behind Magnus-Tetens saturation and thunderstorm cloud bases? Read our <a href="/guides/dew-point-vs-relative-humidity-and-cloud-base-physics/">Dew Point vs. Relative Humidity &amp; Cloud Base Guide</a>.
+    </p>
+  </div>
+
+  <script is:inline>
+    const tempEl = document.getElementById('tempF');
+    const rhEl = document.getElementById('rh');
+    const elevEl = document.getElementById('elevFt');
+
+    function calcDewPoint() {
+      const tf = parseFloat(tempEl.value);
+      const rh = Math.min(100, Math.max(1, parseFloat(rhEl.value) || 50));
+      const elev = Math.max(0, parseFloat(elevEl.value) || 0);
+      if (Number.isNaN(tf)) return;
+
+      const tc = (tf - 32) * (5 / 9);
+      const a = 17.625;
+      const b = 243.04;
+      const gamma = Math.log(rh / 100) + (a * tc) / (b + tc);
+      const dpc = (b * gamma) / (a - gamma);
+      const dpf = dpc * (9 / 5) + 32;
+
+      const spreadF = Math.max(0, tf - dpf);
+      const lclAglFt = Math.round((spreadF / 4.4) * 1000);
+      const lclAglM = Math.round(lclAglFt * 0.3048);
+      const lclMslFt = lclAglFt + Math.round(elev);
+
+      const es = 6.1094 * Math.exp((17.625 * tc) / (tc + 243.04));
+      const ea = es * (rh / 100);
+
+      let tier = 'Crisp & Dry';
+      if (dpf >= 75) tier = 'Extreme Tropical Moisture';
+      else if (dpf >= 70) tier = 'Oppressive / Very Humid';
+      else if (dpf >= 65) tier = 'Muggy (Storm Fuel)';
+      else if (dpf >= 60) tier = 'Noticeably Humid';
+      else if (dpf >= 50) tier = 'Comfortable';
+
+      document.getElementById('out-dp').textContent = dpf.toFixed(1) + ' °F';
+      document.getElementById('out-dpc').textContent = dpc.toFixed(1) + ' °C';
+      document.getElementById('out-spread').textContent = spreadF.toFixed(1) + ' °F';
+      document.getElementById('out-lcl-agl').textContent = lclAglFt.toLocaleString() + ' ft (' + lclAglM.toLocaleString() + ' m)';
+      document.getElementById('out-lcl-msl').textContent = lclMslFt.toLocaleString() + ' ft MSL';
+      document.getElementById('out-tier').textContent = tier;
+      document.getElementById('out-vp').textContent = ea.toFixed(1) + ' hPa';
+    }
+
+    [tempEl, rhEl, elevEl].forEach((el) => el.addEventListener('input', calcDewPoint));
+    calcDewPoint();
+  </script>
+</BaseLayout>

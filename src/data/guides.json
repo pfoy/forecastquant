@@ -184,5 +184,36 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "dew-point-vs-relative-humidity-and-cloud-base-physics",
+    "title": "Dew Point vs. Relative Humidity & Cloud Base (LCL) Physics Explained",
+    "category": "Atmospheric Thermodynamics",
+    "updatedAt": "2026-12-12",
+    "readTime": "5 min read",
+    "image": "/images/severe-thunderstorm.jpg",
+    "imageAlt": "Towering convective cumulus cloud base forming over humid boundary-layer air",
+    "excerpt": "Why meteorologists prefer dew point over relative humidity for measuring atmospheric moisture, and how Espy's equation predicts cumulus cloud base heights.",
+    "keyFacts": [
+      { "label": "Storm Fuel Threshold", "value": "Dew Point >= 65 F" },
+      { "label": "LCL Lapse Rate", "value": "4.4 F per 1,000 ft" },
+      { "label": "Fog Risk Spread", "value": "T - Td <= 4 F" }
+    ],
+    "sections": [
+      {
+        "heading": "Why Dew Point Beats Relative Humidity",
+        "paragraphs": [
+          "Relative humidity (RH) is a temperature-dependent ratio showing how close an air parcel is to saturation, not how much water vapor it actually holds. A crisp 45 F morning at 90% relative humidity feels cool and comfortable, whereas an 88 F afternoon at 65% relative humidity feels oppressive because warm air can hold exponentially more water vapor under the Clausius-Clapeyron relation.",
+          "Dew point temperature (Td) removes that ambiguity by stating the exact temperature to which air must cool at constant pressure for water vapor to condense into liquid dew or fog. Regardless of air temperature, a dew point above 65 F signals muggy air, and values above 70 F signal rich tropical moisture capable of fueling heavy flash-flood rainfall."
+        ]
+      },
+      {
+        "heading": "Predicting Cloud Base Height (Lifted Condensation Level)",
+        "paragraphs": [
+          "As a buoyant air parcel rises through the atmosphere, it expands and cools at the dry adiabatic lapse rate (roughly 5.4 F per 1,000 feet), while its dew point drops at roughly 1.0 F per 1,000 feet. The temperature and dew point converge at 4.4 F per 1,000 feet of ascent.",
+          "Dividing the surface temperature-dew point spread (T - Td) by 4.4 and multiplying by 1,000 yields Espy's Lifted Condensation Level (LCL) in feet above ground level. Aviation pilots use LCL to anticipate cumulus ceilings, while severe-storm meteorologists watch for low LCL heights (under 1,000 meters) because lower cloud bases reduce rain evaporation cooling and increase tornado likelihood."
+        ]
+      }
+    ]
   }
 ]

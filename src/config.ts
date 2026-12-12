@@ -8,6 +8,7 @@ export const EDITORIAL_EMAIL = 'editorial@forecastquant.com';
 
 export const NAV_LINKS = [
   { label: 'Alerts', href: '/alerts/' },
+  { label: 'States', href: '/states/' },
   { label: 'Earthquakes', href: '/earthquakes/' },
   { label: 'Space Weather', href: '/space-weather/' },
   { label: 'US Cities', href: '/cities/' },
@@ -56,5 +57,13 @@ export const CALCULATORS = [
     category: 'Seismology',
     description:
       'Compare any two Moment Magnitudes to see seismic wave amplitude ratios, released energy multipliers, and TNT equivalent yield.',
+  },
+  {
+    slug: 'dew-point-cloud-base',
+    title: 'Dew Point & Cloud Base (LCL) Calculator',
+    shortTitle: 'Dew Point & Cloud Base',
+    category: 'Thermodynamics',
+    description:
+      'Compute meteorological dew point (Magnus-Tetens), vapor pressure, fog spread, and convective cumulus cloud base height (LCL).',
   },
 ];
