@@ -54,7 +54,9 @@ is Weather Impacts). A new desk needs the owner's approval.
   "ForecastQuant Seismic Desk", "ForecastQuant Space Weather Desk" or "ForecastQuant Climate Desk". `readTime`:
   "N min read". 3 `keyTakeaways`. `excerpt` <= 200 chars with the payoff (where, when, how much).
 - `body`: 4-8 plain-text paragraphs (no HTML, no markdown). Paragraph 1 carries the service payoff (who is
-  affected, when, how much). The last paragraph points readers to the matching live page or calculator by name.
+  affected, when, how much). The last paragraph points readers to the matching live page or calculator by name and path. Any site path
+  written as `/section/slug/` (with trailing slash, after a space or parenthesis) renders as an internal link: use
+  2-4 that exist (`ls dist` or src/pages; states from src/data/states.json; related `/news/<slug>/`).
 - **Cover** (`image`, `imageAlt`, `imageCredit`, `imageCreditUrl`): a real photo, never AI-generated, never reused
   from another story. Options, best first:
   1. The event itself from an official source: NOAA/NESDIS GOES or NASA satellite image of this storm, a USGS/HVO

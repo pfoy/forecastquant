@@ -18,6 +18,10 @@ interface Props {
 const { article } = Astro.props;
 const exhibits = article.exhibits ?? [];
 const exhibitsAfter = (i: number) => exhibits.filter((e) => e.after === i);
+// Body is plain text: turn site paths like /alerts/ or /states/ohio/ into internal links (escaped, no raw HTML).
+const esc = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const linkify = (t: string) =>
+  esc(t).replace(/(^|[\s(])(\/(?:[a-z0-9-]+\/)+)(?=[\s.,;:)]|$)/g, (_m, pre, path) => `${pre}<a href="${path}">${path}</a>`);
 const related = getAllNews().filter((a) => a.slug !== article.slug).slice(0, 3);
 
 const articleSchema = {
@@ -71,7 +75,7 @@ const articleSchema = {
       {exhibitsAfter(-1).map((e) => <StoryExhibit {...e} />)}
       {article.body.map((p, i) => (
         <>
-          <p>{p}</p>
+          <p set:html={linkify(p)} />
           {exhibitsAfter(i).map((e) => <StoryExhibit {...e} />)}
         </>
       ))}
