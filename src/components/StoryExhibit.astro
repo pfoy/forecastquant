@@ -1,0 +1,252 @@
+---
+/**
+ * StoryExhibit.astro - Renders optional in-story exhibits (MLQ.ai / DollarQuant newsroom model).
+ * Used by src/pages/news/[slug].astro for each entry of a story's `exhibits` array (placed after body
+ * paragraph `after`). Schema and rules: pipeline/WRITER_BRIEF.md "Visuals where they fit".
+ * - chart / charts (SVG line, bar, hbar via ChartFigure)
+ * - agenda (timeline / calendar / dates list)
+ * - figure / screenshot (official primary-source visual with fact-first caption + source link)
+ * - quote (editorial pull-quote with attribution)
+ * - tvChart (verified TradingView or FRED symbol embed)
+ * - table (compact <=5 column numeric comparison table)
+ * - embed (an official X post or YouTube video that IS the story or its primary source)
+ */
+import ChartFigure, { type ChartSpec } from './ChartFigure.astro';
+
+export interface AgendaItem {
+  date?: string;
+  time?: string;
+  title: string;
+  detail?: string;
+}
+
+export interface FigureSpec {
+  src: string;
+  alt?: string;
+  caption?: string;
+  source?: string;
+  sourceUrl?: string;
+}
+
+export interface QuoteSpec {
+  text: string;
+  attribution?: string;
+  role?: string;
+}
+
+export interface TvChartSpec {
+  symbol: string;
+  range?: string;
+  caption?: string;
+}
+
+export interface EmbedSpec {
+  type: 'x' | 'youtube';
+  url: string;
+  caption?: string;
+}
+
+export interface TableSpec {
+  caption?: string;
+  headers: string[];
+  rows: string[][];
+}
+
+interface Props {
+  chart?: ChartSpec;
+  charts?: ChartSpec[];
+  agenda?: { title?: string; items: AgendaItem[] };
+  figure?: FigureSpec;
+  quote?: QuoteSpec;
+  tvChart?: TvChartSpec;
+  table?: TableSpec;
+  embed?: EmbedSpec;
+}
+
+const { chart, charts, agenda, figure, quote, tvChart, table, embed } = Astro.props;
+const ytId = embed && embed.type === 'youtube'
+  ? (embed.url.match(/(?:youtu\.be\/|v=|embed\/|shorts\/|live\/)([A-Za-z0-9_-]{11})/) || [])[1]
+  : undefined;
+const xUrl = embed && embed.type === 'x' && /^https:\/\/(x|twitter)\.com\/[^/]+\/status\/\d+/.test(embed.url)
+  ? embed.url.replace('https://x.com/', 'https://twitter.com/')
+  : undefined;
+const allCharts: ChartSpec[] = [
+  ...(chart ? [chart] : []),
+  ...(Array.isArray(charts) ? charts : []),
+];
+---
+
+<div class="aq-ex">
+
+{allCharts.map((c) => <ChartFigure chart={c} />)}
+
+{agenda && Array.isArray(agenda.items) && agenda.items.length > 0 && (
+  <div class="pq-ex-box">
+    {agenda.title && <div class="pq-ex-eyebrow">{agenda.title}</div>}
+    <div class="pq-agenda-list">
+      {agenda.items.map((it) => (
+        <div class="pq-agenda-row">
+          <div class="pq-agenda-when">{it.date || it.time || ''}</div>
+          <div>
+            <div class="pq-agenda-ttl">{it.title}</div>
+            {it.detail && <div class="pq-agenda-det">{it.detail}</div>}
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+)}
+
+{figure && figure.src && (
+  <figure class="pq-ex-fig">
+    {figure.sourceUrl ? (
+      <a href={figure.sourceUrl} target="_blank" rel="noopener noreferrer" style="display:block">
+        <img src={figure.src} alt={figure.alt || figure.caption || ''} loading="lazy" />
+      </a>
+    ) : (
+      <img src={figure.src} alt={figure.alt || figure.caption || ''} loading="lazy" />
+    )}
+    {(figure.caption || figure.source) && (
+      <figcaption>
+        {figure.caption}
+        {figure.caption && figure.source ? ' ' : ''}
+        {figure.source && (
+          figure.sourceUrl ? (
+            <span>Source: <a href={figure.sourceUrl} target="_blank" rel="noopener noreferrer">{figure.source}</a></span>
+          ) : (
+            <span>Source: {figure.source}</span>
+          )
+        )}
+      </figcaption>
+    )}
+  </figure>
+)}
+
+{xUrl && (
+  <figure class="pq-ex-embed">
+    <blockquote class="twitter-tweet" data-dnt="true"><a href={xUrl}>View the post on X</a></blockquote>
+    {embed?.caption && <figcaption>{embed.caption}</figcaption>}
+    <script is:inline async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+  </figure>
+)}
+
+{ytId && (
+  <figure class="pq-ex-embed">
+    <div style="position:relative;padding-top:56.25%;border-radius:8px;overflow:hidden;background:#000">
+      <iframe src={`https://www.youtube-nocookie.com/embed/${ytId}`} title={embed?.caption || 'Video'} loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe>
+    </div>
+    {embed?.caption && <figcaption>{embed.caption}</figcaption>}
+  </figure>
+)}
+
+{quote && quote.text && (
+  <blockquote class="pq-ex-quote">
+    <p>&ldquo;{quote.text}&rdquo;</p>
+    {(quote.attribution || quote.role) && (
+      <footer>
+        <strong>{quote.attribution}</strong>
+        {quote.role && <span>, {quote.role}</span>}
+      </footer>
+    )}
+  </blockquote>
+)}
+
+{tvChart && tvChart.symbol && (
+  <figure class="pq-ex-tv">
+    {tvChart.caption && <div class="pq-ex-eyebrow" style="margin-bottom:10px">{tvChart.caption}</div>}
+    <div class="tradingview-widget-container" style="height:320px;width:100%">
+      <div class="tradingview-widget-container__widget" style="height:100%;width:100%"></div>
+      <script is:inline type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async set:html={JSON.stringify({
+        symbols: [[tvChart.caption || tvChart.symbol, `${tvChart.symbol}|${tvChart.range || '12M'}`]],
+        chartOnly: false,
+        width: '100%',
+        height: 300,
+        locale: 'en',
+        colorTheme: 'light',
+        autosize: false,
+        showVolume: false,
+        hideDateRanges: false,
+        scalePosition: 'right',
+        fontFamily: 'Inter, sans-serif',
+        fontSize: '12',
+        chartType: 'area',
+      })} />
+    </div>
+  </figure>
+)}
+
+{table && Array.isArray(table.headers) && Array.isArray(table.rows) && table.rows.length > 0 && (
+  <div class="pq-ex-tbl-wrap">
+    {table.caption && <div class="pq-ex-tbl-cap">{table.caption}</div>}
+    <div style="overflow-x:auto">
+      <table class="pq-ex-tbl">
+        <thead>
+          <tr>{table.headers.map((h) => <th>{h}</th>)}</tr>
+        </thead>
+        <tbody>
+          {table.rows.map((row) => (
+            <tr>{row.map((cell, i) => <td class={i === 0 ? 'pq-ex-lead' : ''}>{cell}</td>)}</tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </div>
+)}
+</div>
+
+<style>
+  /* map the shared exhibit variable names onto ForecastQuant's palette */
+  .aq-ex { --accent: var(--accent); --line: var(--border); --ink-2: var(--ink-secondary); --mute: var(--ink-muted); --mono: var(--font-mono); --sans: var(--font-sans); }
+  .pq-ex-box {
+    margin: 24px 0;
+    padding: 18px 20px;
+    background: var(--surface, #ffffff);
+    border: 1px solid var(--line, #e2e8f0);
+    border-top: 2px solid var(--ink, #0f172a);
+    border-radius: 10px;
+  }
+  .pq-ex-eyebrow {
+    font: 600 11px/1.2 var(--mono, monospace);
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--ink, #0f172a);
+  }
+  .pq-agenda-list { display: flex; flex-direction: column; gap: 12px; margin-top: 12px; }
+  .pq-agenda-row { display: grid; grid-template-columns: minmax(92px, 130px) 1fr; gap: 14px; padding-top: 10px; border-top: 1px solid var(--line, #e2e8f0); }
+  .pq-agenda-row:first-child { border-top: none; padding-top: 0; }
+  .pq-agenda-when { font: 600 12px/1.4 var(--mono, monospace); color: var(--accent, var(--copper, #0f766e)); }
+  .pq-agenda-ttl { font-weight: 700; font-size: 14.5px; color: var(--ink, #0f172a); }
+  .pq-agenda-det { font-size: 13.5px; color: var(--ink-2, #334155); margin-top: 3px; line-height: 1.5; }
+
+  .pq-ex-fig { margin: 26px 0; }
+  .pq-ex-fig img { width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line, #e2e8f0); display: block; }
+  .pq-ex-fig figcaption { margin-top: 8px; font-size: 12.5px; color: var(--mute, #64748b); line-height: 1.45; }
+  .pq-ex-fig figcaption a { color: var(--accent, var(--copper, #0f766e)); text-decoration: underline; }
+  .pq-ex-embed { margin: 22px 0; }
+  .pq-ex-embed .twitter-tweet { margin: 0 auto !important; }
+  .pq-ex-embed figcaption { margin-top: 8px; font-size: 12.5px; color: var(--mute, #64748b); line-height: 1.45; }
+
+  .pq-ex-quote {
+    margin: 24px 0;
+    padding: 16px 20px;
+    border-left: 3px solid var(--accent, var(--copper, #0f766e));
+    background: var(--bg, #f8fafc);
+    border-radius: 0 10px 10px 0;
+  }
+  .pq-ex-quote p { margin: 0; font-size: 16px; line-height: 1.62; color: var(--ink, #0f172a); font-style: italic; }
+  .pq-ex-quote footer { margin-top: 8px; font-size: 13px; color: var(--mute, #64748b); border: none; background: transparent; padding: 0; }
+
+  .pq-ex-tv { margin: 26px 0; padding: 14px; background: var(--surface, #ffffff); border: 1px solid var(--line, #e2e8f0); border-radius: 10px; }
+
+  .pq-ex-tbl-wrap { margin: 24px 0; border: 1px solid var(--line, #e2e8f0); border-radius: 10px; overflow: hidden; background: var(--surface, #ffffff); }
+  .pq-ex-tbl-cap { padding: 11px 16px; font: 600 11.5px var(--mono, monospace); text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink, #0f172a); background: var(--bg, #f8fafc); border-bottom: 1px solid var(--line, #e2e8f0); }
+  .pq-ex-tbl { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  .pq-ex-tbl th { text-align: left; padding: 10px 14px; font: 600 10.5px var(--mono, monospace); text-transform: uppercase; letter-spacing: 0.06em; color: var(--mute, #64748b); background: var(--bg, #f8fafc); border-bottom: 1px solid var(--line, #e2e8f0); }
+  .pq-ex-tbl td { padding: 10px 14px; border-bottom: 1px solid var(--line, #e2e8f0); color: var(--ink-2, #334155); }
+  .pq-ex-tbl td.pq-ex-lead { font-weight: 600; color: var(--ink, #0f172a); }
+  .pq-ex-tbl tbody tr:last-child td { border-bottom: none; }
+
+  @media (max-width: 600px) {
+    .pq-agenda-row { grid-template-columns: 1fr; gap: 4px; }
+  }
+</style>

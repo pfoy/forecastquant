@@ -1,0 +1,109 @@
+# ForecastQuant Writer Brief (shared by every newsroom writer agent)
+
+Adapted 2026-12-14 from the AerospaceQuant/DollarQuant briefs and MLQ.ai's newsroom rules.
+
+Repo: /Users/peterfoy/code/forecastquant. Stories live in ONE file, `src/data/news.json` (an array, newest first
+by `publishedAt`). Insert or patch ONLY with `python3 pipeline/news_upsert.py <file.json>` (it takes a lock; other
+writers run in parallel). Never hand-edit news.json. Read 2 recent stories first and check every title in
+news.json right before writing so you never duplicate one.
+
+Coverage: US and world weather that people feel today, plus the science and data behind it. Data the site already
+has (use it, link it): `src/data/alerts.json` (NWS alerts, /alerts/), `src/data/earthquakes.json` (USGS M4.5+ 7 days,
+/earthquakes/), `src/data/space_weather.json` (SWPC Kp, solar wind, scales, /space-weather/),
+`src/data/us_cities.json` (degree days, /cities/), `src/data/states.json` (/states/<slug>/), `src/data/facts.ts`
+(official reference figures with sources), calculators (/calculators/<slug>/), guides (/guides/<slug>/).
+
+## Desks (the `category` field must be exactly one of these; list lives in `src/data/desks.ts`)
+- **Severe Weather**: tornadoes, severe thunderstorms, winter storms, blizzards, ice, floods, heat, cold, high wind, fire weather.
+- **Hurricanes & Tropics**: tropical cyclones anywhere (NHC, CPHC, JTWC, other RSMCs), storm surge, marine hazards.
+- **Earthquakes & Volcanoes**: significant quakes, tsunami messages, eruptions and volcano alert-level changes.
+- **Space Weather & Skywatch**: geomagnetic storms, auroras, solar flares and CMEs, meteor showers, eclipses.
+- **Climate & Outlooks**: NOAA/NCEI and Copernicus monthly reports, CPC outlooks, ENSO, records, drought, snowpack.
+- **Weather Impacts**: power outages, travel and flight disruption, energy demand, FEMA declarations, damage and insurance.
+One desk per story: pick what the story is mainly about (a blizzard is Severe Weather; the FEMA declaration after it
+is Weather Impacts). A new desk needs the owner's approval.
+
+## Hard rules
+- **Primary sources, exact pages.** Every fact, number, time and quote comes from a page you actually fetched.
+  Cite the exact product: the NWS alert (`api.weather.gov/alerts/<id>`) or the office's forecast page, Area
+  Forecast Discussion, Public Information Statement (snow/rain/wind totals) or Local Storm Report; the SPC outlook,
+  watch or storm-report page for that date; the NHC advisory; the USGS event page
+  (`earthquake.usgs.gov/earthquakes/eventpage/<id>`, with its PAGER and ShakeMap tabs); the HVO/AVO notice; the
+  SWPC alert/forecast; the NCEI report for that month; the Copernicus bulletin; the FEMA declaration page. Never a
+  homepage like `https://www.weather.gov/` or a raw feed alone. Never news.google.com redirects.
+- One independent outlet is fine as a second source (casualties abroad, damage reports, quotes from officials).
+  Death and injury tolls abroad: cite the government or state media figure via a reputable outlet, attribute it
+  ("state broadcaster CCTV said"), and give the time it was reported.
+- Your training data predates these events: never fill gaps from memory. If a page blocks you (403/401/429), do not
+  use search-snippet text as fact and do not retry it with another tool, mirror or cache: use another official
+  source or drop the claim. Never use the owner's Chrome. If the story can't be verified, skip it and say why.
+- **Forecasts are forecasts.** Name who issued it and when ("the NWS office in Chicago forecast 1 to 3 inches by
+  Monday evening in its 4 a.m. CST update"). Give ranges as issued. Times in local time with the zone, plus UTC
+  where a global audience matters (quakes, space weather).
+- **Live counts are dated.** Alert counts, Kp, solar wind and quake lists change by the minute: say "as of <time>".
+  Big round-ups of live counts ("NWS has 655 active alerts") are not a story on their own; the hazard behind them is.
+- Own math (snow-to-liquid ratio, energy of a quake vs another, degree-day cost) is fine; label it as ForecastQuant's
+  calculation.
+- Zero em dashes. No hype: never massive, monster, snowmageddon, snowpocalypse, epic, apocalyptic, stunning,
+  unprecedented (unless an official record says so), skyrocket, plummet, landscape, delve, game-changer. "Bomb
+  cyclone" only when the agency uses it, with the pressure drop.
+- **Headline**: 55-80 characters, a plain sentence (who/what + where + the number). Number first when it reads
+  naturally. No "Tag: what happened" colon formula, no "what to know", no Title Case Of Every Word. Good: "Up to 3
+  Inches of Snow Hits Chicago Monday as First Measurable Snow of Season". Bad: "Chicago Snow: What to Know".
+- `publishedAt` = now (ISO UTC) for news you are breaking; `author`: "ForecastQuant Weather Desk",
+  "ForecastQuant Seismic Desk", "ForecastQuant Space Weather Desk" or "ForecastQuant Climate Desk". `readTime`:
+  "N min read". 3 `keyTakeaways`. `excerpt` <= 200 chars with the payoff (where, when, how much).
+- `body`: 4-8 plain-text paragraphs (no HTML, no markdown). Paragraph 1 carries the service payoff (who is
+  affected, when, how much). The last paragraph points readers to the matching live page or calculator by name.
+- **Cover** (`image`, `imageAlt`, `imageCredit`, `imageCreditUrl`): a real photo, never AI-generated, never reused
+  from another story. Options, best first:
+  1. The event itself from an official source: NOAA/NESDIS GOES or NASA satellite image of this storm, a USGS/HVO
+     photo of this eruption (US government, public domain): `python3 pipeline/news_figures.py --cover-url <url>
+     --slug <slug> --credit "NOAA/NESDIS" --credit-url <page>`.
+  2. NASA library: `python3 pipeline/news_figures.py --nasa-search "<query>"` then `--nasa <id> --slug <slug> --cover`.
+  3. Wikimedia Commons (CC0/PD/CC BY/CC BY-SA, >= 1200 px): `--commons-search "<query>"` then
+     `--commons "File:..." --slug <slug> --cover` (checks the license, fills the credit).
+  `imageAlt` says what the photo actually shows; start with "File photo:" when it shows an earlier event.
+- Finish with `python3 pipeline/news_qa.py <your-slug>`; fix every FAIL and act on every NOTE (or say why not).
+
+## Visuals where they fit (MLQ.ai model)
+Not a quota: a short brief with nothing to show needs nothing. But never skip a visual on a story that obviously
+calls for one. Every visual is official or primary-source, never decorative, and links to its source. Put it next
+to the paragraph it supports: each entry of the story's `exhibits` array has `"after": N` (render after body
+paragraph N, 0-based; -1 = before the first paragraph) plus ONE kind (schema in `src/components/StoryExhibit.astro`
+and `ChartFigure.astro`).
+
+1. **Official forecast graphic** (the single most useful weather visual): SPC Day 1-3 outlook map, NHC cone/track
+   graphic, WPC snowfall probability or key-messages graphic, a NWS office's "weather story" image, CPC outlook map,
+   SWPC aurora oval forecast, USGS ShakeMap or PAGER image. `{"after": 1, "figure": {"fetch": "<https image URL>",
+   "alt": "...", "caption": "Fact-first caption with issue time.", "source": "NOAA/NWS Storm Prediction Center",
+   "sourceUrl": "<product page>"}}` then run `python3 pipeline/news_figures.py`. Caption says when it was issued:
+   forecasts age fast.
+2. **Satellite or photo of the event**: GOES/NASA imagery of this storm, a USGS photo of this eruption (credited).
+3. **Official posts**: when an NWS office, NOAA, NHC, SPC, USGS, SWPC, FEMA or a governor posted the key update on
+   X, embed it (`"embed": {"type": "x", "url": "https://x.com/<account>/status/<id>"}`) instead of paraphrasing.
+   Official YouTube briefings (NHC, NOAA, NASA, USGS) as `"embed": {"type": "youtube", ...}`. Only the original
+   account, never a repost, fan or aggregator account, never a downloaded video.
+4. **Totals and lists**: a `table` (<= 5 columns) of the top official totals by place from the NWS Public
+   Information Statement (snow, rain, wind gusts), the mainshock + largest aftershocks (time UTC, magnitude, depth),
+   storm reports by state, or FEMA-declared counties. Values exactly as published.
+5. **Numbers that compare or change**: a `chart` (`hbar` rankings, `bar` magnitudes from zero, `line` change over
+   time; one measure, <= 4 series, every number from a cited source or our data files; `footnote` says what was
+   counted, where from, and the date): Kp by 3-hour period from `space_weather.json`, monthly temperature
+   anomalies from NCEI/Copernicus, HDD by city from `us_cities.json`, quake magnitudes from `earthquakes.json`.
+6. **A strong verbatim quote** from a named official (forecaster discussion, governor, USGS scientist) from a page
+   you fetched: `"quote": {"text": "...", "attribution": "Name", "role": "Title, Organization"}`.
+7. **Timing**: `agenda` for hour-by-hour or day-by-day timing (`{"title": "...", "items": [{"date": "Mon 6 p.m.
+   CT", "title": "...", "detail": "..."}]}`): storm arrival, peak aurora window, meteor shower peak, NHC advisory times.
+
+In your report, say which visual each story got, or "none (why)".
+
+## Updates (same slug, never a duplicate)
+A real new development on a live story (new totals, a watch upgraded to a warning, the death toll revised, the
+storm made landfall, a forecast busted) is an UPDATE: patch the story via news_upsert.py with `updatedAt` (ISO
+UTC), a first body paragraph "Update (Dec 14, 3 p.m. ET): ..." with the new fact and its source, fixed text
+wherever the update makes it wrong, and an exhibit if the update has one (totals table, landfall post).
+
+## Report back
+Per story: slug, desk, headline (chars), publishedAt, visuals, sources, cover + credit; then anything unverified,
+dropped, or where the premise differed.

@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import StoryExhibit from '../../components/StoryExhibit.astro';
 import { SITE_NAME, SITE_URL } from '../../config';
 import { getAllNews, formatShortDate, type NewsArticle } from '../../lib/content';
 
@@ -15,6 +16,8 @@ interface Props {
 }
 
 const { article } = Astro.props;
+const exhibits = article.exhibits ?? [];
+const exhibitsAfter = (i: number) => exhibits.filter((e) => e.after === i);
 const related = getAllNews().filter((a) => a.slug !== article.slug).slice(0, 3);
 
 const articleSchema = {
@@ -23,7 +26,7 @@ const articleSchema = {
   headline: article.title,
   description: article.excerpt,
   datePublished: article.publishedAt,
-  dateModified: article.publishedAt,
+  dateModified: article.updatedAt ?? article.publishedAt,
   image: [`${SITE_URL}${article.image}`],
   author: { '@type': 'Organization', name: article.author },
   publisher: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL },
@@ -45,11 +48,15 @@ const articleSchema = {
       <span>By {article.author}</span>
       <span>&middot;</span>
       <time datetime={article.publishedAt}>{formatShortDate(article.publishedAt)}</time>
+      {article.updatedAt && (<><span>&middot;</span><span>Updated <time datetime={article.updatedAt}>{formatShortDate(article.updatedAt)}</time></span></>)}
       <span>&middot;</span>
       <span>{article.readTime}</span>
     </div>
 
     <img class="article-hero" src={article.image} alt={article.imageAlt} width="1200" height="675" />
+    {article.imageCredit && (
+      <p class="hero-credit">Image: {article.imageCreditUrl ? <a href={article.imageCreditUrl} target="_blank" rel="noopener noreferrer">{article.imageCredit}</a> : article.imageCredit}</p>
+    )}
 
     <div class="takeaway-box">
       <div class="kpi-label" style="margin-bottom:8px;color:var(--accent);">Key Telemetry Takeaways</div>
@@ -61,8 +68,12 @@ const articleSchema = {
     </div>
 
     <div class="prose">
-      {article.body.map((p) => (
-        <p>{p}</p>
+      {exhibitsAfter(-1).map((e) => <StoryExhibit {...e} />)}
+      {article.body.map((p, i) => (
+        <>
+          <p>{p}</p>
+          {exhibitsAfter(i).map((e) => <StoryExhibit {...e} />)}
+        </>
       ))}
     </div>
 

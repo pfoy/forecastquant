@@ -1,0 +1,262 @@
+---
+/**
+ * ChartFigure.astro - Zero-dependency responsive inline SVG chart (bar | line | hbar).
+ * Supports the MLQ.ai Newsroom v2 chart schema:
+ * {
+ *   type: 'bar' | 'line' | 'hbar',
+ *   title: string,
+ *   categories: string[],
+ *   series: { name: string; data: number[] }[],
+ *   y_axis_format?: '$T' | '$B' | '$M' | '$K' | '$' | '%' | 'GW' | 'MW' | 'bps' | '',
+ *   footnote?: string
+ * }
+ */
+export interface ChartSeries {
+  name: string;
+  data: number[];
+}
+
+export interface ChartSpec {
+  type?: 'bar' | 'line' | 'hbar';
+  title?: string;
+  categories?: string[];
+  series?: ChartSeries[];
+  y_axis_format?: string;
+  footnote?: string;
+}
+
+interface Props {
+  chart: ChartSpec;
+}
+
+const { chart } = Astro.props;
+const type = chart?.type || 'bar';
+const categories = Array.isArray(chart?.categories) ? chart.categories : [];
+const series = Array.isArray(chart?.series) ? chart.series.filter((s) => Array.isArray(s?.data)) : [];
+const fmtUnit = chart?.y_axis_format || '';
+
+const PALETTE = [
+  'var(--accent, var(--copper, #0f766e))',
+  '#0369a1',
+  '#b45309',
+  '#64748b',
+];
+
+function fmtVal(v: number): string {
+  if (!Number.isFinite(v)) return '';
+  const abs = Math.abs(v);
+  const sign = v < 0 ? '-' : '';
+  const num = abs >= 1000 ? Math.round(abs).toLocaleString('en-US') : abs >= 10 ? Number(abs.toFixed(1)).toString() : Number(abs.toFixed(2)).toString();
+  if (fmtUnit === '$T' || fmtUnit === '$B' || fmtUnit === '$M' || fmtUnit === '$K') {
+    return `${sign}$${num}${fmtUnit.slice(1)}`;
+  }
+  if (fmtUnit === '$') return `${sign}$${num}`;
+  if (fmtUnit === '%') return `${sign}${num}%`;
+  if (fmtUnit) return `${sign}${num} ${fmtUnit}`;
+  return `${sign}${num}`;
+}
+
+const allVals = series.flatMap((s) => s.data.map((n) => Number(n))).filter((n) => Number.isFinite(n));
+const rawMin = allVals.length ? Math.min(...allVals) : 0;
+const rawMax = allVals.length ? Math.max(...allVals) : 1;
+const yMin = type === 'line' ? (rawMin > 0 ? Math.max(0, rawMin * 0.88) : rawMin * 1.1) : Math.min(0, rawMin);
+const yMax = rawMax === yMin ? yMin + 1 : rawMax * 1.12;
+const ySpan = yMax - yMin || 1;
+
+const W = 680;
+const H = type === 'hbar' ? Math.max(180, 52 + categories.length * 38) : 290;
+const padL = type === 'hbar' ? 175 : 64;
+const padR = 26;
+const padT = 18;
+const padB = type === 'hbar' ? 24 : 44;
+const plotW = W - padL - padR;
+const plotH = H - padT - padB;
+
+const ticks = [0, 0.25, 0.5, 0.75, 1].map((t) => ({
+  val: yMin + ySpan * t,
+  y: padT + plotH * (1 - t),
+}));
+
+const zeroY = padT + plotH * (1 - (0 - yMin) / ySpan);
+---
+
+{categories.length > 0 && series.length > 0 && (
+  <figure class="pq-chart-fig">
+    {chart.title && <div class="pq-chart-title">{chart.title}</div>}
+
+    {series.length > 1 && (
+      <div class="pq-chart-legend">
+        {series.map((s, si) => (
+          <span class="pq-chart-leg-item">
+            <span class="pq-chart-dot" style={`background:${PALETTE[si % PALETTE.length]}`}></span>
+            <span>{s.name}</span>
+          </span>
+        ))}
+      </div>
+    )}
+
+    {type === 'hbar' ? (
+      <div class="pq-hbar-list">
+        {categories.map((cat, idx) => {
+          const val = Number(series[0]?.data?.[idx] ?? 0);
+          const maxAbs = Math.max(...allVals.map((x) => Math.abs(x)), 1);
+          const pct = Math.max(2, (Math.abs(val) / maxAbs) * 100);
+          return (
+            <div class="pq-hbar-row">
+              <div class="pq-hbar-lbl">{cat}</div>
+              <div class="pq-hbar-track">
+                <div
+                  class="pq-hbar-fill"
+                  style={`width:${pct.toFixed(1)}%;background:${val < 0 ? '#dc2626' : PALETTE[0]}`}
+                ></div>
+              </div>
+              <div class="pq-hbar-val">{fmtVal(val)}</div>
+            </div>
+          );
+        })}
+      </div>
+    ) : (
+      <div class="pq-svg-wrap">
+        <svg
+          viewBox={`0 0 ${W} ${H}`}
+          style={`width:100%;height:auto;max-height:340px;display:block;overflow:visible`}
+          role="img"
+          aria-label={chart.title || 'Data chart'}
+        >
+          {ticks.map((tk) => (
+            <g>
+              <line x1={padL} y1={tk.y} x2={W - padR} y2={tk.y} stroke="var(--line, #e2e8f0)" stroke-width="1" />
+              <text
+                x={padL - 8}
+                y={tk.y + 4}
+                text-anchor="end"
+                fill="var(--mute, #64748b)"
+                font-size="11"
+                font-family="var(--mono, monospace)"
+              >
+                {fmtVal(tk.val)}
+              </text>
+            </g>
+          ))}
+
+          {type === 'line' && series.map((s, si) => {
+            const color = PALETTE[si % PALETTE.length];
+            const pts = categories.map((_, idx) => {
+              const x = categories.length === 1 ? padL + plotW / 2 : padL + (idx / (categories.length - 1)) * plotW;
+              const v = Number(s.data[idx] ?? 0);
+              const y = padT + plotH * (1 - (v - yMin) / ySpan);
+              return { x, y, v };
+            });
+            const d = pts.map((p, i) => `${i === 0 ? 'M' : 'L'}${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(' ');
+            return (
+              <g>
+                <path d={d} fill="none" stroke={color} stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+                {pts.map((p) => (
+                  <circle cx={p.x} cy={p.y} r="3.6" fill="var(--surface, #ffffff)" stroke={color} stroke-width="2.2" />
+                ))}
+              </g>
+            );
+          })}
+
+          {type === 'bar' && (() => {
+            const groupW = plotW / Math.max(categories.length, 1);
+            const innerW = Math.min(groupW * 0.72, 76 * series.length);
+            const barW = Math.max(8, innerW / Math.max(series.length, 1) - 3);
+            return categories.map((_, ci) => {
+              const groupLeft = padL + ci * groupW + (groupW - innerW) / 2;
+              return (
+                <g>
+                  {series.map((s, si) => {
+                    const v = Number(s.data[ci] ?? 0);
+                    const yVal = padT + plotH * (1 - (v - yMin) / ySpan);
+                    const yTop = Math.min(yVal, zeroY);
+                    const bh = Math.max(2, Math.abs(zeroY - yVal));
+                    const bx = groupLeft + si * (barW + 3);
+                    const color = v < 0 ? '#dc2626' : PALETTE[si % PALETTE.length];
+                    return (
+                      <g>
+                        <rect x={bx} y={yTop} width={barW} height={bh} rx="3" fill={color} />
+                        {series.length === 1 && categories.length <= 8 && (
+                          <text
+                            x={bx + barW / 2}
+                            y={yTop - 5}
+                            text-anchor="middle"
+                            fill="var(--ink-2, #334155)"
+                            font-size="10.5"
+                            font-family="var(--mono, monospace)"
+                            font-weight="600"
+                          >
+                            {fmtVal(v)}
+                          </text>
+                        )}
+                      </g>
+                    );
+                  })}
+                </g>
+              );
+            });
+          })()}
+
+          {categories.map((cat, idx) => {
+            const x = type === 'line'
+              ? (categories.length === 1 ? padL + plotW / 2 : padL + (idx / (categories.length - 1)) * plotW)
+              : padL + (idx + 0.5) * (plotW / Math.max(categories.length, 1));
+            const label = cat.length > 14 ? `${cat.slice(0, 13)}..` : cat;
+            return (
+              <text
+                x={x}
+                y={H - 12}
+                text-anchor="middle"
+                fill="var(--mute, #64748b)"
+                font-size="11"
+                font-family="var(--mono, monospace)"
+              >
+                {label}
+              </text>
+            );
+          })}
+        </svg>
+      </div>
+    )}
+
+    {chart.footnote && <figcaption class="pq-chart-foot">{chart.footnote}</figcaption>}
+  </figure>
+)}
+
+<style>
+  .pq-chart-fig {
+    margin: 26px 0;
+    padding: 18px 20px;
+    background: var(--surface, #ffffff);
+    border: 1px solid var(--line, #e2e8f0);
+    border-top: 2px solid var(--ink, #0f172a);
+    border-radius: 10px;
+  }
+  .pq-chart-title {
+    font: 700 15px/1.3 var(--sans, sans-serif);
+    color: var(--ink, #0f172a);
+    margin-bottom: 10px;
+  }
+  .pq-chart-legend {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+    font: 500 12px/1.2 var(--sans, sans-serif);
+    color: var(--ink-2, #334155);
+  }
+  .pq-chart-leg-item { display: inline-flex; align-items: center; gap: 6px; }
+  .pq-chart-dot { width: 9px; height: 9px; border-radius: 99px; display: inline-block; }
+  .pq-svg-wrap { width: 100%; overflow-x: auto; }
+  .pq-hbar-list { display: flex; flex-direction: column; gap: 10px; margin-top: 8px; }
+  .pq-hbar-row { display: grid; grid-template-columns: minmax(110px, 34%) 1fr auto; gap: 12px; align-items: center; font-size: 13.5px; }
+  .pq-hbar-lbl { color: var(--ink-2, #334155); font-weight: 500; }
+  .pq-hbar-track { background: var(--bg, #f1f5f9); border-radius: 4px; height: 14px; overflow: hidden; }
+  .pq-hbar-fill { height: 100%; border-radius: 4px; }
+  .pq-hbar-val { font: 600 12.5px var(--mono, monospace); color: var(--ink, #0f172a); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .pq-chart-foot { margin-top: 10px; font: 500 12px/1.45 var(--sans, sans-serif); color: var(--mute, #64748b); }
+  @media (max-width: 600px) {
+    .pq-hbar-row { grid-template-columns: 1fr auto; }
+    .pq-hbar-track { grid-column: 1 / -1; }
+  }
+</style>
