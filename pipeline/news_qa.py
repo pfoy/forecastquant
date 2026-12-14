@@ -18,7 +18,7 @@ import os
 import re
 import sys
 from collections import Counter
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from urllib.parse import urlparse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -30,6 +30,8 @@ BANNED = ['massive', 'stunning', 'blockbuster', 'shocking', 'jaw-dropping', 'bom
           'game-changer', 'game changer', 'in conclusion', 'delve', 'landscape', 'it is important to note',
           'buckle up', 'revolutionary', 'titans', 'monster storm', 'snowmageddon', 'snowpocalypse',
           'apocalyptic', 'epic', 'what to know']
+NOW = datetime.now(timezone.utc)
+STRICT = '--strict-times' in sys.argv
 EXHIBIT_KINDS = ('figure', 'embed', 'chart', 'table', 'quote', 'agenda')
 
 
@@ -105,10 +107,20 @@ def check(a: dict, cover_count: Counter) -> list[str]:
         errs.append('title ends with ", <outlet> reports": state the news as our own headline')
     if not 2 <= len(a['keyTakeaways']) <= 5:
         errs.append(f"{len(a['keyTakeaways'])} takeaways (want 3)")
-    try:
-        datetime.fromisoformat(a['publishedAt'].replace('Z', '+00:00'))
-    except Exception:  # noqa: BLE001
-        errs.append('publishedAt not ISO')
+    times = {}
+    for k in ('publishedAt', 'updatedAt'):
+        v = a.get(k)
+        if v is None or (v == 'PENDING' and not STRICT):
+            continue
+        try:
+            times[k] = datetime.fromisoformat(v.replace('Z', '+00:00'))
+        except Exception:  # noqa: BLE001
+            errs.append(f'{k} not ISO ({v}): run python3 pipeline/stamp_live.py right before build')
+            continue
+        if times[k] > NOW + timedelta(minutes=5):
+            errs.append(f'{k} {v} is in the future: times are stamped by stamp_live.py, never typed by writers')
+    if 'publishedAt' in times and 'updatedAt' in times and times['updatedAt'] < times['publishedAt']:
+        errs.append('updatedAt is before publishedAt')
     words = len(' '.join(a['body']).split())
     if words < 150:
         errs.append(f'body {words} words (min 150)')

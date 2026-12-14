@@ -9,6 +9,11 @@ A slug already there is patched: every key in the object replaces that key in th
 Every change runs under an exclusive lock (pipeline/.news.lock), which pipeline/news_figures.py also takes, so
 parallel writers never overwrite each other. Stories are kept newest first by publishedAt.
 Never hand-edit news.json while other agents are running; use this.
+
+Times (owner 2026-12-14: never backdate, never future-date): writers never set publishedAt/updatedAt. A new story
+gets publishedAt "PENDING"; a patch that changes content (anything but title/readTime/image fields) gets updatedAt
+"PENDING". `python3 pipeline/stamp_live.py` replaces PENDING with the real time right before build + deploy, so the
+site shows when the story actually went live. Writer-supplied times are ignored unless --keep-times (corrections).
 """
 from __future__ import annotations
 
@@ -36,7 +41,13 @@ def locked_news(path: Path = NEWS):
         tmp.replace(path)
 
 
+COSMETIC = {'slug', 'title', 'readTime', 'image', 'imageAlt', 'imageCredit', 'imageCreditUrl', 'publishedAt',
+            'updatedAt'}
+
+
 def main(argv: list[str]) -> None:
+    keep = '--keep-times' in argv
+    argv = [a for a in argv if a != '--keep-times']
     if argv[:1] == ['--delete-key']:
         slug, key = argv[1], argv[2]
         with locked_news() as data:
@@ -49,10 +60,18 @@ def main(argv: list[str]) -> None:
     with locked_news() as data:
         by = {s['slug']: s for s in data}
         for o in objs:
+            if not keep:
+                o.pop('publishedAt', None)
+                o.pop('updatedAt', None)
             if o['slug'] in by:
+                cur = by[o['slug']]
+                if not keep and any(k not in COSMETIC and cur.get(k) != v for k, v in o.items()):
+                    o['updatedAt'] = 'PENDING'
                 by[o['slug']].update(o)
                 print(f"patched {o['slug']}: {', '.join(k for k in o if k != 'slug')}")
             else:
+                if not keep:
+                    o['publishedAt'] = 'PENDING'
                 data.append(o)
                 print(f"inserted {o['slug']}")
 

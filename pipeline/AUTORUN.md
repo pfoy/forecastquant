@@ -57,7 +57,10 @@ foreign items with no reachable official or reputable source.
 5. **Review + QA.** Remove anything a writer flags unverified; fix premises they flag wrong. Read every new story
    once; re-check own math. `python3 pipeline/news_figures.py` then `python3 pipeline/news_qa.py <every new/updated
    slug>`: no FAIL; act on every NOTE (visual, homepage source) unless there is a stated reason.
-6. **Build.** `npm run build && python3 scripts/check_facts.py`.
+6. **Stamp + build.** Right before building, `python3 pipeline/stamp_live.py` (PENDING publishedAt/updatedAt become
+   now; never type times by hand, never backdate, never future-date), then
+   `python3 pipeline/news_qa.py --strict-times && npm run build && python3 scripts/check_facts.py`. Go straight on to
+   commit and deploy so the stamped time is when the story went live.
 7. **Commit.** Stage only `src/data/news.json`, the refreshed data files you meant to ship, `public/images/<slug>.jpg`,
    `public/images/news/fig/*` and pipeline files you changed. Message `newsroom: <label> <YYYY-MM-DD HH:MM> CET (N new,
    M updated)` + `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`. Prefix with

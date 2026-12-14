@@ -55,7 +55,11 @@ is Weather Impacts). A new desk needs the owner's approval.
   named official sources like "NWS says", "USGS says" are fine). Good: "Up to 6 inches of snow hits Missouri to
   Michigan as Chicago eyes first snow", "Boston braces for 65 mph gusts tonight under high wind warnings". Bad:
   "Chicago Snow: What to Know", "Winter Storm Slams Midwest, AccuWeather Reports".
-- `publishedAt` = now (ISO UTC) for news you are breaking; `author`: "ForecastQuant Weather Desk",
+- **Times: never set `publishedAt` or `updatedAt` yourself** (owner 2026-12-14: backdated and future-dated stories
+  are not allowed). news_upsert.py marks a new story's publishedAt and a content update's updatedAt as "PENDING", and
+  the editor stamps the real go-live time right before deploy (pipeline/stamp_live.py). The body says when the event
+  happened ("struck at 5:13 a.m. local time on Monday"), and "Update (Dec 14, 8:15 a.m. ET)" labels give the time the
+  new facts are as of. `author`: "ForecastQuant Weather Desk",
   "ForecastQuant Seismic Desk", "ForecastQuant Space Weather Desk" or "ForecastQuant Climate Desk". `readTime`:
   "N min read". 3 `keyTakeaways`. `excerpt` <= 200 chars with the payoff (where, when, how much).
 - **Depth follows the story (MLQ rule: don't be thin, don't pad).** A fast service hit can be 300-450 words if it
@@ -116,5 +120,5 @@ UTC), a first body paragraph "Update (Dec 14, 3 p.m. ET): ..." with the new fact
 wherever the update makes it wrong, and an exhibit if the update has one (totals table, landfall post).
 
 ## Report back
-Per story: slug, desk, headline (chars), publishedAt, visuals, sources, cover + credit; then anything unverified,
+Per story: slug, desk, headline (chars), visuals, sources, cover + credit; then anything unverified,
 dropped, or where the premise differed.
