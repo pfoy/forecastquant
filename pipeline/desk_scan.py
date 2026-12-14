@@ -52,6 +52,8 @@ OFFICIAL_RSS = {
     'NOAA all news': 'https://www.noaa.gov/rss.xml',
     'Copernicus C3S': 'https://climate.copernicus.eu/rss.xml',
     'NASA science': 'https://science.nasa.gov/feed/',
+    'NASA Earth Observatory hazards': 'https://earthobservatory.nasa.gov/feeds/natural-hazards.rss',
+    'climate.gov ENSO blog': 'https://www.climate.gov/feeds/news-features/enso.rss',
 }
 OUTLET_RSS = {
     'Space.com': 'https://www.space.com/feeds/all',
@@ -229,6 +231,54 @@ def fema() -> tuple[list[str], str]:
     return rows, f'ok {len(by)}'
 
 
+def gdacs() -> tuple[list[str], str]:
+    d = getj('https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=EQ,TC,FL,VO,WF,DR'
+             '&alertlevel=Orange;Red')
+    rows = []
+    for f in d.get('features', []):
+        p = f['properties']
+        if (p.get('todate') or '')[:10] < f'{NOW - dt.timedelta(days=4):%Y-%m-%d}':
+            continue
+        if p.get('eventtype') == 'DR' and (p.get('fromdate') or '')[:10] < f'{NOW - dt.timedelta(days=30):%Y-%m-%d}':
+            continue  # long-running droughts: not news unless newly declared
+        rows.append(f"- [{p.get('alertlevel')}] {p.get('name')[:60]} | {(p.get('country') or '')[:60]} | {p.get('fromdate', '')[:10]} to "
+                    f"{p.get('todate', '')[:16]} | {(p.get('severitydata') or {}).get('severitytext', '')[:90]} | "
+                    f"{(p.get('url') or {}).get('report', 'https://www.gdacs.org/')}")
+    return rows, f'ok {len(rows)} orange/red'
+
+
+def wildfires() -> tuple[list[str], str]:
+    q = ('https://services9.arcgis.com/RHVPKKiFTONKtxq3/arcgis/rest/services/USA_Wildfires_v1/FeatureServer/0/query?'
+         + urllib.parse.urlencode({'where': 'IncidentSize>=5000 AND (PercentContained<90 OR PercentContained IS NULL)',
+                                   'outFields': 'IncidentName,IncidentSize,PercentContained,POOState,FireDiscoveryDateTime',
+                                   'orderByFields': 'IncidentSize DESC', 'f': 'json', 'resultRecordCount': 15}))
+    feats = getj(q).get('features', [])
+    rows = [f"- {a['IncidentName']} ({a.get('POOState', '')}) {a.get('IncidentSize') or 0:,.0f} acres, "
+            f"{a.get('PercentContained') if a.get('PercentContained') is not None else '?'}% contained | https://www.nifc.gov/fire-information/nfn"
+            for a in (f['attributes'] for f in feats)]
+    return rows, f'ok {len(rows)} large fires'
+
+
+def cpc_and_drought() -> tuple[list[str], str]:
+    rows = []
+    t = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', get('https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html').decode('utf-8', 'ignore')))
+    m = re.search(r"(\d{3,4} [AP]M E[SD]T \w{3} \w+ \d{1,2} \d{4})", t)
+    rows.append(f"- CPC 6-10/8-14 day discussion issued {m[1] if m else '?'} | https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html")
+    try:
+        end = NOW.date(); start = end - dt.timedelta(days=14)
+        csvt = get('https://usdmdataservices.unl.edu/api/USStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=total'
+                   f'&startdate={start:%m/%d/%Y}&enddate={end:%m/%d/%Y}&statisticsType=1').decode().splitlines()
+        rows.append(f'- US Drought Monitor (area %, latest rows): {" || ".join(csvt[1:3])} | https://droughtmonitor.unl.edu/')
+    except Exception as e:  # noqa: BLE001
+        rows.append(f'- Drought Monitor error {str(e)[:50]}')
+    try:
+        g = getj('https://ir.eia.gov/ngs/wngsr.json')
+        rows.append(f"- EIA gas storage: {json.dumps(g)[:220]} | https://ir.eia.gov/ngs/ngs.html")
+    except Exception as e:  # noqa: BLE001
+        rows.append(f'- EIA storage error {str(e)[:50]}')
+    return rows, 'ok'
+
+
 def main() -> None:
     run = Path(sys.argv[1])
     run.mkdir(parents=True, exist_ok=True)
@@ -245,6 +295,9 @@ def main() -> None:
         'USGS elevated volcanoes (HANS)': volcanoes,
         'SWPC alerts/watches/warnings in window': lambda: swpc(since),
         'FEMA declarations (3 days)': fema,
+        'GDACS global Orange/Red alerts (4 days)': gdacs,
+        'NIFC large US wildfires': wildfires,
+        'CPC outlook / Drought Monitor / EIA storage': cpc_and_drought,
     }
     with ThreadPoolExecutor(8) as ex:
         futs = {k: ex.submit(f) for k, f in jobs.items()}

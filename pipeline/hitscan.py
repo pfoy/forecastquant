@@ -15,7 +15,7 @@ DEMAND signals only: never cite these sites; write from NWS/SPC/NHC/USGS/SWPC/FE
 Usage: python3 pipeline/hitscan.py <W> [--hours 6] [--top 50]
 """
 
-import argparse, collections, datetime as dt, gzip, html, json, re, time, urllib.request, zlib
+import argparse, collections, sys, urllib.parse, datetime as dt, gzip, html, json, re, time, urllib.request, zlib
 from concurrent.futures import ThreadPoolExecutor
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -31,6 +31,10 @@ FEEDS = {
     "CBS weather": GN.format("site:cbsnews.com+(weather+OR+storm+OR+snow+OR+tornado)"),
     "WaPo weather": GN.format("site:washingtonpost.com+weather"),
     "Space.com": "https://www.space.com/feeds/all", "EarthSky": "https://earthsky.org/feed/",
+    "ScienceAlert": "https://www.sciencealert.com/feed", "Live Science": "https://www.livescience.com/feeds.xml",
+    "Daily Galaxy": "https://dailygalaxy.com/feed/", "Newsweek": "https://www.newsweek.com/rss",
+    "NYPost weather": GN.format("site:nypost.com+(weather+OR+storm+OR+snow+OR+earthquake)"),
+    "Weather Network": GN.format("site:theweathernetwork.com"),
     # general velocity
     "GN Top US": "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en",
     "Trends US": "https://trends.google.com/trending/rss?geo=US",
@@ -111,7 +115,8 @@ def feed(name, url, hours):
         if not title or (ts and (NOW - ts).total_seconds() / 3600 > hours): continue
         if re.search(JUNK, title, re.I): continue
         # broad feeds: keep only our beats (Trends keeps everything: a weather term trending is the signal)
-        if name in ("GN Top US", "Space.com", "EarthSky") and not re.search(HAZARD, title, re.I): continue
+        if name in ("GN Top US", "Space.com", "EarthSky", "ScienceAlert", "Live Science", "Daily Galaxy", "Newsweek") \
+                and not re.search(HAZARD, title, re.I): continue
         out.append(dict(src=name, title=title, url=strip((l.group(1) or l.group(2)) if l else ""),
                         age_h=round((NOW - ts).total_seconds() / 3600, 1) if ts else None,
                         traffic=strip(traffic.group(1)) if traffic else None))
@@ -119,7 +124,11 @@ def feed(name, url, hours):
 
 
 STOP = set("the a an and or of to in on for with at by from as is are was were be its it this that after over new says said us how what why your you will can could would has have just now get gets more than about into out up weather".split())
-def toks(s): return {w for w in re.findall(r"[a-z0-9]+", s.lower()) if w not in STOP and len(w) > 2}
+SYN = {"earthquake": "quake", "earthquakes": "quake", "quakes": "quake", "snowfall": "snow", "flakes": "snow",
+       "storms": "storm", "tornadoes": "tornado", "warnings": "warning", "watches": "watch", "inches": "inch",
+       "killed": "dead", "kills": "dead", "deaths": "dead", "died": "dead", "gusts": "gust", "winds": "wind",
+       "aurora": "northern", "auroras": "northern", "borealis": "northern", "floods": "flood", "flooding": "flood"}
+def toks(s): return {SYN.get(w, w) for w in re.findall(r"[a-z0-9]+", s.lower()) if w not in STOP and len(w) > 2}
 
 
 def score(title):
@@ -132,7 +141,53 @@ def score(title):
     return s, why
 
 
+ROOT = Path(__file__).resolve().parents[1]
+HIST = ROOT / ".runs" / "trends_history.jsonl"
+WIKI_BEAT = re.compile(HAZARD + r"|storm|weather|winter|blizzard|earthquake|tornado|aurora|eclipse|meteor", re.I)
+
+
+def trends_history(rows):
+    """Append this run's Trends terms; return terms seen in the last 36h that are no longer in the feed."""
+    HIST.parent.mkdir(exist_ok=True)
+    now_terms = {i["title"] for r in rows for i in [r] if "Trends US" in r["srcs"]}
+    with open(HIST, "a") as f:
+        for t in now_terms: f.write(json.dumps({"t": NOW.isoformat(), "term": t}) + "\n")
+    cut = NOW - dt.timedelta(hours=36); seen = {}
+    for line in HIST.read_text().splitlines():
+        try: d = json.loads(line)
+        except Exception: continue
+        if dt.datetime.fromisoformat(d["t"]) >= cut: seen[d["term"]] = d["t"]
+    return sorted((t for t in seen if t not in now_terms), key=lambda t: seen[t], reverse=True)
+
+
+def wiki_top():
+    """Wikipedia's most-viewed English articles yesterday that look like weather/disaster/sky topics."""
+    day = NOW - dt.timedelta(days=1)
+    try:
+        d = json.loads(get(f"https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/{day:%Y/%m/%d}"))
+    except Exception as e:
+        return [], f"error:{str(e)[:40]}"
+    arts = d["items"][0]["articles"][:400]
+    media = re.compile(r"\((film|band|TV series|album|song|actress|actor|novel|video game|singer)\)|^(Brittany|Hailee|Jon|Lee) ", re.I)
+    return [(a["article"].replace("_", " "), a["views"]) for a in arts
+            if re.search(r"\b(" + WIKI_BEAT.pattern + r")", a["article"].replace("_", " "), re.I)
+            and not media.search(a["article"].replace("_", " "))][:15], "ok"
+
+
+def faq(term):
+    """Google autocomplete questions people type about a term (answer them in the story)."""
+    out = []
+    for pre in ("", "will ", "when ", "how much ", "can i see ", "why ", "where "):
+        try:
+            q = urllib.parse.quote(pre + term)
+            out += json.loads(get(f"https://suggestqueries.google.com/complete/search?client=firefox&q={q}"))[1]
+        except Exception: pass
+    return list(dict.fromkeys(out))[:25]
+
+
 def main():
+    if sys.argv[1:2] == ["--faq"]:
+        print("\n".join(faq(sys.argv[2]))); return
     ap = argparse.ArgumentParser(); ap.add_argument("W"); ap.add_argument("--hours", type=float, default=6); ap.add_argument("--top", type=int, default=50)
     a = ap.parse_args(); W = Path(a.W); W.mkdir(parents=True, exist_ok=True); t0 = time.time()
     with ThreadPoolExecutor(10) as ex:
@@ -147,7 +202,7 @@ def main():
         if not placed: clusters.append(dict(tok=set(tk), items=[it]))
     news = json.loads((Path(__file__).resolve().parents[1] / "src" / "data" / "news.json").read_text())
     cut = (NOW - dt.timedelta(days=30)).date().isoformat()
-    covered = [(d["slug"], toks(" ".join([d.get("title", ""), d.get("excerpt", ""), d["slug"].replace("-", " ")])))
+    covered = [(d["slug"], toks(" ".join([d.get("title", ""), d.get("excerpt", ""), *d.get("keyTakeaways", []), d["slug"].replace("-", " ")])))
                for d in news if (d.get("updatedAt") or d.get("publishedAt") or "")[:10] >= cut]
     DF = collections.Counter(w for _, ct in covered for w in ct)
     rows = []
@@ -160,6 +215,8 @@ def main():
         tk = toks(best["title"])
         wt = lambda ws: sum(1 / (1 + DF[w]) ** 0.5 for w in ws)
         m = max(((wt(tk & ct) / max(wt(tk), 1e-9), sl) for sl, ct in covered if tk & ct), default=(0, ""))
+        # place + hazard overlap is a strong "we have this" signal even when wording differs
+        m = (max(m[0], 0.45), m[1]) if m[1] and len(tk & next(ct for sl, ct in covered if sl == m[1])) >= 3 and m[0] >= 0.3 else m
         cov = "COVERED" if m[0] >= 0.55 else "maybe" if m[0] >= 0.35 else "new"
         rows.append(dict(score=round(s, 1), why=why, n_src=len(srcs), srcs=srcs, title=best["title"], url=best["url"],
                          age_h=best["age_h"], cov=cov, match=m[1] if m[0] >= 0.35 else "",
@@ -170,6 +227,10 @@ def main():
     print(f"== hits: {len(items)} items -> {len(rows)} stories (top {a.top}, uncovered first)")
     for r in rows[: a.top]:
         print(f"  {r['score']:4} [{r['cov']:7}] x{r['n_src']} {','.join(r['why'])[:30]:30} | {r['title'][:110]}" + (f"  -> {r['match'][:50]}" if r["match"] else ""))
+    earlier = trends_history(rows)
+    if earlier: print("== earlier (Trends terms from the last 36h no longer in the feed): " + "; ".join(earlier[:15]))
+    wk, wh = wiki_top(); health["Wikipedia top"] = wh if wh != "ok" else f"ok {len(wk)}"
+    if wk: print("== wikipedia most-viewed (yesterday, beat-matching): " + "; ".join(f"{t} {v:,}" for t, v in wk))
     ok = [n for n, h in health.items() if h.startswith("ok")]; bad = [f"{n} ({h})" for n, h in health.items() if not h.startswith("ok")]
     print(f"== health: {len(ok)} ok, {len(bad)} empty/error, {out['runtime_s']}s" + (f" | {'; '.join(bad)}" if bad else ""))
 

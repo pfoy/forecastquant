@@ -98,6 +98,11 @@ def check(a: dict, cover_count: Counter) -> list[str]:
         errs.append(f"title length {len(a['title'])} (aim 55-80)")
     if re.match(r'^[^:]{1,40}: ', a['title']):
         errs.append('colon headline ("Tag: what happened"): write a plain sentence (who did what, with the number)')
+    words = [w for w in re.findall(r"[A-Za-z][A-Za-z'’]+", a['title'])[1:] if len(w) >= 4]
+    if words and sum(w[0].isupper() for w in words) / len(words) > 0.6:
+        errs.append('Title Case headline: use sentence case (MLQ style), capitals only for the first word and proper nouns')
+    if re.search(r',? (Reuters|Bloomberg|AP|CNN|Fox Weather|AccuWeather|Weather Channel) (reports|says)$', a['title']):
+        errs.append('title ends with ", <outlet> reports": state the news as our own headline')
     if not 2 <= len(a['keyTakeaways']) <= 5:
         errs.append(f"{len(a['keyTakeaways'])} takeaways (want 3)")
     try:

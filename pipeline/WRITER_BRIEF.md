@@ -47,12 +47,21 @@ is Weather Impacts). A new desk needs the owner's approval.
 - Zero em dashes. No hype: never massive, monster, snowmageddon, snowpocalypse, epic, apocalyptic, stunning,
   unprecedented (unless an official record says so), skyrocket, plummet, landscape, delve, game-changer. "Bomb
   cyclone" only when the agency uses it, with the pressure drop.
-- **Headline**: 55-80 characters, a plain sentence (who/what + where + the number). Number first when it reads
-  naturally. No "Tag: what happened" colon formula, no "what to know", no Title Case Of Every Word. Good: "Up to 3
-  Inches of Snow Hits Chicago Monday as First Measurable Snow of Season". Bad: "Chicago Snow: What to Know".
+- **Headline (MLQ.ai rules)**: sentence case (capitals only for the first word and proper nouns), 55-75
+  characters, front-load the place or big name + ONE concrete number or the urgent hook, so mobile Discover doesn't
+  cut the punchline. Move secondary clauses into the excerpt. A plain news sentence (who/what + where + number), not
+  rigid: if accuracy needs 80-90 chars, keep it. No "Tag: what happened" colon formula, no "what to know", no Title
+  Case, never end with ", Reuters reports"/", AccuWeather says" (put the outlet in the excerpt and first sentence;
+  named official sources like "NWS says", "USGS says" are fine). Good: "Up to 6 inches of snow hits Missouri to
+  Michigan as Chicago eyes first snow", "Boston braces for 65 mph gusts tonight under high wind warnings". Bad:
+  "Chicago Snow: What to Know", "Winter Storm Slams Midwest, AccuWeather Reports".
 - `publishedAt` = now (ISO UTC) for news you are breaking; `author`: "ForecastQuant Weather Desk",
   "ForecastQuant Seismic Desk", "ForecastQuant Space Weather Desk" or "ForecastQuant Climate Desk". `readTime`:
   "N min read". 3 `keyTakeaways`. `excerpt` <= 200 chars with the payoff (where, when, how much).
+- **Depth follows the story (MLQ rule: don't be thin, don't pad).** A fast service hit can be 300-450 words if it
+  answers where, when, how much and what next; a big event (deadly quake, outbreak, major storm, record) runs 600-900
+  words with context from primary data (history, comparisons, what to watch). Speed matters for hits: ship the
+  service story fast, then UPDATE it as totals and outcomes come in.
 - `body`: 4-8 plain-text paragraphs (no HTML, no markdown). Paragraph 1 carries the service payoff (who is
   affected, when, how much). The last paragraph points readers to the matching live page or calculator by name and path. Any site path
   written as `/section/slug/` (with trailing slash, after a space or parenthesis) renders as an internal link: use

@@ -12,8 +12,9 @@ weekend: the same 6 slots run every day. Times are CET (owner's clock; ET = CET-
 | 21:07 | 15:07 | US Afternoon | Convection as it fires (SPC watches/MDs), NHC 4 p.m. ET advisories in season, FEMA declarations, afternoon hits |
 | 01:07 | 19:07 | US Evening   | Tornado/severe events and reports, tonight's aurora/sky (SWPC evening), West Coast storms, big quakes in the Americas |
 
-**Coverage, not a quota.** Triage everything new since the last slot and write every item that clears the bar.
-Zero is fine on a quiet slot; never lower the bar to fill one. Quality beats volume (Google "scaled content" risk).
+**Coverage, not a quota, but take the shots.** Triage everything new since the last slot and write every item that
+clears the bar, plus 3-8 hit-shaped shots from the hits desk when signals support them (owner 2026-12-14: "too
+cautious"). Zero is fine only when nothing is trending and nothing official is happening; never invent facts to fill. Quality beats volume (Google "scaled content" risk).
 Rules for stories, desks and visuals: `pipeline/WRITER_BRIEF.md`; hits: `pipeline/HITS.md`.
 
 **One Claude newsroom.** Only one Claude session runs these slots. If ListAgents shows another Claude session
@@ -27,9 +28,11 @@ NCEI/Copernicus report, FEMA declaration, tsunami.gov message, a government's of
 - an event that happened, with official numbers (totals, reports, magnitude/PAGER, Kp/G-scale, deaths, outages);
 - an official record, monthly/seasonal report, outlook or ENSO change;
 - a declaration, alert-level change or policy action that changes what people should do.
-Out of scope: routine daily forecasts with nothing unusual, raw count round-ups ("NWS has 655 alerts") with no
-hazard behind them, M4-5 quakes in remote ocean with no impact, Kp < 5 "aurora possible" with no SWPC watch,
-wishcasting beyond day 7, foreign items with no reachable official or reputable source.
+- a trending weather topic (hits desk) with an official forecast or explanation behind it, including big-metro
+  forecast service pieces and "tonight" sky/aurora pieces.
+Out of scope: forecasts nobody is searching for with nothing unusual in them, raw count round-ups ("NWS has 655
+alerts") with no hazard behind them, remote-ocean M4-5 quakes with no impact, wishcasting with no official product,
+foreign items with no reachable official or reputable source.
 
 ## Steps
 1. **Tree.** `cd /Users/peterfoy/code/forecastquant && git status --short`; only ever stage your own files.
