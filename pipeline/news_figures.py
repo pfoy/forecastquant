@@ -122,6 +122,10 @@ def process_all() -> int:
             if not fg.get('fetch') or fg.get('src'):
                 continue
             out = FIG_DIR / f"{a['slug']}-{n}.jpg"
+            k = n
+            while out.exists():  # never overwrite an existing figure file
+                k += 1
+                out = FIG_DIR / f"{a['slug']}-{k}.jpg"
             try:
                 raw, ctype = fetch(fg['fetch'])
                 to_jpeg(raw, ctype, fg['fetch'], fg.get('page'), out)
@@ -207,6 +211,9 @@ def add_nasa(nasa_id: str, argv: list[str]) -> None:
         exs = item.setdefault('exhibits', [])
         n = sum(1 for e in exs if e.get('figure')) + 1
         out = FIG_DIR / f'{slug}-{n}.jpg'
+        while out.exists():  # never overwrite an existing figure file
+            n += 1
+            out = FIG_DIR / f'{slug}-{n}.jpg'
         to_jpeg(raw, ctype, url, None, out)
         exs.append({'after': after, 'figure': {'src': f'/images/news/fig/{out.name}', 'alt': title,
                                                 'caption': cap, 'source': credit, 'sourceUrl': page}})
