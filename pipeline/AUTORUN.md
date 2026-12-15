@@ -60,11 +60,15 @@ foreign items with no reachable official or reputable source.
    at gemini.google.com and check the signed-in account (`[aria-label*="Google Account"]`): peter.foy5 Google
    account first, peter@mlq.ai as backup, **never a dealroom.co account** (if only that is signed in, stop and ask in
    chat). One prompt per image, "Generate an image: <imagePrompt>" (landscape 16:9). Reject any result with text,
-   logos, garbled insignia or a person as the focus; regenerate once with a tighter prompt. Batch with an in-page
-   loop (fill `rich-textarea .ql-editor` via `document.execCommand('insertText', ...)`, Enter, wait for a new `img`
-   with naturalWidth > 500, keep it as a Blob via canvas.toBlob), then download each with `<a download="fq_<slug>.jpg">`
-   to ~/Downloads, LOOK at every image, run `python3 pipeline/news_covers.py <slug> ~/Downloads/fq_<slug>.jpg` and
-   delete the download. Close the tab when done. Real images of the actual event stay; don't replace them.
+   logos, garbled insignia or a person as the focus; regenerate once with a tighter prompt. Method that works here (2026-12-15): in the
+   chat, fill the `[contenteditable="true"]` box via `document.execCommand('insertText', ...)`, click
+   `button[aria-label="Send message"]`, poll until one more `img` with naturalWidth > 500 exists (~30-60 s; 2720x1530),
+   then capture it WITHOUT ~/Downloads (shared with the sister desks; a download race lost
+   a cover and mixed files on 2026-12-15): overlay the last big `img` full-viewport (fixed div, black, img
+   `width:100vw;height:auto;max-height:100vh;object-fit:contain`), hover the mouse into the black letterbox, compute
+   the image rect (16:9 inside the viewport), `computer zoom` that rect with `save_to_disk: true` at FULL scale
+   (~1456x819), LOOK at it, then `python3 pipeline/news_covers.py <slug> <saved png>`. Never move or delete files in
+   ~/Downloads. Close the tab when done. Real images of the actual event stay; don't replace them.
 5. **Review + QA.** Remove anything a writer flags unverified; fix premises they flag wrong. Read every new story
    once; re-check own math. `python3 pipeline/news_figures.py` then `python3 pipeline/news_qa.py <every new/updated
    slug>`: no FAIL; act on every NOTE (visual, homepage source) unless there is a stated reason.

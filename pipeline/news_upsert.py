@@ -67,7 +67,7 @@ def main(argv: list[str]) -> None:
                 o['image'] = f"/images/{o['slug']}.jpg"  # Gemini cover made by the desk (AUTORUN 4b)
             if o['slug'] in by:
                 cur = by[o['slug']]
-                if not keep and any(k not in COSMETIC and cur.get(k) != v for k, v in o.items()):
+                if not keep and cur.get('publishedAt') != 'PENDING' and any(k not in COSMETIC and cur.get(k) != v for k, v in o.items()):
                     o['updatedAt'] = 'PENDING'
                 by[o['slug']].update(o)
                 print(f"patched {o['slug']}: {', '.join(k for k in o if k != 'slug')}")
