@@ -139,7 +139,10 @@ def check(a: dict, cover_count: Counter) -> list[str]:
         elif 'news.google.com' in s['url']:
             errs.append(f'source {i} is a Google News redirect: cite the publisher URL')
     if not os.path.exists(public(a['image'])):
-        errs.append(f"cover file missing {a['image']}")
+        if a.get('imagePrompt') and not STRICT:
+            pass  # desk makes the Gemini cover in AUTORUN step 4b; notes() flags it, --strict-times fails it
+        else:
+            errs.append(f"cover file missing {a['image']}")
     if cover_count[a['image']] > 1:
         errs.append(f"cover {a['image']} is used by {cover_count[a['image']]} stories")
     if not a.get('imageAlt') or len(a['imageAlt']) < 20:
@@ -181,8 +184,10 @@ def notes(a: dict) -> list[str]:
     for s in a['sources']:
         if urlparse(s.get('url', '')).path in ('', '/'):
             out.append(f"source is only a homepage, cite the exact page: {s.get('url')}")
-    if a['image'].startswith('/images/') and not a.get('imageCredit'):
-        out.append('cover has no imageCredit (say who made it; official/PD or CC photos only, never AI-generated)')
+    if a.get('imagePrompt') and not os.path.exists(public(a['image'])):
+        out.append('needs its Gemini cover (desk: AUTORUN step 4b, pipeline/news_covers.py)')
+    elif a['image'].startswith('/images/') and not a.get('imageCredit'):
+        out.append('cover has no imageCredit (say who made it; official/PD/CC photo credit, or the Gemini credit set by news_covers.py)')
     hp = [s.get('url') for s in a['sources'] if re.search(r'api\.weather\.gov/alerts/active|summary/4\.5_week|noaa-planetary-k-index\.json', s.get('url', ''))]
     if hp and len(hp) == len(a['sources']):
         out.append('only raw data-feed sources: also cite the human-readable product page (NWS office statement, '

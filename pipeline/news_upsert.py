@@ -41,7 +41,7 @@ def locked_news(path: Path = NEWS):
         tmp.replace(path)
 
 
-COSMETIC = {'slug', 'title', 'readTime', 'image', 'imageAlt', 'imageCredit', 'imageCreditUrl', 'publishedAt',
+COSMETIC = {'imagePrompt', 'slug', 'title', 'readTime', 'image', 'imageAlt', 'imageCredit', 'imageCreditUrl', 'publishedAt',
             'updatedAt'}
 
 
@@ -63,6 +63,8 @@ def main(argv: list[str]) -> None:
             if not keep:
                 o.pop('publishedAt', None)
                 o.pop('updatedAt', None)
+            if o.get('imagePrompt') and not o.get('image') and not by.get(o['slug'], {}).get('image'):
+                o['image'] = f"/images/{o['slug']}.jpg"  # Gemini cover made by the desk (AUTORUN 4b)
             if o['slug'] in by:
                 cur = by[o['slug']]
                 if not keep and any(k not in COSMETIC and cur.get(k) != v for k, v in o.items()):

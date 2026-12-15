@@ -36,7 +36,7 @@ is Weather Impacts). A new desk needs the owner's approval.
   ("state broadcaster CCTV said"), and give the time it was reported.
 - Your training data predates these events: never fill gaps from memory. If a page blocks you (403/401/429), do not
   use search-snippet text as fact and do not retry it with another tool, mirror or cache: use another official
-  source or drop the claim. Never use the owner's Chrome. If the story can't be verified, skip it and say why.
+  source or drop the claim. Writers never open Chrome (only the desk does, for Gemini covers). If the story can't be verified, skip it and say why.
 - **Forecasts are forecasts.** Name who issued it and when ("the NWS office in Chicago forecast 1 to 3 inches by
   Monday evening in its 4 a.m. CST update"). Give ranges as issued. Times in local time with the zone, plus UTC
   where a global audience matters (quakes, space weather).
@@ -70,15 +70,20 @@ is Weather Impacts). A new desk needs the owner's approval.
   affected, when, how much). The last paragraph points readers to the matching live page or calculator by name and path. Any site path
   written as `/section/slug/` (with trailing slash, after a space or parenthesis) renders as an internal link: use
   2-4 that exist (`ls dist` or src/pages; states from src/data/states.json; related `/news/<slug>/`).
-- **Cover** (`image`, `imageAlt`, `imageCredit`, `imageCreditUrl`): a real photo, never AI-generated, never reused
-  from another story. Options, best first:
-  1. The event itself from an official source: NOAA/NESDIS GOES or NASA satellite image of this storm, a USGS/HVO
-     photo of this eruption (US government, public domain): `python3 pipeline/news_figures.py --cover-url <url>
-     --slug <slug> --credit "NOAA/NESDIS" --credit-url <page>`.
-  2. NASA library: `python3 pipeline/news_figures.py --nasa-search "<query>"` then `--nasa <id> --slug <slug> --cover`.
-  3. Wikimedia Commons (CC0/PD/CC BY/CC BY-SA, >= 1200 px): `--commons-search "<query>"` then
-     `--commons "File:..." --slug <slug> --cover` (checks the license, fills the credit).
-  `imageAlt` says what the photo actually shows; start with "File photo:" when it shows an earlier event.
+- **Cover** (owner 2026-12-15: Gemini covers like the sister desks when there is no good real photo). Never reused
+  from another story. Two paths:
+  1. **A real image of THIS event** (best for weather): NOAA/NESDIS GOES or NASA satellite image of this storm, a
+     USGS/HVO photo of this eruption, an NWS damage-survey photo (US government, public domain):
+     `python3 pipeline/news_figures.py --cover-url <url> --slug <slug> --credit "NOAA/NESDIS" --credit-url <page>`;
+     or NASA library (`--nasa-search "<query>"` then `--nasa <id> --slug <slug> --cover`); or a Commons photo of
+     this event (`--commons-search` / `--commons "File:..." --slug <slug> --cover`, license checked).
+  2. **Otherwise (forecasts, outlooks, explainers, sky events, or only a generic "file photo" of some other
+     event exists): a Gemini cover.** Leave `image` unset and give `imagePrompt`: one concrete photorealistic scene
+     that fits the story (e.g. "lake effect snow bands sweeping over a small Ohio town's snow-covered main street at
+     dusk, plows working"), no text, no logos, no real people as the focus, no named landmarks (Gemini refuses
+     them), and not a scene recent covers used (`python3 pipeline/news_covers.py --prompts`). Also give `imageAlt`
+     describing that scene. The desk generates it in Gemini in Chrome; writers never open Chrome themselves.
+  `imageAlt` says what the image actually shows.
 - Finish with `python3 pipeline/news_qa.py <your-slug>`; fix every FAIL and act on every NOTE (or say why not).
 
 ## Visuals where they fit (MLQ.ai model)

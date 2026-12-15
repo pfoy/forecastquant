@@ -52,8 +52,19 @@ foreign items with no reachable official or reputable source.
 4. **Write.** General-purpose writer agents in parallel, 1-3 items each, prompt: "Read and follow
    /Users/peterfoy/code/forecastquant/pipeline/WRITER_BRIEF.md. Today is <date>, now <time UTC>. Items: <NEW or
    UPDATE(slug), desk, primary-source URLs, hit angle + demand evidence, suggested visual, internal links>. Insert/
-   patch only with `python3 pipeline/news_upsert.py <file>`. Do not build, commit or deploy. Never use the owner's
-   Chrome; never work around a 403." Writers re-check news.json titles right before writing.
+   patch only with `python3 pipeline/news_upsert.py <file>`. Do not build, commit or deploy. Never open Chrome
+   (the desk makes Gemini covers); never work around a 403." Writers re-check news.json titles right before writing.
+4b. **Gemini covers (owner 2026-12-15, same as AerospaceQuant/RatesQuant).** `python3 pipeline/news_covers.py --todo`
+   lists stories with no cover or only a generic "File photo" one; do the NEW/UPDATED stories of this slot (plus up
+   to 3 older ones from the list per slot until it is empty). Load the Chrome tools (one ToolSearch), open a NEW tab
+   at gemini.google.com and check the signed-in account (`[aria-label*="Google Account"]`): peter.foy5 Google
+   account first, peter@mlq.ai as backup, **never a dealroom.co account** (if only that is signed in, stop and ask in
+   chat). One prompt per image, "Generate an image: <imagePrompt>" (landscape 16:9). Reject any result with text,
+   logos, garbled insignia or a person as the focus; regenerate once with a tighter prompt. Batch with an in-page
+   loop (fill `rich-textarea .ql-editor` via `document.execCommand('insertText', ...)`, Enter, wait for a new `img`
+   with naturalWidth > 500, keep it as a Blob via canvas.toBlob), then download each with `<a download="fq_<slug>.jpg">`
+   to ~/Downloads, LOOK at every image, run `python3 pipeline/news_covers.py <slug> ~/Downloads/fq_<slug>.jpg` and
+   delete the download. Close the tab when done. Real images of the actual event stay; don't replace them.
 5. **Review + QA.** Remove anything a writer flags unverified; fix premises they flag wrong. Read every new story
    once; re-check own math. `python3 pipeline/news_figures.py` then `python3 pipeline/news_qa.py <every new/updated
    slug>`: no FAIL; act on every NOTE (visual, homepage source) unless there is a stated reason.
