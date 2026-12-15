@@ -54,7 +54,7 @@ def todo() -> list[dict]:
     return [{'slug': s['slug'], 'prompt': prompt_for(s)} for s in json.loads(NEWS.read_text()) if needs_cover(s)]
 
 
-def ingest(slug: str, src: Path) -> None:
+def ingest(slug: str, src: Path, alt_arg: str | None = None) -> None:
     IMG.mkdir(parents=True, exist_ok=True)
     out = IMG / f'{slug}.jpg'
     with tempfile.TemporaryDirectory() as d:
@@ -80,7 +80,9 @@ def ingest(slug: str, src: Path) -> None:
             s['image'] = f'/images/{slug}.jpg'
             s['imageCredit'] = CREDIT
             s.pop('imageCreditUrl', None)
-            alt = s.get('imagePromptAlt') or s.get('imageAlt') or s['title']
+            old = s.get('imageAlt') or ''
+            # a "File photo" alt describes the OLD photo, never the new illustration: pass the alt (3rd arg)
+            alt = alt_arg or s.get('imagePromptAlt') or ('' if old.lower().startswith('file photo') else old) or s['title']
             s['imageAlt'] = re.sub(r'^file photo:\s*', '', alt, flags=re.I)
             s['imageAlt'] = 'Illustration: ' + s['imageAlt'][0].lower() + s['imageAlt'][1:] if not s['imageAlt'].lower().startswith('illustration') else s['imageAlt']
     print(f'ok {slug}: {src.name} {w}x{h} -> 1280x720 ({out.stat().st_size // 1024} KB)')
@@ -102,7 +104,7 @@ def main() -> None:
             if hits:
                 ingest(r['slug'], hits[0])
     else:
-        ingest(args[0], Path(args[1]).expanduser())
+        ingest(args[0], Path(args[1]).expanduser(), args[2] if len(args) > 2 else None)
 
 
 if __name__ == '__main__':

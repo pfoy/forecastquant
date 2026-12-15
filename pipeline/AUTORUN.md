@@ -67,7 +67,7 @@ foreign items with no reachable official or reputable source.
    a cover and mixed files on 2026-12-15): overlay the last big `img` full-viewport (fixed div, black, img
    `width:100vw;height:auto;max-height:100vh;object-fit:contain`), hover the mouse into the black letterbox, compute
    the image rect (16:9 inside the viewport), `computer zoom` that rect with `save_to_disk: true` at FULL scale
-   (~1456x819), LOOK at it, then `python3 pipeline/news_covers.py <slug> <saved png>`. Never move or delete files in
+   (~1456x819), LOOK at it, then `python3 pipeline/news_covers.py <slug> <saved png> "Illustration: <what the image shows>"` (always pass the alt: an old "File photo" alt describes the old photo). Never move or delete files in
    ~/Downloads. Close the tab when done. Real images of the actual event stay; don't replace them.
 5. **Review + QA.** Remove anything a writer flags unverified; fix premises they flag wrong. Read every new story
    once; re-check own math. `python3 pipeline/news_figures.py` then `python3 pipeline/news_qa.py <every new/updated
