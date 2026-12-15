@@ -1,20 +1,16 @@
 {
-  "fetchedAt": "2026-12-15T13:07:06Z",
+  "fetchedAt": "2026-12-15T16:37:05Z",
   "source": "NOAA National Weather Service API (api.weather.gov)",
-  "totalActive": 396,
+  "totalActive": 315,
   "severityCounts": {
-    "Extreme": 0,
-    "Severe": 122,
-    "Moderate": 274
+    "Extreme": 1,
+    "Severe": 105,
+    "Moderate": 209
   },
   "topEvents": [
     {
       "event": "Gale Warning",
-      "count": 179
-    },
-    {
-      "event": "Heavy Freezing Spray Warning",
-      "count": 35
+      "count": 124
     },
     {
       "event": "Flood Warning",
@@ -22,11 +18,15 @@
     },
     {
       "event": "Winter Weather Advisory",
-      "count": 28
+      "count": 27
+    },
+    {
+      "event": "Heavy Freezing Spray Warning",
+      "count": 26
     },
     {
       "event": "Gale Watch",
-      "count": 25
+      "count": 22
     },
     {
       "event": "Storm Warning",
@@ -38,77 +38,69 @@
     },
     {
       "event": "Wind Advisory",
-      "count": 10
+      "count": 9
     },
     {
       "event": "High Wind Warning",
-      "count": 10
-    },
-    {
-      "event": "Freeze Warning",
-      "count": 8
+      "count": 9
     },
     {
       "event": "Freeze Watch",
-      "count": 7
+      "count": 5
     },
     {
-      "event": "Special Weather Statement",
-      "count": 6
+      "event": "Freeze Warning",
+      "count": 5
+    },
+    {
+      "event": "Snow Squall Warning",
+      "count": 4
     }
   ],
   "topStates": [
     {
       "state": "PK",
-      "count": 218
+      "count": 157
     },
     {
       "state": "FL",
-      "count": 40
-    },
-    {
-      "state": "AN",
-      "count": 25
+      "count": 37
     },
     {
       "state": "MT",
-      "count": 14
+      "count": 20
+    },
+    {
+      "state": "AN",
+      "count": 20
     },
     {
       "state": "PZ",
-      "count": 11
+      "count": 10
     },
     {
       "state": "AK",
       "count": 9
     },
     {
-      "state": "WA",
-      "count": 7
-    },
-    {
-      "state": "IN",
-      "count": 7
-    },
-    {
-      "state": "TX",
-      "count": 7
-    },
-    {
-      "state": "LA",
-      "count": 7
-    },
-    {
       "state": "GA",
+      "count": 7
+    },
+    {
+      "state": "OH",
       "count": 6
     },
     {
-      "state": "ID",
+      "state": "WA",
       "count": 6
     },
     {
       "state": "AM",
       "count": 6
+    },
+    {
+      "state": "ID",
+      "count": 5
     },
     {
       "state": "SC",
@@ -117,9 +109,677 @@
     {
       "state": "WY",
       "count": 5
+    },
+    {
+      "state": "AL",
+      "count": 4
+    },
+    {
+      "state": "LA",
+      "count": 4
     }
   ],
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.024ba68d7ee85c3c618c00d9dd11550af9adf0aa.001.1",
+      "event": "Snow Squall Warning",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Broadwater, MT; Jefferson, MT; Lewis and Clark, MT; Meagher, MT",
+      "states": [
+        "MT"
+      ],
+      "headline": "Snow Squall Warning issued December 15 at 9:27AM MST until December 15 at 10:00AM MST by NWS Great Falls MT",
+      "sender": "NWS Great Falls MT",
+      "effective": "2026-12-15T09:27:00-07:00",
+      "expires": "2026-12-15T10:00:00-07:00",
+      "summary": "The National Weather Service in Great Falls has issued a  * Snow Squall Warning for... West Central Meagher County in central Montana... Northwestern Broadwater County in southwestern Montana... Jefferson County in southwestern Montana... Southeastern Lewis and Clark County in west central Montana...  * Until 1000 AM MST.  * At 927 AM..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.9d8278780c7aedeeeb5adb4ad8038e631a29619e.001.1",
+      "event": "Snow Squall Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Broadwater, MT; Cascade, MT; Lewis and Clark, MT; Meagher, MT",
+      "states": [
+        "MT"
+      ],
+      "headline": "Snow Squall Warning issued December 15 at 9:36AM MST until December 15 at 10:00AM MST by NWS Great Falls MT",
+      "sender": "NWS Great Falls MT",
+      "effective": "2026-12-15T09:36:00-07:00",
+      "expires": "2026-12-15T10:00:00-07:00",
+      "summary": "At 936 AM MST, a dangerous snow squall was located along a line from 10 miles west of Great Falls to 16 miles northeast of East Helena, or along a line from 10 miles west of Great Falls to 19 miles northeast of Helena, moving east at 45 mph.  HAZARD...Intense bursts of heavy snow and gusty winds leading to blowing snow and rapidly..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.98f0b4f1488b2e517c3f6dedacf02eecc3a1dfc7.001.1",
+      "event": "Snow Squall Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Beaverhead, MT; Madison, MT",
+      "states": [
+        "MT"
+      ],
+      "headline": "Snow Squall Warning issued December 15 at 9:30AM MST until December 15 at 10:00AM MST by NWS Great Falls MT",
+      "sender": "NWS Great Falls MT",
+      "effective": "2026-12-15T09:30:00-07:00",
+      "expires": "2026-12-15T10:00:00-07:00",
+      "summary": "The National Weather Service in Great Falls has issued a  * Snow Squall Warning for... Northwestern Beaverhead County in southwestern Montana... Northwestern Madison County in southwestern Montana...  * Until 1000 AM MST.  * At 930 AM MST, a dangerous snow squall was located along a line from 16 miles northwest of Silver Star to 39 miles..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.cdb54c4d7edef9c5b7cfc6a12eff0dddd73a9893.001.1",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Suwannee; Eastern Hamilton; Western Hamilton; Northern Columbia; Coffee; Jeff Davis; Bacon; Appling; Wayne; Atkinson; Pierce; Brantley; Echols; Clinch; Northern...",
+      "states": [
+        "FL",
+        "GA"
+      ],
+      "headline": "Freeze Watch issued December 15 at 11:30AM EST until December 17 at 8:00AM EST by NWS Jacksonville FL",
+      "sender": "NWS Jacksonville FL",
+      "effective": "2026-12-15T11:30:00-05:00",
+      "expires": "2026-12-16T16:00:00-05:00",
+      "summary": "* WHAT...Sub-freezing temperatures as low as 29 F possible.  * WHERE...Portions of northern Florida and inland southeast Georgia.  * WHEN...From late Wednesday night through Thursday morning.  * IMPACTS...Appropriate action should be taken to ensure tender vegetation and outdoor pets have adequate protection from the cold temperatures...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.0a9d89747bdcb053bd2ae48e404a76d7c9546eff.001.1",
+      "event": "Snow Squall Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Silver Bow, MT",
+      "states": [
+        "MT"
+      ],
+      "headline": "Snow Squall Warning issued December 15 at 9:25AM MST until December 15 at 9:45AM MST by NWS Missoula MT",
+      "sender": "NWS Missoula MT",
+      "effective": "2026-12-15T09:25:00-07:00",
+      "expires": "2026-12-15T09:45:00-07:00",
+      "summary": "The National Weather Service in Missoula has issued a  * Snow Squall Warning for... Eastern Silver Bow County in west central Montana...  * Until 945 AM MST.  * At 925 AM MST, a dangerous snow squall was located along a line extending from 9 miles northeast of Walkerville to near Divide, moving east at 40 mph.  HAZARD...Intense bursts of..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.38d7444306ecd5e9e643ee089347b0478366038f.006.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Clay, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued December 15 at 11:23AM EST until December 16 at 2:48AM EST by NWS Jacksonville FL",
+      "sender": "NWS Jacksonville FL",
+      "effective": "2026-12-15T11:23:00-05:00",
+      "expires": "2026-12-16T03:00:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Santa Fe River Near O'Leno State Park affecting Alachua and Columbia Counties.  Santa Fe River At Fort White affecting Gilchrist and Columbia Counties.  Santa Fe River near High Springs affecting Alachua and Columbia Counties.  ...The Flood Warning continues for the..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.38d7444306ecd5e9e643ee089347b0478366038f.007.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Clay, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued December 15 at 11:23AM EST until December 17 at 4:45AM EST by NWS Jacksonville FL",
+      "sender": "NWS Jacksonville FL",
+      "effective": "2026-12-15T11:23:00-05:00",
+      "expires": "2026-12-16T11:30:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Santa Fe River Near O'Leno State Park affecting Alachua and Columbia Counties.  Santa Fe River At Fort White affecting Gilchrist and Columbia Counties.  Santa Fe River near High Springs affecting Alachua and Columbia Counties.  ...The Flood Warning continues for the..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.38d7444306ecd5e9e643ee089347b0478366038f.003.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Alachua, FL; Columbia, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued December 15 at 11:23AM EST by NWS Jacksonville FL",
+      "sender": "NWS Jacksonville FL",
+      "effective": "2026-12-15T11:23:00-05:00",
+      "expires": "2026-12-16T11:30:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Santa Fe River Near O'Leno State Park affecting Alachua and Columbia Counties.  Santa Fe River At Fort White affecting Gilchrist and Columbia Counties.  Santa Fe River near High Springs affecting Alachua and Columbia Counties.  ...The Flood Warning continues for the..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.38d7444306ecd5e9e643ee089347b0478366038f.008.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Alachua, FL; Union, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued December 15 at 11:23AM EST by NWS Jacksonville FL",
+      "sender": "NWS Jacksonville FL",
+      "effective": "2026-12-15T11:23:00-05:00",
+      "expires": "2026-12-16T11:30:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Santa Fe River Near O'Leno State Park affecting Alachua and Columbia Counties.  Santa Fe River At Fort White affecting Gilchrist and Columbia Counties.  Santa Fe River near High Springs affecting Alachua and Columbia Counties.  ...The Flood Warning continues for the..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.38d7444306ecd5e9e643ee089347b0478366038f.004.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Columbia, FL; Gilchrist, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued December 15 at 11:23AM EST by NWS Jacksonville FL",
+      "sender": "NWS Jacksonville FL",
+      "effective": "2026-12-15T11:23:00-05:00",
+      "expires": "2026-12-16T11:30:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Santa Fe River Near O'Leno State Park affecting Alachua and Columbia Counties.  Santa Fe River At Fort White affecting Gilchrist and Columbia Counties.  Santa Fe River near High Springs affecting Alachua and Columbia Counties.  ...The Flood Warning continues for the..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.38d7444306ecd5e9e643ee089347b0478366038f.005.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Alachua, FL; Columbia, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued December 15 at 11:23AM EST by NWS Jacksonville FL",
+      "sender": "NWS Jacksonville FL",
+      "effective": "2026-12-15T11:23:00-05:00",
+      "expires": "2026-12-16T11:30:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Santa Fe River Near O'Leno State Park affecting Alachua and Columbia Counties.  Santa Fe River At Fort White affecting Gilchrist and Columbia Counties.  Santa Fe River near High Springs affecting Alachua and Columbia Counties.  ...The Flood Warning continues for the..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.bddbf0f21227de9fdba03cfa1fdb8053e40e2e82.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Baker, FL; Nassau, FL; Charlton, GA",
+      "states": [
+        "FL",
+        "GA"
+      ],
+      "headline": "Flood Warning issued December 15 at 11:23AM EST by NWS Jacksonville FL",
+      "sender": "NWS Jacksonville FL",
+      "effective": "2026-12-15T11:23:00-05:00",
+      "expires": "2026-12-16T11:30:00-05:00",
+      "summary": "...Forecast flooding changed from Minor to Moderate severity for the following rivers in Georgia...Florida...  St Mary's River At Macclenny affecting Nassau, Baker and Charlton Counties.  Additional information is available at https://water.weather.gov/wfo/JAX  The next statement will be issued Wednesday morning at 1130 AM EST.  *..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.5ffe84ca5ead27e195c9ffff277444696f4da839.001.2",
+      "event": "Freeze Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Escambia; Covington; Mobile Inland; Baldwin Inland; Mobile Central; Baldwin Central; Mobile Coastal; Baldwin Coastal; Escambia Inland; Escambia Coastal; Santa R...",
+      "states": [
+        "AL",
+        "FL"
+      ],
+      "headline": "Freeze Warning issued December 15 at 10:04AM CST until December 16 at 9:00AM CST by NWS Mobile AL",
+      "sender": "NWS Mobile AL",
+      "effective": "2026-12-15T10:04:00-06:00",
+      "expires": "2026-12-15T18:15:00-06:00",
+      "summary": "* WHAT...Sub-freezing temperatures as low as 28 expected.  * WHERE...Portions of south central and southwest Alabama and northwest Florida.  * WHEN...From midnight tonight to 9 AM CST Wednesday.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.3998a9454c30cb51052f094319fedc3dbd1cc2c2.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Jackson, AR; Woodruff, AR",
+      "states": [
+        "AR"
+      ],
+      "headline": "Flood Warning issued December 15 at 9:57AM CST by NWS Little Rock AR",
+      "sender": "NWS Little Rock AR",
+      "effective": "2026-12-15T09:57:00-06:00",
+      "expires": "2026-12-16T06:00:00-06:00",
+      "summary": "...The Flood Warning continues for the following rivers in Arkansas...  Cache River Near Patterson affecting Woodruff and Jackson Counties.  For the Cache River...including Patterson...Minor flooding is forecast.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Cache River near Patterson.  * WHEN...Until..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ef19d9a61d5b6b5ae9f3bb7876692fb55a1ccc8c.001.2",
+      "event": "Freeze Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Lafayette; Upper St. Martin; Lower St. Martin; Northern Calcasieu; Northern Jefferson Davis; Northern Acadia; Upper Vermilion; Upper Iberia; Upper St. Mary; Sou...",
+      "states": [
+        "LA",
+        "TX"
+      ],
+      "headline": "Freeze Warning issued December 15 at 9:46AM CST until December 16 at 8:00AM CST by NWS Lake Charles LA",
+      "sender": "NWS Lake Charles LA",
+      "effective": "2026-12-15T09:46:00-06:00",
+      "expires": "2026-12-16T00:15:00-06:00",
+      "summary": "* WHAT...Sub-freezing temperatures as low as 28 expected.  * WHERE...Portions of south central and southwest Louisiana and southeast Texas.  * WHEN...From 11 PM this evening to 8 AM CST Wednesday.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ef19d9a61d5b6b5ae9f3bb7876692fb55a1ccc8c.002.1",
+      "event": "Freeze Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Hardin; Southern Jasper; Southern Newton; Upper Jefferson; Northern Orange",
+      "states": [
+        "TX"
+      ],
+      "headline": "Freeze Warning issued December 15 at 9:46AM CST until December 16 at 8:00AM CST by NWS Lake Charles LA",
+      "sender": "NWS Lake Charles LA",
+      "effective": "2026-12-15T09:46:00-06:00",
+      "expires": "2026-12-16T00:15:00-06:00",
+      "summary": "* WHAT...Sub-freezing temperatures as low as 30 expected.  * WHERE...Hardin, Northern Orange, Southern Jasper, Southern Newton, and Upper Jefferson Counties.  * WHEN...From 11 PM this evening to 8 AM CST Wednesday.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.b57165bdfb6394ac7a145e38c484e4170cc9abc2.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Cleveland, NC",
+      "states": [
+        "NC"
+      ],
+      "headline": "Flood Warning issued December 15 at 10:39AM EST until December 15 at 7:00PM EST by NWS Greenville-Spartanburg SC",
+      "sender": "NWS Greenville-Spartanburg SC",
+      "effective": "2026-12-15T10:39:00-05:00",
+      "expires": "2026-12-15T19:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in North Carolina...  (English) Broad River above Sandy Run Ck, 3 SSW Boiling Springs affecting Cleveland County.  .From Sunday evening through late Monday morning, widespread storm-total rainfall of 3-5\" occurred across the Broad River watershed above Cleveland and Cherokee..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.9ff28660924b449f63fb9b3197a175b3c4de8007.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Dixie, FL; Taylor, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued December 15 at 10:39AM EST by NWS Tallahassee FL",
+      "sender": "NWS Tallahassee FL",
+      "effective": "2026-12-15T10:39:00-05:00",
+      "expires": "2026-12-15T22:45:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Florida...  Steinhatchee River near Steinhatchee (US 19) affecting Taylor and Dixie Counties.  * WHAT...Minor flooding is occurring.  * WHERE...Steinhatchee River near Steinhatchee (US 19).  * WHEN...Until further notice.  * IMPACTS...At 19.5 feet, Water begins to flood..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.abd240a04c18ff303173cc23d110d82f667343ae.002.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Calhoun, SC; Richland, SC",
+      "states": [
+        "SC"
+      ],
+      "headline": "Flood Warning issued December 15 at 10:38AM EST until December 20 at 7:00AM EST by NWS Columbia SC",
+      "sender": "NWS Columbia SC",
+      "effective": "2026-12-15T10:38:00-05:00",
+      "expires": "2026-12-15T22:45:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in South Carolina...  Congaree River At Carolina Eastman affecting Richland, Calhoun and Lexington Counties.  Congaree River At Congaree NP Near Gadsden affecting Richland and Calhoun Counties.  * WHAT...Minor flooding is forecast.  * WHERE...Congaree River at Congaree NP Near..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.abd240a04c18ff303173cc23d110d82f667343ae.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Calhoun, SC; Lexington, SC; Richland, SC",
+      "states": [
+        "SC"
+      ],
+      "headline": "Flood Warning issued December 15 at 10:38AM EST until December 19 at 1:51PM EST by NWS Columbia SC",
+      "sender": "NWS Columbia SC",
+      "effective": "2026-12-15T10:38:00-05:00",
+      "expires": "2026-12-15T22:45:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in South Carolina...  Congaree River At Carolina Eastman affecting Richland, Calhoun and Lexington Counties.  Congaree River At Congaree NP Near Gadsden affecting Richland and Calhoun Counties.  * WHAT...Minor flooding is forecast.  * WHERE...Congaree River at Carolina Eastman.  *..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ae288677ca7bebd526ba640e25072eeefc30f3ac.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Lorain, OH",
+      "states": [
+        "OH"
+      ],
+      "headline": "Flood Warning issued December 15 at 10:34AM EST until December 15 at 7:00PM EST by NWS Cleveland OH",
+      "sender": "NWS Cleveland OH",
+      "effective": "2026-12-15T10:34:00-05:00",
+      "expires": "2026-12-15T19:00:00-05:00",
+      "summary": "...The National Weather Service in Cleveland has issued a Flood Warning for the following rivers in Ohio...  Black River At Elyria affecting Lorain County.  For the Black River...including Elyria...Minor flooding is forecast.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Black River at Elyria.  *..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.15857f3885a719b67d024be3f9fdaafcfb2b9d2c.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Holmes, OH; Wayne, OH",
+      "states": [
+        "OH"
+      ],
+      "headline": "Flood Warning issued December 15 at 10:34AM EST until December 16 at 10:00AM EST by NWS Cleveland OH",
+      "sender": "NWS Cleveland OH",
+      "effective": "2026-12-15T10:34:00-05:00",
+      "expires": "2026-12-15T22:45:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Ohio...  Killbuck Creek Near Killbuck affecting Wayne and Holmes Counties.  ...The Flood Warning is extended for the following rivers in Ohio...  Eagle Creek At Phalanx Station affecting Trumbull County.  For the Killbuck Creek...including Killbuck...Minor flooding is forecast...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.15857f3885a719b67d024be3f9fdaafcfb2b9d2c.002.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Trumbull, OH",
+      "states": [
+        "OH"
+      ],
+      "headline": "Flood Warning issued December 15 at 10:34AM EST until December 16 at 9:07AM EST by NWS Cleveland OH",
+      "sender": "NWS Cleveland OH",
+      "effective": "2026-12-15T10:34:00-05:00",
+      "expires": "2026-12-15T22:45:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Ohio...  Killbuck Creek Near Killbuck affecting Wayne and Holmes Counties.  ...The Flood Warning is extended for the following rivers in Ohio...  Eagle Creek At Phalanx Station affecting Trumbull County.  For the Killbuck Creek...including Killbuck...Minor flooding is forecast...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.2e308e2b6041d9e4cff5b5843158e81a3073e6c2.006.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Hardee, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued December 15 at 10:28AM EST by NWS Tampa Bay Ruskin FL",
+      "sender": "NWS Tampa Bay Ruskin FL",
+      "effective": "2026-12-15T10:28:00-05:00",
+      "expires": "2026-12-16T16:30:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Alafia River At Lithia affecting Hillsborough County.  Little Manatee River At Wimauma at US 301 affecting Hillsborough County.  Manatee River Near Myakka Head at SR 64 affecting Manatee County.  Peace River At Zolfo Springs at SR 17 affecting Hardee County.  Peace..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.2e308e2b6041d9e4cff5b5843158e81a3073e6c2.007.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "DeSoto, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued December 15 at 10:28AM EST by NWS Tampa Bay Ruskin FL",
+      "sender": "NWS Tampa Bay Ruskin FL",
+      "effective": "2026-12-15T10:28:00-05:00",
+      "expires": "2026-12-16T16:30:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Alafia River At Lithia affecting Hillsborough County.  Little Manatee River At Wimauma at US 301 affecting Hillsborough County.  Manatee River Near Myakka Head at SR 64 affecting Manatee County.  Peace River At Zolfo Springs at SR 17 affecting Hardee County.  Peace..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.2e308e2b6041d9e4cff5b5843158e81a3073e6c2.008.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Citrus, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued December 15 at 10:28AM EST by NWS Tampa Bay Ruskin FL",
+      "sender": "NWS Tampa Bay Ruskin FL",
+      "effective": "2026-12-15T10:28:00-05:00",
+      "expires": "2026-12-16T16:30:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Alafia River At Lithia affecting Hillsborough County.  Little Manatee River At Wimauma at US 301 affecting Hillsborough County.  Manatee River Near Myakka Head at SR 64 affecting Manatee County.  Peace River At Zolfo Springs at SR 17 affecting Hardee County.  Peace..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.2e308e2b6041d9e4cff5b5843158e81a3073e6c2.004.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "DeSoto, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued December 15 at 10:28AM EST by NWS Tampa Bay Ruskin FL",
+      "sender": "NWS Tampa Bay Ruskin FL",
+      "effective": "2026-12-15T10:28:00-05:00",
+      "expires": "2026-12-16T16:30:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Alafia River At Lithia affecting Hillsborough County.  Little Manatee River At Wimauma at US 301 affecting Hillsborough County.  Manatee River Near Myakka Head at SR 64 affecting Manatee County.  Peace River At Zolfo Springs at SR 17 affecting Hardee County.  Peace..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.2e308e2b6041d9e4cff5b5843158e81a3073e6c2.002.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Manatee, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued December 15 at 10:28AM EST by NWS Tampa Bay Ruskin FL",
+      "sender": "NWS Tampa Bay Ruskin FL",
+      "effective": "2026-12-15T10:28:00-05:00",
+      "expires": "2026-12-16T16:30:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Alafia River At Lithia affecting Hillsborough County.  Little Manatee River At Wimauma at US 301 affecting Hillsborough County.  Manatee River Near Myakka Head at SR 64 affecting Manatee County.  Peace River At Zolfo Springs at SR 17 affecting Hardee County.  Peace..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.2e308e2b6041d9e4cff5b5843158e81a3073e6c2.003.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Hillsborough, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued December 15 at 10:28AM EST by NWS Tampa Bay Ruskin FL",
+      "sender": "NWS Tampa Bay Ruskin FL",
+      "effective": "2026-12-15T10:28:00-05:00",
+      "expires": "2026-12-16T16:30:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Alafia River At Lithia affecting Hillsborough County.  Little Manatee River At Wimauma at US 301 affecting Hillsborough County.  Manatee River Near Myakka Head at SR 64 affecting Manatee County.  Peace River At Zolfo Springs at SR 17 affecting Hardee County.  Peace..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.2e308e2b6041d9e4cff5b5843158e81a3073e6c2.005.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Hillsborough, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued December 15 at 10:28AM EST by NWS Tampa Bay Ruskin FL",
+      "sender": "NWS Tampa Bay Ruskin FL",
+      "effective": "2026-12-15T10:28:00-05:00",
+      "expires": "2026-12-16T16:30:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Alafia River At Lithia affecting Hillsborough County.  Little Manatee River At Wimauma at US 301 affecting Hillsborough County.  Manatee River Near Myakka Head at SR 64 affecting Manatee County.  Peace River At Zolfo Springs at SR 17 affecting Hardee County.  Peace..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.54c4bc625559c42e06613089f0fb987acc60ada0.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Lake, FL; Volusia, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued December 15 at 10:15AM EST by NWS Melbourne FL",
+      "sender": "NWS Melbourne FL",
+      "effective": "2026-12-15T10:15:00-05:00",
+      "expires": "2026-12-15T23:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Astor affecting Lake and Volusia Counties.  .Water levels on the St Johns River at Astor have risen into Major Flood stage due to additional heavy rainfall. A continued rise is forecast into mid-week, as northerly winds return and rainfall works..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.b90e7ae116b9fea9138e68f47d16ba888f0c743b.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Lake, FL; Volusia, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued December 15 at 10:13AM EST by NWS Melbourne FL",
+      "sender": "NWS Melbourne FL",
+      "effective": "2026-12-15T10:13:00-05:00",
+      "expires": "2026-12-15T23:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Deland affecting Lake and Volusia Counties.  .Recent heavy rainfall across the St Johns River basin will continue a rise through Major Flood Stage near Deland. The river is forecast to rise to near the level it previously reached in early December...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.306760ea073036eb4bc00b7b755ccff609690986.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Seminole, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued December 15 at 10:12AM EST by NWS Melbourne FL",
+      "sender": "NWS Melbourne FL",
+      "effective": "2026-12-15T10:12:00-05:00",
+      "expires": "2026-12-15T23:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Sanford affecting Seminole County.  .Recent heavy rainfall across the St Johns River basin will continue a rise in river levels through Major Flood Stage at Sanford into late week. The river is forecast to rise to 9.0 feet, which was the previous..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.2ae3f95e1d69a7e89d4ac414d144a8e47e03451f.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Seminole, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued December 15 at 10:06AM EST by NWS Melbourne FL",
+      "sender": "NWS Melbourne FL",
+      "effective": "2026-12-15T10:06:00-05:00",
+      "expires": "2026-12-15T23:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Above Lake Harney affecting Seminole County.  .Heavy rainfall near and upstream of Lake Harney near Geneva through early this week will lead to another rise within Major Flood Stage into late week.  For the St. Johns River...including Above Lake..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.290d539b6896b8095664bb2c69f7435e47b21e2b.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Brevard, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued December 15 at 9:58AM EST by NWS Melbourne FL",
+      "sender": "NWS Melbourne FL",
+      "effective": "2026-12-15T09:58:00-05:00",
+      "expires": "2026-12-15T23:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Cocoa 9w affecting Brevard County.  .Water levels on the St Johns River near Cocoa are forecast to rise back into Major Flood Stage today as additional rainfall continues to drain through the basin this week. The river is then forecast to remain..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.c6df64faab10b639c9f0912c170d2bbb3ed6d06c.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Coshocton, OH",
+      "states": [
+        "OH"
+      ],
+      "headline": "Flood Warning issued December 15 at 9:53AM EST until December 17 at 1:00PM EST by NWS Pittsburgh PA",
+      "sender": "NWS Pittsburgh PA",
+      "effective": "2026-12-15T09:53:00-05:00",
+      "expires": "2026-12-15T22:00:00-05:00",
+      "summary": "...The National Weather Service in Pittsburgh has issued a Flood Warning for the following rivers in Ohio...  Muskingum River At Coshocton affecting Coshocton County.  * WHAT...Minor flooding is forecast.  * WHERE...Muskingum River at Coshocton.  * WHEN...From Wednesday afternoon to Thursday afternoon.  * IMPACTS...At 15.0 feet, Low..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.e3ffbed72bcdff82cf23bf1af87efbf787706522.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Henderson, NC; Transylvania, NC",
+      "states": [
+        "NC"
+      ],
+      "headline": "Flood Warning issued December 15 at 9:53AM EST until December 16 at 7:00PM EST by NWS Greenville-Spartanburg SC",
+      "sender": "NWS Greenville-Spartanburg SC",
+      "effective": "2026-12-15T09:53:00-05:00",
+      "expires": "2026-12-16T10:00:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in North Carolina...  French Broad River at Grove Bridge Rd in Blantyre affecting Transylvania and Henderson Counties.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...French Broad River at Grove Bridge Rd in Blantyre.  * WHEN...Until Wednesday..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.4deb22576e7e7c2114bcb6d4dc46ffa4f1c0773c.001.2",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Haines Borough and Klukwan",
+      "states": [
+        "AK"
+      ],
+      "headline": "Winter Storm Warning issued December 15 at 5:08AM AKST until December 16 at 9:00PM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-15T05:08:00-09:00",
+      "expires": "2026-12-15T13:15:00-09:00",
+      "summary": "...WINTER STORM WARNING FOR HAINES... ...WINTER WEATHER ADVISORY FOR SKAGWAY...  .A strong front in the Gulf of Alaska will bring snow beginning Tuesday evening across the Panhandle. There is increasing confidence in the highest accumulations expected in the upper elevations along the Haines Highway and the Klondike. Expecting 6-12\" of..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.bc1f527c5b65c798c72eea5cd909a7803323266d.003.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Columbia, FL; Gilchrist, FL; Suwannee, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued December 15 at 8:57AM EST by NWS Jacksonville FL",
+      "sender": "NWS Jacksonville FL",
+      "effective": "2026-12-15T08:57:00-05:00",
+      "expires": "2026-12-16T09:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Florida...  Santa Fe River Near Worthington Springs affecting Alachua and Union Counties.  Santa Fe River Near O'Leno State Park affecting Alachua and Columbia Counties.  Santa Fe River At Three Rivers Estates affecting Gilchrist, Columbia and Suwannee Counties.  Additional..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.5a50fbb31d688f99e655e23c67a9d9689f60a2db.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Pickaway, OH",
+      "states": [
+        "OH"
+      ],
+      "headline": "Flood Warning issued December 15 at 8:30AM EST until December 17 at 12:00AM EST by NWS Wilmington OH",
+      "sender": "NWS Wilmington OH",
+      "effective": "2026-12-15T08:30:00-05:00",
+      "expires": "2026-12-15T20:30:00-05:00",
+      "summary": "...The National Weather Service in Wilmington has issued a Flood Warning for the following rivers...  Scioto River at Circleville.  * WHAT...Minor flooding is forecast.  * WHERE...Scioto River at Circleville.  * WHEN...From this morning to late Wednesday night.  * IMPACTS...At 16.0 feet, Lowland flooding continues along the river and..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.054918bb361fd5dd319df2e23800ae9442ddea10.001.1",
+      "event": "Red Flag Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Maui Leeward West; Maui Central Valley North; Maui Central Valley South",
+      "states": [
+        "HI"
+      ],
+      "headline": "Red Flag Warning issued December 15 at 3:11AM HST until December 16 at 12:00AM HST by NWS Honolulu HI",
+      "sender": "NWS Honolulu HI",
+      "effective": "2026-12-15T03:11:00-10:00",
+      "expires": "2026-12-15T17:15:00-10:00",
+      "summary": "...RED FLAG WARNING IN EFFECT STARTING THIS MORNING FOR STRONG WINDS AND LOW RELATIVE HUMIDITY OVER LEEWARD WEST MAUI AND MAUI CENTRAL VALLEY...  .Strong winds and low relative humidities may produce critical fire weather conditions along the Leeward West Maui and the Maui Central Valley for several hours from late morning through mid..."
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.8f9ea40b2ce7fc5905665649967b057351580992.001.1",
       "event": "Flood Warning",
@@ -135,38 +795,6 @@
       "effective": "2026-12-15T04:51:00-08:00",
       "expires": "2026-12-15T13:00:00-08:00",
       "summary": "...The National Weather Service in Seattle has issued a Flood Warning for the following rivers in Washington...  Skokomish River At Potlatch affecting Mason County.  * WHAT...Minor flooding is forecast.  * WHERE...Skokomish River at Potlatch.  * WHEN...Until this evening.  * IMPACTS...At 16.5 feet, the Skokomish River will cause..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.aedb935c4944688bc5b5469dee9798a5e3dc6c3c.017.1",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Sledge Island to Wales greater than 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 15 at 3:46AM AKST until December 16 at 5:00PM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2026-12-15T03:46:00-09:00",
-      "expires": "2026-12-15T18:00:00-09:00",
-      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...N winds 30 kt. Seas 6 ft. Blowing snow. Extreme freezing spray. .TONIGHT...N winds 20 kt. Seas 4 ft...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.aedb935c4944688bc5b5469dee9798a5e3dc6c3c.013.1",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Etolin Strait to Kwemeluk Pass from 15 to 90 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 15 at 3:46AM AKST until December 16 at 5:00PM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2026-12-15T03:46:00-09:00",
-      "expires": "2026-12-15T18:00:00-09:00",
-      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...N winds 25 kt. Seas 7 ft. Blowing snow. Heavy freezing spray. .TONIGHT...N winds 25 kt. Seas 6 ft. Blowing..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.aedb935c4944688bc5b5469dee9798a5e3dc6c3c.012.1",
@@ -201,12 +829,12 @@
       "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...N winds 25 kt. Seas 4 ft. Heavy freezing spray. .TONIGHT...N winds 20 kt. Seas 5 ft. Heavy freezing spray...."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.aedb935c4944688bc5b5469dee9798a5e3dc6c3c.010.1",
+      "id": "urn:oid:2.49.0.1.840.0.aedb935c4944688bc5b5469dee9798a5e3dc6c3c.017.1",
       "event": "Heavy Freezing Spray Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Cape Krusenstern to Cape Thompson out to 15 NM",
+      "area": "Sledge Island to Wales greater than 15 NM",
       "states": [
         "PK"
       ],
@@ -214,23 +842,7 @@
       "sender": "NWS Fairbanks AK",
       "effective": "2026-12-15T03:46:00-09:00",
       "expires": "2026-12-15T18:00:00-09:00",
-      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...N winds 30 kt. Seas 5 ft subsiding. Blowing snow. Extreme freezing spray. .TONIGHT...N winds 20 kt. Seas 3..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.aedb935c4944688bc5b5469dee9798a5e3dc6c3c.006.1",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Sledge Island to Wales out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 15 at 3:46AM AKST until December 16 at 5:00PM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2026-12-15T03:46:00-09:00",
-      "expires": "2026-12-15T18:00:00-09:00",
-      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...N winds 35 kt. Seas 7 ft. Blowing snow. Extreme freezing spray. .TONIGHT...N winds 25 kt. Seas 5 ft...."
+      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...N winds 30 kt. Seas 6 ft. Blowing snow. Extreme freezing spray. .TONIGHT...N winds 20 kt. Seas 4 ft...."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.aedb935c4944688bc5b5469dee9798a5e3dc6c3c.016.1",
@@ -249,84 +861,52 @@
       "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...N winds 25 kt. Seas 8 ft subsiding to 6 ft. Blowing snow. Extreme freezing spray. .TONIGHT...N winds 25 kt...."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.021.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Nikolski to Seguam Pacific Side from 15 to 75 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 15 at 3:36AM AKST until December 16 at 5:00PM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-15T03:36:00-09:00",
-      "expires": "2026-12-15T16:45:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...NE wind 20 kt becoming E 40..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.033.1",
+      "id": "urn:oid:2.49.0.1.840.0.aedb935c4944688bc5b5469dee9798a5e3dc6c3c.006.1",
       "event": "Heavy Freezing Spray Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Bristol Bay from Cape Chichagof to Cape Pierce out to 15 NM",
+      "area": "Sledge Island to Wales out to 15 NM",
       "states": [
         "PK"
       ],
-      "headline": "Heavy Freezing Spray Warning issued December 15 at 3:36AM AKST until December 16 at 5:00PM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-15T03:36:00-09:00",
-      "expires": "2026-12-15T16:45:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...N wind 20 kt. Seas in ice..."
+      "headline": "Heavy Freezing Spray Warning issued December 15 at 3:46AM AKST until December 16 at 5:00PM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2026-12-15T03:46:00-09:00",
+      "expires": "2026-12-15T18:00:00-09:00",
+      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...N winds 35 kt. Seas 7 ft. Blowing snow. Extreme freezing spray. .TONIGHT...N winds 25 kt. Seas 5 ft...."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.031.1",
+      "id": "urn:oid:2.49.0.1.840.0.aedb935c4944688bc5b5469dee9798a5e3dc6c3c.010.1",
       "event": "Heavy Freezing Spray Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Bristol Bay greater than 15 NM",
+      "area": "Cape Krusenstern to Cape Thompson out to 15 NM",
       "states": [
         "PK"
       ],
-      "headline": "Heavy Freezing Spray Warning issued December 15 at 3:36AM AKST until December 16 at 5:00PM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-15T03:36:00-09:00",
-      "expires": "2026-12-15T16:45:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...N wind 20 kt. Seas 6 ft...."
+      "headline": "Heavy Freezing Spray Warning issued December 15 at 3:46AM AKST until December 16 at 5:00PM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2026-12-15T03:46:00-09:00",
+      "expires": "2026-12-15T18:00:00-09:00",
+      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...N winds 30 kt. Seas 5 ft subsiding. Blowing snow. Extreme freezing spray. .TONIGHT...N winds 20 kt. Seas 3..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.035.2",
+      "id": "urn:oid:2.49.0.1.840.0.aedb935c4944688bc5b5469dee9798a5e3dc6c3c.013.1",
       "event": "Heavy Freezing Spray Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Kuskokwim Delta from 15 to 80 NM",
+      "area": "Etolin Strait to Kwemeluk Pass from 15 to 90 NM",
       "states": [
         "PK"
       ],
-      "headline": "Heavy Freezing Spray Warning issued December 15 at 3:36AM AKST until December 16 at 5:00PM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-15T03:36:00-09:00",
-      "expires": "2026-12-15T16:45:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...N wind 25 kt. Seas 7 ft...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.034.2",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Kuskokwim Delta and Etolin Strait out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 15 at 3:36AM AKST until December 16 at 5:00PM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-15T03:36:00-09:00",
-      "expires": "2026-12-15T16:45:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...N wind 20 kt. Seas in ice..."
+      "headline": "Heavy Freezing Spray Warning issued December 15 at 3:46AM AKST until December 16 at 5:00PM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2026-12-15T03:46:00-09:00",
+      "expires": "2026-12-15T18:00:00-09:00",
+      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...N winds 25 kt. Seas 7 ft. Blowing snow. Heavy freezing spray. .TONIGHT...N winds 25 kt. Seas 6 ft. Blowing..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.032.1",
@@ -345,12 +925,12 @@
       "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...N wind 20 kt. Seas 5 ft...."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.036.1",
+      "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.034.2",
       "event": "Heavy Freezing Spray Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "North and West of Nunivak Island",
+      "area": "Kuskokwim Delta and Etolin Strait out to 15 NM",
       "states": [
         "PK"
       ],
@@ -358,15 +938,63 @@
       "sender": "NWS Anchorage AK",
       "effective": "2026-12-15T03:36:00-09:00",
       "expires": "2026-12-15T16:45:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...N wind 25 kt. Seas 8 ft...."
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...N wind 20 kt. Seas in ice..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.025.1",
+      "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.035.2",
+      "event": "Heavy Freezing Spray Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Kuskokwim Delta from 15 to 80 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Heavy Freezing Spray Warning issued December 15 at 3:36AM AKST until December 16 at 5:00PM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-15T03:36:00-09:00",
+      "expires": "2026-12-15T16:45:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...N wind 25 kt. Seas 7 ft...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.031.1",
+      "event": "Heavy Freezing Spray Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Bristol Bay greater than 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Heavy Freezing Spray Warning issued December 15 at 3:36AM AKST until December 16 at 5:00PM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-15T03:36:00-09:00",
+      "expires": "2026-12-15T16:45:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...N wind 20 kt. Seas 6 ft...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.033.1",
+      "event": "Heavy Freezing Spray Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Bristol Bay from Cape Chichagof to Cape Pierce out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Heavy Freezing Spray Warning issued December 15 at 3:36AM AKST until December 16 at 5:00PM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-15T03:36:00-09:00",
+      "expires": "2026-12-15T16:45:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...N wind 20 kt. Seas in ice..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.021.1",
       "event": "Storm Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Seguam to Adak Pacific Side from 15 to 75 NM",
+      "area": "Nikolski to Seguam Pacific Side from 15 to 75 NM",
       "states": [
         "PK"
       ],
@@ -374,7 +1002,7 @@
       "sender": "NWS Anchorage AK",
       "effective": "2026-12-15T03:36:00-09:00",
       "expires": "2026-12-15T16:45:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...E wind 35 kt increasing to..."
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...NE wind 20 kt becoming E 40..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.020.1",
@@ -457,6 +1085,38 @@
       "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...E wind 45 kt. Seas 14 ft..."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.025.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Seguam to Adak Pacific Side from 15 to 75 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 15 at 3:36AM AKST until December 16 at 5:00PM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-15T03:36:00-09:00",
+      "expires": "2026-12-15T16:45:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...E wind 35 kt increasing to..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.036.1",
+      "event": "Heavy Freezing Spray Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "North and West of Nunivak Island",
+      "states": [
+        "PK"
+      ],
+      "headline": "Heavy Freezing Spray Warning issued December 15 at 3:36AM AKST until December 16 at 5:00PM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-15T03:36:00-09:00",
+      "expires": "2026-12-15T16:45:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...N wind 25 kt. Seas 8 ft...."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.017.1",
       "event": "Storm Warning",
       "severity": "Severe",
@@ -489,38 +1149,6 @@
       "summary": "* WHAT...West winds gusting up to 65 mph.  * WHERE...Portions of central and south central Montana.  * WHEN...Until 11 PM MST this evening.  * IMPACTS...Travel could be difficult, especially for high profile vehicles. Strong crosswinds are expected on US-191.  * ADDITIONAL DETAILS...The strongest winds are expected this afternoon into..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.0961a469ab2fb8f98c2a81264c7ff8121238d96d.001.2",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Municipality of Skagway",
-      "states": [
-        "AK"
-      ],
-      "headline": "Winter Storm Watch issued December 15 at 2:56AM AKST until December 16 at 9:00PM AKST by NWS Juneau AK",
-      "sender": "NWS Juneau AK",
-      "effective": "2026-12-15T02:56:00-09:00",
-      "expires": "2026-12-15T11:00:00-09:00",
-      "summary": "* WHAT...For the Winter Weather Advisory, snow showers expected. Additional snow accumulations up to 2 inches with blowing snow. For the Winter Storm Watch, heavy snow possible. Total snow accumulations up to 6 to 9 inches possible.  * WHERE...For the Winter Storm Watch, Municipality of Skagway and Klondike Highway.  * WHEN...From this..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.0961a469ab2fb8f98c2a81264c7ff8121238d96d.002.1",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Haines Borough and Klukwan",
-      "states": [
-        "AK"
-      ],
-      "headline": "Winter Storm Watch issued December 15 at 2:56AM AKST until December 16 at 9:00PM AKST by NWS Juneau AK",
-      "sender": "NWS Juneau AK",
-      "effective": "2026-12-15T02:56:00-09:00",
-      "expires": "2026-12-15T11:00:00-09:00",
-      "summary": "* WHAT...Heavy snow possible. Total snow accumulations between 9 and 15 inches possible.  * WHERE...Haines and Haines Highway  * WHEN...From this evening through Wednesday evening.  * IMPACTS...Travel could be very difficult. Wet, dense snow may be difficult to move.  * ADDITIONAL DETAILS...Main uncertainty is the exact location and..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.772d9c6dfef1b03427bac6f9b0673f597ff73419.001.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -535,71 +1163,6 @@
       "effective": "2026-12-15T06:53:00-05:00",
       "expires": "2026-12-15T19:00:00-05:00",
       "summary": "...The National Weather Service in Indianapolis has issued a Flood Warning for the following river in Indiana...  East Fork White River at Seymour.  .Brief lowland flooding is expected along the East Fork White River near Seymour. Flooding should begin this morning and continue through Thursday.  Additional information is available at..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.be74baf54d839cc255d9df37a58abb2d3b9d87c2.001.1",
-      "event": "Freeze Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Escambia; Covington; Mobile Inland; Baldwin Inland; Mobile Central; Baldwin Central; Mobile Coastal; Baldwin Coastal; Escambia Inland; Escambia Coastal; Santa R...",
-      "states": [
-        "AL",
-        "FL"
-      ],
-      "headline": "Freeze Watch issued December 15 at 5:22AM CST until December 16 at 9:00AM CST by NWS Mobile AL",
-      "sender": "NWS Mobile AL",
-      "effective": "2026-12-15T05:22:00-06:00",
-      "expires": "2026-12-15T14:00:00-06:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 28 possible.  * WHERE...Portions of south central and southwest Alabama and northwest Florida.  * WHEN...From late tonight through Wednesday morning.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.dded50b1117cc000c241642164f6b7cb323eb32d.001.1",
-      "event": "High Wind Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Coastal Hancock; Coastal Washington",
-      "states": [
-        "ME"
-      ],
-      "headline": "High Wind Warning issued December 15 at 6:20AM EST until December 15 at 9:00AM EST by NWS Caribou ME",
-      "sender": "NWS Caribou ME",
-      "effective": "2026-12-15T06:20:00-05:00",
-      "expires": "2026-12-15T09:00:00-05:00",
-      "summary": "* WHAT...South winds 20 to 30 mph with gusts up to 55 mph.  * WHERE...Coastal Hancock and Coastal Washington Counties.  * WHEN...Until 9 AM EST this morning.  * IMPACTS...Damaging winds will blow down trees and power lines. Scattered power outages are expected. Travel will be difficult, especially for high profile vehicles."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.dd3049d090b89238b64e955b889e2e32e9bd8002.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Clay, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 15 at 6:09AM EST until December 15 at 11:00PM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-15T06:09:00-05:00",
-      "expires": "2026-12-15T23:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  South Fork Black Creek Near Penney Farms affecting Clay County.  Additional information is available at https://water.weather.gov/wfo/JAX  The next statement will be issued this evening at 1100 PM EST.  * WHAT...Minor flooding is forecast.  * WHERE...South Fork Black..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.c96a6edc98e0ac5e1dbe1ad8092d3b226b990d60.001.1",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Williamson; Val Verde; Hays; Travis; Bastrop; Lee; Kinney; Bexar; Comal; Guadalupe; Caldwell; Fayette; Maverick; Zavala; Frio; Atascosa; Wilson; Karnes; Gonzale...",
-      "states": [
-        "TX"
-      ],
-      "headline": "Freeze Warning issued December 15 at 4:34AM CST until December 15 at 8:00AM CST by NWS Austin/San Antonio TX",
-      "sender": "NWS Austin/San Antonio TX",
-      "effective": "2026-12-15T04:34:00-06:00",
-      "expires": "2026-12-15T08:00:00-06:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 28 expected.  * WHERE...A portion of south central Texas.  * WHEN...Until 8 AM CST this morning.  * IMPACTS...Frost and freeze conditions could kill crops and other sensitive vegetation."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.23f412f94c77866dd24750cd31221d006bf7d7d7.002.2",
@@ -671,54 +1234,6 @@
       "summary": "The Freeze Watch has been replaced. Please see the latest information from NWS Tallahassee FL on this developing situation."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.714077ad0594661b11aa1095632403e8f6828ae9.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Seminole, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 15 at 3:37AM EST by NWS Melbourne FL",
-      "sender": "NWS Melbourne FL",
-      "effective": "2026-12-15T03:37:00-05:00",
-      "expires": "2026-12-15T12:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Sanford affecting Seminole County.  .Heavy rainfall across the St Johns River basin through today will cause a rise through Major Flood Stage at Sanford into late week. The river is forecast to rise to 9.0 feet, which was the previous record, prior..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.145439969f1a2ae4856122688c48f1f3870b6b05.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Lake, FL; Volusia, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 15 at 3:30AM EST by NWS Melbourne FL",
-      "sender": "NWS Melbourne FL",
-      "effective": "2026-12-15T03:30:00-05:00",
-      "expires": "2026-12-15T12:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Deland affecting Lake and Volusia Counties.  .Heavy rainfall across the St Johns River basin through today will cause a rise through Major Flood Stage near Deland. The river is forecast to rise to near the level it previously reached in early..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.55008507b35882d254f04f3a5eafb8208f6a85ad.002.1",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Kodiak Island Northeast",
-      "states": [
-        "AK"
-      ],
-      "headline": "Winter Storm Watch issued December 14 at 10:53PM AKST until December 16 at 1:00PM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-14T22:53:00-09:00",
-      "expires": "2026-12-15T06:00:00-09:00",
-      "summary": "* WHAT...Heavy snow and blowing snow possible. Total snow accumulations up to 5 to 10 inches possible. Localized blizzard conditions possible at higher elevations, including Womens Bay.  * WHERE...Kodiak Island Northeast.  * WHEN...From Tuesday afternoon through Wednesday afternoon.  * IMPACTS...Travel could be very difficult.  *..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.3ae6ae3da94296e335e85006582e727271a42fa1.002.1",
       "event": "High Wind Warning",
       "severity": "Severe",
@@ -767,102 +1282,6 @@
       "summary": "* WHAT...West winds 25 to 40 mph with gusts up to 60 mph possible.  * WHERE...Ferris/Seminoe/Shirley Mountains and including Muddy Gap.  * WHEN...From 10 AM this morning to 11 PM MST this evening.  * IMPACTS...Mainly to transportation. Strong cross winds will be hazardous to light weight or high profile vehicles, including campers and..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.a7cbf6b0fa07550b152bb8e3fa8af60ac77f9ade.002.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Calhoun, SC; Richland, SC",
-      "states": [
-        "SC"
-      ],
-      "headline": "Flood Warning issued December 15 at 2:00AM EST until December 20 at 5:17PM EST by NWS Columbia SC",
-      "sender": "NWS Columbia SC",
-      "effective": "2026-12-15T02:00:00-05:00",
-      "expires": "2026-12-15T19:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in South Carolina...  Congaree River At Carolina Eastman affecting Lexington, Calhoun and Richland Counties.  Congaree River At Congaree NP Near Gadsden affecting Calhoun and Richland Counties.  * WHAT...Minor flooding is forecast.  * WHERE...Congaree River at Congaree NP Near..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.a7cbf6b0fa07550b152bb8e3fa8af60ac77f9ade.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Calhoun, SC; Lexington, SC; Richland, SC",
-      "states": [
-        "SC"
-      ],
-      "headline": "Flood Warning issued December 15 at 2:00AM EST until December 19 at 11:30PM EST by NWS Columbia SC",
-      "sender": "NWS Columbia SC",
-      "effective": "2026-12-15T02:00:00-05:00",
-      "expires": "2026-12-15T19:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in South Carolina...  Congaree River At Carolina Eastman affecting Lexington, Calhoun and Richland Counties.  Congaree River At Congaree NP Near Gadsden affecting Calhoun and Richland Counties.  * WHAT...Minor flooding is forecast.  * WHERE...Congaree River at Carolina Eastman.  *..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.5b4ba3b6fa8001de5f6b5a241cce763ef088ac80.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Clay, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 15 at 1:42AM EST until December 17 at 7:00AM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-15T01:42:00-05:00",
-      "expires": "2026-12-16T01:45:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in northeast Florida...  North Fork Black Creek At Middleburg affecting Clay County.  Additional information is available at https://water.weather.gov/wfo/JAX  The next statement will be issued late tonight at 145 AM EST.  * WHAT...Minor flooding is forecast.  * WHERE...North Fork..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.185a5cbde328436962e68849f13a48f03e241b4a.001.1",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Houston; Trinity; Madison; Walker; San Jacinto; Polk; Burleson; Brazos; Washington; Grimes; Montgomery; Northern Liberty; Colorado; Austin; Waller",
-      "states": [
-        "TX"
-      ],
-      "headline": "Freeze Warning issued December 15 at 12:32AM CST until December 15 at 8:00AM CST by NWS Houston/Galveston TX",
-      "sender": "NWS Houston/Galveston TX",
-      "effective": "2026-12-15T00:32:00-06:00",
-      "expires": "2026-12-15T08:00:00-06:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 28.  * WHERE...A portion of southeast Texas.  * WHEN...Until 8 AM CST this morning.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.185a5cbde328436962e68849f13a48f03e241b4a.002.1",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Southern Liberty",
-      "states": [
-        "TX"
-      ],
-      "headline": "Freeze Warning issued December 15 at 12:32AM CST until December 15 at 8:00AM CST by NWS Houston/Galveston TX",
-      "sender": "NWS Houston/Galveston TX",
-      "effective": "2026-12-15T00:32:00-06:00",
-      "expires": "2026-12-15T08:00:00-06:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 30.  * WHERE...Southern Liberty County.  * WHEN...Until 8 AM CST this morning.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.55ab2cefce69f90c078e075026892a73fb5efa87.004.1",
-      "event": "High Wind Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Eastern Toole and Liberty; Bears Paw Mountains and Southern Blaine; Cascade County below 5000ft; Judith Basin County and Judith Gap; Fergus County below 4500ft;...",
-      "states": [
-        "MT"
-      ],
-      "headline": "High Wind Warning issued December 14 at 11:14PM MST until December 15 at 8:00PM MST by NWS Great Falls MT",
-      "sender": "NWS Great Falls MT",
-      "effective": "2026-12-14T23:14:00-07:00",
-      "expires": "2026-12-15T17:00:00-07:00",
-      "summary": "* WHAT...West winds 30 to 40 mph with gusts up to 65 mph expected.  * WHERE...Helena Valley, Snowy and Judith Mountains, Upper Blackfoot and MacDonald Pass, Bears Paw Mountains and Southern Blaine, Cascade County below 5000ft, Eastern Toole and Liberty, Fergus County below 4500ft, and Judith Basin County and Judith Gap.  * WHEN...From 6..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.55ab2cefce69f90c078e075026892a73fb5efa87.002.1",
       "event": "High Wind Warning",
       "severity": "Severe",
@@ -895,6 +1314,22 @@
       "summary": "* WHAT...West winds 30 to 40 mph with gusts up to 60 mph expected.  * WHERE...Big Belt, Bridger and Castle Mountains.  * WHEN...From 6 AM to 8 PM MST Tuesday.  * IMPACTS...Travel could be difficult, especially for high profile vehicles.  * ADDITIONAL DETAILS...The passage of a strong cold front Tuesday morning into the afternoon will..."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.55ab2cefce69f90c078e075026892a73fb5efa87.004.1",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Eastern Toole and Liberty; Bears Paw Mountains and Southern Blaine; Cascade County below 5000ft; Judith Basin County and Judith Gap; Fergus County below 4500ft;...",
+      "states": [
+        "MT"
+      ],
+      "headline": "High Wind Warning issued December 14 at 11:14PM MST until December 15 at 8:00PM MST by NWS Great Falls MT",
+      "sender": "NWS Great Falls MT",
+      "effective": "2026-12-14T23:14:00-07:00",
+      "expires": "2026-12-15T17:00:00-07:00",
+      "summary": "* WHAT...West winds 30 to 40 mph with gusts up to 65 mph expected.  * WHERE...Helena Valley, Snowy and Judith Mountains, Upper Blackfoot and MacDonald Pass, Bears Paw Mountains and Southern Blaine, Cascade County below 5000ft, Eastern Toole and Liberty, Fergus County below 4500ft, and Judith Basin County and Judith Gap.  * WHEN...From 6..."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.55ab2cefce69f90c078e075026892a73fb5efa87.003.1",
       "event": "High Wind Warning",
       "severity": "Severe",
@@ -909,38 +1344,6 @@
       "effective": "2026-12-14T23:14:00-07:00",
       "expires": "2026-12-15T17:00:00-07:00",
       "summary": "* WHAT...Southwest winds 35 to 50 mph with gusts up to 85 mph expected.  * WHERE...East Glacier Park Region Zone, and Eastern Glacier, Western Toole, and Central Pondera, Northern High Plains, Southern High Plains, and Southern Rocky Mountain Front.  * WHEN...Until 5 PM MST Tuesday.  * IMPACTS...Travel could be difficult, especially for..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.ff850463c40e6c64c2cc06f74db62cb36dc19286.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Trumbull, OH",
-      "states": [
-        "OH"
-      ],
-      "headline": "Flood Warning issued December 15 at 1:12AM EST until December 15 at 4:00PM EST by NWS Cleveland OH",
-      "sender": "NWS Cleveland OH",
-      "effective": "2026-12-15T01:12:00-05:00",
-      "expires": "2026-12-15T13:15:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Ohio...  Eagle Creek At Phalanx Station affecting Trumbull County.  For the Eagle Creek (Trumbull)...including Phalanx Station...Minor flooding is forecast.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Eagle Creek at Phalanx Station.  *..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.6ecc2b82b5cc60b2d0fedbec03e8d984b5b8c172.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Holmes, OH; Wayne, OH",
-      "states": [
-        "OH"
-      ],
-      "headline": "Flood Warning issued December 15 at 1:10AM EST until December 16 at 2:30PM EST by NWS Cleveland OH",
-      "sender": "NWS Cleveland OH",
-      "effective": "2026-12-15T01:10:00-05:00",
-      "expires": "2026-12-15T13:15:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Ohio...  Killbuck Creek Near Killbuck affecting Holmes and Wayne Counties.  For the Killbuck Creek...including Killbuck...Minor flooding is forecast.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Killbuck Creek near Killbuck.  * WHEN...Until..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.f4a66ed6eb7ce64adda3af8dc51c422d1621823d.001.1",
@@ -975,422 +1378,20 @@
       "summary": "...INCREASED FIRE THREAT FOR THE NEXT SEVERAL DAYS...  * AFFECTED AREA...Guam, especially the southern mountains.  * WIND...15 to 20 mph with gusts to 30 mph, increasing to 20 to 25 mph with gusts to 35 mph starting Thursday night.  * HUMIDITY...50 to 60 percent.  * IMPACTS...Any fires that develop will likely spread rapidly. Outdoor..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.9767ec5defa14665a3747f6958015a6de3116ded.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Delaware, IN; Randolph, IN",
-      "states": [
-        "IN"
-      ],
-      "headline": "Flood Warning issued December 14 at 11:30PM EST until December 15 at 5:02PM EST by NWS Indianapolis IN",
-      "sender": "NWS Indianapolis IN",
-      "effective": "2026-12-14T23:30:00-05:00",
-      "expires": "2026-12-15T12:30:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Indiana...  Mississinewa River near Ridgeville.  .Moderate rainfall over the last day will bring minor lowland flooding to the Mississinewa River near Ridgeville. Additional precipitation is expected this evening but relatively dry conditions return on Tuesday and should allow..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.8d1a1af69b457bac2fccead7b42428fab49a94c8.002.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Calcasieu, LA",
-      "states": [
-        "LA"
-      ],
-      "headline": "Flood Warning issued December 14 at 9:40PM CST until December 16 at 12:00AM CST by NWS Lake Charles LA",
-      "sender": "NWS Lake Charles LA",
-      "effective": "2026-12-14T21:40:00-06:00",
-      "expires": "2026-12-15T22:00:00-06:00",
-      "summary": "...The Flood Warning continues for the following rivers in Louisiana...  Calcasieu River Near Salt Water Barrier affecting Calcasieu Parish.  ...The Flood Warning is cancelled for the following rivers in Louisiana...  Calcasieu River near White Oak Park affecting Calcasieu Parish.  For the Calcasieu River...including Glenmora, Oakdale,..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.90f9ab4eb1f0604301f062f94515f8bae7691ae2.002.1",
-      "event": "Freeze Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Lafayette; Upper St. Martin; Lower St. Martin; Northern Calcasieu; Northern Jefferson Davis; Northern Acadia; Upper Vermilion; Upper Iberia; Upper St. Mary; Sou...",
-      "states": [
-        "LA",
-        "TX"
-      ],
-      "headline": "Freeze Watch issued December 14 at 8:54PM CST until December 16 at 8:00AM CST by NWS Lake Charles LA",
-      "sender": "NWS Lake Charles LA",
-      "effective": "2026-12-14T20:54:00-06:00",
-      "expires": "2026-12-15T09:00:00-06:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 30 possible.  * WHERE...Portions of south central and southwest Louisiana and southeast Texas.  * WHEN...From Tuesday evening through Wednesday morning.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.90f9ab4eb1f0604301f062f94515f8bae7691ae2.001.1",
-      "event": "Freeze Warning",
+      "id": "urn:oid:2.49.0.1.840.0.51942225703c31d4340b94bc210a332bf81f0fb0.011.1",
+      "event": "Heavy Freezing Spray Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Hardin; Southern Jasper; Southern Newton; Upper Jefferson; Northern Orange",
+      "area": "South Side of Saint Lawrence Island out to 15 NM",
       "states": [
-        "TX"
+        "PK"
       ],
-      "headline": "Freeze Warning issued December 14 at 8:54PM CST until December 15 at 8:00AM CST by NWS Lake Charles LA",
-      "sender": "NWS Lake Charles LA",
-      "effective": "2026-12-14T20:54:00-06:00",
-      "expires": "2026-12-15T08:00:00-06:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 30 expected.  * WHERE...Hardin, Northern Orange, Southern Jasper, Southern Newton, and Upper Jefferson Counties.  * WHEN...From 3 AM to 8 AM CST Tuesday.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.56a2f281a3d356a9f143530c86ac11a1915b7dc0.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Seminole, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 14 at 9:53PM EST by NWS Melbourne FL",
-      "sender": "NWS Melbourne FL",
-      "effective": "2026-12-14T21:53:00-05:00",
-      "expires": "2026-12-15T11:45:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Above Lake Harney affecting Seminole County.  .Heavy rainfall near and upstream of Lake Harney near Geneva through early this week will lead to another rise within Major Flood Stage into late week.  For the St. Johns River...including Above Lake..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.03c9bd44b569bcdee6e20b1b11b71e7ce4e435e0.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Brevard, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 14 at 9:52PM EST by NWS Melbourne FL",
-      "sender": "NWS Melbourne FL",
-      "effective": "2026-12-14T21:52:00-05:00",
-      "expires": "2026-12-15T12:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Cocoa 9w affecting Brevard County.  .Water levels on the St Johns River near Cocoa remain nearly steady, but are forecast to rise back into Major Flood Stage as additional rain falls across the basin early this week. The river is then forecast to..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.4306cbe6d90de585018f37db76dab971d6f94668.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Lake, FL; Volusia, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 14 at 9:50PM EST by NWS Melbourne FL",
-      "sender": "NWS Melbourne FL",
-      "effective": "2026-12-14T21:50:00-05:00",
-      "expires": "2026-12-15T12:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Astor affecting Lake and Volusia Counties.  .Water levels on the St Johns River at Astor have risen into Major Flood stage due to additional heavy rainfall. A continued rise is forecast into mid-week, as northerly winds return and rainfall works..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.c38d0bd5c00b8f454c48dd8404f9b037045fc0ca.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Citrus, FL; Levy, FL; Marion, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 14 at 9:24PM EST by NWS Tampa Bay Ruskin FL",
-      "sender": "NWS Tampa Bay Ruskin FL",
-      "effective": "2026-12-14T21:24:00-05:00",
-      "expires": "2026-12-15T12:30:00-05:00",
-      "summary": "...The National Weather Service in Tampa Bay Ruskin has issued a Flood Warning for the following rivers in Florida...  Withlacoochee River At US 41 Dunnellon affecting Marion, Citrus and Levy Counties.  * WHAT...Minor flooding is forecast.  * WHERE...Withlacoochee River at US 41 Dunnellon.  * WHEN...From this evening until further..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.3a1834d5b9424612fa9310b7d0710eb33ce71932.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Cleveland, NC",
-      "states": [
-        "NC"
-      ],
-      "headline": "Flood Warning issued December 14 at 9:23PM EST until December 15 at 1:00PM EST by NWS Greenville-Spartanburg SC",
-      "sender": "NWS Greenville-Spartanburg SC",
-      "effective": "2026-12-14T21:23:00-05:00",
-      "expires": "2026-12-15T10:15:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in North Carolina...  (English) Broad River At above Sandy Run Ck, 3 SSW Boiling Springs affecting Cleveland County.  .From Sunday evening through late Monday morning, widespread storm-total rainfall of 3-5\" occurred across the Broad River watershed above Cleveland and Cherokee..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.a059385403aa0e2190375c8ca777df32965599ed.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Citrus, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 14 at 9:22PM EST by NWS Tampa Bay Ruskin FL",
-      "sender": "NWS Tampa Bay Ruskin FL",
-      "effective": "2026-12-14T21:22:00-05:00",
-      "expires": "2026-12-15T12:30:00-05:00",
-      "summary": "...The National Weather Service in Tampa Bay Ruskin has issued a Flood Warning for the following rivers in Florida...  Withlacoochee River At SR 200 Holder affecting Citrus County.  * WHAT...Moderate flooding is forecast.  * WHERE...Withlacoochee River at SR 200 Holder.  * WHEN...From this evening until further notice.  * IMPACTS...At..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2b5075748433bdab8e612384632273a39d51ad2a.004.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "DeSoto, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 14 at 9:16PM EST by NWS Tampa Bay Ruskin FL",
-      "sender": "NWS Tampa Bay Ruskin FL",
-      "effective": "2026-12-14T21:16:00-05:00",
-      "expires": "2026-12-15T09:30:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  Alafia River At Lithia affecting Hillsborough County.  Little Manatee River At Wimauma at US 301 affecting Hillsborough County.  Manatee River Near Myakka Head at SR 64 affecting Manatee County.  Peace River At Zolfo Springs at SR 17 affecting Hardee County.  ...The..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2b5075748433bdab8e612384632273a39d51ad2a.006.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "DeSoto, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 14 at 9:16PM EST until December 19 at 7:00AM EST by NWS Tampa Bay Ruskin FL",
-      "sender": "NWS Tampa Bay Ruskin FL",
-      "effective": "2026-12-14T21:16:00-05:00",
-      "expires": "2026-12-15T09:30:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  Alafia River At Lithia affecting Hillsborough County.  Little Manatee River At Wimauma at US 301 affecting Hillsborough County.  Manatee River Near Myakka Head at SR 64 affecting Manatee County.  Peace River At Zolfo Springs at SR 17 affecting Hardee County.  ...The..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2b5075748433bdab8e612384632273a39d51ad2a.003.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Hillsborough, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 14 at 9:16PM EST until December 17 at 11:00PM EST by NWS Tampa Bay Ruskin FL",
-      "sender": "NWS Tampa Bay Ruskin FL",
-      "effective": "2026-12-14T21:16:00-05:00",
-      "expires": "2026-12-15T09:30:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  Alafia River At Lithia affecting Hillsborough County.  Little Manatee River At Wimauma at US 301 affecting Hillsborough County.  Manatee River Near Myakka Head at SR 64 affecting Manatee County.  Peace River At Zolfo Springs at SR 17 affecting Hardee County.  ...The..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2b5075748433bdab8e612384632273a39d51ad2a.002.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Hillsborough, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 14 at 9:16PM EST until December 17 at 7:00PM EST by NWS Tampa Bay Ruskin FL",
-      "sender": "NWS Tampa Bay Ruskin FL",
-      "effective": "2026-12-14T21:16:00-05:00",
-      "expires": "2026-12-15T09:30:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  Alafia River At Lithia affecting Hillsborough County.  Little Manatee River At Wimauma at US 301 affecting Hillsborough County.  Manatee River Near Myakka Head at SR 64 affecting Manatee County.  Peace River At Zolfo Springs at SR 17 affecting Hardee County.  ...The..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2b5075748433bdab8e612384632273a39d51ad2a.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Manatee, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 14 at 9:16PM EST until December 17 at 6:00PM EST by NWS Tampa Bay Ruskin FL",
-      "sender": "NWS Tampa Bay Ruskin FL",
-      "effective": "2026-12-14T21:16:00-05:00",
-      "expires": "2026-12-15T09:30:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  Alafia River At Lithia affecting Hillsborough County.  Little Manatee River At Wimauma at US 301 affecting Hillsborough County.  Manatee River Near Myakka Head at SR 64 affecting Manatee County.  Peace River At Zolfo Springs at SR 17 affecting Hardee County.  ...The..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2b5075748433bdab8e612384632273a39d51ad2a.005.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Hardee, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 14 at 9:16PM EST until December 17 at 3:24PM EST by NWS Tampa Bay Ruskin FL",
-      "sender": "NWS Tampa Bay Ruskin FL",
-      "effective": "2026-12-14T21:16:00-05:00",
-      "expires": "2026-12-15T09:30:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  Alafia River At Lithia affecting Hillsborough County.  Little Manatee River At Wimauma at US 301 affecting Hillsborough County.  Manatee River Near Myakka Head at SR 64 affecting Manatee County.  Peace River At Zolfo Springs at SR 17 affecting Hardee County.  ...The..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.dcc6d082ab38e77f7642cb3171f49dc2f09aa9db.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Henderson, NC; Transylvania, NC",
-      "states": [
-        "NC"
-      ],
-      "headline": "Flood Warning issued December 14 at 9:09PM EST until December 16 at 7:45AM EST by NWS Greenville-Spartanburg SC",
-      "sender": "NWS Greenville-Spartanburg SC",
-      "effective": "2026-12-14T21:09:00-05:00",
-      "expires": "2026-12-15T10:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in North Carolina...  French Broad River At at Grove Bridge Rd in Blantyre affecting Transylvania and Henderson Counties.  .Tributaries of the French Broad River responded quickly to the rainfall which has fallen since late Sunday, and minor flooding is now expected along the..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.3fb9215dde154bac5fea4d7c00cb5f72471fac3a.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Jackson, AR; Woodruff, AR",
-      "states": [
-        "AR"
-      ],
-      "headline": "Flood Warning issued December 14 at 8:07PM CST by NWS Little Rock AR",
-      "sender": "NWS Little Rock AR",
-      "effective": "2026-12-14T20:07:00-06:00",
-      "expires": "2026-12-15T08:15:00-06:00",
-      "summary": "...The Flood Warning continues for the following rivers in Arkansas...  Cache River Near Patterson affecting Jackson and Woodruff Counties.  For the Cache River...including Patterson...Minor flooding is forecast.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Cache River near Patterson.  * WHEN...Until..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.73f310531cf978c0271ba0d2fb48f8474141e0e3.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Alachua, FL; Union, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 14 at 8:35PM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-14T20:35:00-05:00",
-      "expires": "2026-12-15T20:45:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Santa Fe River Near Worthington Springs affecting Alachua and Union Counties.  Santa Fe River Near O'Leno State Park affecting Alachua and Columbia Counties.  Santa Fe River At Three Rivers Estates affecting Columbia, Suwannee and Gilchrist Counties.  Additional..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.73f310531cf978c0271ba0d2fb48f8474141e0e3.002.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Alachua, FL; Columbia, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 14 at 8:35PM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-14T20:35:00-05:00",
-      "expires": "2026-12-15T20:45:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Santa Fe River Near Worthington Springs affecting Alachua and Union Counties.  Santa Fe River Near O'Leno State Park affecting Alachua and Columbia Counties.  Santa Fe River At Three Rivers Estates affecting Columbia, Suwannee and Gilchrist Counties.  Additional..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.73f310531cf978c0271ba0d2fb48f8474141e0e3.003.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Columbia, FL; Gilchrist, FL; Suwannee, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 14 at 8:35PM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-14T20:35:00-05:00",
-      "expires": "2026-12-15T20:45:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Santa Fe River Near Worthington Springs affecting Alachua and Union Counties.  Santa Fe River Near O'Leno State Park affecting Alachua and Columbia Counties.  Santa Fe River At Three Rivers Estates affecting Columbia, Suwannee and Gilchrist Counties.  Additional..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.f861c1dfb0888b1ced259d901324afcdd1c6afb7.001.1",
-      "event": "Red Flag Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Maui Leeward West; Maui Central Valley North; Maui Central Valley South",
-      "states": [
-        "HI"
-      ],
-      "headline": "Red Flag Warning issued December 14 at 3:30PM HST until December 16 at 12:00AM HST by NWS Honolulu HI",
-      "sender": "NWS Honolulu HI",
-      "effective": "2026-12-14T15:30:00-10:00",
-      "expires": "2026-12-15T05:30:00-10:00",
-      "summary": "...RED FLAG WARNING IN EFFECT STARTING TUESDAY MORNING FOR STRONG WINDS AND LOW RELATIVE HUMIDITY OVER LEEWARD WEST MAUI AND MAUI CENTRAL VALLEY...  .Strong winds and low relative humidities may produce critical fire weather conditions along the Leeward West Maui and Central Valley for several hours around noon HST. This includes both..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.90936f9f1eee89830feded2b0e560c06c7e806cf.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Columbia, FL; Hamilton, FL; Suwannee, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 14 at 8:26PM EST until December 16 at 1:00PM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-14T20:26:00-05:00",
-      "expires": "2026-12-15T20:30:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  Suwannee River At White Springs affecting Columbia, Suwannee and Hamilton Counties.  Suwannee River At Suwannee Springs affecting Suwannee and Hamilton Counties.  Additional information is available at https://water.weather.gov/wfo/JAX  The next statement will be..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.90936f9f1eee89830feded2b0e560c06c7e806cf.002.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Hamilton, FL; Suwannee, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 14 at 8:26PM EST until December 17 at 1:00PM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-14T20:26:00-05:00",
-      "expires": "2026-12-15T20:30:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  Suwannee River At White Springs affecting Columbia, Suwannee and Hamilton Counties.  Suwannee River At Suwannee Springs affecting Suwannee and Hamilton Counties.  Additional information is available at https://water.weather.gov/wfo/JAX  The next statement will be..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.39181cdb3869808eb1d3edf828f7010b936dcfc0.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Baker, FL; Nassau, FL; Charlton, GA",
-      "states": [
-        "FL",
-        "GA"
-      ],
-      "headline": "Flood Warning issued December 14 at 8:23PM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-14T20:23:00-05:00",
-      "expires": "2026-12-15T20:30:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Georgia...Florida...  St Mary's River At Macclenny affecting Nassau, Charlton and Baker Counties.  Additional information is available at https://water.weather.gov/wfo/JAX  The next statement will be issued Tuesday evening at 830 PM EST.  * WHAT...Minor flooding is forecast.  *..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.c8304af2b0d014779eb6dc7d39846be046a4e832.001.1",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "La Salle; McMullen; Live Oak; Bee; Goliad; Victoria",
-      "states": [
-        "TX"
-      ],
-      "headline": "Freeze Warning issued December 14 at 7:14PM CST until December 15 at 8:00AM CST by NWS Corpus Christi TX",
-      "sender": "NWS Corpus Christi TX",
-      "effective": "2026-12-14T19:14:00-06:00",
-      "expires": "2026-12-15T08:00:00-06:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 28 expected.  * WHERE...Bee, Goliad, La Salle, Live Oak, McMullen, and Victoria Counties.  * WHEN...From 3 AM to 8 AM CST Tuesday.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing."
+      "headline": "Heavy Freezing Spray Warning issued December 14 at 3:49PM AKST until December 15 at 5:00PM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2026-12-14T15:49:00-09:00",
+      "expires": "2026-12-15T06:00:00-09:00",
+      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TONIGHT...N winds 25 kt. Seas 6 ft. Blowing snow. Extreme freezing spray. .TUE...N winds 25 kt. Seas 4 ft. Heavy..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.51942225703c31d4340b94bc210a332bf81f0fb0.013.1",
@@ -1409,12 +1410,12 @@
       "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TONIGHT...NW winds 30 kt. Seas 10 ft. Blowing snow. Extreme freezing spray. .TUE...N winds 25 kt. Seas 8 ft...."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.51942225703c31d4340b94bc210a332bf81f0fb0.011.1",
+      "id": "urn:oid:2.49.0.1.840.0.51942225703c31d4340b94bc210a332bf81f0fb0.006.2",
       "event": "Heavy Freezing Spray Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "South Side of Saint Lawrence Island out to 15 NM",
+      "area": "Sledge Island to Wales out to 15 NM",
       "states": [
         "PK"
       ],
@@ -1422,71 +1423,7 @@
       "sender": "NWS Fairbanks AK",
       "effective": "2026-12-14T15:49:00-09:00",
       "expires": "2026-12-15T06:00:00-09:00",
-      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TONIGHT...N winds 25 kt. Seas 6 ft. Blowing snow. Extreme freezing spray. .TUE...N winds 25 kt. Seas 4 ft. Heavy..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.51942225703c31d4340b94bc210a332bf81f0fb0.016.1",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Kwemeluk Pass to Kwikpak Pass from 15 to 90 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 14 at 3:49PM AKST until December 15 at 5:00PM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2026-12-14T15:49:00-09:00",
-      "expires": "2026-12-15T06:00:00-09:00",
-      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TONIGHT...N winds 30 kt. Seas 10 ft. Blowing snow. Extreme freezing spray. .TUE...N winds 25 kt. Seas 8 ft. Blowing..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.51942225703c31d4340b94bc210a332bf81f0fb0.014.1",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Southwest of Saint Lawrence Island from 15 to 100 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 14 at 3:49PM AKST until December 15 at 5:00PM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2026-12-14T15:49:00-09:00",
-      "expires": "2026-12-15T06:00:00-09:00",
-      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TONIGHT...N winds 25 kt. Seas 8 ft. Extreme freezing spray. .TUE...N winds 25 kt. Seas 5 ft. Heavy freezing spray...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.51942225703c31d4340b94bc210a332bf81f0fb0.010.1",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Cape Krusenstern to Cape Thompson out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 14 at 3:49PM AKST until December 15 at 5:00PM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2026-12-14T15:49:00-09:00",
-      "expires": "2026-12-15T06:00:00-09:00",
-      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TONIGHT...N winds 25 kt. Seas 5 ft. Blowing snow. Extreme freezing spray. .TUE...N winds 25 kt. Seas 4 ft. Blowing..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.51942225703c31d4340b94bc210a332bf81f0fb0.017.2",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Sledge Island to Wales greater than 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 14 at 3:49PM AKST until December 15 at 5:00PM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2026-12-14T15:49:00-09:00",
-      "expires": "2026-12-15T06:00:00-09:00",
-      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TONIGHT...N winds 35 kt. Seas 10 ft. Blowing snow. Extreme freezing spray. .TUE...N winds 30 kt. Seas 8 ft. Blowing..."
+      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TONIGHT...NW winds 40 kt. Seas 9 ft. Extreme freezing spray. .TUE...N winds 35 kt. Seas 7 ft. Extreme freezing..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.51942225703c31d4340b94bc210a332bf81f0fb0.012.1",
@@ -1505,12 +1442,12 @@
       "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TONIGHT...N winds 25 kt. Seas 9 ft. Extreme freezing spray. .TUE...N winds 25 kt. Seas 7 ft. Extreme freezing..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.51942225703c31d4340b94bc210a332bf81f0fb0.006.2",
+      "id": "urn:oid:2.49.0.1.840.0.51942225703c31d4340b94bc210a332bf81f0fb0.017.2",
       "event": "Heavy Freezing Spray Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Sledge Island to Wales out to 15 NM",
+      "area": "Sledge Island to Wales greater than 15 NM",
       "states": [
         "PK"
       ],
@@ -1518,7 +1455,55 @@
       "sender": "NWS Fairbanks AK",
       "effective": "2026-12-14T15:49:00-09:00",
       "expires": "2026-12-15T06:00:00-09:00",
-      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TONIGHT...NW winds 40 kt. Seas 9 ft. Extreme freezing spray. .TUE...N winds 35 kt. Seas 7 ft. Extreme freezing..."
+      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TONIGHT...N winds 35 kt. Seas 10 ft. Blowing snow. Extreme freezing spray. .TUE...N winds 30 kt. Seas 8 ft. Blowing..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.51942225703c31d4340b94bc210a332bf81f0fb0.010.1",
+      "event": "Heavy Freezing Spray Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Cape Krusenstern to Cape Thompson out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Heavy Freezing Spray Warning issued December 14 at 3:49PM AKST until December 15 at 5:00PM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2026-12-14T15:49:00-09:00",
+      "expires": "2026-12-15T06:00:00-09:00",
+      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TONIGHT...N winds 25 kt. Seas 5 ft. Blowing snow. Extreme freezing spray. .TUE...N winds 25 kt. Seas 4 ft. Blowing..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.51942225703c31d4340b94bc210a332bf81f0fb0.014.1",
+      "event": "Heavy Freezing Spray Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Southwest of Saint Lawrence Island from 15 to 100 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Heavy Freezing Spray Warning issued December 14 at 3:49PM AKST until December 15 at 5:00PM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2026-12-14T15:49:00-09:00",
+      "expires": "2026-12-15T06:00:00-09:00",
+      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TONIGHT...N winds 25 kt. Seas 8 ft. Extreme freezing spray. .TUE...N winds 25 kt. Seas 5 ft. Heavy freezing spray...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.51942225703c31d4340b94bc210a332bf81f0fb0.016.1",
+      "event": "Heavy Freezing Spray Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Kwemeluk Pass to Kwikpak Pass from 15 to 90 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Heavy Freezing Spray Warning issued December 14 at 3:49PM AKST until December 15 at 5:00PM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2026-12-14T15:49:00-09:00",
+      "expires": "2026-12-15T06:00:00-09:00",
+      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TONIGHT...N winds 30 kt. Seas 10 ft. Blowing snow. Extreme freezing spray. .TUE...N winds 25 kt. Seas 8 ft. Blowing..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.51942225703c31d4340b94bc210a332bf81f0fb0.019.2",
@@ -1535,73 +1520,6 @@
       "effective": "2026-12-14T15:49:00-09:00",
       "expires": "2026-12-15T06:00:00-09:00",
       "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TONIGHT...N winds 35 kt. Seas 9 ft. Blowing snow. Extreme freezing spray. .TUE...N winds 35 kt. Seas 7 ft. Blowing..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.b246c06947efd2c9266603ed358eb1d71620da7d.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Dixie, FL; Taylor, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 14 at 7:33PM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-14T19:33:00-05:00",
-      "expires": "2026-12-15T10:00:00-05:00",
-      "summary": "...The National Weather Service in Tallahassee has issued a Flood Warning for the following rivers in Florida...  Steinhatchee River near Steinhatchee (US 19) affecting Taylor and Dixie Counties.  * WHAT...Minor flooding is occurring.  * WHERE...Steinhatchee River near Steinhatchee (US 19).  * WHEN...From this evening until further..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.61162a251ba94fe10a971135c093acf83ba7c2a0.001.1",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Pointe Coupee; West Feliciana; Wilkinson; Amite",
-      "states": [
-        "LA",
-        "MS"
-      ],
-      "headline": "Freeze Warning issued December 14 at 6:03PM CST until December 15 at 8:00AM CST by NWS New Orleans LA",
-      "sender": "NWS New Orleans LA",
-      "effective": "2026-12-14T18:03:00-06:00",
-      "expires": "2026-12-15T08:15:00-06:00",
-      "summary": "* WHAT...For the Freeze Warning, sub-freezing temperatures as low as 30 expected. For the Freeze Watch, sub-freezing temperatures as low as 27 possible.  * WHERE...In Louisiana, Pointe Coupee and West Feliciana Parishes. In Mississippi, Amite and Wilkinson Counties.  * WHEN...For the Freeze Warning, from 2 AM to 8 AM CST Tuesday. For the..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.61162a251ba94fe10a971135c093acf83ba7c2a0.003.1",
-      "event": "Freeze Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Washington; Iberville; West Baton Rouge; East Baton Rouge; Assumption; St. James; St. John The Baptist; Southeast St. Tammany; Northern St. Tammany; Southwester...",
-      "states": [
-        "LA",
-        "MS"
-      ],
-      "headline": "Freeze Watch issued December 14 at 6:03PM CST until December 16 at 8:00AM CST by NWS New Orleans LA",
-      "sender": "NWS New Orleans LA",
-      "effective": "2026-12-14T18:03:00-06:00",
-      "expires": "2026-12-15T08:15:00-06:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 28 possible.  * WHERE...Portions of southeast Louisiana and southern Mississippi.  * WHEN...From Tuesday evening through Wednesday morning.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.61162a251ba94fe10a971135c093acf83ba7c2a0.002.2",
-      "event": "Freeze Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "East Feliciana; St. Helena; Northern Tangipahoa; Pike",
-      "states": [
-        "LA",
-        "MS"
-      ],
-      "headline": "Freeze Watch issued December 14 at 6:03PM CST until December 16 at 8:00AM CST by NWS New Orleans LA",
-      "sender": "NWS New Orleans LA",
-      "effective": "2026-12-14T18:03:00-06:00",
-      "expires": "2026-12-15T08:15:00-06:00",
-      "summary": "* WHAT...For the first Freeze Watch, sub-freezing temperatures as low as 32 possible. For the second Freeze Watch, sub-freezing temperatures as low as 27 possible.  * WHERE...In Louisiana, East Feliciana, Northern Tangipahoa, and St. Helena Parishes. In Mississippi, Pike County.  * WHEN...For the first Freeze Watch, from 2 AM CST Tuesday..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.61162a251ba94fe10a971135c093acf83ba7c2a0.001.2",
@@ -1621,7 +1539,7 @@
       "summary": "* WHAT...For the Freeze Warning, sub-freezing temperatures as low as 30 expected. For the Freeze Watch, sub-freezing temperatures as low as 27 possible.  * WHERE...In Louisiana, Pointe Coupee and West Feliciana Parishes. In Mississippi, Amite and Wilkinson Counties.  * WHEN...For the Freeze Warning, from 2 AM to 8 AM CST Tuesday. For the..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.61162a251ba94fe10a971135c093acf83ba7c2a0.002.1",
+      "id": "urn:oid:2.49.0.1.840.0.61162a251ba94fe10a971135c093acf83ba7c2a0.002.2",
       "event": "Freeze Watch",
       "severity": "Severe",
       "urgency": "Future",
@@ -1631,11 +1549,28 @@
         "LA",
         "MS"
       ],
-      "headline": "Freeze Watch issued December 14 at 6:03PM CST until December 15 at 8:00AM CST by NWS New Orleans LA",
+      "headline": "Freeze Watch issued December 14 at 6:03PM CST until December 16 at 8:00AM CST by NWS New Orleans LA",
       "sender": "NWS New Orleans LA",
       "effective": "2026-12-14T18:03:00-06:00",
       "expires": "2026-12-15T08:15:00-06:00",
       "summary": "* WHAT...For the first Freeze Watch, sub-freezing temperatures as low as 32 possible. For the second Freeze Watch, sub-freezing temperatures as low as 27 possible.  * WHERE...In Louisiana, East Feliciana, Northern Tangipahoa, and St. Helena Parishes. In Mississippi, Pike County.  * WHEN...For the first Freeze Watch, from 2 AM CST Tuesday..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.61162a251ba94fe10a971135c093acf83ba7c2a0.003.1",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Washington; Iberville; West Baton Rouge; East Baton Rouge; Assumption; St. James; St. John The Baptist; Southeast St. Tammany; Northern St. Tammany; Southwester...",
+      "states": [
+        "LA",
+        "MS"
+      ],
+      "headline": "Freeze Watch issued December 14 at 6:03PM CST until December 16 at 8:00AM CST by NWS New Orleans LA",
+      "sender": "NWS New Orleans LA",
+      "effective": "2026-12-14T18:03:00-06:00",
+      "expires": "2026-12-15T08:15:00-06:00",
+      "summary": "* WHAT...Sub-freezing temperatures as low as 28 possible.  * WHERE...Portions of southeast Louisiana and southern Mississippi.  * WHEN...From Tuesday evening through Wednesday morning.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.5d12f588eb9f94a29c150e3b58c140a5e84efcd7.018.1",
@@ -1652,6 +1587,38 @@
       "effective": "2026-12-14T15:00:00-09:00",
       "expires": "2026-12-15T03:45:00-09:00",
       "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NE wind 30 kt. Seas 10..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.5d12f588eb9f94a29c150e3b58c140a5e84efcd7.025.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Seguam to Adak Pacific Side from 15 to 75 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 14 at 3:00PM AKST until December 16 at 5:00AM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-14T15:00:00-09:00",
+      "expires": "2026-12-15T03:45:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NE wind 35 kt diminishing..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.5d12f588eb9f94a29c150e3b58c140a5e84efcd7.032.1",
+      "event": "Heavy Freezing Spray Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Bristol Bay from Port Heiden to Cape Chichagof out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Heavy Freezing Spray Warning issued December 14 at 3:00PM AKST until December 16 at 5:00AM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-14T15:00:00-09:00",
+      "expires": "2026-12-15T03:45:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NW wind 15 kt. Seas 5 ft...."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.5d12f588eb9f94a29c150e3b58c140a5e84efcd7.035.1",
@@ -1734,54 +1701,6 @@
       "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NW wind 15 kt. Seas 3 ft...."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.5d12f588eb9f94a29c150e3b58c140a5e84efcd7.032.1",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Bristol Bay from Port Heiden to Cape Chichagof out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 14 at 3:00PM AKST until December 16 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-14T15:00:00-09:00",
-      "expires": "2026-12-15T03:45:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NW wind 15 kt. Seas 5 ft...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.5d12f588eb9f94a29c150e3b58c140a5e84efcd7.025.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Seguam to Adak Pacific Side from 15 to 75 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 14 at 3:00PM AKST until December 16 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-14T15:00:00-09:00",
-      "expires": "2026-12-15T03:45:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NE wind 35 kt diminishing..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.5d12f588eb9f94a29c150e3b58c140a5e84efcd7.020.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Nikolski to Seguam Pacfic Side out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 14 at 3:00PM AKST until December 16 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-14T15:00:00-09:00",
-      "expires": "2026-12-15T03:45:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NE wind 30 kt. Seas 11..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.5d12f588eb9f94a29c150e3b58c140a5e84efcd7.017.1",
       "event": "Storm Warning",
       "severity": "Severe",
@@ -1830,6 +1749,22 @@
       "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...N wind 20 kt. Seas in ice..."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.5d12f588eb9f94a29c150e3b58c140a5e84efcd7.020.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Nikolski to Seguam Pacfic Side out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 14 at 3:00PM AKST until December 16 at 5:00AM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-14T15:00:00-09:00",
+      "expires": "2026-12-15T03:45:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NE wind 30 kt. Seas 11..."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.13a334243beab2644ef32fc521d745e189402687.025.1",
       "event": "Storm Warning",
       "severity": "Severe",
@@ -1846,196 +1781,36 @@
       "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...NE wind 40 kt. Seas 14 ft...."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.6860cd66fb903594559eb28a6c6f69385830dc8b.019.2",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Wales to Cape Thompson greater than 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 14 at 3:46AM AKST until December 15 at 5:00AM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2026-12-14T03:46:00-09:00",
-      "expires": "2026-12-14T18:00:00-09:00",
-      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...N winds 35 kt. Seas 9 ft. Blowing snow. Snow. Extreme freezing spray. .TONIGHT...N winds 35 kt. Seas 9 ft...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.6860cd66fb903594559eb28a6c6f69385830dc8b.013.1",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Etolin Strait to Kwemeluk Pass from 15 to 90 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 14 at 3:46AM AKST until December 15 at 5:00AM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2026-12-14T03:46:00-09:00",
-      "expires": "2026-12-14T18:00:00-09:00",
-      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...NW winds 30 kt. Seas 10 ft. Blowing snow. Snow. Heavy freezing spray. .TONIGHT...N winds 25 kt. Seas 9 ft...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.6860cd66fb903594559eb28a6c6f69385830dc8b.010.1",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Cape Krusenstern to Cape Thompson out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 14 at 3:46AM AKST until December 15 at 5:00AM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2026-12-14T03:46:00-09:00",
-      "expires": "2026-12-14T18:00:00-09:00",
-      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...N winds 30 kt. Seas 5 ft. Blowing snow. Extreme freezing spray. .TONIGHT...N winds 25 kt. Seas 5 ft...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.6860cd66fb903594559eb28a6c6f69385830dc8b.016.1",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Kwemeluk Pass to Kwikpak Pass from 15 to 90 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 14 at 3:46AM AKST until December 15 at 5:00AM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2026-12-14T03:46:00-09:00",
-      "expires": "2026-12-14T18:00:00-09:00",
-      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...N winds 30 kt. Seas 11 ft. Blowing snow. Snow. Heavy freezing spray. .TONIGHT...N winds 30 kt. Seas 10 ft...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.6860cd66fb903594559eb28a6c6f69385830dc8b.012.1",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "North Side of Saint Lawrence Island out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 14 at 3:46AM AKST until December 15 at 5:00AM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2026-12-14T03:46:00-09:00",
-      "expires": "2026-12-14T18:00:00-09:00",
-      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...N winds 30 kt. Seas 10 ft. Extreme freezing spray. .TONIGHT...N winds 25 kt. Seas 9 ft. Extreme freezing..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.6860cd66fb903594559eb28a6c6f69385830dc8b.006.2",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Sledge Island to Wales out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 14 at 3:46AM AKST until December 15 at 5:00AM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2026-12-14T03:46:00-09:00",
-      "expires": "2026-12-14T18:00:00-09:00",
-      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...N winds 40 kt. Seas 11 ft. Blowing snow. Extreme freezing spray. .TONIGHT...NW winds 35 kt. Seas 9 ft...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.6860cd66fb903594559eb28a6c6f69385830dc8b.011.1",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "South Side of Saint Lawrence Island out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 14 at 3:46AM AKST until December 15 at 5:00AM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2026-12-14T03:46:00-09:00",
-      "expires": "2026-12-14T18:00:00-09:00",
-      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...NW winds 25 kt. Seas 7 ft. Extreme freezing spray. .TONIGHT...N winds 25 kt. Seas 6 ft. Extreme freezing..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.6860cd66fb903594559eb28a6c6f69385830dc8b.017.1",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Sledge Island to Wales greater than 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 14 at 3:46AM AKST until December 15 at 5:00AM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2026-12-14T03:46:00-09:00",
-      "expires": "2026-12-14T18:00:00-09:00",
-      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...N winds 35 kt. Seas 11 ft. Blowing snow. Extreme freezing spray. .TONIGHT...N winds 35 kt. Seas 10 ft...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.6860cd66fb903594559eb28a6c6f69385830dc8b.014.1",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Southwest of Saint Lawrence Island from 15 to 100 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 14 at 3:46AM AKST until December 15 at 5:00AM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2026-12-14T03:46:00-09:00",
-      "expires": "2026-12-14T18:00:00-09:00",
-      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...N winds 25 kt. Seas 10 ft. Extreme freezing spray. .TONIGHT...N winds 25 kt. Seas 8 ft. Extreme freezing..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.ec6741ddcaa9c75482fcdd62a6856dd0d7797432.001.1",
+      "id": "urn:oid:2.49.0.1.840.0.edd22be27492497cd1ccaea5097a636c51e13a16.003.1",
       "event": "Flood Watch",
       "severity": "Severe",
       "urgency": "Future",
       "certainty": "Possible",
-      "area": "Osceola",
+      "area": "Sumter; Pinellas; Coastal Levy; Coastal Citrus; Coastal Hernando; Coastal Pasco; Coastal Hillsborough; Inland Levy; Inland Citrus; Inland Hernando; Inland Pasco...",
       "states": [
         "FL"
       ],
-      "headline": "Flood Watch issued December 14 at 1:46AM EST until December 15 at 7:00PM EST by NWS Melbourne FL",
-      "sender": "NWS Melbourne FL",
-      "effective": "2026-12-14T01:46:00-05:00",
+      "headline": "Flood Watch issued December 14 at 1:32AM EST until December 15 at 7:00PM EST by NWS Tampa Bay Ruskin FL",
+      "sender": "NWS Tampa Bay Ruskin FL",
+      "effective": "2026-12-14T01:32:00-05:00",
       "expires": "2026-12-15T19:00:00-05:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of east central Florida, including the following county, Osceola.  * WHEN...Through Tuesday evening.  * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations.  * ADDITIONAL..."
+      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of west central Florida, including the following areas, Coastal Citrus, Coastal Hernando, Coastal Hillsborough, Coastal Levy, Coastal Pasco, Inland Citrus, Inland Hernando, Inland Hillsborough, Inland Levy, Inland Pasco, Pinellas and Sumter.  *..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.ec6741ddcaa9c75482fcdd62a6856dd0d7797432.002.1",
+      "id": "urn:oid:2.49.0.1.840.0.edd22be27492497cd1ccaea5097a636c51e13a16.002.1",
       "event": "Flood Watch",
       "severity": "Severe",
       "urgency": "Future",
       "certainty": "Possible",
-      "area": "Okeechobee; Coastal Indian River; Coastal St. Lucie; Coastal Martin; Inland Indian River; Inland St. Lucie; Inland Martin",
+      "area": "Hardee; Highlands; DeSoto; Coastal Sarasota; Coastal Charlotte; Coastal Lee; Inland Sarasota; Inland Charlotte; Inland Lee",
       "states": [
         "FL"
       ],
-      "headline": "Flood Watch issued December 14 at 1:46AM EST until December 15 at 7:00PM EST by NWS Melbourne FL",
-      "sender": "NWS Melbourne FL",
-      "effective": "2026-12-14T01:46:00-05:00",
+      "headline": "Flood Watch issued December 14 at 1:32AM EST until December 15 at 7:00PM EST by NWS Tampa Bay Ruskin FL",
+      "sender": "NWS Tampa Bay Ruskin FL",
+      "effective": "2026-12-14T01:32:00-05:00",
       "expires": "2026-12-15T19:00:00-05:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of east central Florida, including the following areas, Indian River, Martin, Saint Lucie, and Okeechobee.  * WHEN...From this evening through Tuesday evening.  * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.ec6741ddcaa9c75482fcdd62a6856dd0d7797432.003.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Inland Volusia; Northern Lake County; Orange; Seminole; Coastal Volusia; Southern Lake County; Inland Northern Brevard; Mainland Northern Brevard; Northern Brev...",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Watch issued December 14 at 1:46AM EST until December 15 at 7:00PM EST by NWS Melbourne FL",
-      "sender": "NWS Melbourne FL",
-      "effective": "2026-12-14T01:46:00-05:00",
-      "expires": "2026-12-15T19:00:00-05:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of east central Florida, including the following areas, Volusia, Brevard, Lake, Orange, and Seminole.  * WHEN...Through Tuesday evening.  * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and..."
+      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...Portions of southwest and west central Florida, including the following areas, in southwest Florida, Coastal Charlotte, Coastal Lee, Inland Charlotte and Inland Lee. In west central Florida, Coastal Sarasota, DeSoto, Hardee, Highlands and Inland Sarasota...."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.edd22be27492497cd1ccaea5097a636c51e13a16.001.1",
@@ -2052,6 +1827,232 @@
       "effective": "2026-12-14T01:32:00-05:00",
       "expires": "2026-12-15T19:00:00-05:00",
       "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of west central Florida, including the following areas, Coastal Manatee, Inland Manatee and Polk.  * WHEN...Through Tuesday evening.  * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.c023797fe73b48e98521de96a74dc53a8c863f1b.001.1",
+      "event": "Special Weather Statement",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "certainty": "Observed",
+      "area": "Northern Fairfield; Northern New Haven; Northern Middlesex; Northern New London; Southern Fairfield; Southern New Haven; Southern Middlesex; Southern New London...",
+      "states": [
+        "CT",
+        "NY"
+      ],
+      "headline": "Special Weather Statement issued December 15 at 11:33AM EST by NWS Upton NY",
+      "sender": "NWS Upton NY",
+      "effective": "2026-12-15T11:33:00-05:00",
+      "expires": "2026-12-15T14:00:00-05:00",
+      "summary": "Fog remains across much of Long Island and Southern Connecticut as well as Southern Westchester NY. There will be patches of dense fog with visibilities reduced to around a quarter mile or less.  Motorists traveling into early this afternoon should exercise caution and be prepared for rapid changes in visibility. Use your low beams, and..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.2752fe8dd57ec1f67a726786781c7c1c18dacd22.001.1",
+      "event": "Winter Weather Advisory",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Cuyahoga; Lake; Geauga",
+      "states": [
+        "OH"
+      ],
+      "headline": "Winter Weather Advisory issued December 15 at 11:26AM EST until December 16 at 1:00PM EST by NWS Cleveland OH",
+      "sender": "NWS Cleveland OH",
+      "effective": "2026-12-15T11:26:00-05:00",
+      "expires": "2026-12-15T21:30:00-05:00",
+      "summary": "* WHAT...Lake effect snow expected. Total snow accumulations between 3 and 6 inches, mainly south of Interstate 90 and east of Interstate 271.  * WHERE...Cuyahoga, Geauga, and Lake Counties.  * WHEN...From 4 PM this afternoon to 1 PM EST Wednesday.  * IMPACTS...Plan on slippery road conditions with slower travel likely. The hazardous..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d2be96ef637c48ecfe8d63ad21dabdff032f308d.001.2",
+      "event": "Gale Warning",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "East Entrance U.S. Waters Strait Of Juan De Fuca",
+      "states": [
+        "PZ"
+      ],
+      "headline": "Gale Warning issued December 15 at 8:14AM PST until December 16 at 6:00PM PST by NWS Seattle WA",
+      "sender": "NWS Seattle WA",
+      "effective": "2026-12-15T08:14:00-08:00",
+      "expires": "2026-12-15T16:15:00-08:00",
+      "summary": "* WHAT...For the first Gale Warning, west winds 20 to 30 kt with gusts to 35 kt. For the second Gale Warning, southeast winds 20 to 30 kt with gusts to 35 kt.  * WHERE...East Entrance U. S. Waters Strait Of Juan De Fuca.  * WHEN...For the first Gale Warning, until 1 PM PST this afternoon. For the second Gale Warning, from 8 AM to 6 PM..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d2be96ef637c48ecfe8d63ad21dabdff032f308d.003.2",
+      "event": "Gale Warning",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Coastal Waters From Cape Flattery To James Island 10 To 60 Nm; Waters From James Island To Point Grenville 10 To 60 Nm; Coastal Waters From Point Grenville To C...",
+      "states": [
+        "PZ"
+      ],
+      "headline": "Gale Warning issued December 15 at 8:14AM PST until December 16 at 1:00PM PST by NWS Seattle WA",
+      "sender": "NWS Seattle WA",
+      "effective": "2026-12-15T08:14:00-08:00",
+      "expires": "2026-12-15T16:15:00-08:00",
+      "summary": "* WHAT...For the Small Craft Advisory, south winds 20 to 30 kt and seas 12 to 17 ft. For the Gale Warning, south winds 25 to 30 kt with gusts to 40 kt and seas 10 to 14 ft.  * WHERE...Coastal Waters from Cape Flattery to Cape Shoalwater 10 to 60 nm.  * WHEN...For the Small Craft Advisory, until 4 AM PST Wednesday. For the Gale Warning,..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d2be96ef637c48ecfe8d63ad21dabdff032f308d.001.1",
+      "event": "Gale Warning",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "East Entrance U.S. Waters Strait Of Juan De Fuca",
+      "states": [
+        "PZ"
+      ],
+      "headline": "Gale Warning issued December 15 at 8:14AM PST until December 15 at 1:00PM PST by NWS Seattle WA",
+      "sender": "NWS Seattle WA",
+      "effective": "2026-12-15T08:14:00-08:00",
+      "expires": "2026-12-15T16:15:00-08:00",
+      "summary": "* WHAT...For the first Gale Warning, west winds 20 to 30 kt with gusts to 35 kt. For the second Gale Warning, southeast winds 20 to 30 kt with gusts to 35 kt.  * WHERE...East Entrance U. S. Waters Strait Of Juan De Fuca.  * WHEN...For the first Gale Warning, until 1 PM PST this afternoon. For the second Gale Warning, from 8 AM to 6 PM..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d2be96ef637c48ecfe8d63ad21dabdff032f308d.002.1",
+      "event": "Gale Warning",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Central U.S. Waters Strait Of Juan De Fuca",
+      "states": [
+        "PZ"
+      ],
+      "headline": "Gale Warning issued December 15 at 8:14AM PST until December 15 at 1:00PM PST by NWS Seattle WA",
+      "sender": "NWS Seattle WA",
+      "effective": "2026-12-15T08:14:00-08:00",
+      "expires": "2026-12-15T13:00:00-08:00",
+      "summary": "* WHAT...West winds 20 to 30 kt with gusts up to 40 kt.  * WHERE...Central U. S. Waters Strait Of Juan De Fuca.  * WHEN...Until 1 PM PST this afternoon.  * IMPACTS...Strong winds will cause hazardous seas which could capsize or damage vessels and reduce visibility."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.86fc5193db7b4ec8171994a1761509ba00365d90.001.1",
+      "event": "Special Weather Statement",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "certainty": "Observed",
+      "area": "Boise Mountains; Upper Treasure Valley; Southwest Highlands; Western Magic Valley",
+      "states": [
+        "ID"
+      ],
+      "headline": "Special Weather Statement issued December 15 at 9:11AM MST by NWS Boise ID",
+      "sender": "NWS Boise ID",
+      "effective": "2026-12-15T09:11:00-07:00",
+      "expires": "2026-12-15T10:00:00-07:00",
+      "summary": "At 910 AM MST, Doppler radar was tracking gusts along a cold front extending from 6 miles northwest of Gooding to Hinton Reservoir. Movement was east at 50 mph.  HAZARD...Wind gusts up to 40 mph. Snowfall reducing visibility to less than 1 mile.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.195e7b812474f43f2c645a9839c82bb28f0946cf.001.1",
+      "event": "Winter Weather Advisory",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Central Brooks Range",
+      "states": [
+        "AK"
+      ],
+      "headline": "Winter Weather Advisory issued December 15 at 6:55AM AKST until December 15 at 6:00PM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2026-12-15T06:55:00-09:00",
+      "expires": "2026-12-15T16:00:00-09:00",
+      "summary": "* WHAT...Blowing snow. Snow accumulations up to two inches. Northeasterly winds may continue to gust up to 30 mph through the passes.  * WHERE...Central Brooks Range.  * WHEN...Until 6 PM AKST this evening.  * IMPACTS...Travel may be impacted. Areas of falling snow and blowing snow could reduce visibility to 1/2 mile or less at times."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.197ec018ad03bc64ea79dd4c71e32df27de165dd.001.1",
+      "event": "Winter Weather Advisory",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Southeast Nicholas; Southeast Webster; Northwest Pocahontas; Northwest Randolph; Southeast Randolph",
+      "states": [
+        "WV"
+      ],
+      "headline": "Winter Weather Advisory issued December 15 at 10:30AM EST until December 16 at 1:00PM EST by NWS Charleston WV",
+      "sender": "NWS Charleston WV",
+      "effective": "2026-12-15T10:30:00-05:00",
+      "expires": "2026-12-15T18:30:00-05:00",
+      "summary": "* WHAT...Snow expected. Total snow accumulations of 2 to 4 inches. A glaze of ice will be possible on the ridgetops late tonight as the transition to snow occurs. Winds gusting as high as 40 mph on the ridgetops.  * WHERE...Northwest Pocahontas, Northwest Randolph, Southeast Randolph, Southeast Webster, and Southeast Nicholas Counties. ..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.eb60ea2b2410f513363843fde5351ae7a40b19aa.004.1",
+      "event": "Winter Weather Advisory",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Little Belt and Highwood Mountains",
+      "states": [
+        "MT"
+      ],
+      "headline": "Winter Weather Advisory issued December 15 at 8:26AM MST until December 16 at 2:00AM MST by NWS Great Falls MT",
+      "sender": "NWS Great Falls MT",
+      "effective": "2026-12-15T08:26:00-07:00",
+      "expires": "2026-12-15T23:30:00-07:00",
+      "summary": "* WHAT...Snow expected. Total snow accumulations between 4 to 7 inches on Kings Hill Pass. Winds gusting as high as 50 mph.  * WHERE...Little Belt and Highwood Mountains.  * WHEN...Until 2 AM MST Wednesday.  * IMPACTS...Plan on slippery road conditions. There will be periods of significantly reduced visibility Tuesday afternoon.  *..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.eb60ea2b2410f513363843fde5351ae7a40b19aa.001.1",
+      "event": "Winter Weather Advisory",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Big Belt, Bridger and Castle Mountains",
+      "states": [
+        "MT"
+      ],
+      "headline": "Winter Weather Advisory issued December 15 at 8:26AM MST until December 16 at 2:00AM MST by NWS Great Falls MT",
+      "sender": "NWS Great Falls MT",
+      "effective": "2026-12-15T08:26:00-07:00",
+      "expires": "2026-12-15T23:30:00-07:00",
+      "summary": "* WHAT...Snow expected. Total snow accumulations between 4 and 7 inches. Winds gusting as high as 60 mph.  * WHERE...Big Belt, Bridger and Castle Mountains.  * WHEN...Until 2 AM MST Wednesday.  * IMPACTS...Plan on slippery road conditions. There will be periods of significantly reduced visibility Tuesday afternoon."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.eb60ea2b2410f513363843fde5351ae7a40b19aa.002.1",
+      "event": "Winter Weather Advisory",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Gallatin and Madison County Mountains and Centennial Mountains",
+      "states": [
+        "MT"
+      ],
+      "headline": "Winter Weather Advisory issued December 15 at 8:26AM MST until December 16 at 2:00AM MST by NWS Great Falls MT",
+      "sender": "NWS Great Falls MT",
+      "effective": "2026-12-15T08:26:00-07:00",
+      "expires": "2026-12-15T23:30:00-07:00",
+      "summary": "* WHAT...Snow expected. Total snow accumulations between 4 and 7 inches. Winds gusting as high as 45 mph.  * WHERE...Gallatin and Madison County Mountains and Centennial Mountains.  * WHEN...Until 2 AM MST Wednesday.  * IMPACTS...Plan on slippery road conditions. There will be periods of significantly reduced visibility Tuesday..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.eb60ea2b2410f513363843fde5351ae7a40b19aa.003.1",
+      "event": "Winter Weather Advisory",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "East Glacier Park Region; Southern Rocky Mountain Front; Northwest Beaverhead County",
+      "states": [
+        "MT"
+      ],
+      "headline": "Winter Weather Advisory issued December 15 at 8:26AM MST until December 15 at 8:00PM MST by NWS Great Falls MT",
+      "sender": "NWS Great Falls MT",
+      "effective": "2026-12-15T08:26:00-07:00",
+      "expires": "2026-12-15T20:00:00-07:00",
+      "summary": "* WHAT...Snow expected. Total snow accumulations between 2 and 4 inches. Winds gusting as high as 60 mph.  * WHERE...East Glacier Park Region Zone, and Southern Rocky Mountain Front and Northwest Beaverhead County.  * WHEN...Until 8 PM MST this evening.  * IMPACTS...Plan on slippery road conditions. There will be periods of significantly..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.41a88306b14792057377366d819ffc5eac5c5254.001.1",
+      "event": "Winter Weather Advisory",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Western Garrett; Western Grant; Western Pendleton",
+      "states": [
+        "MD",
+        "WV"
+      ],
+      "headline": "Winter Weather Advisory issued December 15 at 10:26AM EST until December 16 at 1:00PM EST by NWS Baltimore MD/Washington DC",
+      "sender": "NWS Baltimore MD/Washington DC",
+      "effective": "2026-12-15T10:26:00-05:00",
+      "expires": "2026-12-15T18:30:00-05:00",
+      "summary": "* WHAT...Snow expected. Total snow accumulations between 3 and 6 inches. Winds gusting as high as 35 mph.  * WHERE...In Maryland, Western Garrett County. In West Virginia, Western Grant and Western Pendleton Counties.  * WHEN...From 7 PM this evening to 1 PM EST Wednesday.  * IMPACTS...Plan on slippery road conditions. The hazardous..."
     }
   ]
 }
