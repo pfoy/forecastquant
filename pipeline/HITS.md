@@ -27,8 +27,9 @@ speed matters: the hits lane runs inside EVERY newsroom slot (AUTORUN step 2).
    (winter, severe, flood, heat/cold, quake, aurora, tropics, impacts, sky) Google Trends US (each run is appended to `.runs/trends_history.jsonl`; terms seen in the last 36h but no longer in
    the feed print as `earlier`), and Wikipedia's most-viewed weather/disaster articles. Clustered (xN =
    sources), scored on hit traits, marked new/maybe/COVERED against src/data/news.json.
-   - These are DEMAND signals only: never cite them. Build every hit on the official product (NWS forecast/AFD/
-     warning/PNS, SPC, NHC, USGS event page, SWPC, FEMA) and write our own service angle with the official number.
+   - Demand signals first. Build every hit on the official product when one exists (NWS forecast/AFD/
+     warning/PNS, SPC, NHC, USGS event page, SWPC, FEMA); otherwise two reputable outlets that agree (attributed by
+     name, per WRITER_BRIEF). Write our own service angle with the number.
 2. **Take 3-8 hit-shaped shots per slot** when the signals support them (0 only when nothing trends and nothing
    official is happening). Any desk counts. Pick hit-shaped `new` rows with an official product behind them.
    A trending weather topic with an official forecast IS a story: a big metro's snow/ice/cold/heat/wind forecast
@@ -44,10 +45,10 @@ speed matters: the hits lane runs inside EVERY newsroom slot (AUTORUN step 2).
    - Follow the cluster: when one of our stories surges or a topic is trending on several Discover sites, a second
      angle on it (the forecast became totals, the next city, the travel impact, the record) is a good shot.
    - Skip only: opinion, wishcasting with no official product at all (beyond CPC's 8-14 day outlook), foreign items
-     with no official or reputable source, celebrity/sports angles, and anything we already have (UPDATE instead).
+     with no reputable source, celebrity gossip (weather at a big game IS in), and anything we already have (UPDATE instead).
 3. Headline: MLQ rules (WRITER_BRIEF): sentence case, 55-75 chars, front-load the place or big name plus ONE
    number; the payoff in paragraph 1 (where, when, how much). Never clickbait: the number must be in the official
    source. Use `hitscan.py --faq "<term>"` for the questions people are typing and answer them in the story.
 4. **Follow-ups on our own live stories**: forecast became totals, warning upgraded, toll revised, aurora happened
-   (with an official photo/post): UPDATE the story (WRITER_BRIEF "Updates"). Zero is normal.
+   (with an official photo/post): UPDATE the story (WRITER_BRIEF "Updates"). Aim for 3-8 hit shots per slot.
 5. Log the hits picks in the slot's log line (`hits: ...`).

@@ -12,27 +12,36 @@ weekend: the same 6 slots run every day. Times are CET (owner's clock; ET = CET-
 | 21:07 | 15:07 | US Afternoon | Convection as it fires (SPC watches/MDs), NHC 4 p.m. ET advisories in season, FEMA declarations, afternoon hits |
 | 01:07 | 19:07 | US Evening   | Tornado/severe events and reports, tonight's aurora/sky (SWPC evening), West Coast storms, big quakes in the Americas |
 
-**Coverage, not a quota, but take the shots.** Triage everything new since the last slot and write every item that
-clears the bar, plus 3-8 hit-shaped shots from the hits desk when signals support them (owner 2026-12-14: "too
-cautious"). Zero is fine only when nothing is trending and nothing official is happening; never invent facts to fill. Quality beats volume (Google "scaled content" risk).
+**Volume, MLQ rotation style (owner 2026-12-15: "too cautious ... the other desks have a bit more volume").**
+Target **4-8 NEW stories per slot** (25-40 a day, like the sister desks), plus updates. Triage everything new since
+the last slot, write every item that clears the bar, and take 3-8 hit-shaped shots from the hits desk. Fewer than 4
+NEW needs a reason in the desk log (genuinely quiet news day). Never invent facts to fill; every number sourced.
 Rules for stories, desks and visuals: `pipeline/WRITER_BRIEF.md`; hits: `pipeline/HITS.md`.
 
 **One Claude newsroom.** Only one Claude session runs these slots. If ListAgents shows another Claude session
 holding ForecastQuant newsroom crons, message it to delete them. Another publisher has committed stories here
 ("news: publish N ForecastQuant stories"): never touch its files; read what it shipped (step 2) and never duplicate it.
 
-## Story bar
+## Story bar (loosened 2026-12-15 to the sister desks' bar)
 A primary source (NWS product, SPC/NHC/WPC/CPC product, USGS event page or volcano notice, SWPC alert/forecast,
-NCEI/Copernicus report, FEMA declaration, tsunami.gov message, a government's official toll) and at least one of:
-- a hazard affecting people now or within ~72 hours, with the official forecast or warning (where, when, how much);
-- an event that happened, with official numbers (totals, reports, magnitude/PAGER, Kp/G-scale, deaths, outages);
-- an official record, monthly/seasonal report, outlook or ENSO change;
-- a declaration, alert-level change or policy action that changes what people should do.
-- a trending weather topic (hits desk) with an official forecast or explanation behind it, including big-metro
-  forecast service pieces and "tonight" sky/aurora pieces.
-Out of scope: forecasts nobody is searching for with nothing unusual in them, raw count round-ups ("NWS has 655
-alerts") with no hazard behind them, remote-ocean M4-5 quakes with no impact, wishcasting with no official product,
-foreign items with no reachable official or reputable source.
+NCEI/Copernicus report, FEMA declaration, tsunami.gov message, a government's official toll, a utility outage map,
+a DOT/airport/school-district notice) **or two reputable outlets that agree** (attribute by name: "according to
+AP and Reuters"), and at least one of:
+- a hazard affecting people now or within ~72 hours, with the forecast or warning (where, when, how much);
+- an event that happened, with numbers (totals, reports, magnitude, Kp/G-scale, deaths, outages, flights cancelled);
+- a record, monthly/seasonal report, outlook or ENSO change;
+- a declaration, alert-level change, closure or policy action that changes what people should do;
+- a trending weather/space topic (hits desk) with a forecast or explanation behind it: big-metro forecast service
+  pieces, "tonight" sky/aurora/meteor pieces, viral weather video or photo explained, weather at a big game/event;
+- global disasters with reputable reporting: any quake M5.5+ near people or M6.5+ anywhere, deadly floods, cyclones,
+  volcano eruptions, heat/cold deaths, wildfires, worldwide (not only the US).
+**One storm, several angles.** A big storm gets separate stories when each angle has its own searchers and its own
+numbers: snow totals, travel (flights/roads), power outages, school closures, a city's first snow/record, the next
+system. Updates to the main story still happen; don't fold every angle into one long page.
+"Not reachable on a primary source" is not by itself a reason to skip: two reputable outlets that agree clear the
+bar (say who reported it). Out of scope: forecasts nobody is searching for with nothing unusual in them, raw count
+round-ups ("NWS has 655 alerts"), remote-ocean M4-5 quakes, wishcasting with no forecast behind it, single-source
+rumors, opinion.
 
 ## Steps
 1. **Tree.** `cd /Users/peterfoy/code/forecastquant && git status --short`; only ever stage your own files.
@@ -46,7 +55,8 @@ foreign items with no reachable official or reputable source.
    - `tail -8 pipeline/desk_log.md` (what earlier slots did and skipped; skipped leads get a second look) and
      `git log --since="8 hours ago" --format="%h %s" -- src/data/news.json` (what any publisher shipped).
 3. **Triage.** Official layer first, then hits, then outlets as demand. Pick every NEW and UPDATE that clears the
-   bar (no cap; > 6 items means more writer agents). One storm = one story (plus updates), not one per city.
+   bar (no cap; aim 4-8 NEW; > 6 items means more writer agents, 1-2 items each). Big storms: one story per angle
+   with its own searchers (see "One storm, several angles"); never two pages on the same angle.
    Scheduled releases not out yet: one line in `pipeline/carryover.txt` (`YYYY-MM-DD HH:MM ET | event | angle`);
    never "write after release". When it lands, the next slot writes it and deletes the line.
 4. **Write.** General-purpose writer agents in parallel, 1-3 items each, prompt: "Read and follow

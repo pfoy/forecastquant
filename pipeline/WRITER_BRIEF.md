@@ -32,6 +32,9 @@ is Weather Impacts). A new desk needs the owner's approval.
   SWPC alert/forecast; the NCEI report for that month; the Copernicus bulletin; the FEMA declaration page. Never a
   homepage like `https://www.weather.gov/` or a raw feed alone. Never news.google.com redirects.
 - One independent outlet is fine as a second source (casualties abroad, damage reports, quotes from officials).
+- **No official page? Two reputable outlets that agree clear the bar** (AP, Reuters, BBC, NYT/WaPo/WSJ, major local
+  TV/papers): attribute every outlet-sourced fact by name ("according to AP and WRAL") and link the exact articles.
+  Use this for pileups, deaths, closures, outages, foreign disasters. Prefer the official product whenever one exists.
   Death and injury tolls abroad: cite the government or state media figure via a reputable outlet, attribute it
   ("state broadcaster CCTV said"), and give the time it was reported.
 - Your training data predates these events: never fill gaps from memory. If a page blocks you (403/401/429), do not
