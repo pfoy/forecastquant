@@ -1,21 +1,17 @@
 # ForecastQuant newsroom slot (adapted 2026-12-14 from DollarQuant/AerospaceQuant AUTORUN.md, MLQ-style rotation)
 
-Each run is one slot. The cron prompt names it; if not, use the latest slot at or before now. Weather has no
-weekend: the same 6 slots run every day. Times are CET (owner's clock; ET = CET-6 until March 8, 2027).
-
-| CET   | ET    | Label        | Focus (every slot still runs the full official layer + hits desk) |
-|-------|-------|--------------|------|
-| 07:07 | 01:07 | Overnight    | Global quakes/tsunami/eruptions, West Pacific/Indian Ocean cyclones (JTWC), Europe storms, SWPC overnight, US evening storm reports (SPC) |
-| 11:07 | 05:07 | US Dawn      | **Discover morning push**: today's US hazards (SPC 06Z Day 1, NWS warnings/watches, WPC snow), overnight totals, school/travel impacts |
-| 14:07 | 08:07 | US Morning   | SPC 13Z outlook, NWS morning AFDs and PNS totals, FEMA, utility outages; climate releases due today (see carryover) |
-| 17:37 | 11:37 | US Midday    | NCEI monthly reports (11:00 ET), CPC outlooks/ENSO (Thu), Copernicus, NOAA releases; SWPC; updates on morning stories |
-| 21:07 | 15:07 | US Afternoon | Convection as it fires (SPC watches/MDs), NHC 4 p.m. ET advisories in season, FEMA declarations, afternoon hits |
-| 01:07 | 19:07 | US Evening   | Tornado/severe events and reports, tonight's aurora/sky (SWPC evening), West Coast storms, big quakes in the Americas |
+Each run is one slot of the desk rotation in `pipeline/desks/rotation.json` (MLQ-style hourly rotation since
+2026-12-15, same shape as CrudeQuant/PolicyQuant). The cron prompt names the slot (time, label, desks). If it does
+not: Mon-Fri the latest `weekday_slots` time at or before now, Sat/Sun the latest `weekend_slots` time. Times are CET
+(ET = CET-6 until March 8, 2027). **FULL** slots (07:07, 11:07, 14:07, 17:37, 21:07, 01:07) sweep every desk, do
+backlog covers and refresh carryover; **pair** slots sweep their two desks' official sources plus the whole hits desk
+(hits are always in) and only do covers for their own new stories. Each slot's `why` in rotation.json says what
+usually lands then. Pair slots are short: a quiet pair slot with 0-2 stories is fine; FULL slots aim for 4-8.
 
 **Volume, MLQ rotation style (owner 2026-12-15: "too cautious ... the other desks have a bit more volume").**
-Target **4-8 NEW stories per slot** (25-40 a day, like the sister desks), plus updates. Triage everything new since
+Target **25-40 NEW stories a day** across the rotation (sister desks: 15-45), 4-8 per FULL slot, plus updates. Triage everything new since
 the last slot, write every item that clears the bar, and take 3-8 hit-shaped shots from the hits desk. Fewer than 4
-NEW needs a reason in the desk log (genuinely quiet news day). Never invent facts to fill; every number sourced.
+NEW in a FULL slot needs a reason in the desk log (genuinely quiet news day). Never invent facts to fill; every number sourced.
 Rules for stories, desks and visuals: `pipeline/WRITER_BRIEF.md`; hits: `pipeline/HITS.md`.
 
 **One Claude newsroom.** Only one Claude session runs these slots. If ListAgents shows another Claude session
@@ -49,7 +45,7 @@ rumors, opinion.
 2. **Gather** (all required):
    - `python3 scripts/fetch_data.py` (refreshes alerts, quakes, space weather, cities). If a feed fails, keep the
      old file (`git checkout src/data/<file>.json`) and say so.
-   - `python3 pipeline/desk_scan.py $W --hours <since last slot, 3-8>`: official layer + outlets + carryover. Read
+   - `python3 pipeline/desk_scan.py $W --hours <since last slot + 1, 2-8>`: official layer + outlets + carryover. Read
      the `== health:` line; report any `error`, never work around a block.
    - `python3 pipeline/hitscan.py $W --hours <same>` and follow `pipeline/HITS.md`.
    - `tail -8 pipeline/desk_log.md` (what earlier slots did and skipped; skipped leads get a second look) and
@@ -65,8 +61,8 @@ rumors, opinion.
    patch only with `python3 pipeline/news_upsert.py <file>`. Do not build, commit or deploy. Never open Chrome
    (the desk makes Gemini covers); never work around a 403." Writers re-check news.json titles right before writing.
 4b. **Gemini covers (owner 2026-12-15, same as AerospaceQuant/RatesQuant).** `python3 pipeline/news_covers.py --todo`
-   lists stories with no cover or only a generic "File photo" one; do the NEW/UPDATED stories of this slot (plus up
-   to 3 older ones from the list per slot until it is empty). Load the Chrome tools (one ToolSearch), open a NEW tab
+   lists stories with no cover or only a generic "File photo" one; do the NEW/UPDATED stories of this slot (plus, in FULL
+   slots only, up to 3 older ones from the list until it is empty). Load the Chrome tools (one ToolSearch), open a NEW tab
    at gemini.google.com and check the signed-in account (`[aria-label*="Google Account"]`): peter.foy5 Google
    account first, peter@mlq.ai as backup, **never a dealroom.co account** (if only that is signed in, stop and ask in
    chat). One prompt per image, "Generate an image: <imagePrompt>" (landscape 16:9). Reject any result with text,
@@ -95,7 +91,8 @@ rumors, opinion.
 9. **Log.** Append to `pipeline/desk_log.md`:
    `- YYYY-MM-DD HH:MM CET <label> | published N: <slugs> | updated M: <slugs> | hits: <picks> | skipped: <reasons> | health: <line>`.
 10. **Report** in short plain words: slot, stories (headline, desk, visual), updates, hits picks, dropped and why, health.
-11. **Top up the schedule.** CronList. Every slot in the next 24 hours must have a one-shot cron (`recurring: false`)
-    with prompt `ForecastQuant newsroom slot <HH:MM CET> <label>: read
+11. **Top up the schedule.** CronList. Every slot in `pipeline/desks/rotation.json` in the next 24 hours
+    (weekday_slots Mon-Fri, weekend_slots Sat/Sun, by the CET date of the slot) must have a one-shot cron
+    (`recurring: false`) with prompt `ForecastQuant newsroom slot <HH:MM CET> <label>: read
     /Users/peterfoy/code/forecastquant/pipeline/AUTORUN.md and follow it exactly.` Create missing ones. No recurring
     crons. Questions for the owner go in plain chat text, never a pop-up dialog (it blocks scheduled jobs).
