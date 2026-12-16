@@ -7,6 +7,10 @@ not: Mon-Fri the latest `weekday_slots` time at or before now, Sat/Sun the lates
 backlog covers and refresh carryover; **pair** slots sweep their two desks' official sources plus the whole hits desk
 (hits are always in) and only do covers for their own new stories. Each slot's `why` in rotation.json says what
 usually lands then. Pair slots are short: a quiet pair slot with 0-2 stories is fine; FULL slots aim for 4-8.
+**HITS** slots (label `HITS`, MLQ.ai hits desk style since 2026-12-16; weekdays 11:52, 14:52, 18:37, 20:17,
+22:12, 00:07, 02:07; weekends 11:22, 15:22, 19:52, 22:52, 02:22) are dedicated Hits Desk runs: follow
+`pipeline/HITS.md` "Hits desk slots" (signals first, any desk, 4-8 hit-shaped NEW, own log `pipeline/hits_log.md`)
+instead of steps 2-4 below; steps 1 and 4b-11 are the same.
 
 **Volume, MLQ rotation style (owner 2026-12-15: "too cautious ... the other desks have a bit more volume").**
 Target **25-40 NEW stories a day** across the rotation (sister desks: 15-45), 4-8 per FULL slot, plus updates. Triage everything new since

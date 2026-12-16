@@ -52,3 +52,37 @@ speed matters: the hits lane runs inside EVERY newsroom slot (AUTORUN step 2).
 4. **Follow-ups on our own live stories**: forecast became totals, warning upgraded, toll revised, aurora happened
    (with an official photo/post): UPDATE the story (WRITER_BRIEF "Updates"). Aim for 3-8 hit shots per slot.
 5. Log the hits picks in the slot's log line (`hits: ...`).
+
+## Hits desk slots (MLQ.ai hits desk style, owner 2026-12-16: "add mlq hits desk style to rotation")
+Besides the hits lane inside every slot, the rotation has dedicated **HITS** slots (label `HITS` in rotation.json:
+weekdays 11:52, 14:52, 18:37, 20:17, 22:12, 00:07, 02:07 CET; weekends 11:22, 15:22, 19:52, 22:52, 02:22), the same
+job as MLQ.ai's hits desk (blockdecode `.claude/skills/newsroom-batch/desks/hits/DESK.md`, every 2h beside its
+rotation). KPI = **hits per week** (stories with real Discover traction), not story count. Zero stories is a valid run.
+Signals set the agenda here, unlike the rotation, which starts from the official layer.
+
+Run (AUTORUN steps 1, 4b-11 as usual; steps 2-4 become):
+1. `W=.runs/$(date +%m%d-%H%M)-hits`. `python3 scripts/fetch_data.py` (rerun on a 503/timeout).
+2. **Signals first.** `python3 pipeline/hitscan.py $W --hours <since the last HITS run, 6-10>`; read every cluster
+   with score >= 3 plus Trends (`earlier` terms too). `tail -3 pipeline/hits_log.md`, `tail -4 pipeline/desk_log.md` and
+   `git log --since="6 hours ago" --format="%h %s" -- src/data/news.json`: leave breaking items the rotation is
+   clearly on to the rotation; never duplicate a story (`maybe`/`COVERED` rows: open the matched story first).
+   Demand only: never cite hit sites; write from the official product (or two reputable outlets that agree).
+3. **Pick 4-8 hit-shaped NEW stories, any desk** (the "What a weather hit looks like" traits: a place readers
+   know or an everyday stake, ONE striking official number, surprise/stakes). Check every premise against the primary
+   source before assigning: a resurfaced old video/event is not new (2026-12-16: Camarillo "flooding" was Dec 1).
+   **Follow the cluster**: when Discover sites push a topic, a second angle with its own searchers (next city,
+   totals, travel, record, "can I see it tonight") is a good shot. **Follow-ups** on our own stories: selective,
+   0 is the norm; only with a hard new fact (new official number/warning/toll), never reaction filler.
+   Service angles with the number (how much snow <metro> gets and when; where the aurora may be seen tonight;
+   flights cancelled; customers out) are the proven shape.
+4. **Writers**: 2-4 general-purpose agents, 1-2 stories each, AUTORUN step 4 prompt plus: "Hits desk story:
+   55-75 char headline front-loading the place/big name + ONE official number; payoff (where, when, how much) in
+   paragraph 1; one-subject high-contrast cover prompt; REJECT and report if news.json already covers it or the
+   premise fails." Hard time limit 20-25 minutes each.
+5. Then AUTORUN 4b-8 (covers for every new story, QA, stamp, build, commit `newsroom: HITS <date time> CET (N new,
+   M updated)`, deploy, curl).
+6. **Log** one line to `pipeline/hits_log.md`:
+   `- YYYY-MM-DD HH:MM CET HITS | published N: <slugs> | updated M | signals: <top clusters/trends used> | rejected: <reasons> | health: <line>`
+   and the usual line in `pipeline/desk_log.md` (label HITS). Weekly (Monday's first HITS run): note hits per week
+   from Search Console/Discover if the owner shares numbers, else story count per run.
+7. AUTORUN 10-11 (report; top up crons, HITS slots included).

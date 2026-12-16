@@ -1,41 +1,270 @@
 {
- "_doc": "ForecastQuant desk rotation (MLQ-style since 2026-12-15, owner: 'too cautious ... the other desks have a bit more volume'; we shipped 4 on Dec 15 vs CrudeQuant 14, HealthcareQuant 36, PolicyQuant 31). Times CET (ET = CET-6 until 2027-03-08). FULL slots run every desk; pair slots run the two named desks plus the hits desk (hits are always in). Weather has weekends: 'weekend_slots' run Sat/Sun. One-shot crons in the single Claude newsroom session, topped up 24h ahead at the end of every slot (AUTORUN step 11).",
- "desks": {
-  "severe": "Severe Weather: tornadoes, severe storms, winter storms, floods, heat, fire weather (NWS, SPC, WPC)",
-  "tropics": "Hurricanes & Tropics: NHC/JTWC/RSMC cyclones worldwide, surge, marine hazards, big surf",
-  "quakes": "Earthquakes & Volcanoes: USGS significant quakes worldwide, tsunami messages, HVO/AVO/GVP eruptions",
-  "space": "Space Weather & Skywatch: SWPC storms, aurora tonight, flares, meteor showers, moon, eclipses, launches weather",
-  "climate": "Climate & Outlooks: CPC/ENSO, NCEI/Copernicus reports, records, drought, snowpack, seasonal",
-  "impacts": "Weather Impacts: outages, flights/roads, school closures, deaths, FEMA, damage, insurance, energy demand, game weather"
- },
- "weekday_slots": {
-  "07:07": {"label": "FULL:overnight", "desks": "all", "why": "01:07 ET: global quakes/eruptions, JTWC/RSMC, Europe storms, SPC overnight reports, SWPC"},
-  "08:37": {"label": "quakes+space", "desks": ["quakes", "space"], "why": "Asia/Europe quakes, volcano notices, overnight aurora/flares"},
-  "09:37": {"label": "tropics+impacts", "desks": ["tropics", "impacts"], "why": "Europe/Asia storm impacts, cyclones, overnight US damage"},
-  "10:07": {"label": "climate+severe", "desks": ["climate", "severe"], "why": "Copernicus/ECMWF/Met Office, US overnight warnings"},
-  "11:07": {"label": "FULL:us-dawn", "desks": "all", "why": "05:07 ET Discover morning push: SPC 06Z Day 1, NWS warnings, WPC snow, overnight totals"},
-  "12:37": {"label": "severe+impacts", "desks": ["severe", "impacts"], "why": "06:37 ET: school closings, commute, overnight PNS totals, outages"},
-  "13:37": {"label": "quakes+space", "desks": ["quakes", "space"], "why": "07:37 ET: overnight Americas quakes, SWPC 12Z forecast"},
-  "14:07": {"label": "FULL:us-morning", "desks": "all", "why": "08:07 ET: SPC 13Z, morning AFDs, FEMA, flights"},
-  "15:37": {"label": "severe+impacts", "desks": ["severe", "impacts"], "why": "09:37 ET: totals, travel, outages, local TV hits"},
-  "16:37": {"label": "climate+tropics", "desks": ["climate", "tropics"], "why": "10:37 ET: NOAA/NASA releases, NHC/JTWC, records"},
-  "17:37": {"label": "FULL:us-midday", "desks": "all", "why": "11:37 ET: NCEI 11:00 ET, CPC (Thu ENSO), SWPC, morning story updates"},
-  "18:37": {"label": "severe+impacts", "desks": ["severe", "impacts"], "why": "12:37 ET: SPC 1630Z, warnings, midday hits"},
-  "19:37": {"label": "space+quakes", "desks": ["space", "quakes"], "why": "13:37 ET: tonight's aurora/sky, Americas quakes, HVO"},
-  "21:07": {"label": "FULL:us-afternoon", "desks": "all", "why": "15:07 ET: convection, SPC watches/MDs, NHC 4pm, FEMA, CPC 6-10/8-14 (15:00 ET)"},
-  "23:07": {"label": "severe+impacts", "desks": ["severe", "impacts"], "why": "17:07 ET: evening commute, closures announced for tomorrow, storm reports"},
-  "01:07": {"label": "FULL:us-evening", "desks": "all", "why": "19:07 ET: severe reports, tonight's sky, West Coast storms, Americas quakes"},
-  "03:37": {"label": "severe+space", "desks": ["severe", "space"], "why": "21:37 ET: late warnings, West Coast, aurora tonight, prime-time hits"}
- },
- "weekend_slots": {
-  "07:07": {"label": "FULL:overnight", "desks": "all", "why": "Global overnight, SPC overnight reports"},
-  "10:07": {"label": "quakes+space", "desks": ["quakes", "space"], "why": "Asia/Europe quakes, aurora"},
-  "12:37": {"label": "severe+impacts", "desks": ["severe", "impacts"], "why": "US morning hazards, travel"},
-  "14:07": {"label": "FULL:us-morning", "desks": "all", "why": "US morning, SPC 13Z"},
-  "16:37": {"label": "severe+impacts", "desks": ["severe", "impacts"], "why": "Weekend games/events weather, totals"},
-  "18:37": {"label": "FULL:us-midday", "desks": "all", "why": "US midday, SPC 1630Z, hits"},
-  "21:07": {"label": "tropics+severe", "desks": ["tropics", "severe"], "why": "Afternoon convection, cyclones, CPC"},
-  "01:07": {"label": "FULL:us-evening", "desks": "all", "why": "Evening reports, sky tonight, West Coast"},
-  "03:37": {"label": "space+quakes", "desks": ["space", "quakes"], "why": "Late quakes, aurora"}
- }
+  "_doc": "ForecastQuant desk rotation (MLQ-style since 2026-12-15, owner: 'too cautious ... the other desks have a bit more volume'; we shipped 4 on Dec 15 vs CrudeQuant 14, HealthcareQuant 36, PolicyQuant 31). Times CET (ET = CET-6 until 2027-03-08). FULL slots run every desk; pair slots run the two named desks plus the hits desk (hits are always in). Weather has weekends: 'weekend_slots' run Sat/Sun. One-shot crons in the single Claude newsroom session, topped up 24h ahead at the end of every slot (AUTORUN step 11). HITS slots (owner 2026-12-16: 'add mlq hits desk style to rotation'): dedicated Hits Desk runs every ~2-3h through the US day, modelled on MLQ.ai's hits desk (desks/hits/DESK.md there, cron 7 9-23/2): signals set the agenda, any desk, 4-8 hit-shaped NEW per run, own log pipeline/hits_log.md, KPI = hits per week. Run per pipeline/HITS.md 'Hits desk slots'. Placed in the gaps between rotation slots so one session runs them in turn.",
+  "desks": {
+    "severe": "Severe Weather: tornadoes, severe storms, winter storms, floods, heat, fire weather (NWS, SPC, WPC)",
+    "tropics": "Hurricanes & Tropics: NHC/JTWC/RSMC cyclones worldwide, surge, marine hazards, big surf",
+    "quakes": "Earthquakes & Volcanoes: USGS significant quakes worldwide, tsunami messages, HVO/AVO/GVP eruptions",
+    "space": "Space Weather & Skywatch: SWPC storms, aurora tonight, flares, meteor showers, moon, eclipses, launches weather",
+    "climate": "Climate & Outlooks: CPC/ENSO, NCEI/Copernicus reports, records, drought, snowpack, seasonal",
+    "impacts": "Weather Impacts: outages, flights/roads, school closures, deaths, FEMA, damage, insurance, energy demand, game weather",
+    "hits": "Hits Desk (MLQ style): whatever weather/quake/space topic is trending on Discover sites, Google News and Trends right now, any desk, built on the official product"
+  },
+  "weekday_slots": {
+    "00:07": {
+      "label": "HITS",
+      "desks": [
+        "hits"
+      ],
+      "why": "18:07 ET: US evening trends, tomorrow's forecasts people search tonight"
+    },
+    "01:07": {
+      "label": "FULL:us-evening",
+      "desks": "all",
+      "why": "19:07 ET: severe reports, tonight's sky, West Coast storms, Americas quakes"
+    },
+    "02:07": {
+      "label": "HITS",
+      "desks": [
+        "hits"
+      ],
+      "why": "20:07 ET: late US evening trends, overnight storms"
+    },
+    "03:37": {
+      "label": "severe+space",
+      "desks": [
+        "severe",
+        "space"
+      ],
+      "why": "21:37 ET: late warnings, West Coast, aurora tonight, prime-time hits"
+    },
+    "07:07": {
+      "label": "FULL:overnight",
+      "desks": "all",
+      "why": "01:07 ET: global quakes/eruptions, JTWC/RSMC, Europe storms, SPC overnight reports, SWPC"
+    },
+    "08:37": {
+      "label": "quakes+space",
+      "desks": [
+        "quakes",
+        "space"
+      ],
+      "why": "Asia/Europe quakes, volcano notices, overnight aurora/flares"
+    },
+    "09:37": {
+      "label": "tropics+impacts",
+      "desks": [
+        "tropics",
+        "impacts"
+      ],
+      "why": "Europe/Asia storm impacts, cyclones, overnight US damage"
+    },
+    "10:07": {
+      "label": "climate+severe",
+      "desks": [
+        "climate",
+        "severe"
+      ],
+      "why": "Copernicus/ECMWF/Met Office, US overnight warnings"
+    },
+    "11:07": {
+      "label": "FULL:us-dawn",
+      "desks": "all",
+      "why": "05:07 ET Discover morning push: SPC 06Z Day 1, NWS warnings, WPC snow, overnight totals"
+    },
+    "11:52": {
+      "label": "HITS",
+      "desks": [
+        "hits"
+      ],
+      "why": "05:52 ET: before the US morning Discover push; overnight trends, big-metro forecasts"
+    },
+    "12:37": {
+      "label": "severe+impacts",
+      "desks": [
+        "severe",
+        "impacts"
+      ],
+      "why": "06:37 ET: school closings, commute, overnight PNS totals, outages"
+    },
+    "13:37": {
+      "label": "quakes+space",
+      "desks": [
+        "quakes",
+        "space"
+      ],
+      "why": "07:37 ET: overnight Americas quakes, SWPC 12Z forecast"
+    },
+    "14:07": {
+      "label": "FULL:us-morning",
+      "desks": "all",
+      "why": "08:07 ET: SPC 13Z, morning AFDs, FEMA, flights"
+    },
+    "14:52": {
+      "label": "HITS",
+      "desks": [
+        "hits"
+      ],
+      "why": "08:52 ET: US morning trends, local TV/Discover clusters"
+    },
+    "15:37": {
+      "label": "severe+impacts",
+      "desks": [
+        "severe",
+        "impacts"
+      ],
+      "why": "09:37 ET: totals, travel, outages, local TV hits"
+    },
+    "16:37": {
+      "label": "climate+tropics",
+      "desks": [
+        "climate",
+        "tropics"
+      ],
+      "why": "10:37 ET: NOAA/NASA releases, NHC/JTWC, records"
+    },
+    "17:37": {
+      "label": "FULL:us-midday",
+      "desks": "all",
+      "why": "11:37 ET: NCEI 11:00 ET, CPC (Thu ENSO), SWPC, morning story updates"
+    },
+    "18:37": {
+      "label": "HITS",
+      "desks": [
+        "hits"
+      ],
+      "why": "12:37 ET: US lunchtime Discover push; replaces the 3rd severe+impacts pair (severe+impacts still at 12:37, 15:37, 23:07)"
+    },
+    "19:37": {
+      "label": "space+quakes",
+      "desks": [
+        "space",
+        "quakes"
+      ],
+      "why": "13:37 ET: tonight's aurora/sky, Americas quakes, HVO"
+    },
+    "20:17": {
+      "label": "HITS",
+      "desks": [
+        "hits"
+      ],
+      "why": "14:17 ET: afternoon trends, follow our own clusters"
+    },
+    "21:07": {
+      "label": "FULL:us-afternoon",
+      "desks": "all",
+      "why": "15:07 ET: convection, SPC watches/MDs, NHC 4pm, FEMA, CPC 6-10/8-14 (15:00 ET)"
+    },
+    "22:12": {
+      "label": "HITS",
+      "desks": [
+        "hits"
+      ],
+      "why": "16:12 ET: evening-commute and tonight's sky/aurora topics"
+    },
+    "23:07": {
+      "label": "severe+impacts",
+      "desks": [
+        "severe",
+        "impacts"
+      ],
+      "why": "17:07 ET: evening commute, closures announced for tomorrow, storm reports"
+    }
+  },
+  "weekend_slots": {
+    "01:07": {
+      "label": "FULL:us-evening",
+      "desks": "all",
+      "why": "Evening reports, sky tonight, West Coast"
+    },
+    "02:22": {
+      "label": "HITS",
+      "desks": [
+        "hits"
+      ],
+      "why": "20:22 ET: late evening trends"
+    },
+    "03:37": {
+      "label": "space+quakes",
+      "desks": [
+        "space",
+        "quakes"
+      ],
+      "why": "Late quakes, aurora"
+    },
+    "07:07": {
+      "label": "FULL:overnight",
+      "desks": "all",
+      "why": "Global overnight, SPC overnight reports"
+    },
+    "10:07": {
+      "label": "quakes+space",
+      "desks": [
+        "quakes",
+        "space"
+      ],
+      "why": "Asia/Europe quakes, aurora"
+    },
+    "11:22": {
+      "label": "HITS",
+      "desks": [
+        "hits"
+      ],
+      "why": "05:22 ET: weekend morning trends"
+    },
+    "12:37": {
+      "label": "severe+impacts",
+      "desks": [
+        "severe",
+        "impacts"
+      ],
+      "why": "US morning hazards, travel"
+    },
+    "14:07": {
+      "label": "FULL:us-morning",
+      "desks": "all",
+      "why": "US morning, SPC 13Z"
+    },
+    "15:22": {
+      "label": "HITS",
+      "desks": [
+        "hits"
+      ],
+      "why": "09:22 ET: weekend Discover morning, games/travel weather"
+    },
+    "16:37": {
+      "label": "severe+impacts",
+      "desks": [
+        "severe",
+        "impacts"
+      ],
+      "why": "Weekend games/events weather, totals"
+    },
+    "18:37": {
+      "label": "FULL:us-midday",
+      "desks": "all",
+      "why": "US midday, SPC 1630Z, hits"
+    },
+    "19:52": {
+      "label": "HITS",
+      "desks": [
+        "hits"
+      ],
+      "why": "13:52 ET: afternoon trends, game weather"
+    },
+    "21:07": {
+      "label": "tropics+severe",
+      "desks": [
+        "tropics",
+        "severe"
+      ],
+      "why": "Afternoon convection, cyclones, CPC"
+    },
+    "22:52": {
+      "label": "HITS",
+      "desks": [
+        "hits"
+      ],
+      "why": "16:52 ET: evening trends, tonight's sky"
+    }
+  }
 }
