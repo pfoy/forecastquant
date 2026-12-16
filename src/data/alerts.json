@@ -1,44 +1,44 @@
 {
-  "fetchedAt": "2026-12-16T12:38:50Z",
+  "fetchedAt": "2026-12-16T13:07:05Z",
   "source": "NOAA National Weather Service API (api.weather.gov)",
-  "totalActive": 390,
+  "totalActive": 448,
   "severityCounts": {
-    "Extreme": 0,
-    "Severe": 101,
-    "Moderate": 289
+    "Extreme": 1,
+    "Severe": 116,
+    "Moderate": 331
   },
   "topEvents": [
     {
       "event": "Gale Warning",
-      "count": 208
+      "count": 245
+    },
+    {
+      "event": "Heavy Freezing Spray Warning",
+      "count": 39
     },
     {
       "event": "Winter Weather Advisory",
-      "count": 30
+      "count": 35
     },
     {
       "event": "Flood Warning",
       "count": 29
     },
     {
-      "event": "Heavy Freezing Spray Warning",
-      "count": 28
-    },
-    {
       "event": "Wind Advisory",
-      "count": 22
+      "count": 23
     },
     {
       "event": "Storm Warning",
-      "count": 19
-    },
-    {
-      "event": "Special Weather Statement",
-      "count": 10
+      "count": 21
     },
     {
       "event": "Freeze Warning",
       "count": 10
+    },
+    {
+      "event": "Special Weather Statement",
+      "count": 9
     },
     {
       "event": "High Wind Warning",
@@ -60,7 +60,7 @@
   "topStates": [
     {
       "state": "PK",
-      "count": 219
+      "count": 269
     },
     {
       "state": "FL",
@@ -72,15 +72,15 @@
     },
     {
       "state": "AK",
-      "count": 13
+      "count": 23
     },
     {
       "state": "KY",
-      "count": 9
+      "count": 8
     },
     {
       "state": "OH",
-      "count": 8
+      "count": 7
     },
     {
       "state": "TX",
@@ -99,15 +99,11 @@
       "count": 6
     },
     {
-      "state": "PZ",
-      "count": 5
-    },
-    {
       "state": "CO",
       "count": 5
     },
     {
-      "state": "WV",
+      "state": "PZ",
       "count": 5
     },
     {
@@ -117,9 +113,302 @@
     {
       "state": "OK",
       "count": 5
+    },
+    {
+      "state": "WV",
+      "count": 4
     }
   ],
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.1fde25028ab8b0f357ad107c52d6e1b5e1accd51.001.2",
+      "event": "Blizzard Warning",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Aleutians East Borough",
+      "states": [
+        "AK"
+      ],
+      "headline": "Blizzard Warning issued December 16 at 3:46AM AKST until December 17 at 9:00PM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-16T03:46:00-09:00",
+      "expires": "2026-12-16T17:45:00-09:00",
+      "summary": "* WHAT...Blizzard conditions expected. Total snow accumulation of 5 to 10 inches. North winds gusting as high as 65 mph. Visibility reduced to one-quarter mile or less at times.  * WHERE...Aleutians East Borough, including Akutan, Cold Bay, and Nelson Lagoon.  * WHEN...From noon today to 9 PM AKST Thursday.  * IMPACTS...Travel could be..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.aa75919fa3c4c95996e8333e3681dc2bd4973c20.021.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Nikolski to Seguam Pacific Side from 15 to 75 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 16 at 4:05AM AKST until December 16 at 5:00PM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-16T04:05:00-09:00",
+      "expires": "2026-12-16T16:30:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...NE wind 50 kt becoming N 40..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.aa75919fa3c4c95996e8333e3681dc2bd4973c20.035.2",
+      "event": "Heavy Freezing Spray Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Kuskokwim Delta from 15 to 80 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Heavy Freezing Spray Warning issued December 16 at 4:05AM AKST until December 17 at 5:00PM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-16T04:05:00-09:00",
+      "expires": "2026-12-16T16:30:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...N wind 40 kt. Seas 12 ft...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.aa75919fa3c4c95996e8333e3681dc2bd4973c20.032.1",
+      "event": "Heavy Freezing Spray Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Bristol Bay from Port Heiden to Cape Chichagof out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Heavy Freezing Spray Warning issued December 16 at 4:05AM AKST until December 17 at 5:00PM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-16T04:05:00-09:00",
+      "expires": "2026-12-16T16:30:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...NE wind 30 kt. Seas 6 ft...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.aa75919fa3c4c95996e8333e3681dc2bd4973c20.034.2",
+      "event": "Heavy Freezing Spray Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Kuskokwim Delta and Etolin Strait out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Heavy Freezing Spray Warning issued December 16 at 4:05AM AKST until December 17 at 5:00PM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-16T04:05:00-09:00",
+      "expires": "2026-12-16T16:30:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...N wind 25 kt increasing to..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.aa75919fa3c4c95996e8333e3681dc2bd4973c20.033.1",
+      "event": "Heavy Freezing Spray Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Bristol Bay from Cape Chichagof to Cape Pierce out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Heavy Freezing Spray Warning issued December 16 at 4:05AM AKST until December 17 at 5:00PM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-16T04:05:00-09:00",
+      "expires": "2026-12-16T16:30:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...N wind 30 kt. Seas in ice..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.aa75919fa3c4c95996e8333e3681dc2bd4973c20.012.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Unimak Pass",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 16 at 4:05AM AKST until December 17 at 5:00PM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-16T04:05:00-09:00",
+      "expires": "2026-12-16T16:30:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...NE wind 40 kt. Seas 16 ft...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.aa75919fa3c4c95996e8333e3681dc2bd4973c20.031.1",
+      "event": "Heavy Freezing Spray Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Bristol Bay greater than 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Heavy Freezing Spray Warning issued December 16 at 4:05AM AKST until December 17 at 5:00AM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-16T04:05:00-09:00",
+      "expires": "2026-12-16T16:30:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...N wind 30 kt. Seas 7 ft...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.aa75919fa3c4c95996e8333e3681dc2bd4973c20.036.2",
+      "event": "Heavy Freezing Spray Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "North and West of Nunivak Island",
+      "states": [
+        "PK"
+      ],
+      "headline": "Heavy Freezing Spray Warning issued December 16 at 4:05AM AKST until December 17 at 5:00AM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-16T04:05:00-09:00",
+      "expires": "2026-12-16T16:30:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...NE wind 30 kt. Seas 9 ft...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.c57891f9cf2932aab2fded849a47dcf7f4eecfa1.002.1",
+      "event": "High Wind Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Prince of Wales Island",
+      "states": [
+        "AK"
+      ],
+      "headline": "High Wind Watch issued December 16 at 4:03AM AKST until December 17 at 3:00PM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-16T04:03:00-09:00",
+      "expires": "2026-12-16T12:15:00-09:00",
+      "summary": "* WHAT...Southeast winds 20 to 30 mph with gusts up to 55 mph.  * WHERE...Prince of Wales Island.  * WHEN...For the Wind Advisory, until 9 AM AKST this morning. For the High Wind Watch, from late tonight through Thursday afternoon.  * IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs could be blown down and a few power..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.c57891f9cf2932aab2fded849a47dcf7f4eecfa1.001.1",
+      "event": "High Wind Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "City and Borough of Sitka; Western Kupreanof and Kuiu Island",
+      "states": [
+        "AK"
+      ],
+      "headline": "High Wind Watch issued December 16 at 4:03AM AKST until December 17 at 3:00PM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-16T04:03:00-09:00",
+      "expires": "2026-12-16T12:15:00-09:00",
+      "summary": "* WHAT...For the Wind Advisory, southeast winds 15 to 25 mph with gusts up to 50 mph. For the High Wind Watch, southeast winds 15 to 25 mph with gusts up to 55 mph possible.  * WHERE...City and Borough of Sitka and Western Kupreanof Island and Kuiu Island.  * WHEN...For the Wind Advisory, until 9 AM AKST this morning. For the High Wind..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.c57891f9cf2932aab2fded849a47dcf7f4eecfa1.003.1",
+      "event": "High Wind Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Ketchikan Gateway Borough; Annette Island",
+      "states": [
+        "AK"
+      ],
+      "headline": "High Wind Watch issued December 16 at 4:03AM AKST until December 17 at 3:00PM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-16T04:03:00-09:00",
+      "expires": "2026-12-16T12:15:00-09:00",
+      "summary": "* WHAT...For the Wind Advisory, southeast winds 20 to 30 mph with gusts up to 55 mph. For the High Wind Watch, southeast winds 25 to 35 mph with gusts up to 60 mph possible.  * WHERE...Annette Island and Ketchikan Gateway Borough.  * WHEN...For the Wind Advisory, until 9 AM AKST this morning. For the High Wind Watch, from late tonight..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.113365eca3ec99862b32bc9a73c00920ea32e934.001.1",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Kit Carson County; Cheyenne County; Sherman; Wallace; Greeley",
+      "states": [
+        "CO",
+        "KS"
+      ],
+      "headline": "High Wind Warning issued December 16 at 5:50AM MST until December 16 at 2:00PM MST by NWS Goodland KS",
+      "sender": "NWS Goodland KS",
+      "effective": "2026-12-16T05:50:00-07:00",
+      "expires": "2026-12-16T14:00:00-07:00",
+      "summary": "* WHAT...North winds 30 to 45 mph with gusts up to 65 mph expected.  * WHERE...In Colorado, Cheyenne CO and Kit Carson Counties. In Kansas, Sherman, Greeley, and Wallace Counties.  * WHEN...From 9 AM this morning to 2 PM MST this afternoon.  * IMPACTS...High winds may move loose debris, damage property and cause power outages. Travel..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.8f98041d67dfc363f0200654098ba8ea41de8c01.010.1",
+      "event": "Heavy Freezing Spray Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Cape Krusenstern to Cape Thompson out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Heavy Freezing Spray Warning issued December 16 at 3:46AM AKST until December 17 at 5:00AM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2026-12-16T03:46:00-09:00",
+      "expires": "2026-12-16T18:00:00-09:00",
+      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...N winds 10 kt. Seas 2 ft. Extreme freezing spray. .TONIGHT...NE winds 15 kt. Seas 3 ft. Extreme freezing..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.8f98041d67dfc363f0200654098ba8ea41de8c01.013.1",
+      "event": "Heavy Freezing Spray Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Etolin Strait to Kwemeluk Pass from 15 to 90 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Heavy Freezing Spray Warning issued December 16 at 3:46AM AKST until December 17 at 5:00AM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2026-12-16T03:46:00-09:00",
+      "expires": "2026-12-16T18:00:00-09:00",
+      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...NE winds 25 kt. Seas 7 ft. Blowing snow. Extreme freezing spray. .TONIGHT...N winds 30 kt. Seas 9 ft...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.8f98041d67dfc363f0200654098ba8ea41de8c01.017.1",
+      "event": "Heavy Freezing Spray Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Sledge Island to Wales greater than 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Heavy Freezing Spray Warning issued December 16 at 3:46AM AKST until December 17 at 5:00AM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2026-12-16T03:46:00-09:00",
+      "expires": "2026-12-16T18:00:00-09:00",
+      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...NE winds 20 kt. Seas 4 ft. Heavy freezing spray. .TONIGHT...N winds 25 kt. Seas 4 ft. Heavy freezing spray...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.8f98041d67dfc363f0200654098ba8ea41de8c01.016.1",
+      "event": "Heavy Freezing Spray Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Kwemeluk Pass to Kwikpak Pass from 15 to 90 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Heavy Freezing Spray Warning issued December 16 at 3:46AM AKST until December 17 at 5:00AM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2026-12-16T03:46:00-09:00",
+      "expires": "2026-12-16T18:00:00-09:00",
+      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...NE winds 25 kt. Seas building to 5 ft. Extreme freezing spray. .TONIGHT...N winds 25 kt. Seas 7 ft. Extreme..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.8f98041d67dfc363f0200654098ba8ea41de8c01.006.1",
+      "event": "Heavy Freezing Spray Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Sledge Island to Wales out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Heavy Freezing Spray Warning issued December 16 at 3:46AM AKST until December 17 at 5:00AM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2026-12-16T03:46:00-09:00",
+      "expires": "2026-12-16T18:00:00-09:00",
+      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...NE winds 20 kt. Seas building to 4 ft. Extreme freezing spray. .TONIGHT...NE winds 20 kt. Seas 4 ft...."
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.59ec5c5f581fe7792870ef1f60e97473f076c711.002.1",
       "event": "High Wind Warning",
@@ -169,6 +458,22 @@
       "summary": "* WHAT...Northwest winds 30 to 40 mph with gusts up to 60 mph possible.  * WHERE...Kiowa, Prowers and Baca Counties including Eads, Lamar and Springfield.  * WHEN...Until 5 PM MST this afternoon.  * IMPACTS...Damaging winds could blow down trees and power lines. Travel could be difficult, especially for light weight and high profile..."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.42ee834762fdc92ff6abdd43f6aeb222f478a39d.002.1",
+      "event": "Freeze Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Lower Lafourche; Lower Terrebonne",
+      "states": [
+        "LA"
+      ],
+      "headline": "Freeze Warning issued December 16 at 5:40AM CST until December 16 at 8:00AM CST by NWS New Orleans LA",
+      "sender": "NWS New Orleans LA",
+      "effective": "2026-12-16T05:40:00-06:00",
+      "expires": "2026-12-16T08:00:00-06:00",
+      "summary": "* WHAT...Sub-freezing temperatures as low as 31.  * WHERE...Lower Lafourche and Lower Terrebonne Parishes.  * WHEN...Until 8 AM CST this morning.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.42ee834762fdc92ff6abdd43f6aeb222f478a39d.003.1",
       "event": "Freeze Warning",
       "severity": "Severe",
@@ -184,22 +489,6 @@
       "effective": "2026-12-16T05:40:00-06:00",
       "expires": "2026-12-16T08:00:00-06:00",
       "summary": "* WHAT...Sub-freezing temperatures as low as 27.  * WHERE...Portions of southeast Louisiana and southern Mississippi.  * WHEN...Until 8 AM CST this morning.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.42ee834762fdc92ff6abdd43f6aeb222f478a39d.002.1",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Lower Lafourche; Lower Terrebonne",
-      "states": [
-        "LA"
-      ],
-      "headline": "Freeze Warning issued December 16 at 5:40AM CST until December 16 at 8:00AM CST by NWS New Orleans LA",
-      "sender": "NWS New Orleans LA",
-      "effective": "2026-12-16T05:40:00-06:00",
-      "expires": "2026-12-16T08:00:00-06:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 31.  * WHERE...Lower Lafourche and Lower Terrebonne Parishes.  * WHEN...Until 8 AM CST this morning.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.42ee834762fdc92ff6abdd43f6aeb222f478a39d.001.2",
@@ -234,22 +523,6 @@
       "summary": "...The Flood Warning continues for the following rivers...  Scioto River at Circleville.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Scioto River at Circleville.  * WHEN...Until late tonight.  * IMPACTS...At 16.0 feet, lowland flooding continues along the river and about one foot of water can be..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.7b0d3807339cb59a354096090f8bab6c8beede7d.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Calhoun, SC; Richland, SC",
-      "states": [
-        "SC"
-      ],
-      "headline": "Flood Warning issued December 16 at 4:26AM EST until December 20 at 1:00AM EST by NWS Columbia SC",
-      "sender": "NWS Columbia SC",
-      "effective": "2026-12-16T04:26:00-05:00",
-      "expires": "2026-12-16T15:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in South Carolina...  Congaree River At Congaree NP Near Gadsden affecting Calhoun and Richland Counties.  Congaree River At Carolina Eastman affecting Calhoun, Lexington and Richland Counties.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Congaree..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.7b0d3807339cb59a354096090f8bab6c8beede7d.002.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -266,21 +539,20 @@
       "summary": "...The Flood Warning continues for the following rivers in South Carolina...  Congaree River At Congaree NP Near Gadsden affecting Calhoun and Richland Counties.  Congaree River At Carolina Eastman affecting Calhoun, Lexington and Richland Counties.  * WHAT...Minor flooding is occurring and moderate flooding is forecast.  *..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.7df12d55d256ee691503be6d06874b0fcff45613.001.1",
-      "event": "High Wind Warning",
+      "id": "urn:oid:2.49.0.1.840.0.7b0d3807339cb59a354096090f8bab6c8beede7d.001.1",
+      "event": "Flood Warning",
       "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Kit Carson County; Cheyenne County; Sherman; Wallace; Greeley",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Calhoun, SC; Richland, SC",
       "states": [
-        "CO",
-        "KS"
+        "SC"
       ],
-      "headline": "High Wind Warning issued December 16 at 1:41AM MST until December 16 at 2:00PM MST by NWS Goodland KS",
-      "sender": "NWS Goodland KS",
-      "effective": "2026-12-16T01:41:00-07:00",
-      "expires": "2026-12-16T11:00:00-07:00",
-      "summary": "* WHAT...North winds 30 to 45 mph with gusts up to 65 mph expected.  * WHERE...In Colorado, Cheyenne CO and Kit Carson Counties. In Kansas, Sherman, Greeley, and Wallace Counties.  * WHEN...From 9 AM this morning to 2 PM MST this afternoon.  * IMPACTS...High winds may move loose debris, damage property and cause power outages. Travel..."
+      "headline": "Flood Warning issued December 16 at 4:26AM EST until December 20 at 1:00AM EST by NWS Columbia SC",
+      "sender": "NWS Columbia SC",
+      "effective": "2026-12-16T04:26:00-05:00",
+      "expires": "2026-12-16T15:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in South Carolina...  Congaree River At Congaree NP Near Gadsden affecting Calhoun and Richland Counties.  Congaree River At Carolina Eastman affecting Calhoun, Lexington and Richland Counties.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Congaree..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.73287d556869bd2dad350ece206d056eda809677.001.2",
@@ -299,22 +571,6 @@
       "summary": "* WHAT...Snow and blowing snow expected. Additional snow accumulations of 4 to 8 inches, with total snow accumulations of 8 to 16 inches. Northerly winds gusting as high as 30 to 40 mph. Localized blizzard conditions possible at higher elevations, including Womens Bay.  * WHERE...Kodiak Island Northeast, including the communities of..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.4cfdfde2fabbf01d07005d0cd24a6b3c2c2afe2d.002.1",
-      "event": "High Wind Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "North Snowy Range Foothills",
-      "states": [
-        "WY"
-      ],
-      "headline": "High Wind Warning issued December 16 at 12:48AM MST until December 16 at 5:00PM MST by NWS Cheyenne WY",
-      "sender": "NWS Cheyenne WY",
-      "effective": "2026-12-16T00:48:00-07:00",
-      "expires": "2026-12-16T16:00:00-07:00",
-      "summary": "* WHAT...West winds 30 to 45 mph with gusts around 60 mph possible.  * WHERE...North Snowy Range Foothills including Arlington and Elk Mountain along Interstate 80.  * WHEN...Until 5 PM MST this afternoon.  * IMPACTS...Mainly to transportation. Strong cross winds will be hazardous to light weight or high profile vehicles, including..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.4cfdfde2fabbf01d07005d0cd24a6b3c2c2afe2d.001.1",
       "event": "High Wind Warning",
       "severity": "Severe",
@@ -329,6 +585,22 @@
       "effective": "2026-12-16T00:48:00-07:00",
       "expires": "2026-12-16T16:00:00-07:00",
       "summary": "* WHAT...West winds 30 to 40 mph with gusts up to 65 mph expected.  * WHERE...South Laramie Range and Foothills including the Interstate 80 Summit between Cheyenne and Laramie, and Bordeaux area along Interstate 25 between Chugwater and Wheatland.  * WHEN...Until 5 PM MST this afternoon.  * IMPACTS...Mainly to transportation. Strong..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.4cfdfde2fabbf01d07005d0cd24a6b3c2c2afe2d.002.1",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "North Snowy Range Foothills",
+      "states": [
+        "WY"
+      ],
+      "headline": "High Wind Warning issued December 16 at 12:48AM MST until December 16 at 5:00PM MST by NWS Cheyenne WY",
+      "sender": "NWS Cheyenne WY",
+      "effective": "2026-12-16T00:48:00-07:00",
+      "expires": "2026-12-16T16:00:00-07:00",
+      "summary": "* WHAT...West winds 30 to 45 mph with gusts around 60 mph possible.  * WHERE...North Snowy Range Foothills including Arlington and Elk Mountain along Interstate 80.  * WHEN...Until 5 PM MST this afternoon.  * IMPACTS...Mainly to transportation. Strong cross winds will be hazardous to light weight or high profile vehicles, including..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.2321430228d8c0b5261b144e50e1c05f09cb0de7.001.1",
@@ -508,23 +780,6 @@
       "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Astor affecting Lake and Volusia Counties.  .Water levels on the St Johns River at Astor have risen into Major Flood stage due to additional heavy rainfall. A continued rise is forecast into mid-week, as northerly winds return and rainfall works..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.ada857dffc80e0ba5dcc98b13365459444f6799d.001.2",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Suwannee; Eastern Hamilton; Western Hamilton; Northern Columbia; Coffee; Jeff Davis; Bacon; Appling; Wayne; Atkinson; Pierce; Brantley; Echols; Clinch; Northern...",
-      "states": [
-        "FL",
-        "GA"
-      ],
-      "headline": "Freeze Warning issued December 15 at 11:11PM EST until December 17 at 9:00AM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-15T23:11:00-05:00",
-      "expires": "2026-12-16T16:00:00-05:00",
-      "summary": "* WHAT...Sub-freezing temperatures in the 27 to 30 degree range are expected.  * WHERE...Portions of northern Florida and southeast Georgia.  * WHEN...From 1 AM to 9 AM EST Thursday.  * IMPACTS...Appropriate action should be taken to ensure tender vegetation and outdoor pets have adequate protection from the cold temperatures. Young..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.ada857dffc80e0ba5dcc98b13365459444f6799d.002.1",
       "event": "Freeze Warning",
       "severity": "Severe",
@@ -540,6 +795,23 @@
       "effective": "2026-12-15T23:11:00-05:00",
       "expires": "2026-12-16T16:00:00-05:00",
       "summary": "* WHAT...Sub-freezing temperatures in the 29 to 32 degree range are expected.  * WHERE...In Florida, Baker, Inland Nassau, Western Duval, Gilchrist, Southeastern Columbia, Southwestern Columbia, and Union Counties. In Georgia, Inland Camden and Inland Glynn Counties.  * WHEN...From 1 AM to 9 AM EST Thursday.  * IMPACTS...Appropriate..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ada857dffc80e0ba5dcc98b13365459444f6799d.001.2",
+      "event": "Freeze Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Suwannee; Eastern Hamilton; Western Hamilton; Northern Columbia; Coffee; Jeff Davis; Bacon; Appling; Wayne; Atkinson; Pierce; Brantley; Echols; Clinch; Northern...",
+      "states": [
+        "FL",
+        "GA"
+      ],
+      "headline": "Freeze Warning issued December 15 at 11:11PM EST until December 17 at 9:00AM EST by NWS Jacksonville FL",
+      "sender": "NWS Jacksonville FL",
+      "effective": "2026-12-15T23:11:00-05:00",
+      "expires": "2026-12-16T16:00:00-05:00",
+      "summary": "* WHAT...Sub-freezing temperatures in the 27 to 30 degree range are expected.  * WHERE...Portions of northern Florida and southeast Georgia.  * WHEN...From 1 AM to 9 AM EST Thursday.  * IMPACTS...Appropriate action should be taken to ensure tender vegetation and outdoor pets have adequate protection from the cold temperatures. Young..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.6e26a7bfc559d5cf58a8ec877c6dafeeb432e13a.001.1",
@@ -656,6 +928,22 @@
       "summary": "* WHAT...Sub-freezing temperatures as low as 28 expected.  * WHERE...Portions of south central and southwest Louisiana and southeast Texas.  * WHEN...Until 8 AM CST Wednesday.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.780216ed01835781e439b8b391d01633afe2e833.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Citrus, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued December 15 at 9:35PM EST until December 20 at 7:00AM EST by NWS Tampa Bay Ruskin FL",
+      "sender": "NWS Tampa Bay Ruskin FL",
+      "effective": "2026-12-15T21:35:00-05:00",
+      "expires": "2026-12-16T12:00:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Withlacoochee River At SR 200 Holder affecting Citrus County.  Alafia River At Lithia affecting Hillsborough County.  Manatee River Near Myakka Head at SR 64 affecting Manatee County.  Peace River At Arcadia at SR 70 affecting DeSoto County.  Peace River At Zolfo..."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.780216ed01835781e439b8b391d01633afe2e833.008.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -672,12 +960,12 @@
       "summary": "...The Flood Warning is extended for the following rivers in Florida...  Withlacoochee River At SR 200 Holder affecting Citrus County.  Alafia River At Lithia affecting Hillsborough County.  Manatee River Near Myakka Head at SR 64 affecting Manatee County.  Peace River At Arcadia at SR 70 affecting DeSoto County.  Peace River At Zolfo..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.780216ed01835781e439b8b391d01633afe2e833.006.1",
+      "id": "urn:oid:2.49.0.1.840.0.780216ed01835781e439b8b391d01633afe2e833.005.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "DeSoto, FL",
+      "area": "Hernando, FL; Sumter, FL",
       "states": [
         "FL"
       ],
@@ -704,12 +992,12 @@
       "summary": "...The Flood Warning is extended for the following rivers in Florida...  Withlacoochee River At SR 200 Holder affecting Citrus County.  Alafia River At Lithia affecting Hillsborough County.  Manatee River Near Myakka Head at SR 64 affecting Manatee County.  Peace River At Arcadia at SR 70 affecting DeSoto County.  Peace River At Zolfo..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.780216ed01835781e439b8b391d01633afe2e833.005.1",
+      "id": "urn:oid:2.49.0.1.840.0.780216ed01835781e439b8b391d01633afe2e833.006.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Hernando, FL; Sumter, FL",
+      "area": "DeSoto, FL",
       "states": [
         "FL"
       ],
@@ -720,32 +1008,16 @@
       "summary": "...The Flood Warning is extended for the following rivers in Florida...  Withlacoochee River At SR 200 Holder affecting Citrus County.  Alafia River At Lithia affecting Hillsborough County.  Manatee River Near Myakka Head at SR 64 affecting Manatee County.  Peace River At Arcadia at SR 70 affecting DeSoto County.  Peace River At Zolfo..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.780216ed01835781e439b8b391d01633afe2e833.001.1",
+      "id": "urn:oid:2.49.0.1.840.0.780216ed01835781e439b8b391d01633afe2e833.004.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Citrus, FL",
+      "area": "Hillsborough, FL",
       "states": [
         "FL"
       ],
-      "headline": "Flood Warning issued December 15 at 9:35PM EST until December 20 at 7:00AM EST by NWS Tampa Bay Ruskin FL",
-      "sender": "NWS Tampa Bay Ruskin FL",
-      "effective": "2026-12-15T21:35:00-05:00",
-      "expires": "2026-12-16T12:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Withlacoochee River At SR 200 Holder affecting Citrus County.  Alafia River At Lithia affecting Hillsborough County.  Manatee River Near Myakka Head at SR 64 affecting Manatee County.  Peace River At Arcadia at SR 70 affecting DeSoto County.  Peace River At Zolfo..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.780216ed01835781e439b8b391d01633afe2e833.002.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Manatee, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 15 at 9:35PM EST until December 18 at 5:00AM EST by NWS Tampa Bay Ruskin FL",
+      "headline": "Flood Warning issued December 15 at 9:35PM EST until December 17 at 8:00PM EST by NWS Tampa Bay Ruskin FL",
       "sender": "NWS Tampa Bay Ruskin FL",
       "effective": "2026-12-15T21:35:00-05:00",
       "expires": "2026-12-16T12:00:00-05:00",
@@ -768,16 +1040,16 @@
       "summary": "...The Flood Warning is extended for the following rivers in Florida...  Withlacoochee River At SR 200 Holder affecting Citrus County.  Alafia River At Lithia affecting Hillsborough County.  Manatee River Near Myakka Head at SR 64 affecting Manatee County.  Peace River At Arcadia at SR 70 affecting DeSoto County.  Peace River At Zolfo..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.780216ed01835781e439b8b391d01633afe2e833.004.1",
+      "id": "urn:oid:2.49.0.1.840.0.780216ed01835781e439b8b391d01633afe2e833.002.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Hillsborough, FL",
+      "area": "Manatee, FL",
       "states": [
         "FL"
       ],
-      "headline": "Flood Warning issued December 15 at 9:35PM EST until December 17 at 8:00PM EST by NWS Tampa Bay Ruskin FL",
+      "headline": "Flood Warning issued December 15 at 9:35PM EST until December 18 at 5:00AM EST by NWS Tampa Bay Ruskin FL",
       "sender": "NWS Tampa Bay Ruskin FL",
       "effective": "2026-12-15T21:35:00-05:00",
       "expires": "2026-12-16T12:00:00-05:00",
@@ -816,22 +1088,6 @@
       "summary": "...The Flood Warning continues for the following rivers in Florida...  Steinhatchee River near Steinhatchee (US 19) affecting Dixie and Taylor Counties.  * WHAT...Minor flooding is occurring.  * WHERE...Steinhatchee River near Steinhatchee (US 19).  * WHEN...Until further notice.  * IMPACTS...At 23.0 feet, Water has flooded all of River..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.4a8a8a83bb02d536ae6f4049e4d0d4312d9f33f4.013.1",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Etolin Strait to Kwemeluk Pass from 15 to 90 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 15 at 3:49PM AKST until December 16 at 5:00PM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2026-12-15T15:49:00-09:00",
-      "expires": "2026-12-16T06:00:00-09:00",
-      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TONIGHT...NE winds 25 kt. Seas 6 ft subsiding to 4 ft. Blowing snow. Heavy freezing spray. .WED...N winds 25 kt...."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.4a8a8a83bb02d536ae6f4049e4d0d4312d9f33f4.006.1",
       "event": "Heavy Freezing Spray Warning",
       "severity": "Severe",
@@ -846,6 +1102,22 @@
       "effective": "2026-12-15T15:49:00-09:00",
       "expires": "2026-12-16T06:00:00-09:00",
       "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TONIGHT...N winds 25 kt. Seas 4 ft subsiding. Extreme freezing spray. .WED...NE winds 20 kt. Seas 4 ft. Extreme..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.4a8a8a83bb02d536ae6f4049e4d0d4312d9f33f4.013.1",
+      "event": "Heavy Freezing Spray Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Etolin Strait to Kwemeluk Pass from 15 to 90 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Heavy Freezing Spray Warning issued December 15 at 3:49PM AKST until December 16 at 5:00PM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2026-12-15T15:49:00-09:00",
+      "expires": "2026-12-16T06:00:00-09:00",
+      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TONIGHT...NE winds 25 kt. Seas 6 ft subsiding to 4 ft. Blowing snow. Heavy freezing spray. .WED...N winds 25 kt...."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.4a8a8a83bb02d536ae6f4049e4d0d4312d9f33f4.016.1",
@@ -912,22 +1184,6 @@
       "summary": "* WHAT...Sub-freezing temperatures as low as 28 expected.  * WHERE...Bee, Goliad, La Salle, Live Oak, McMullen, and Victoria Counties.  * WHEN...From 3 AM to 8 AM CST Wednesday.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.fe32355b8885baff99116ae2be89ef35055e5e21.033.1",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Bristol Bay from Cape Chichagof to Cape Pierce out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 15 at 2:56PM AKST until December 17 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-15T14:56:00-09:00",
-      "expires": "2026-12-16T03:30:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...N wind 25 kt. Seas in ice..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.fe32355b8885baff99116ae2be89ef35055e5e21.031.1",
       "event": "Heavy Freezing Spray Warning",
       "severity": "Severe",
@@ -942,6 +1198,22 @@
       "effective": "2026-12-15T14:56:00-09:00",
       "expires": "2026-12-16T03:30:00-09:00",
       "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NE wind 25 kt. Seas 6 ft...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.fe32355b8885baff99116ae2be89ef35055e5e21.033.1",
+      "event": "Heavy Freezing Spray Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Bristol Bay from Cape Chichagof to Cape Pierce out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Heavy Freezing Spray Warning issued December 15 at 2:56PM AKST until December 17 at 5:00AM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-15T14:56:00-09:00",
+      "expires": "2026-12-16T03:30:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...N wind 25 kt. Seas in ice..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.fe32355b8885baff99116ae2be89ef35055e5e21.035.2",
@@ -1024,22 +1296,6 @@
       "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NE wind 50 kt. Seas 21..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.fe32355b8885baff99116ae2be89ef35055e5e21.025.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Seguam to Adak Pacific Side from 15 to 75 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 15 at 2:56PM AKST until December 16 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-15T14:56:00-09:00",
-      "expires": "2026-12-16T03:30:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NE wind 55 kt. Seas 28..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.fe32355b8885baff99116ae2be89ef35055e5e21.021.1",
       "event": "Storm Warning",
       "severity": "Severe",
@@ -1056,36 +1312,20 @@
       "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NE wind 55 kt. Seas 27..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.2c28fe7722d0df0e8faf407f6c235c2b40b9a352.002.1",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Aleutians East Borough",
-      "states": [
-        "AK"
-      ],
-      "headline": "Winter Storm Watch issued December 15 at 2:37PM AKST until December 17 at 3:00PM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-15T14:37:00-09:00",
-      "expires": "2026-12-16T05:00:00-09:00",
-      "summary": "* WHAT...Blizzard conditions possible with total snow accumulations of 4 to 8 inches. Winds could gust as high as 65 mph with blowing snow reducing visibility down to one quarter mile or less for extended periods of time.  * WHERE...Aleutians East Borough, including Akutan, Cold Bay, and Nelson Lagoon.  * WHEN...From Wednesday afternoon..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.157d728acb1074f0ffb59baac3ca68090d0cacb5.001.1",
-      "event": "Flood Warning",
+      "id": "urn:oid:2.49.0.1.840.0.fe32355b8885baff99116ae2be89ef35055e5e21.025.1",
+      "event": "Storm Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Coshocton, OH",
+      "area": "Seguam to Adak Pacific Side from 15 to 75 NM",
       "states": [
-        "OH"
+        "PK"
       ],
-      "headline": "Flood Warning issued December 15 at 2:07PM EST until December 18 at 11:00PM EST by NWS Pittsburgh PA",
-      "sender": "NWS Pittsburgh PA",
-      "effective": "2026-12-15T14:07:00-05:00",
-      "expires": "2026-12-16T13:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Ohio...  Muskingum River At Coshocton affecting Coshocton County.  * WHAT...Minor flooding is forecast.  * WHERE...Muskingum River at Coshocton.  * WHEN...From Wednesday morning to Friday evening.  * IMPACTS...At 13.0 feet, Water reaches low lying areas between Tuscarawas and..."
+      "headline": "Storm Warning issued December 15 at 2:56PM AKST until December 16 at 5:00AM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-15T14:56:00-09:00",
+      "expires": "2026-12-16T03:30:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NE wind 55 kt. Seas 28..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.f243280a3c738f20b631a44fef356ee83ba1eb60.001.1",
@@ -1102,6 +1342,22 @@
       "effective": "2026-12-15T14:07:00-05:00",
       "expires": "2026-12-16T13:00:00-05:00",
       "summary": "...The National Weather Service in Pittsburgh has issued a Flood Warning for the following rivers in Ohio...  Stillwater Creek At Uhrichsville affecting Tuscarawas County.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Stillwater Creek at Uhrichsville.  * WHEN...From this afternoon to Friday afternoon. ..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.157d728acb1074f0ffb59baac3ca68090d0cacb5.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Coshocton, OH",
+      "states": [
+        "OH"
+      ],
+      "headline": "Flood Warning issued December 15 at 2:07PM EST until December 18 at 11:00PM EST by NWS Pittsburgh PA",
+      "sender": "NWS Pittsburgh PA",
+      "effective": "2026-12-15T14:07:00-05:00",
+      "expires": "2026-12-16T13:00:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Ohio...  Muskingum River At Coshocton affecting Coshocton County.  * WHAT...Minor flooding is forecast.  * WHERE...Muskingum River at Coshocton.  * WHEN...From Wednesday morning to Friday evening.  * IMPACTS...At 13.0 feet, Water reaches low lying areas between Tuscarawas and..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.4603238cf4df2ad55269e3434c97fe60e0117bfc.001.1",
@@ -1121,6 +1377,23 @@
       "summary": "The Freeze Watch has been replaced. Please see the latest information from NWS New Orleans LA on this developing situation."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.56553829fc43963ac5d83de53ccc27c6703f9254.001.1",
+      "event": "Freeze Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Inland Gulf; Leon; Inland Jefferson; Madison; Inland Wakulla; Southern Liberty; Brooks; Lowndes",
+      "states": [
+        "FL",
+        "GA"
+      ],
+      "headline": "Freeze Warning issued December 15 at 12:41PM EST until December 16 at 9:00AM EST by NWS Tallahassee FL",
+      "sender": "NWS Tallahassee FL",
+      "effective": "2026-12-15T12:41:00-05:00",
+      "expires": "2026-12-16T09:00:00-05:00",
+      "summary": "* WHAT...Sub-freezing temperatures as low as 30 expected.  * WHERE...In Florida, Inland Jefferson, Inland Wakulla, Leon, Madison, Southern Liberty, and Inland Gulf Counties. In Georgia, Brooks and Lowndes Counties.  * WHEN...From 1 AM EST /midnight CST/ to 9 AM EST /8 AM CST/ Wednesday.  * IMPACTS...Frost and freeze conditions could kill..."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.56553829fc43963ac5d83de53ccc27c6703f9254.002.1",
       "event": "Freeze Warning",
       "severity": "Severe",
@@ -1137,23 +1410,6 @@
       "effective": "2026-12-15T12:41:00-05:00",
       "expires": "2026-12-16T09:00:00-05:00",
       "summary": "* WHAT...Sub-freezing temperatures as low as 28 expected.  * WHERE...Portions of southeast Alabama, Big Bend and Panhandle Florida, and south central and southwest Georgia.  * WHEN...From 1 AM EST /midnight CST/ to 9 AM EST /8 AM CST/ Wednesday.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.56553829fc43963ac5d83de53ccc27c6703f9254.001.1",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Inland Gulf; Leon; Inland Jefferson; Madison; Inland Wakulla; Southern Liberty; Brooks; Lowndes",
-      "states": [
-        "FL",
-        "GA"
-      ],
-      "headline": "Freeze Warning issued December 15 at 12:41PM EST until December 16 at 9:00AM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-15T12:41:00-05:00",
-      "expires": "2026-12-16T09:00:00-05:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 30 expected.  * WHERE...In Florida, Inland Jefferson, Inland Wakulla, Leon, Madison, Southern Liberty, and Inland Gulf Counties. In Georgia, Brooks and Lowndes Counties.  * WHEN...From 1 AM EST /midnight CST/ to 9 AM EST /8 AM CST/ Wednesday.  * IMPACTS...Frost and freeze conditions could kill..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.11ac4119b01afd657ddc02eb0a667d6115e052ca.001.1",
@@ -1220,22 +1476,6 @@
       "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...N winds 35 kt. Seas 7 ft. Blowing snow. Extreme freezing spray. .TONIGHT...N winds 25 kt. Seas 5 ft...."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.aedb935c4944688bc5b5469dee9798a5e3dc6c3c.013.1",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Etolin Strait to Kwemeluk Pass from 15 to 90 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 15 at 3:46AM AKST until December 16 at 5:00PM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2026-12-15T03:46:00-09:00",
-      "expires": "2026-12-15T18:00:00-09:00",
-      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...N winds 25 kt. Seas 7 ft. Blowing snow. Heavy freezing spray. .TONIGHT...N winds 25 kt. Seas 6 ft. Blowing..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.aedb935c4944688bc5b5469dee9798a5e3dc6c3c.010.1",
       "event": "Heavy Freezing Spray Warning",
       "severity": "Severe",
@@ -1250,54 +1490,6 @@
       "effective": "2026-12-15T03:46:00-09:00",
       "expires": "2026-12-15T18:00:00-09:00",
       "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...N winds 30 kt. Seas 5 ft subsiding. Blowing snow. Extreme freezing spray. .TONIGHT...N winds 20 kt. Seas 3..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.aedb935c4944688bc5b5469dee9798a5e3dc6c3c.017.1",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Sledge Island to Wales greater than 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 15 at 3:46AM AKST until December 16 at 5:00PM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2026-12-15T03:46:00-09:00",
-      "expires": "2026-12-15T18:00:00-09:00",
-      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...N winds 30 kt. Seas 6 ft. Blowing snow. Extreme freezing spray. .TONIGHT...N winds 20 kt. Seas 4 ft...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.aedb935c4944688bc5b5469dee9798a5e3dc6c3c.012.1",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "North Side of Saint Lawrence Island out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 15 at 3:46AM AKST until December 16 at 5:00AM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2026-12-15T03:46:00-09:00",
-      "expires": "2026-12-15T18:00:00-09:00",
-      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...N winds 25 kt. Seas 6 ft. Extreme freezing spray. .TONIGHT...N winds 20 kt. Seas 4 ft. Heavy freezing..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.aedb935c4944688bc5b5469dee9798a5e3dc6c3c.011.1",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "South Side of Saint Lawrence Island out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 15 at 3:46AM AKST until December 16 at 5:00AM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2026-12-15T03:46:00-09:00",
-      "expires": "2026-12-15T18:00:00-09:00",
-      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...N winds 25 kt. Seas 4 ft. Heavy freezing spray. .TONIGHT...N winds 20 kt. Seas 5 ft. Heavy freezing spray...."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.aedb935c4944688bc5b5469dee9798a5e3dc6c3c.016.1",
@@ -1316,68 +1508,68 @@
       "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...N winds 25 kt. Seas 8 ft subsiding to 6 ft. Blowing snow. Extreme freezing spray. .TONIGHT...N winds 25 kt...."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.024.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Seguam to Adak Pacific Side out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 15 at 3:36AM AKST until December 16 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-15T03:36:00-09:00",
-      "expires": "2026-12-15T16:45:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...E wind 35 kt increasing to..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.018.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Nikolski to Seguam Bering Side out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 15 at 3:36AM AKST until December 16 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-15T03:36:00-09:00",
-      "expires": "2026-12-15T16:45:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...NE wind 20 kt becoming E 35..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.036.1",
+      "id": "urn:oid:2.49.0.1.840.0.aedb935c4944688bc5b5469dee9798a5e3dc6c3c.017.1",
       "event": "Heavy Freezing Spray Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "North and West of Nunivak Island",
+      "area": "Sledge Island to Wales greater than 15 NM",
       "states": [
         "PK"
       ],
-      "headline": "Heavy Freezing Spray Warning issued December 15 at 3:36AM AKST until December 16 at 5:00PM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-15T03:36:00-09:00",
-      "expires": "2026-12-15T16:45:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...N wind 25 kt. Seas 8 ft...."
+      "headline": "Heavy Freezing Spray Warning issued December 15 at 3:46AM AKST until December 16 at 5:00PM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2026-12-15T03:46:00-09:00",
+      "expires": "2026-12-15T18:00:00-09:00",
+      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...N winds 30 kt. Seas 6 ft. Blowing snow. Extreme freezing spray. .TONIGHT...N winds 20 kt. Seas 4 ft...."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.027.1",
-      "event": "Storm Warning",
+      "id": "urn:oid:2.49.0.1.840.0.aedb935c4944688bc5b5469dee9798a5e3dc6c3c.011.1",
+      "event": "Heavy Freezing Spray Warning",
       "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Adak to Kiska Pacific Side",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "South Side of Saint Lawrence Island out to 15 NM",
       "states": [
         "PK"
       ],
-      "headline": "Storm Warning issued December 15 at 3:36AM AKST until December 16 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-15T03:36:00-09:00",
-      "expires": "2026-12-15T16:45:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...E wind 45 kt. Seas 14 ft..."
+      "headline": "Heavy Freezing Spray Warning issued December 15 at 3:46AM AKST until December 16 at 5:00AM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2026-12-15T03:46:00-09:00",
+      "expires": "2026-12-15T18:00:00-09:00",
+      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...N winds 25 kt. Seas 4 ft. Heavy freezing spray. .TONIGHT...N winds 20 kt. Seas 5 ft. Heavy freezing spray...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.aedb935c4944688bc5b5469dee9798a5e3dc6c3c.012.1",
+      "event": "Heavy Freezing Spray Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "North Side of Saint Lawrence Island out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Heavy Freezing Spray Warning issued December 15 at 3:46AM AKST until December 16 at 5:00AM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2026-12-15T03:46:00-09:00",
+      "expires": "2026-12-15T18:00:00-09:00",
+      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...N winds 25 kt. Seas 6 ft. Extreme freezing spray. .TONIGHT...N winds 20 kt. Seas 4 ft. Heavy freezing..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.aedb935c4944688bc5b5469dee9798a5e3dc6c3c.013.1",
+      "event": "Heavy Freezing Spray Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Etolin Strait to Kwemeluk Pass from 15 to 90 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Heavy Freezing Spray Warning issued December 15 at 3:46AM AKST until December 16 at 5:00PM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2026-12-15T03:46:00-09:00",
+      "expires": "2026-12-15T18:00:00-09:00",
+      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...N winds 25 kt. Seas 7 ft. Blowing snow. Heavy freezing spray. .TONIGHT...N winds 25 kt. Seas 6 ft. Blowing..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.022.1",
@@ -1412,84 +1604,52 @@
       "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...NE wind 20 kt becoming E 35..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.032.1",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Bristol Bay from Port Heiden to Cape Chichagof out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 15 at 3:36AM AKST until December 16 at 5:00PM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-15T03:36:00-09:00",
-      "expires": "2026-12-15T16:45:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...N wind 20 kt. Seas 5 ft...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.017.1",
+      "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.027.1",
       "event": "Storm Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Unalga Pass to Nikolski Pacific Side from 15 to 85 NM",
+      "area": "Adak to Kiska Pacific Side",
       "states": [
         "PK"
       ],
-      "headline": "Storm Warning issued December 15 at 3:36AM AKST until December 16 at 5:00PM AKST by NWS Anchorage AK",
+      "headline": "Storm Warning issued December 15 at 3:36AM AKST until December 16 at 5:00AM AKST by NWS Anchorage AK",
       "sender": "NWS Anchorage AK",
       "effective": "2026-12-15T03:36:00-09:00",
       "expires": "2026-12-15T16:45:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...N wind 25 kt. Seas 15 ft...."
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...E wind 45 kt. Seas 14 ft..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.021.1",
+      "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.024.1",
       "event": "Storm Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Nikolski to Seguam Pacific Side from 15 to 75 NM",
+      "area": "Seguam to Adak Pacific Side out to 15 NM",
       "states": [
         "PK"
       ],
-      "headline": "Storm Warning issued December 15 at 3:36AM AKST until December 16 at 5:00PM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-15T03:36:00-09:00",
-      "expires": "2026-12-15T16:45:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...NE wind 20 kt becoming E 40..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.025.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Seguam to Adak Pacific Side from 15 to 75 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 15 at 3:36AM AKST until December 16 at 5:00PM AKST by NWS Anchorage AK",
+      "headline": "Storm Warning issued December 15 at 3:36AM AKST until December 16 at 5:00AM AKST by NWS Anchorage AK",
       "sender": "NWS Anchorage AK",
       "effective": "2026-12-15T03:36:00-09:00",
       "expires": "2026-12-15T16:45:00-09:00",
       "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...E wind 35 kt increasing to..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.033.1",
-      "event": "Heavy Freezing Spray Warning",
+      "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.018.1",
+      "event": "Storm Warning",
       "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Bristol Bay from Cape Chichagof to Cape Pierce out to 15 NM",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Nikolski to Seguam Bering Side out to 15 NM",
       "states": [
         "PK"
       ],
-      "headline": "Heavy Freezing Spray Warning issued December 15 at 3:36AM AKST until December 16 at 5:00PM AKST by NWS Anchorage AK",
+      "headline": "Storm Warning issued December 15 at 3:36AM AKST until December 16 at 5:00AM AKST by NWS Anchorage AK",
       "sender": "NWS Anchorage AK",
       "effective": "2026-12-15T03:36:00-09:00",
       "expires": "2026-12-15T16:45:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...N wind 20 kt. Seas in ice..."
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...NE wind 20 kt becoming E 35..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.035.2",
@@ -1540,6 +1700,102 @@
       "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...N wind 20 kt. Seas in ice..."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.032.1",
+      "event": "Heavy Freezing Spray Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Bristol Bay from Port Heiden to Cape Chichagof out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Heavy Freezing Spray Warning issued December 15 at 3:36AM AKST until December 16 at 5:00PM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-15T03:36:00-09:00",
+      "expires": "2026-12-15T16:45:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...N wind 20 kt. Seas 5 ft...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.036.1",
+      "event": "Heavy Freezing Spray Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "North and West of Nunivak Island",
+      "states": [
+        "PK"
+      ],
+      "headline": "Heavy Freezing Spray Warning issued December 15 at 3:36AM AKST until December 16 at 5:00PM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-15T03:36:00-09:00",
+      "expires": "2026-12-15T16:45:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...N wind 25 kt. Seas 8 ft...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.025.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Seguam to Adak Pacific Side from 15 to 75 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 15 at 3:36AM AKST until December 16 at 5:00PM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-15T03:36:00-09:00",
+      "expires": "2026-12-15T16:45:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...E wind 35 kt increasing to..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.017.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Unalga Pass to Nikolski Pacific Side from 15 to 85 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 15 at 3:36AM AKST until December 16 at 5:00PM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-15T03:36:00-09:00",
+      "expires": "2026-12-15T16:45:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...N wind 25 kt. Seas 15 ft...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.021.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Nikolski to Seguam Pacific Side from 15 to 75 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 15 at 3:36AM AKST until December 16 at 5:00PM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-15T03:36:00-09:00",
+      "expires": "2026-12-15T16:45:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...NE wind 20 kt becoming E 40..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.033.1",
+      "event": "Heavy Freezing Spray Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Bristol Bay from Cape Chichagof to Cape Pierce out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Heavy Freezing Spray Warning issued December 15 at 3:36AM AKST until December 16 at 5:00PM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-15T03:36:00-09:00",
+      "expires": "2026-12-15T16:45:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...N wind 20 kt. Seas in ice..."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.bd663ba166af75a1ea1b10b822f44585983256fc.001.1",
       "event": "Freeze Watch",
       "severity": "Severe",
@@ -1556,6 +1812,38 @@
       "effective": "2026-12-15T03:59:00-05:00",
       "expires": "2026-12-15T04:14:20-05:00",
       "summary": "The Freeze Watch has been replaced. Please see the latest information from NWS Tallahassee FL on this developing situation."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.5d12f588eb9f94a29c150e3b58c140a5e84efcd7.018.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Nikolski to Seguam Bering Side out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 14 at 3:00PM AKST until December 16 at 5:00AM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-14T15:00:00-09:00",
+      "expires": "2026-12-15T03:45:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NE wind 30 kt. Seas 10..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.5d12f588eb9f94a29c150e3b58c140a5e84efcd7.025.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Seguam to Adak Pacific Side from 15 to 75 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 14 at 3:00PM AKST until December 16 at 5:00AM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-14T15:00:00-09:00",
+      "expires": "2026-12-15T03:45:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NE wind 35 kt diminishing..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.5d12f588eb9f94a29c150e3b58c140a5e84efcd7.032.1",
@@ -1622,22 +1910,6 @@
       "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NE wind 40 kt diminishing..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.5d12f588eb9f94a29c150e3b58c140a5e84efcd7.025.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Seguam to Adak Pacific Side from 15 to 75 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 14 at 3:00PM AKST until December 16 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-14T15:00:00-09:00",
-      "expires": "2026-12-15T03:45:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NE wind 35 kt diminishing..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.5d12f588eb9f94a29c150e3b58c140a5e84efcd7.024.1",
       "event": "Storm Warning",
       "severity": "Severe",
@@ -1670,22 +1942,6 @@
       "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NW wind 15 kt. Seas 3 ft...."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.5d12f588eb9f94a29c150e3b58c140a5e84efcd7.020.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Nikolski to Seguam Pacfic Side out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 14 at 3:00PM AKST until December 16 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-14T15:00:00-09:00",
-      "expires": "2026-12-15T03:45:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NE wind 30 kt. Seas 11..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.5d12f588eb9f94a29c150e3b58c140a5e84efcd7.034.1",
       "event": "Heavy Freezing Spray Warning",
       "severity": "Severe",
@@ -1700,6 +1956,22 @@
       "effective": "2026-12-14T15:00:00-09:00",
       "expires": "2026-12-15T03:45:00-09:00",
       "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...N wind 20 kt. Seas in ice..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.5d12f588eb9f94a29c150e3b58c140a5e84efcd7.020.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Nikolski to Seguam Pacfic Side out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 14 at 3:00PM AKST until December 16 at 5:00AM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-14T15:00:00-09:00",
+      "expires": "2026-12-15T03:45:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NE wind 30 kt. Seas 11..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.5d12f588eb9f94a29c150e3b58c140a5e84efcd7.027.1",
@@ -1734,326 +2006,52 @@
       "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NE wind 35 kt. Seas 13..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.5d12f588eb9f94a29c150e3b58c140a5e84efcd7.018.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Nikolski to Seguam Bering Side out to 15 NM",
+      "id": "urn:oid:2.49.0.1.840.0.aa75919fa3c4c95996e8333e3681dc2bd4973c20.008.1",
+      "event": "Gale Warning",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Port Heiden to Nelson Lagoon out to 15 NM",
       "states": [
         "PK"
       ],
-      "headline": "Storm Warning issued December 14 at 3:00PM AKST until December 16 at 5:00AM AKST by NWS Anchorage AK",
+      "headline": "Gale Warning issued December 16 at 4:05AM AKST until December 17 at 5:00PM AKST by NWS Anchorage AK",
       "sender": "NWS Anchorage AK",
-      "effective": "2026-12-14T15:00:00-09:00",
-      "expires": "2026-12-15T03:45:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NE wind 30 kt. Seas 10..."
+      "effective": "2026-12-16T04:05:00-09:00",
+      "expires": "2026-12-16T16:30:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...NE wind 25 kt. Seas 8 ft...."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.a491612c1bb94466eafa3facce0728a63ff88822.002.1",
+      "id": "urn:oid:2.49.0.1.840.0.aa75919fa3c4c95996e8333e3681dc2bd4973c20.013.1",
       "event": "Gale Warning",
       "severity": "Moderate",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Northern Inland Waters Including The San Juan Islands",
-      "states": [
-        "PZ"
-      ],
-      "headline": "Gale Warning issued December 16 at 4:33AM PST until December 16 at 6:00PM PST by NWS Seattle WA",
-      "sender": "NWS Seattle WA",
-      "effective": "2026-12-16T04:33:00-08:00",
-      "expires": "2026-12-16T12:45:00-08:00",
-      "summary": "* WHAT...Southeast winds 20 to 25 kt with gusts to 35 kt.  * WHERE...Northern Inland Waters Including The San Juan Islands.  * WHEN...Until 6 PM PST this evening.  * IMPACTS...Strong winds will cause hazardous seas which could capsize or damage vessels and reduce visibility."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.a491612c1bb94466eafa3facce0728a63ff88822.003.1",
-      "event": "Gale Warning",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "East Entrance U.S. Waters Strait Of Juan De Fuca",
-      "states": [
-        "PZ"
-      ],
-      "headline": "Gale Warning issued December 16 at 4:33AM PST until December 16 at 6:00PM PST by NWS Seattle WA",
-      "sender": "NWS Seattle WA",
-      "effective": "2026-12-16T04:33:00-08:00",
-      "expires": "2026-12-16T12:45:00-08:00",
-      "summary": "* WHAT...Southeast winds 20 to 30 kt with gusts to 35 kt.  * WHERE...East Entrance U. S. Waters Strait Of Juan De Fuca.  * WHEN...Until 6 PM PST this evening.  * IMPACTS...Strong winds will cause hazardous seas which could capsize or damage vessels and reduce visibility."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.a491612c1bb94466eafa3facce0728a63ff88822.004.1",
-      "event": "Gale Warning",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Admiralty Inlet",
-      "states": [
-        "PZ"
-      ],
-      "headline": "Gale Warning issued December 16 at 4:33AM PST until December 16 at 6:00PM PST by NWS Seattle WA",
-      "sender": "NWS Seattle WA",
-      "effective": "2026-12-16T04:33:00-08:00",
-      "expires": "2026-12-16T12:45:00-08:00",
-      "summary": "* WHAT...Southeast winds 20 to 30 kt with gusts to 35 kt.  * WHERE...Admiralty Inlet.  * WHEN...Until 6 PM PST this evening.  * IMPACTS...Strong winds will cause hazardous seas which could capsize or damage vessels and reduce visibility."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.a491612c1bb94466eafa3facce0728a63ff88822.001.1",
-      "event": "Gale Warning",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Coastal Waters From Cape Flattery To James Island 10 To 60 Nm; Waters From James Island To Point Grenville 10 To 60 Nm; Coastal Waters From Point Grenville To C...",
-      "states": [
-        "PZ"
-      ],
-      "headline": "Gale Warning issued December 16 at 4:33AM PST until December 16 at 4:00PM PST by NWS Seattle WA",
-      "sender": "NWS Seattle WA",
-      "effective": "2026-12-16T04:33:00-08:00",
-      "expires": "2026-12-16T12:45:00-08:00",
-      "summary": "* WHAT...For the Gale Warning, south winds 25 to 35 kt and seas 11 to 15 ft. For the Small Craft Advisory, seas 11 to 14 ft.  * WHERE...Coastal Waters from Cape Flattery to Cape Shoalwater 10 to 60 nm.  * WHEN...For the Gale Warning, until 4 PM PST this afternoon. For the Small Craft Advisory, from 4 PM this afternoon to 4 AM PST..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.5f6af2a7c111e8a5f0711d7b4ad97ae3254aa4d3.001.1",
-      "event": "Special Weather Statement",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "certainty": "Observed",
-      "area": "Wayne; Fayette; Union; Franklin; Ripley; Dearborn; Ohio; Switzerland; Carroll; Gallatin; Boone; Kenton; Campbell; Owen; Grant; Pendleton; Bracken; Robertson; Ma...",
-      "states": [
-        "IN",
-        "KY",
-        "OH"
-      ],
-      "headline": "Special Weather Statement issued December 16 at 7:30AM EST by NWS Wilmington OH",
-      "sender": "NWS Wilmington OH",
-      "effective": "2026-12-16T07:30:00-05:00",
-      "expires": "2026-12-16T11:00:00-05:00",
-      "summary": "Scattered snow showers continue to move through the region this morning. Light snow accumulations of up to a half inch can be expected. A few isolated locations could get up to one inch of snow.  While snow accumulations will be most common on grassy or elevated surfaces, some accumulations on roadways will occur, especially on untreated..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.da381ea63834693ac449e7323379a08be1672287.001.1",
-      "event": "Winter Weather Advisory",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Southeast Nicholas; Southeast Webster; Northwest Pocahontas; Northwest Randolph; Southeast Randolph",
-      "states": [
-        "WV"
-      ],
-      "headline": "Winter Weather Advisory issued December 16 at 7:20AM EST until December 16 at 1:00PM EST by NWS Charleston WV",
-      "sender": "NWS Charleston WV",
-      "effective": "2026-12-16T07:20:00-05:00",
-      "expires": "2026-12-16T13:00:00-05:00",
-      "summary": "* WHAT...Snow. Additional snow accumulations up to one inch. Winds gusting as high as 40 mph.  * WHERE...Northwest Pocahontas, Northwest Randolph, Southeast Randolph, Southeast Webster, and Southeast Nicholas Counties.  * WHEN...Until 1 PM EST this afternoon.  * IMPACTS...Plan on slippery road conditions. The hazardous conditions will..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.d2070effec275e775f00e078ac076b76719c0671.001.2",
-      "event": "Gale Warning",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm; Waters from Cape Foulweather...",
-      "states": [
-        "PZ"
-      ],
-      "headline": "Gale Warning issued December 16 at 4:15AM PST until December 16 at 1:00PM PST by NWS Portland OR",
-      "sender": "NWS Portland OR",
-      "effective": "2026-12-16T04:15:00-08:00",
-      "expires": "2026-12-16T20:15:00-08:00",
-      "summary": "* WHAT...For the Gale Warning, seas 10 to 13 ft at 13 seconds and south to southwest winds 20 to 30 kt with gusts up to 35 kt. For the Small Craft Advisory, seas 12 to 14 ft at 13 seconds and southwest winds 10 to 20 kt with gusts up to 25 kt expected.  * WHERE...Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 NM and..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.3ea6e7b40071e94cc1eaae1b928a4f9f0ef3d84b.002.1",
-      "event": "Wind Advisory",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Johnson and Bartlett Mesas Including Raton Pass; Union County",
-      "states": [
-        "NM"
-      ],
-      "headline": "Wind Advisory issued December 16 at 5:10AM MST until December 16 at 4:00PM MST by NWS Albuquerque NM",
-      "sender": "NWS Albuquerque NM",
-      "effective": "2026-12-16T05:10:00-07:00",
-      "expires": "2026-12-16T11:00:00-07:00",
-      "summary": "* WHAT...Northwest winds 30 to 40 mph with gusts up to 55 mph.  * WHERE...Johnson and Bartlett Mesas Including Raton Pass and Union County.  * WHEN...Until 4 PM MST this afternoon.  * IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs may be blown down. Expect strong crosswinds on area roadways."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.3ea6e7b40071e94cc1eaae1b928a4f9f0ef3d84b.001.1",
-      "event": "Wind Advisory",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Southern Sangre de Cristo Mountains; East Slopes Sangre de Cristo Mountains; Central Highlands",
-      "states": [
-        "NM"
-      ],
-      "headline": "Wind Advisory issued December 16 at 5:10AM MST until December 16 at 11:00AM MST by NWS Albuquerque NM",
-      "sender": "NWS Albuquerque NM",
-      "effective": "2026-12-16T05:10:00-07:00",
-      "expires": "2026-12-16T11:00:00-07:00",
-      "summary": "* WHAT...Northwest winds 30 to 40 mph with gusts up to 55 mph.  * WHERE...Central Highlands, East Slopes Sangre de Cristo Mountains, and Southern Sangre de Cristo Mountains.  * WHEN...Until 11 AM MST this morning.  * IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs may be blown down. Expect strong crosswinds on area..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.039686a5e1e698ae7aa13db11ad509837c4c0741.007.1",
-      "event": "Gale Warning",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Stephens Passage",
+      "area": "Unalga Pass to Nikolski Bering Side out to 15 NM",
       "states": [
         "PK"
       ],
-      "headline": "Gale Warning issued December 16 at 3:04AM AKST until December 17 at 5:00PM AKST by NWS Juneau AK",
-      "sender": "NWS Juneau AK",
-      "effective": "2026-12-16T03:04:00-09:00",
-      "expires": "2026-12-16T19:00:00-09:00",
-      "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height.  .TODAY...NE wind 20 kt becoming SE 30 kt. Seas 6 ft. Rain and snow early in the morning, then rain in..."
+      "headline": "Gale Warning issued December 16 at 4:05AM AKST until December 17 at 5:00PM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-16T04:05:00-09:00",
+      "expires": "2026-12-16T16:30:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...NE wind 45 kt. Seas 19 ft...."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.e16c4637b39398088ae0e4ba114c07410dacf7a3.007.1",
+      "id": "urn:oid:2.49.0.1.840.0.aa75919fa3c4c95996e8333e3681dc2bd4973c20.030.1",
       "event": "Gale Warning",
       "severity": "Moderate",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Cape Edgecumbe to Cape Spencer from 15 to 80 NM",
+      "area": "Pribilof Islands Nearshore Waters",
       "states": [
         "PK"
       ],
-      "headline": "Gale Warning issued December 16 at 3:04AM AKST until December 17 at 5:00AM AKST by NWS Juneau AK",
-      "sender": "NWS Juneau AK",
-      "effective": "2026-12-16T03:04:00-09:00",
-      "expires": "2026-12-16T21:15:00-09:00",
-      "summary": "Southeast Alaska Coastal Waters from Dixon Entrance to Cape Suckling out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Seas forecasts represent the average of the highest one-third of the combined windwave and swell height.  .TODAY...SE wind 40 kt becoming S 30 kt. Seas 19 ft. .TONIGHT...S wind 35 kt. Seas..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.e16c4637b39398088ae0e4ba114c07410dacf7a3.013.1",
-      "event": "Gale Warning",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Icy Cape to Cape Suckling from 15 to 80 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Gale Warning issued December 16 at 3:04AM AKST until December 17 at 5:00AM AKST by NWS Juneau AK",
-      "sender": "NWS Juneau AK",
-      "effective": "2026-12-16T03:04:00-09:00",
-      "expires": "2026-12-16T21:15:00-09:00",
-      "summary": "Southeast Alaska Coastal Waters from Dixon Entrance to Cape Suckling out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Seas forecasts represent the average of the highest one-third of the combined windwave and swell height.  .TODAY...SE wind 35 kt. Seas 10 ft building to 17 ft. Rain and snow early in the..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.e16c4637b39398088ae0e4ba114c07410dacf7a3.011.1",
-      "event": "Gale Warning",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Cape Fairweather to Icy Cape from 15 to 80 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Gale Warning issued December 16 at 3:04AM AKST until December 17 at 5:00AM AKST by NWS Juneau AK",
-      "sender": "NWS Juneau AK",
-      "effective": "2026-12-16T03:04:00-09:00",
-      "expires": "2026-12-16T21:15:00-09:00",
-      "summary": "Southeast Alaska Coastal Waters from Dixon Entrance to Cape Suckling out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Seas forecasts represent the average of the highest one-third of the combined windwave and swell height.  .TODAY...SE wind 40 kt. Seas 18 ft. Rain and snow early in the morning, then rain..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.e16c4637b39398088ae0e4ba114c07410dacf7a3.009.1",
-      "event": "Gale Warning",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Cape Spencer to Cape Fairweather from 15 to 85 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Gale Warning issued December 16 at 3:04AM AKST until December 17 at 5:00AM AKST by NWS Juneau AK",
-      "sender": "NWS Juneau AK",
-      "effective": "2026-12-16T03:04:00-09:00",
-      "expires": "2026-12-16T21:15:00-09:00",
-      "summary": "Southeast Alaska Coastal Waters from Dixon Entrance to Cape Suckling out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Seas forecasts represent the average of the highest one-third of the combined windwave and swell height.  .TODAY...SE wind 40 kt becoming S in the afternoon. Seas 18 ft. Rain early in the..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.e16c4637b39398088ae0e4ba114c07410dacf7a3.010.1",
-      "event": "Gale Warning",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Cape Fairweather to Icy Cape out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Gale Warning issued December 16 at 3:04AM AKST until December 17 at 5:00PM AKST by NWS Juneau AK",
-      "sender": "NWS Juneau AK",
-      "effective": "2026-12-16T03:04:00-09:00",
-      "expires": "2026-12-16T21:15:00-09:00",
-      "summary": "Southeast Alaska Coastal Waters from Dixon Entrance to Cape Suckling out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Seas forecasts represent the average of the highest one-third of the combined windwave and swell height.  .TODAY...E wind 35 kt. Seas 8 ft building to 18 ft. Rain and snow early in the..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.e16c4637b39398088ae0e4ba114c07410dacf7a3.008.1",
-      "event": "Gale Warning",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Cape Spencer to Cape Fairweather out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Gale Warning issued December 16 at 3:04AM AKST until December 17 at 5:00PM AKST by NWS Juneau AK",
-      "sender": "NWS Juneau AK",
-      "effective": "2026-12-16T03:04:00-09:00",
-      "expires": "2026-12-16T21:15:00-09:00",
-      "summary": "Southeast Alaska Coastal Waters from Dixon Entrance to Cape Suckling out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Seas forecasts represent the average of the highest one-third of the combined windwave and swell height.  .TODAY...E wind 45 kt becoming SE 35 kt in the afternoon. Seas 10 ft building to 16..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.e16c4637b39398088ae0e4ba114c07410dacf7a3.012.1",
-      "event": "Gale Warning",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Icy Cape to Cape Suckling out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Gale Warning issued December 16 at 3:04AM AKST until December 17 at 5:00PM AKST by NWS Juneau AK",
-      "sender": "NWS Juneau AK",
-      "effective": "2026-12-16T03:04:00-09:00",
-      "expires": "2026-12-16T21:15:00-09:00",
-      "summary": "Southeast Alaska Coastal Waters from Dixon Entrance to Cape Suckling out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Seas forecasts represent the average of the highest one-third of the combined windwave and swell height.  .TODAY...E wind 25 kt increasing to 45 kt. Seas 9 ft building to 18 ft. Snow early..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.e16c4637b39398088ae0e4ba114c07410dacf7a3.002.1",
-      "event": "Gale Warning",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Dixon Entrance to Cape Decision out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Gale Warning issued December 16 at 3:04AM AKST until December 17 at 5:00PM AKST by NWS Juneau AK",
-      "sender": "NWS Juneau AK",
-      "effective": "2026-12-16T03:04:00-09:00",
-      "expires": "2026-12-16T21:15:00-09:00",
-      "summary": "Southeast Alaska Coastal Waters from Dixon Entrance to Cape Suckling out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Seas forecasts represent the average of the highest one-third of the combined windwave and swell height.  .TODAY...S wind 25 kt. Seas 16 ft. Rain early in the morning. .TONIGHT...SE wind 35..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.039686a5e1e698ae7aa13db11ad509837c4c0741.011.1",
-      "event": "Gale Warning",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Sumner Strait",
-      "states": [
-        "PK"
-      ],
-      "headline": "Gale Warning issued December 16 at 3:04AM AKST until December 17 at 5:00PM AKST by NWS Juneau AK",
-      "sender": "NWS Juneau AK",
-      "effective": "2026-12-16T03:04:00-09:00",
-      "expires": "2026-12-16T19:00:00-09:00",
-      "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height.  .TODAY...SE wind 25 kt diminishing to 15 kt in the afternoon. Seas 6 ft, except 9 ft near ocean..."
+      "headline": "Gale Warning issued December 16 at 4:05AM AKST until December 17 at 5:00PM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-16T04:05:00-09:00",
+      "expires": "2026-12-16T16:30:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...N wind 40 kt. Seas 15 ft...."
     }
   ]
 }
