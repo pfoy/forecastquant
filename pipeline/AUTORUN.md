@@ -52,6 +52,10 @@ rumors, opinion.
    - `python3 pipeline/desk_scan.py $W --hours <since last slot + 1, 2-8>`: official layer + outlets + carryover. Read
      the `== health:` line; report any `error`, never work around a block.
    - `python3 pipeline/hitscan.py $W --hours <same>` and follow `pipeline/HITS.md`.
+   - `python3 pipeline/xembeds.py $W --hours <since last slot + 2> --offices <NWS office handles for today's stories,
+     e.g. NWSSpokane,NWSCheyenne>` (owner approved 2026-12-17; one X API call, MLQ.ai token): official posts in
+     `$W/xposts.txt`. Leads (an SPC/WPC/office post can flag a new product) and embed candidates; pass the matching
+     post URL to the writer. Exit 2 = 401/402/429: report it, never work around.
    - `tail -8 pipeline/desk_log.md` (what earlier slots did and skipped; skipped leads get a second look) and
      `git log --since="8 hours ago" --format="%h %s" -- src/data/news.json` (what any publisher shipped).
 3. **Triage.** Official layer first, then hits, then outlets as demand. Pick every NEW and UPDATE that clears the

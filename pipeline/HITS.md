@@ -86,3 +86,5 @@ Run (AUTORUN steps 1, 4b-11 as usual; steps 2-4 become):
    and the usual line in `pipeline/desk_log.md` (label HITS). Weekly (Monday's first HITS run): note hits per week
    from Search Console/Discover if the owner shares numbers, else story count per run.
 7. AUTORUN 10-11 (report; top up crons, HITS slots included).
+
+- Official X sweep (owner 2026-12-17): run `python3 pipeline/xembeds.py $W --hours 6` in HITS slots too; an SPC/WPC/NHC/SWPC post is often the first sign of a new product (e.g. SPC Day 4-8 15% areas) and the embed for the story.

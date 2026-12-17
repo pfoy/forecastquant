@@ -134,6 +134,9 @@ the numbers have a shape. So, when relevant (never forced on a short brief with 
   matching `chart` from the same numbers (hbar for rankings, bar from zero for magnitudes, line for change).
 - Timing-driven stories (arrival, peak, window): an `agenda`.
 - An official post or briefing that carries the news: an `embed` of the original.
+  The desk's `$W/xposts.txt` (pipeline/xembeds.py) lists recent original posts from NWS/NOAA/SPC/WPC/NHC/SWPC/USGS
+  and the relevant NWS offices; a `[photo]`/`[video]` post from the office whose product you cite is usually the
+  best embed. Cite the product for facts; the post is the visual.
 - Stories over ~700 words usually carry 2-3 visuals. Run `python3 pipeline/enrich_check.py <slug>` before you
   report and either fix each flag or say "none (why)".
 
