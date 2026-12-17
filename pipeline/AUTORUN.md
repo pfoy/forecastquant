@@ -79,6 +79,10 @@ rumors, opinion.
    the image rect (16:9 inside the viewport), `computer zoom` that rect with `save_to_disk: true` at FULL scale
    (~1456x819), LOOK at it, then `python3 pipeline/news_covers.py <slug> <saved png> "Illustration: <what the image shows>"` (always pass the alt: an old "File photo" alt describes the old photo). Never move or delete files in
    ~/Downloads. Close the tab when done. Real images of the actual event stay; don't replace them.
+4c. **Enrichment check (owner 2026-12-17, MLQ.ai enrich_check parity).** `python3 pipeline/enrich_check.py <every new/updated
+   slug>`. For each FIGURE/CHART/AGENDA/EMBED flag: send it back to the writer, patch it yourself via news_upsert
+   (official graphic as `figure` + news_figures.py, chart from the table's own numbers), or log "none (why)". A
+   cover + one table is the floor, not the bar. Log `enrich: N flagged, M fixed` in the desk_log line.
 5. **Review + QA.** Remove anything a writer flags unverified; fix premises they flag wrong. Read every new story
    once; re-check own math. `python3 pipeline/news_figures.py` then `python3 pipeline/news_qa.py <every new/updated
    slug>`: no FAIL; act on every NOTE (visual, homepage source) unless there is a stated reason.

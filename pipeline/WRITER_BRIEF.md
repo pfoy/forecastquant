@@ -122,6 +122,21 @@ and `ChartFigure.astro`).
 
 In your report, say which visual each story got, or "none (why)".
 
+**Enrichment bar (owner 2026-12-17: "tables/cover photos are table stakes ... only if relevant, check mlq").**
+A cover plus one table is the floor, not the job. Audit of Dec 16-17: 58/63 stories had a table, but only 6 had
+an official graphic, 2 a chart and 0 an embed. MLQ.ai stories carry the source's own visual and a chart whenever
+the numbers have a shape. So, when relevant (never forced on a short brief with nothing to show):
+- Story type has an official graphic product (snow -> WPC winter probabilities / NWS office "expected snowfall"
+  or "weather story"; severe -> SPC outlook or the NWS survey track map; quake -> USGS ShakeMap/PAGER; aurora ->
+  SWPC aurora forecast image; outlook -> CPC map; drought -> USDM map; tides -> NOAA tide plot; eclipse -> NASA
+  path map): attach it as a `figure`. That is the first visual, before any table.
+- A table with 4+ numeric rows (totals by town, quake sequence, gusts, lows, rankings, history by year): add the
+  matching `chart` from the same numbers (hbar for rankings, bar from zero for magnitudes, line for change).
+- Timing-driven stories (arrival, peak, window): an `agenda`.
+- An official post or briefing that carries the news: an `embed` of the original.
+- Stories over ~700 words usually carry 2-3 visuals. Run `python3 pipeline/enrich_check.py <slug>` before you
+  report and either fix each flag or say "none (why)".
+
 ## Updates (same slug, never a duplicate)
 A real new development on a live story (new totals, a watch upgraded to a warning, the death toll revised, the
 storm made landfall, a forecast busted) is an UPDATE: patch the story via news_upsert.py with `updatedAt` (ISO
