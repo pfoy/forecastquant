@@ -39,7 +39,8 @@ is Weather Impacts). A new desk needs the owner's approval.
   ("state broadcaster CCTV said"), and give the time it was reported.
 - Your training data predates these events: never fill gaps from memory. If a page blocks you (403/401/429), do not
   use search-snippet text as fact and do not retry it with another tool, mirror or cache: use another official
-  source or drop the claim. Writers never open Chrome (only the desk does, for Gemini covers). If the story can't be verified, skip it and say why.
+  source or drop the claim. Never call a site's hidden backend/data API with cookies, session tokens or guessed
+  paths; never probe guessed URLs after a block. Writers never open Chrome (only the desk does, for Gemini covers). If the story can't be verified, skip it and say why.
 - **Forecasts are forecasts.** Name who issued it and when ("the NWS office in Chicago forecast 1 to 3 inches by
   Monday evening in its 4 a.m. CST update"). Give ranges as issued. Times in local time with the zone, plus UTC
   where a global audience matters (quakes, space weather).
