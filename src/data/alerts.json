@@ -1,32 +1,36 @@
 {
-  "fetchedAt": "2026-12-20T20:07:45Z",
+  "fetchedAt": "2026-12-20T23:07:46Z",
   "source": "NOAA National Weather Service API (api.weather.gov)",
-  "totalActive": 443,
+  "totalActive": 500,
   "severityCounts": {
-    "Extreme": 0,
-    "Severe": 158,
-    "Moderate": 285
+    "Extreme": 4,
+    "Severe": 181,
+    "Moderate": 315
   },
   "topEvents": [
     {
       "event": "Gale Warning",
-      "count": 137
+      "count": 139
     },
     {
       "event": "Winter Weather Advisory",
-      "count": 71
-    },
-    {
-      "event": "Winter Storm Warning",
-      "count": 47
+      "count": 83
     },
     {
       "event": "Wind Advisory",
-      "count": 47
+      "count": 55
+    },
+    {
+      "event": "Winter Storm Warning",
+      "count": 46
     },
     {
       "event": "High Wind Warning",
-      "count": 34
+      "count": 40
+    },
+    {
+      "event": "Freeze Watch",
+      "count": 24
     },
     {
       "event": "Flood Warning",
@@ -41,19 +45,15 @@
       "count": 15
     },
     {
+      "event": "Hazardous Seas Warning",
+      "count": 10
+    },
+    {
       "event": "Heavy Freezing Spray Warning",
       "count": 10
     },
     {
       "event": "Cold Weather Advisory",
-      "count": 6
-    },
-    {
-      "event": "Beach Hazards Statement",
-      "count": 6
-    },
-    {
-      "event": "Winter Storm Watch",
       "count": 6
     }
   ],
@@ -64,7 +64,11 @@
     },
     {
       "state": "CA",
-      "count": 79
+      "count": 87
+    },
+    {
+      "state": "PZ",
+      "count": 39
     },
     {
       "state": "MT",
@@ -72,19 +76,19 @@
     },
     {
       "state": "OR",
-      "count": 32
+      "count": 33
     },
     {
-      "state": "PZ",
-      "count": 32
+      "state": "AZ",
+      "count": 30
+    },
+    {
+      "state": "AK",
+      "count": 27
     },
     {
       "state": "WA",
-      "count": 22
-    },
-    {
-      "state": "WY",
-      "count": 18
+      "count": 26
     },
     {
       "state": "CO",
@@ -103,57 +107,1034 @@
       "count": 15
     },
     {
-      "state": "AK",
-      "count": 9
+      "state": "WY",
+      "count": 15
+    },
+    {
+      "state": "LS",
+      "count": 11
     },
     {
       "state": "AN",
       "count": 9
-    },
-    {
-      "state": "NM",
-      "count": 9
-    },
-    {
-      "state": "AZ",
-      "count": 8
     }
   ],
   "alerts": [
     {
-      "id": "urn:oid:2.49.0.1.840.0.39ace7b40e70a0fffbe085f940607311e97ac0ed.002.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Central Coast of Oregon; Central Oregon Coast Range Lowlands",
+      "id": "urn:oid:2.49.0.1.840.0.637d83f069f3fa7dbd6668ad8fc27ea6b4a06403.001.2",
+      "event": "Blizzard Warning",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Western Arctic Coast",
       "states": [
-        "OR"
+        "AK"
       ],
-      "headline": "Flood Watch issued December 20 at 11:57AM PST by NWS Portland OR",
-      "sender": "NWS Portland OR",
-      "effective": "2026-12-20T11:57:00-08:00",
-      "expires": "2026-12-21T12:00:00-08:00",
-      "summary": "...The Flood Watch continues for the following rivers in Oregon...  Siletz River at Siletz affecting Central Coast of Oregon and Central Oregon Coast Range Lowlands zones.  ...The Flood Watch is cancelled for the following rivers in Oregon...  Johnson Creek at Sycamore affecting Inner Portland Metro zone.  * WHAT...Flooding is possible. ..."
+      "headline": "Blizzard Warning issued December 20 at 12:08PM AKST until December 24 at 10:00PM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2026-12-20T12:08:00-09:00",
+      "expires": "2026-12-21T07:00:00-09:00",
+      "summary": "* WHAT...Blizzard conditions expected. Total snow accumulations up to one inch. Winds gusting as high as 60 mph.  * WHERE...Point Hope.  * WHEN...From 9 PM Monday to 10 PM AKST Thursday.  * IMPACTS...Travel may be impacted. Areas of blowing snow could significantly reduce visibility to 1/4 mile or less at times.  * ADDITIONAL..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.22d0002e540a293d4800ca01df3c1f09736d7deb.002.1",
+      "id": "urn:oid:2.49.0.1.840.0.a52160e940e03ce98231b8eaedd56d9ede926d04.001.2",
+      "event": "Blizzard Warning",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Yukon Delta Coast",
+      "states": [
+        "AK"
+      ],
+      "headline": "Blizzard Warning issued December 20 at 11:44AM AKST until December 23 at 3:00AM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2026-12-20T11:44:00-09:00",
+      "expires": "2026-12-21T06:45:00-09:00",
+      "summary": "* WHAT...For the Winter Weather Advisory, snow and blowing snow expected. Total snow accumulations up to 2 inches. Winds gusting as high as 40 mph. For the Winter Storm Watch, blizzard conditions possible. Total snow accumulations between 3 and 6 inches possible. Winds could gust as high as 55 mph.  * WHERE...Yukon Delta Coast.  *..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.a52160e940e03ce98231b8eaedd56d9ede926d04.003.2",
+      "event": "Blizzard Warning",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Shishmaref; Bering Strait Coast",
+      "states": [
+        "AK"
+      ],
+      "headline": "Blizzard Warning issued December 20 at 11:44AM AKST until December 24 at 9:00AM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2026-12-20T11:44:00-09:00",
+      "expires": "2026-12-21T06:45:00-09:00",
+      "summary": "* WHAT...Blizzard conditions expected. Total snow accumulations between 2 and 4 inches. Winds gusting as high as 60 mph.  * WHERE...Bering Strait Coast and Diomede.  * WHEN...From 9 PM Monday to 9 AM AKST Thursday.  * IMPACTS...Travel may be impacted. Areas of blowing snow could significantly reduce visibility to 1/4 mile or less at..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.a52160e940e03ce98231b8eaedd56d9ede926d04.002.2",
+      "event": "Blizzard Warning",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "St Lawrence Island",
+      "states": [
+        "AK"
+      ],
+      "headline": "Blizzard Warning issued December 20 at 11:44AM AKST until December 24 at 9:00AM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2026-12-20T11:44:00-09:00",
+      "expires": "2026-12-21T06:45:00-09:00",
+      "summary": "* WHAT...For the Winter Weather Advisory, snow. Additional snow accumulations up to 2 inches. Winds gusting as high as 55 mph. For the Blizzard Warning, blizzard conditions expected. Total snow accumulations between 4 and 7 inches. Winds gusting as high as 70 mph.  * WHERE...St Lawrence Island.  * WHEN...For the Winter Weather Advisory,..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.0ec14879f94307ccf49eca2b821171275825116e.004.1",
       "event": "Winter Storm Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Foothills and Valleys of Pierce and Southern King Counties; Foothills and Valleys of Thurston and Lewis Counties",
+      "area": "Upper Hood River Valley",
+      "states": [
+        "OR"
+      ],
+      "headline": "Winter Storm Warning issued December 20 at 2:59PM PST until December 21 at 4:00AM PST by NWS Portland OR",
+      "sender": "NWS Portland OR",
+      "effective": "2026-12-20T14:59:00-08:00",
+      "expires": "2026-12-21T04:00:00-08:00",
+      "summary": "* WHAT...Heavy snow above 1500 feet. Additional snow accumulations up to 3 inches. Winds gusting as high as 50 mph.  * WHERE...Upper Hood River Valley.  * WHEN...Until 4 AM PST Monday.  * IMPACTS...Roads, and especially bridges and overpasses, will likely become slick and hazardous.  * ADDITIONAL DETAILS...For areas below 1500 ft, there..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.0ec14879f94307ccf49eca2b821171275825116e.001.2",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "South Washington Coast; Willapa and Wahkiakum Lowlands",
       "states": [
         "WA"
       ],
-      "headline": "Winter Storm Warning issued December 20 at 11:44AM PST until December 21 at 4:00AM PST by NWS Seattle WA",
-      "sender": "NWS Seattle WA",
-      "effective": "2026-12-20T11:44:00-08:00",
-      "expires": "2026-12-20T19:45:00-08:00",
-      "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 2 to 6 inches.  * WHERE...Foothills and Valleys of Pierce and Southern King Counties and Foothills and Valleys of Thurston and Lewis Counties.  * WHEN...From 4 PM this afternoon to 4 AM PST Monday.  * IMPACTS...Travel could be very difficult.  * ADDITIONAL DETAILS...Highest..."
+      "headline": "Winter Storm Warning issued December 20 at 2:59PM PST until December 21 at 4:00AM PST by NWS Portland OR",
+      "sender": "NWS Portland OR",
+      "effective": "2026-12-20T14:59:00-08:00",
+      "expires": "2026-12-21T04:00:00-08:00",
+      "summary": "* WHAT...Heavy snow. Additional snow accumulations up to 3 inches. Winds gusting as high as 40 mph.  * WHERE...South Washington Coast and Willapa and Wahkiakum Lowlands.  * WHEN...Until 4 AM PST Monday.  * IMPACTS...Roads, and especially bridges and overpasses, will likely become slick and hazardous.  * ADDITIONAL DETAILS...Current..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.22d0002e540a293d4800ca01df3c1f09736d7deb.001.1",
+      "id": "urn:oid:2.49.0.1.840.0.0ec14879f94307ccf49eca2b821171275825116e.003.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "West Columbia River Gorge of Oregon above 500 ft; Clackamas County Cascade Foothills; Cascade Foothills of Marion and Linn Counties; Lane County Cascade Foothil...",
+      "states": [
+        "OR",
+        "WA"
+      ],
+      "headline": "Winter Storm Warning issued December 20 at 2:59PM PST until December 22 at 4:00AM PST by NWS Portland OR",
+      "sender": "NWS Portland OR",
+      "effective": "2026-12-20T14:59:00-08:00",
+      "expires": "2026-12-21T04:00:00-08:00",
+      "summary": "* WHAT...Heavy snow. Additional snow accumulations up to 13 inches. Winds gusting as high as 40 mph.  * WHERE...In Oregon, Clackamas County Cascade Foothills, West Columbia River Gorge of Oregon above 500 ft, Cascade Foothills of Marion and Linn Counties, and Lane County Cascade Foothills. In Washington, South Washington Cascade..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.0ec14879f94307ccf49eca2b821171275825116e.006.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "South Washington Cascades",
+      "states": [
+        "WA"
+      ],
+      "headline": "Winter Storm Warning issued December 20 at 2:59PM PST until December 22 at 4:00AM PST by NWS Portland OR",
+      "sender": "NWS Portland OR",
+      "effective": "2026-12-20T14:59:00-08:00",
+      "expires": "2026-12-21T04:00:00-08:00",
+      "summary": "* WHAT...Heavy snow. Additional snow accumulations between 8 and 20 inches. Winds gusting as high as 55 mph.  * WHERE...South Washington Cascades.  * WHEN...Until 4 AM PST Tuesday.  * IMPACTS...Roads, and especially bridges and overpasses, will likely become slick and hazardous."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.0ec14879f94307ccf49eca2b821171275825116e.002.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "North Oregon Coast Range; Willapa Hills",
+      "states": [
+        "OR",
+        "WA"
+      ],
+      "headline": "Winter Storm Warning issued December 20 at 2:59PM PST until December 22 at 4:00AM PST by NWS Portland OR",
+      "sender": "NWS Portland OR",
+      "effective": "2026-12-20T14:59:00-08:00",
+      "expires": "2026-12-21T04:00:00-08:00",
+      "summary": "* WHAT...Heavy snow. Additional snow accumulations up to 8 inches. Winds gusting as high as 45 mph.  * WHERE...In Oregon, North Oregon Coast Range. In Washington, Willapa Hills.  * WHEN...Until 4 AM PST Tuesday.  * IMPACTS...Roads, and especially bridges and overpasses, will likely become slick and hazardous."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.0ec14879f94307ccf49eca2b821171275825116e.005.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "North Oregon Cascades; Cascades of Marion and Linn Counties; Cascades of Lane County",
+      "states": [
+        "OR"
+      ],
+      "headline": "Winter Storm Warning issued December 20 at 2:59PM PST until December 22 at 4:00AM PST by NWS Portland OR",
+      "sender": "NWS Portland OR",
+      "effective": "2026-12-20T14:59:00-08:00",
+      "expires": "2026-12-21T04:00:00-08:00",
+      "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 1 and 2 feet. Winds gusting as high as 50 mph.  * WHERE...North Oregon Cascades, Cascades of Lane, and Cascades of Marion and Linn Counties.  * WHEN...Until 4 AM PST Tuesday.  * IMPACTS...Roads, and especially bridges and overpasses, will likely become slick and hazardous.  *..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.daf199ea5896c0e12046328a7b7a989ccd9cd479.003.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Waters from Pt. St. George to Cape Mendocino CA from 10 to 60 nm",
+      "states": [
+        "PZ"
+      ],
+      "headline": "Storm Warning issued December 20 at 2:57PM PST until December 20 at 11:00PM PST by NWS Eureka CA",
+      "sender": "NWS Eureka CA",
+      "effective": "2026-12-20T14:57:00-08:00",
+      "expires": "2026-12-20T23:00:00-08:00",
+      "summary": "* WHAT...For the Storm Warning, west winds 30 to 35 kt with gusts up to 50 kt and seas 19 to 21 feet. For the Hazardous Seas Warning, very steep and hazardous seas 16 to 21 feet and northwest winds 20 to 25 kt with gusts up to 30 kt expected.  * WHERE...Waters from Pt. St. George to Cape Mendocino CA from 10 to 60 nm.  * WHEN...For the..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.daf199ea5896c0e12046328a7b7a989ccd9cd479.001.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Coastal waters from Pt. St. George to Cape Mendocino CA out 10 nm",
+      "states": [
+        "PZ"
+      ],
+      "headline": "Storm Warning issued December 20 at 2:57PM PST until December 20 at 11:00PM PST by NWS Eureka CA",
+      "sender": "NWS Eureka CA",
+      "effective": "2026-12-20T14:57:00-08:00",
+      "expires": "2026-12-20T23:00:00-08:00",
+      "summary": "* WHAT...For the Storm Warning, west winds 30 to 35 kt with gusts up to 50 kt and seas 18 to 20 feet. For the Hazardous Seas Warning, very steep and hazardous seas 16 to 21 feet and northwest winds 10 to 15 kt with gusts up to 25 kt expected.  * WHERE...Coastal waters from Pt. St. George to Cape Mendocino CA out 10 nm.  * WHEN...For the..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.daf199ea5896c0e12046328a7b7a989ccd9cd479.004.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Waters from Cape Mendocino to Pt. Arena CA from 10 to 60 nm",
+      "states": [
+        "PZ"
+      ],
+      "headline": "Storm Warning issued December 20 at 2:57PM PST until December 20 at 11:00PM PST by NWS Eureka CA",
+      "sender": "NWS Eureka CA",
+      "effective": "2026-12-20T14:57:00-08:00",
+      "expires": "2026-12-20T23:00:00-08:00",
+      "summary": "* WHAT...For the Storm Warning, west winds 25 to 35 kt with gusts up to 50 kt and seas 18 to 20 feet. For the Hazardous Seas Warning, very steep and hazardous seas 16 to 21 feet and northwest winds 20 to 25 kt with gusts up to 35 kt expected.  * WHERE...Waters from Cape Mendocino to Pt. Arena CA from 10 to 60 nm.  * WHEN...For the Storm..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.daf199ea5896c0e12046328a7b7a989ccd9cd479.002.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Coastal waters from Cape Mendocino to Pt. Arena CA out 10 nm",
+      "states": [
+        "PZ"
+      ],
+      "headline": "Storm Warning issued December 20 at 2:57PM PST until December 20 at 11:00PM PST by NWS Eureka CA",
+      "sender": "NWS Eureka CA",
+      "effective": "2026-12-20T14:57:00-08:00",
+      "expires": "2026-12-20T23:00:00-08:00",
+      "summary": "* WHAT...For the Storm Warning, west winds 25 to 35 kt with gusts up to 48 kt and seas 16 to 20 feet. For the Hazardous Seas Warning, very steep and hazardous seas 15 to 20 feet and northwest winds 15 to 20 kt with gusts up to 30 kt expected.  * WHERE...Coastal waters from Cape Mendocino to Pt. Arena CA out 10 nm.  * WHEN...For the Storm..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ed2ac92a2681beab48ad33e57b238c618214debc.003.1",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Northeast Siskiyou and Northwest Modoc Counties; Modoc County; Klamath Basin; Northern and Eastern Klamath County and Western Lake County; Central and Eastern L...",
+      "states": [
+        "CA",
+        "OR"
+      ],
+      "headline": "High Wind Warning issued December 20 at 2:40PM PST until December 21 at 4:00AM PST by NWS Medford OR",
+      "sender": "NWS Medford OR",
+      "effective": "2026-12-20T14:40:00-08:00",
+      "expires": "2026-12-21T04:00:00-08:00",
+      "summary": "* WHAT...Southwest winds 35 to 45 mph with gusts up to 70 mph expected.  * WHERE...Portions of Modoc and northeast Siskiyou counties in California and  Klamath and Lake counties in Oregon, including Klamath Falls, Bly, Fort Rock, Summer Lake, Valley Falls, Lakeview, Tulelake, Alturas, and surrounding areas. This also includes portions of..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ed2ac92a2681beab48ad33e57b238c618214debc.001.1",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "South Central Oregon Coast; Curry County Coast",
+      "states": [
+        "OR"
+      ],
+      "headline": "High Wind Warning issued December 20 at 2:40PM PST until December 20 at 10:00PM PST by NWS Medford OR",
+      "sender": "NWS Medford OR",
+      "effective": "2026-12-20T14:40:00-08:00",
+      "expires": "2026-12-20T22:00:00-08:00",
+      "summary": "* WHAT...South to southwest winds 25 to 35 mph with gusts to around 60 to 70 mph possible. Winds shifting rapidly to northwest late Sunday. Peak gusts near 80 mph are possible at the headlands.  * WHERE...The coastlines of Coos, Curry, and Douglas counties, including Reedsport, Coos Bay, North Bend, Bandon, Gold Beach Port Orford and..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ed2ac92a2681beab48ad33e57b238c618214debc.002.1",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Western Siskiyou County; Central Siskiyou County",
+      "states": [
+        "CA"
+      ],
+      "headline": "High Wind Warning issued December 20 at 2:40PM PST until December 20 at 10:00PM PST by NWS Medford OR",
+      "sender": "NWS Medford OR",
+      "effective": "2026-12-20T14:40:00-08:00",
+      "expires": "2026-12-20T22:00:00-08:00",
+      "summary": "* WHAT...South winds 30 to 40 mph with gusts up to 70 mph expected.  * WHERE...The Shasta Valley in central Siskiyou County, including Weed, Montague, and the Interstate 5 corridor.  * WHEN...Until 10 PM PST this evening.  * IMPACTS...Damaging winds could blow down trees and power lines, and damage outdoor holiday decorations. Power..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ed4290b203fd85a6dfcc6fa627b33da5402201ae.002.1",
+      "event": "High Wind Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "City and Borough of Yakutat",
+      "states": [
+        "AK"
+      ],
+      "headline": "High Wind Watch issued December 20 at 1:39PM AKST until December 24 at 3:00AM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-20T13:39:00-09:00",
+      "expires": "2026-12-21T01:45:00-09:00",
+      "summary": "* WHAT...East winds 20 to 30 mph with gusts up to 60 mph possible.  * WHERE...City and Borough of Yakutat.  * WHEN...From late Tuesday night through late Wednesday night.  * IMPACTS...High winds could blow around unsecured objects, damage property and cause power outages. Travel could be difficult.  * ADDITIONAL DETAILS...A Storm Force..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ed4290b203fd85a6dfcc6fa627b33da5402201ae.001.1",
+      "event": "High Wind Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Glacier Bay; Eastern Chichagof Island; Cape Fairweather to Lisianski Strait; City and Borough of Sitka; Admiralty Island; City and Borough of Juneau; Petersburg...",
+      "states": [
+        "AK"
+      ],
+      "headline": "High Wind Watch issued December 20 at 1:39PM AKST until December 23 at 3:00PM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-20T13:39:00-09:00",
+      "expires": "2026-12-21T01:45:00-09:00",
+      "summary": "* WHAT...East winds 20 to 30 mph with gusts 40 to 60 mph possible.  * WHERE...Admiralty Island, Annette Island, Cape Fairweather to Lisianski Strait, City and Borough of Juneau, City and Borough of Sitka, City and Borough of Wrangell, Eastern Chichagof Island, Glacier Bay, Ketchikan Gateway Borough, Petersburg Borough, Prince of Wales..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.be551ff6aebb25eb3443fba8e9d1dc1805528caa.009.2",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Dripping Springs",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Freeze Watch issued December 20 at 1:48PM PST until December 24 at 8:00AM PST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2026-12-20T13:48:00-08:00",
+      "expires": "2026-12-21T04:00:00-08:00",
+      "summary": "* WHAT...For the first Freeze Watch, sub-freezing temperatures as low as 27 possible. For the second Freeze Watch, sub-freezing temperatures as low as 25 possible.  * WHERE...Dripping Springs.  * WHEN...For the first Freeze Watch, from late Tuesday night through Wednesday morning. For the second Freeze Watch, from late Wednesday night..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.be551ff6aebb25eb3443fba8e9d1dc1805528caa.001.2",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Imperial Valley",
+      "states": [
+        "CA"
+      ],
+      "headline": "Freeze Watch issued December 20 at 1:48PM PST until December 25 at 8:00AM PST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2026-12-20T13:48:00-08:00",
+      "expires": "2026-12-21T04:00:00-08:00",
+      "summary": "* WHAT...For the Wind Advisory, west winds 20 to 25 mph with gusts up to 40 mph expected. For the first Freeze Watch, sub-freezing temperatures as low as 30 possible. For the second Freeze Watch, sub-freezing temperatures as low as 29 possible.  * WHERE...Imperial Valley.  * WHEN...For the Wind Advisory, from 10 AM to 10 PM PST Monday...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.be551ff6aebb25eb3443fba8e9d1dc1805528caa.006.3",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "San Carlos; Globe/Miami",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Freeze Watch issued December 20 at 1:48PM PST until December 25 at 8:00AM PST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2026-12-20T13:48:00-08:00",
+      "expires": "2026-12-21T04:00:00-08:00",
+      "summary": "* WHAT...For the first Freeze Watch, sub-freezing temperatures as low as 22 possible. For the second Freeze Watch, sub-freezing temperatures as low as 21 possible. For the third Freeze Watch, sub-freezing temperatures as low as 25 possible.  * WHERE...Globe/Miami and San Carlos.  * WHEN...For the first Freeze Watch, from late Tuesday..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.be551ff6aebb25eb3443fba8e9d1dc1805528caa.005.3",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Northwest Pinal County",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Freeze Watch issued December 20 at 1:48PM PST until December 25 at 8:00AM PST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2026-12-20T13:48:00-08:00",
+      "expires": "2026-12-21T04:00:00-08:00",
+      "summary": "* WHAT...For the first Freeze Watch, sub-freezing temperatures as low as 26 possible. For the second Freeze Watch, sub-freezing temperatures as low as 24 possible. For the third Freeze Watch, sub-freezing temperatures as low as 25 possible.  * WHERE...Northwest Pinal County.  * WHEN...For the first Freeze Watch, from late Tuesday night..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.be551ff6aebb25eb3443fba8e9d1dc1805528caa.009.1",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Dripping Springs",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Freeze Watch issued December 20 at 1:48PM PST until December 23 at 8:00AM PST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2026-12-20T13:48:00-08:00",
+      "expires": "2026-12-21T04:00:00-08:00",
+      "summary": "* WHAT...For the first Freeze Watch, sub-freezing temperatures as low as 27 possible. For the second Freeze Watch, sub-freezing temperatures as low as 25 possible.  * WHERE...Dripping Springs.  * WHEN...For the first Freeze Watch, from late Tuesday night through Wednesday morning. For the second Freeze Watch, from late Wednesday night..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.be551ff6aebb25eb3443fba8e9d1dc1805528caa.011.1",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Southeast Yuma County; Gila River Valley; Tonopah Desert; Gila Bend; West Pinal County; Sonoran Desert Natl Monument",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Freeze Watch issued December 20 at 1:48PM PST until December 24 at 8:00AM PST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2026-12-20T13:48:00-08:00",
+      "expires": "2026-12-21T04:00:00-08:00",
+      "summary": "* WHAT...For the first Freeze Watch, sub-freezing temperatures as low as 27 possible. For the second Freeze Watch, sub-freezing temperatures as low as 28 possible.  * WHERE...Gila Bend, Sonoran Desert Natl Monument, Tonopah Desert, West Pinal County, Gila River Valley, and Southeast Yuma County.  * WHEN...For the first Freeze Watch, from..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.be551ff6aebb25eb3443fba8e9d1dc1805528caa.010.1",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Parker Valley; Palo Verde Valley",
+      "states": [
+        "AZ",
+        "CA"
+      ],
+      "headline": "Freeze Watch issued December 20 at 1:48PM PST until December 24 at 8:00AM PST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2026-12-20T13:48:00-08:00",
+      "expires": "2026-12-21T04:00:00-08:00",
+      "summary": "* WHAT...For the first Freeze Watch, sub-freezing temperatures as low as 27 possible. For the second Freeze Watch, sub-freezing temperatures as low as 28 possible.  * WHERE...In Arizona, Parker Valley. In California, Palo Verde Valley.  * WHEN...For the first Freeze Watch, from late Wednesday night through Thursday morning. For the..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.be551ff6aebb25eb3443fba8e9d1dc1805528caa.006.2",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "San Carlos; Globe/Miami",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Freeze Watch issued December 20 at 1:48PM PST until December 24 at 8:00AM PST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2026-12-20T13:48:00-08:00",
+      "expires": "2026-12-21T04:00:00-08:00",
+      "summary": "* WHAT...For the first Freeze Watch, sub-freezing temperatures as low as 22 possible. For the second Freeze Watch, sub-freezing temperatures as low as 21 possible. For the third Freeze Watch, sub-freezing temperatures as low as 25 possible.  * WHERE...Globe/Miami and San Carlos.  * WHEN...For the first Freeze Watch, from late Tuesday..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.be551ff6aebb25eb3443fba8e9d1dc1805528caa.014.1",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Cave Creek/New River; New River Mesa; Rio Verde/Salt River; Fountain Hills/East Mesa",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Freeze Watch issued December 20 at 1:48PM PST until December 24 at 8:00AM PST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2026-12-20T13:48:00-08:00",
+      "expires": "2026-12-21T04:00:00-08:00",
+      "summary": "* WHAT...Sub-freezing temperatures as low as 26 possible.  * WHERE...Cave Creek/New River, Fountain Hills/East Mesa, New River Mesa, and Rio Verde/Salt River.  * WHEN...From late Wednesday night through Thursday morning.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.be551ff6aebb25eb3443fba8e9d1dc1805528caa.001.1",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Imperial Valley",
+      "states": [
+        "CA"
+      ],
+      "headline": "Freeze Watch issued December 20 at 1:48PM PST until December 24 at 8:00AM PST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2026-12-20T13:48:00-08:00",
+      "expires": "2026-12-21T04:00:00-08:00",
+      "summary": "* WHAT...For the Wind Advisory, west winds 20 to 25 mph with gusts up to 40 mph expected. For the first Freeze Watch, sub-freezing temperatures as low as 30 possible. For the second Freeze Watch, sub-freezing temperatures as low as 29 possible.  * WHERE...Imperial Valley.  * WHEN...For the Wind Advisory, from 10 AM to 10 PM PST Monday...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.be551ff6aebb25eb3443fba8e9d1dc1805528caa.007.2",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Central La Paz",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Freeze Watch issued December 20 at 1:48PM PST until December 24 at 8:00AM PST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2026-12-20T13:48:00-08:00",
+      "expires": "2026-12-21T04:00:00-08:00",
+      "summary": "* WHAT...For the first Freeze Watch, sub-freezing temperatures as low as 27 possible. For the second Freeze Watch, sub-freezing temperatures as low as 26 possible.  * WHERE...Central La Paz.  * WHEN...For the first Freeze Watch, from late Tuesday night through Wednesday morning. For the second Freeze Watch, from late Wednesday night..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.be551ff6aebb25eb3443fba8e9d1dc1805528caa.008.2",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Superior; Apache Junction/Gold Canyon",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Freeze Watch issued December 20 at 1:48PM PST until December 24 at 8:00AM PST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2026-12-20T13:48:00-08:00",
+      "expires": "2026-12-21T04:00:00-08:00",
+      "summary": "* WHAT...For the first Freeze Watch, sub-freezing temperatures as low as 30 possible. For the second Freeze Watch, sub-freezing temperatures as low as 28 possible.  * WHERE...Apache Junction/Gold Canyon and Superior.  * WHEN...For the first Freeze Watch, from late Tuesday night through Wednesday morning. For the second Freeze Watch, from..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.be551ff6aebb25eb3443fba8e9d1dc1805528caa.005.2",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Northwest Pinal County",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Freeze Watch issued December 20 at 1:48PM PST until December 24 at 8:00AM PST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2026-12-20T13:48:00-08:00",
+      "expires": "2026-12-21T04:00:00-08:00",
+      "summary": "* WHAT...For the first Freeze Watch, sub-freezing temperatures as low as 26 possible. For the second Freeze Watch, sub-freezing temperatures as low as 24 possible. For the third Freeze Watch, sub-freezing temperatures as low as 25 possible.  * WHERE...Northwest Pinal County.  * WHEN...For the first Freeze Watch, from late Tuesday night..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.be551ff6aebb25eb3443fba8e9d1dc1805528caa.004.2",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Aguila Valley",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Freeze Watch issued December 20 at 1:48PM PST until December 24 at 8:00AM PST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2026-12-20T13:48:00-08:00",
+      "expires": "2026-12-21T04:00:00-08:00",
+      "summary": "* WHAT...For the first Freeze Watch, sub-freezing temperatures as low as 25 possible. For the second Freeze Watch, sub-freezing temperatures as low as 24 possible. For the third Freeze Watch, sub-freezing temperatures as low as 28 possible.  * WHERE...Aguila Valley.  * WHEN...For the first Freeze Watch, from late Tuesday night through..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.be551ff6aebb25eb3443fba8e9d1dc1805528caa.013.1",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Northwest Valley; Buckeye/Avondale; Deer Valley; Central Phoenix; North Phoenix/Glendale; Scottsdale/Paradise Valley; East Valley; South Mountain/Ahwatukee; Sou...",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Freeze Watch issued December 20 at 1:48PM PST until December 24 at 8:00AM PST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2026-12-20T13:48:00-08:00",
+      "expires": "2026-12-21T04:00:00-08:00",
+      "summary": "* WHAT...Sub-freezing temperatures as low as 27 possible.  * WHERE...Buckeye/Avondale, Central Phoenix, Deer Valley, East Valley, North Phoenix/Glendale, Northwest Valley, Scottsdale/Paradise Valley, South Mountain/Ahwatukee, and Southeast Valley/Queen Creek.  * WHEN...From late Wednesday night through Thursday morning.  *..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.be551ff6aebb25eb3443fba8e9d1dc1805528caa.004.3",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Aguila Valley",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Freeze Watch issued December 20 at 1:48PM PST until December 25 at 8:00AM PST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2026-12-20T13:48:00-08:00",
+      "expires": "2026-12-21T04:00:00-08:00",
+      "summary": "* WHAT...For the first Freeze Watch, sub-freezing temperatures as low as 25 possible. For the second Freeze Watch, sub-freezing temperatures as low as 24 possible. For the third Freeze Watch, sub-freezing temperatures as low as 28 possible.  * WHERE...Aguila Valley.  * WHEN...For the first Freeze Watch, from late Tuesday night through..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.be551ff6aebb25eb3443fba8e9d1dc1805528caa.010.2",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Parker Valley; Palo Verde Valley",
+      "states": [
+        "AZ",
+        "CA"
+      ],
+      "headline": "Freeze Watch issued December 20 at 1:48PM PST until December 25 at 8:00AM PST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2026-12-20T13:48:00-08:00",
+      "expires": "2026-12-21T04:00:00-08:00",
+      "summary": "* WHAT...For the first Freeze Watch, sub-freezing temperatures as low as 27 possible. For the second Freeze Watch, sub-freezing temperatures as low as 28 possible.  * WHERE...In Arizona, Parker Valley. In California, Palo Verde Valley.  * WHEN...For the first Freeze Watch, from late Wednesday night through Thursday morning. For the..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.be551ff6aebb25eb3443fba8e9d1dc1805528caa.011.2",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Southeast Yuma County; Gila River Valley; Tonopah Desert; Gila Bend; West Pinal County; Sonoran Desert Natl Monument",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Freeze Watch issued December 20 at 1:48PM PST until December 25 at 8:00AM PST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2026-12-20T13:48:00-08:00",
+      "expires": "2026-12-21T04:00:00-08:00",
+      "summary": "* WHAT...For the first Freeze Watch, sub-freezing temperatures as low as 27 possible. For the second Freeze Watch, sub-freezing temperatures as low as 28 possible.  * WHERE...Gila Bend, Sonoran Desert Natl Monument, Tonopah Desert, West Pinal County, Gila River Valley, and Southeast Yuma County.  * WHEN...For the first Freeze Watch, from..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.be551ff6aebb25eb3443fba8e9d1dc1805528caa.008.1",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Superior; Apache Junction/Gold Canyon",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Freeze Watch issued December 20 at 1:48PM PST until December 23 at 8:00AM PST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2026-12-20T13:48:00-08:00",
+      "expires": "2026-12-21T04:00:00-08:00",
+      "summary": "* WHAT...For the first Freeze Watch, sub-freezing temperatures as low as 30 possible. For the second Freeze Watch, sub-freezing temperatures as low as 28 possible.  * WHERE...Apache Junction/Gold Canyon and Superior.  * WHEN...For the first Freeze Watch, from late Tuesday night through Wednesday morning. For the second Freeze Watch, from..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.be551ff6aebb25eb3443fba8e9d1dc1805528caa.006.1",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "San Carlos; Globe/Miami",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Freeze Watch issued December 20 at 1:48PM PST until December 23 at 8:00AM PST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2026-12-20T13:48:00-08:00",
+      "expires": "2026-12-21T04:00:00-08:00",
+      "summary": "* WHAT...For the first Freeze Watch, sub-freezing temperatures as low as 22 possible. For the second Freeze Watch, sub-freezing temperatures as low as 21 possible. For the third Freeze Watch, sub-freezing temperatures as low as 25 possible.  * WHERE...Globe/Miami and San Carlos.  * WHEN...For the first Freeze Watch, from late Tuesday..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.be551ff6aebb25eb3443fba8e9d1dc1805528caa.007.1",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Central La Paz",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Freeze Watch issued December 20 at 1:48PM PST until December 23 at 8:00AM PST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2026-12-20T13:48:00-08:00",
+      "expires": "2026-12-21T04:00:00-08:00",
+      "summary": "* WHAT...For the first Freeze Watch, sub-freezing temperatures as low as 27 possible. For the second Freeze Watch, sub-freezing temperatures as low as 26 possible.  * WHERE...Central La Paz.  * WHEN...For the first Freeze Watch, from late Tuesday night through Wednesday morning. For the second Freeze Watch, from late Wednesday night..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.be551ff6aebb25eb3443fba8e9d1dc1805528caa.004.1",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Aguila Valley",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Freeze Watch issued December 20 at 1:48PM PST until December 23 at 8:00AM PST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2026-12-20T13:48:00-08:00",
+      "expires": "2026-12-21T04:00:00-08:00",
+      "summary": "* WHAT...For the first Freeze Watch, sub-freezing temperatures as low as 25 possible. For the second Freeze Watch, sub-freezing temperatures as low as 24 possible. For the third Freeze Watch, sub-freezing temperatures as low as 28 possible.  * WHERE...Aguila Valley.  * WHEN...For the first Freeze Watch, from late Tuesday night through..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.be551ff6aebb25eb3443fba8e9d1dc1805528caa.005.1",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Northwest Pinal County",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Freeze Watch issued December 20 at 1:48PM PST until December 23 at 8:00AM PST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2026-12-20T13:48:00-08:00",
+      "expires": "2026-12-21T04:00:00-08:00",
+      "summary": "* WHAT...For the first Freeze Watch, sub-freezing temperatures as low as 26 possible. For the second Freeze Watch, sub-freezing temperatures as low as 24 possible. For the third Freeze Watch, sub-freezing temperatures as low as 25 possible.  * WHERE...Northwest Pinal County.  * WHEN...For the first Freeze Watch, from late Tuesday night..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.be551ff6aebb25eb3443fba8e9d1dc1805528caa.012.1",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Kofa",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Freeze Watch issued December 20 at 1:48PM PST until December 24 at 8:00AM PST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2026-12-20T13:48:00-08:00",
+      "expires": "2026-12-21T04:00:00-08:00",
+      "summary": "* WHAT...Sub-freezing temperatures as low as 31 possible.  * WHERE...Kofa.  * WHEN...From late Wednesday night through Thursday morning.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.f6b594bda109026e3b94a9dc6c8f340497d74d94.001.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Coastal waters from Florence to Cape Blanco OR out 10 nm; Coastal waters from Cape Blanco OR to Pt. St. George CA out 10 nm; Waters from Florence to Cape Blanco...",
+      "states": [
+        "PZ"
+      ],
+      "headline": "Storm Warning issued December 20 at 1:30PM PST until December 20 at 10:00PM PST by NWS Medford OR",
+      "sender": "NWS Medford OR",
+      "effective": "2026-12-20T13:30:00-08:00",
+      "expires": "2026-12-21T04:00:00-08:00",
+      "summary": "* WHAT...For the Storm Warning, south winds 35 to 45 kt with gusts up to 60 kt and seas 17 to 22 ft at 14 seconds. Northwest 30 to 40 knots are expected later this evening and tonight. For the Hazardous Seas Warning, very steep and hazardous seas 14 to 19 ft at 12 seconds expected.  * WHERE...All the area.  * WHEN...For the Storm..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.79a348788be125c38aab73d2b49f44158428eb68.001.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Northern Ventura County Mountains; Interstate 5 Corridor",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Warning issued December 20 at 1:13PM PST until December 22 at 9:00AM PST by NWS Los Angeles/Oxnard CA",
+      "sender": "NWS Los Angeles/Oxnard CA",
+      "effective": "2026-12-20T13:13:00-08:00",
+      "expires": "2026-12-20T21:15:00-08:00",
+      "summary": "* WHAT...Heavy snow expected. Total snow accumulations up to six inches at high elevations, with 1-2 inches possible on the Tejon Pass. Damaging winds gusting as high as 60 to 70 mph.As colder air moves in Monday into Tuesday morning, higher mountain roads will have an increased risk for icy conditions, including Interstate 5 near the..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.dcd12ba9e3796d85b461d5c466951b04bbc12bbd.002.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Northeast Mountains; Okanogan Highlands",
+      "states": [
+        "WA"
+      ],
+      "headline": "Winter Storm Warning issued December 20 at 1:09PM PST until December 21 at 10:00AM PST by NWS Spokane WA",
+      "sender": "NWS Spokane WA",
+      "effective": "2026-12-20T13:09:00-08:00",
+      "expires": "2026-12-21T02:15:00-08:00",
+      "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 6 and 11 inches.  * WHERE...Metaline Falls, Orin-Rice Road, Northport, Fruitland, Wauconda, Tiger, Chesaw Road, Flowery Trail Road, Boulder Creek Road, Springdale-Hunters Road, Deer Park, Newport, Republic, Highway 20 Wauconda Summit, Metaline, Sherman Pass, Colville,..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.dcd12ba9e3796d85b461d5c466951b04bbc12bbd.003.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Wenatchee Area; Waterville Plateau",
+      "states": [
+        "WA"
+      ],
+      "headline": "Winter Storm Warning issued December 20 at 1:09PM PST until December 21 at 12:00AM PST by NWS Spokane WA",
+      "sender": "NWS Spokane WA",
+      "effective": "2026-12-20T13:09:00-08:00",
+      "expires": "2026-12-21T00:00:00-08:00",
+      "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 5 and 10 inches possible.  * WHERE...Waterville, Pangborn Airport, Entiat, Chelan, Number 2 Canyon, Cashmere, Mansfield, Wenatchee, Badger Mountain Road, and Number 1 Canyon.  * WHEN...Until midnight PST tonight.  * IMPACTS...Expected hazardous driving conditions Sunday and..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.dcd12ba9e3796d85b461d5c466951b04bbc12bbd.004.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Central Chelan County; Western Chelan County",
+      "states": [
+        "WA"
+      ],
+      "headline": "Winter Storm Warning issued December 20 at 1:09PM PST until December 21 at 12:00AM PST by NWS Spokane WA",
+      "sender": "NWS Spokane WA",
+      "effective": "2026-12-20T13:09:00-08:00",
+      "expires": "2026-12-21T00:00:00-08:00",
+      "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 6 to 10 inches.  Winds could gust as high as 20 to 35 mph before midnight.  Ridgetop winds will be gusting near 50 mph or stronger after midnight into Monday morning.  * WHERE...Leavenworth, Stevens Pass, Plain, Holden Village, and Stehekin.  * WHEN...Until midnight PST..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.dcd12ba9e3796d85b461d5c466951b04bbc12bbd.001.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Northern Panhandle; Central Panhandle Mountains",
+      "states": [
+        "ID"
+      ],
+      "headline": "Winter Storm Warning issued December 20 at 1:09PM PST until December 21 at 10:00AM PST by NWS Spokane WA",
+      "sender": "NWS Spokane WA",
+      "effective": "2026-12-20T13:09:00-08:00",
+      "expires": "2026-12-21T02:15:00-08:00",
+      "summary": "* WHAT...Heavy snow. Additional snow accumulations between 6 and 12 inches in the valleys.  12 to 18 inches in the mountains. Winds gusting as high as 40 mph Monday morning.  * WHERE...Sandpoint, Clark Fork, Bonners Ferry, St. Maries, Kellogg, Fernwood, Wallace, Priest River, Dobson Pass, Mullan, Schweitzer Mountain Road, Lookout Pass,..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.29e9feb200963d23ef02f26e57b7570220d5b58a.005.1",
+      "event": "High Wind Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Shirley Basin; Laramie Valley",
+      "states": [
+        "WY"
+      ],
+      "headline": "High Wind Watch issued December 20 at 2:02PM MST until December 21 at 3:00PM MST by NWS Cheyenne WY",
+      "sender": "NWS Cheyenne WY",
+      "effective": "2026-12-20T14:02:00-07:00",
+      "expires": "2026-12-21T05:15:00-07:00",
+      "summary": "* WHAT...Southwest winds 30 to 40 mph with gusts up to 65 mph possible.  * WHERE...Shirley Basin and Laramie Valley.  * WHEN...From Monday morning through Monday afternoon.  * IMPACTS...Mainly to transportation. Strong cross winds will be hazardous to light weight or high profile vehicles, including campers and tractor trailers."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.29e9feb200963d23ef02f26e57b7570220d5b58a.007.1",
+      "event": "High Wind Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "South Laramie Range",
+      "states": [
+        "WY"
+      ],
+      "headline": "High Wind Watch issued December 20 at 2:02PM MST until December 22 at 12:00AM MST by NWS Cheyenne WY",
+      "sender": "NWS Cheyenne WY",
+      "effective": "2026-12-20T14:02:00-07:00",
+      "expires": "2026-12-21T05:15:00-07:00",
+      "summary": "* WHAT...West winds 35 to 45 mph with gusts up to 70 mph possible.  * WHERE...South Laramie Range including the Interstate 80 Summit between Cheyenne and Laramie.  * WHEN...From Monday morning through Monday evening.  * IMPACTS...Mainly to transportation. Strong cross winds will be hazardous to light weight or high profile vehicles,..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.29e9feb200963d23ef02f26e57b7570220d5b58a.006.1",
+      "event": "High Wind Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Central Laramie Range and Southwest Platte County; South Laramie Range Foothills",
+      "states": [
+        "WY"
+      ],
+      "headline": "High Wind Watch issued December 20 at 2:02PM MST until December 22 at 12:00AM MST by NWS Cheyenne WY",
+      "sender": "NWS Cheyenne WY",
+      "effective": "2026-12-20T14:02:00-07:00",
+      "expires": "2026-12-21T05:15:00-07:00",
+      "summary": "* WHAT...West winds 30 to 40 mph with gusts up to 65 mph possible.  * WHERE...Bordeaux area along Interstate 25 between Chugwater and Wheatland, and South Laramie Range Foothills.  * WHEN...From Monday morning through Monday evening.  * IMPACTS...Mainly to transportation. Strong cross winds will be hazardous to light weight or high..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.29e9feb200963d23ef02f26e57b7570220d5b58a.003.2",
+      "event": "High Wind Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "East Platte County",
+      "states": [
+        "WY"
+      ],
+      "headline": "High Wind Watch issued December 20 at 2:02PM MST until December 22 at 12:00AM MST by NWS Cheyenne WY",
+      "sender": "NWS Cheyenne WY",
+      "effective": "2026-12-20T14:02:00-07:00",
+      "expires": "2026-12-21T05:15:00-07:00",
+      "summary": "* WHAT...West winds 30 to 40 mph with gusts up to 65 mph possible.  * WHERE...East Platte County.  * WHEN...From Monday morning through Monday evening.  * IMPACTS...Mainly to transportation. Strong cross winds will be hazardous to light weight or high profile vehicles, including campers and tractor trailers.  * ADDITIONAL DETAILS...Fire..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.29e9feb200963d23ef02f26e57b7570220d5b58a.004.1",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Central Carbon County; North Snowy Range Foothills",
+      "states": [
+        "WY"
+      ],
+      "headline": "High Wind Warning issued December 20 at 2:02PM MST until December 21 at 3:00PM MST by NWS Cheyenne WY",
+      "sender": "NWS Cheyenne WY",
+      "effective": "2026-12-20T14:02:00-07:00",
+      "expires": "2026-12-21T05:15:00-07:00",
+      "summary": "* WHAT...Southwest winds 30 to 40 mph with gusts up to 65 mph expected.  * WHERE...North Snowy Range Foothills including Arlington and Elk Mountain along Interstate 80, and Central Carbon County.  * WHEN...From 8 PM this evening to 3 PM MST Monday.  * IMPACTS...Mainly to transportation. Strong cross winds will be hazardous to light..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.29e9feb200963d23ef02f26e57b7570220d5b58a.002.2",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Ferris/Seminoe/Shirley Mountains",
+      "states": [
+        "WY"
+      ],
+      "headline": "High Wind Warning issued December 20 at 2:02PM MST until December 21 at 3:00PM MST by NWS Cheyenne WY",
+      "sender": "NWS Cheyenne WY",
+      "effective": "2026-12-20T14:02:00-07:00",
+      "expires": "2026-12-21T05:15:00-07:00",
+      "summary": "* WHAT...West winds 30 to 40 mph with gusts up to 65 mph.  * WHERE...Ferris/Seminoe/Shirley Mountains.  * WHEN...From 8 PM this evening to 3 PM MST Monday.  * IMPACTS...Mainly to transportation. Strong cross winds will be hazardous to light weight or high profile vehicles, including campers and tractor trailers.  * ADDITIONAL..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.29e9feb200963d23ef02f26e57b7570220d5b58a.001.2",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Converse County Lower Elevations",
+      "states": [
+        "WY"
+      ],
+      "headline": "High Wind Warning issued December 20 at 2:02PM MST until December 21 at 3:00PM MST by NWS Cheyenne WY",
+      "sender": "NWS Cheyenne WY",
+      "effective": "2026-12-20T14:02:00-07:00",
+      "expires": "2026-12-21T05:15:00-07:00",
+      "summary": "* WHAT...West winds 30 to 40 mph with gusts up to 65 mph.  * WHERE...Converse County Lower Elevations.  * WHEN...From 8 PM this evening to 3 PM MST Monday.  * IMPACTS...Mainly to transportation. Strong cross winds will be hazardous to light weight or high profile vehicles, including campers and tractor trailers.  * ADDITIONAL..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d4e63eac0ba1900570cf57c4535417515593475d.001.2",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Lower Garfield and Asotin Counties",
+      "states": [
+        "WA"
+      ],
+      "headline": "High Wind Warning issued December 20 at 12:54PM PST until December 21 at 11:00AM PST by NWS Spokane WA",
+      "sender": "NWS Spokane WA",
+      "effective": "2026-12-20T12:54:00-08:00",
+      "expires": "2026-12-20T22:00:00-08:00",
+      "summary": "* WHAT...Southwest winds 25 to 45 mph with gusts up to 65 mph expected.  * WHERE...Clarkston, Pomeroy, and Alpowa Summit.  * WHEN...From 10 PM this evening to 11 AM PST Monday.  * IMPACTS...Damaging winds will blow down trees and power lines. Widespread power outages are expected. Travel will be difficult, especially for high profile..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d4e63eac0ba1900570cf57c4535417515593475d.002.1",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Northeast Blue Mountains",
+      "states": [
+        "WA"
+      ],
+      "headline": "High Wind Warning issued December 20 at 12:54PM PST until December 21 at 11:00AM PST by NWS Spokane WA",
+      "sender": "NWS Spokane WA",
+      "effective": "2026-12-20T12:54:00-08:00",
+      "expires": "2026-12-20T22:00:00-08:00",
+      "summary": "* WHAT...Southwest winds 30 to 40 mph with gusts up to 70 mph expected.  * WHERE...Cloverland Road, Mountain Road, Peola, and Anatone.  * WHEN...From 10 PM this evening to 11 AM PST Monday.  * IMPACTS...Damaging winds will blow down trees and power lines. Widespread power outages are expected. Travel will be difficult, especially for..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.b90b149ec91684d7924a8c4e55781e4b065bcb20.001.1",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Judith Basin County and Judith Gap",
+      "states": [
+        "MT"
+      ],
+      "headline": "High Wind Warning issued December 20 at 1:44PM MST until December 21 at 5:00PM MST by NWS Great Falls MT",
+      "sender": "NWS Great Falls MT",
+      "effective": "2026-12-20T13:44:00-07:00",
+      "expires": "2026-12-21T05:00:00-07:00",
+      "summary": "* WHAT...Southwest winds 30 to 40 mph with gusts up to 60 mph expected.  * WHERE...Judith Basin County and Judith Gap.  * WHEN...From 5 AM to 5 PM MST Monday.  * IMPACTS...Travel could be difficult, especially for high profile vehicles."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.b90b149ec91684d7924a8c4e55781e4b065bcb20.003.1",
+      "event": "High Wind Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Bears Paw Mountains and Southern Blaine; Fergus County below 4500ft; Snowy and Judith Mountains",
+      "states": [
+        "MT"
+      ],
+      "headline": "High Wind Watch issued December 20 at 1:44PM MST until December 21 at 5:00PM MST by NWS Great Falls MT",
+      "sender": "NWS Great Falls MT",
+      "effective": "2026-12-20T13:44:00-07:00",
+      "expires": "2026-12-21T05:00:00-07:00",
+      "summary": "* WHAT...Southwest winds 25 to 35 mph with gusts up to 60 mph possible.  * WHERE...Snowy and Judith Mountains, Bears Paw Mountains and Southern Blaine, and Fergus County below 4500ft.  * WHEN...From early Monday morning through Monday afternoon.  * IMPACTS...Travel could be difficult, especially for high profile vehicles."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.b90b149ec91684d7924a8c4e55781e4b065bcb20.002.1",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Madison River Valley",
+      "states": [
+        "MT"
+      ],
+      "headline": "High Wind Warning issued December 20 at 1:44PM MST until December 21 at 11:00AM MST by NWS Great Falls MT",
+      "sender": "NWS Great Falls MT",
+      "effective": "2026-12-20T13:44:00-07:00",
+      "expires": "2026-12-21T05:00:00-07:00",
+      "summary": "* WHAT...South winds 35 to 45 mph, with gusts up to 60 mph.  * WHERE...Madison River Valley.  * WHEN...Until 11 AM MST Monday.  * IMPACTS...Travel could be difficult, especially for high profile vehicles."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.76eb52039edf9a89cc45765ff96bfc1d55b27b9a.001.2",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Foothills of the Northern Blue Mountains of Oregon",
+      "states": [
+        "OR"
+      ],
+      "headline": "High Wind Warning issued December 20 at 12:40PM PST until December 21 at 11:00AM PST by NWS Pendleton OR",
+      "sender": "NWS Pendleton OR",
+      "effective": "2026-12-20T12:40:00-08:00",
+      "expires": "2026-12-20T23:00:00-08:00",
+      "summary": "* WHAT...Southwest winds 25 to 35 mph with gusts up to 60 mph expected.  * WHERE...Foothills of the Northern Blue Mountains of Oregon.  * WHEN...From 10 PM this evening to 11 AM PST Monday.  * IMPACTS...Damaging winds will blow down trees and power lines. Widespread power outages are expected. Travel will be difficult, especially for..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.76eb52039edf9a89cc45765ff96bfc1d55b27b9a.002.1",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Foothills of the Southern Blue Mountains of Oregon",
+      "states": [
+        "OR"
+      ],
+      "headline": "High Wind Warning issued December 20 at 12:40PM PST until December 21 at 11:00AM PST by NWS Pendleton OR",
+      "sender": "NWS Pendleton OR",
+      "effective": "2026-12-20T12:40:00-08:00",
+      "expires": "2026-12-20T23:00:00-08:00",
+      "summary": "* WHAT...Southwest winds 25 to 35 mph with gusts up to 60 mph expected.  * WHERE...Foothills of the Southern Blue Mountains of Oregon.  * WHEN...From 10 PM this evening to 11 AM PST Monday.  * IMPACTS...Damaging winds will blow down trees and power lines. Widespread power outages are expected. Travel will be difficult, especially for..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.b7ebc1eee9a0a59f383c6a664754779c59f78b5e.001.1",
       "event": "Winter Storm Warning",
       "severity": "Severe",
       "urgency": "Expected",
@@ -162,11 +1143,124 @@
       "states": [
         "WA"
       ],
-      "headline": "Winter Storm Warning issued December 20 at 11:44AM PST until December 21 at 4:00AM PST by NWS Seattle WA",
+      "headline": "Winter Storm Warning issued December 20 at 12:36PM PST until December 21 at 4:00AM PST by NWS Seattle WA",
       "sender": "NWS Seattle WA",
-      "effective": "2026-12-20T11:44:00-08:00",
-      "expires": "2026-12-20T19:45:00-08:00",
+      "effective": "2026-12-20T12:36:00-08:00",
+      "expires": "2026-12-20T20:45:00-08:00",
       "summary": "* WHAT...Heavy snow For elevations above 2,500 feet. Additional snow accumulations between 12 to 18 inches are possible. Gusty winds are forecast late tonight into Monday morning.  * WHERE...Cascades of Snohomish and Northern King Counties, Cascades of Pierce and Lewis Counties, and Cascades of Southern King County.  * WHEN...Until 4 AM..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.b7ebc1eee9a0a59f383c6a664754779c59f78b5e.002.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Foothills and Valleys of Pierce and Southern King Counties; Foothills and Valleys of Thurston and Lewis Counties",
+      "states": [
+        "WA"
+      ],
+      "headline": "Winter Storm Warning issued December 20 at 12:36PM PST until December 21 at 4:00AM PST by NWS Seattle WA",
+      "sender": "NWS Seattle WA",
+      "effective": "2026-12-20T12:36:00-08:00",
+      "expires": "2026-12-20T20:45:00-08:00",
+      "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 2 to 6 inches.  * WHERE...Foothills and Valleys of Pierce and Southern King Counties and Foothills and Valleys of Thurston and Lewis Counties.  * WHEN...From 4 PM this afternoon to 4 AM PST Monday.  * IMPACTS...Travel could be very difficult.  * ADDITIONAL DETAILS...Highest..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.fe896f57c06276f6446a512eb6d8f173c9de3c39.002.2",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Southern Big Horn; Bighorn Canyon; Northeast Bighorn Mountains; Sheridan Foothills",
+      "states": [
+        "MT",
+        "WY"
+      ],
+      "headline": "High Wind Warning issued December 20 at 1:17PM MST until December 21 at 5:00PM MST by NWS Billings MT",
+      "sender": "NWS Billings MT",
+      "effective": "2026-12-20T13:17:00-07:00",
+      "expires": "2026-12-21T13:30:00-07:00",
+      "summary": "* WHAT...Southwest to west wind gusts of 50 to 65 mph expected.  * WHERE...In Montana, Bighorn Canyon and Southern Big Horn. In Wyoming, Northeast Bighorn Mountains and Sheridan Foothills.  * WHEN...From 2 AM to 5 PM MST Monday.  * IMPACTS...Damaging winds could blow down trees and power lines. Power outages are possible. Travel will be..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.fe896f57c06276f6446a512eb6d8f173c9de3c39.003.1",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Judith Gap; Northern Sweet Grass; Melville Foothills; Southern Wheatland",
+      "states": [
+        "MT"
+      ],
+      "headline": "High Wind Warning issued December 20 at 1:17PM MST until December 21 at 5:00PM MST by NWS Billings MT",
+      "sender": "NWS Billings MT",
+      "effective": "2026-12-20T13:17:00-07:00",
+      "expires": "2026-12-21T13:30:00-07:00",
+      "summary": "* WHAT...West winds with gusts of 50 to 60 mph expected.  * WHERE...Judith Gap, Southern Wheatland, Melville Foothills, and Northern Sweet Grass.  * WHEN...From 5 AM to 5 PM MST Monday.  * IMPACTS...Strong crosswinds will make travel difficult along Highway 191 from Big Timber through Judith Gap.  * ADDITIONAL DETAILS...A brief period of..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.fe896f57c06276f6446a512eb6d8f173c9de3c39.001.2",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Red Lodge Foothills",
+      "states": [
+        "MT"
+      ],
+      "headline": "High Wind Warning issued December 20 at 1:17PM MST until December 21 at 2:00PM MST by NWS Billings MT",
+      "sender": "NWS Billings MT",
+      "effective": "2026-12-20T13:17:00-07:00",
+      "expires": "2026-12-21T13:30:00-07:00",
+      "summary": "* WHAT...Southwest to west wind gusts of 50 to 65 mph expected.  * WHERE...Red Lodge Foothills.  * WHEN...From 11 PM this evening to 2 PM MST Monday.  * IMPACTS...Damaging winds could blow down trees and power lines. Power outages are possible. Travel could be difficult, especially for high profile vehicles.  * ADDITIONAL..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.43b94f5be121b688c304cc64a53500d92d555306.001.2",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Santa Barbara County Interior Mountains; Southern Ventura County Mountains; Western San Gabriel Mountains and Highway 14 Corridor; Eastern San Gabriel Mountains",
+      "states": [
+        "CA"
+      ],
+      "headline": "High Wind Warning issued December 20 at 12:13PM PST until December 22 at 12:00PM PST by NWS Los Angeles/Oxnard CA",
+      "sender": "NWS Los Angeles/Oxnard CA",
+      "effective": "2026-12-20T12:13:00-08:00",
+      "expires": "2026-12-21T13:00:00-08:00",
+      "summary": "* WHAT...Northwest winds 30 to 45 mph with damaging gusts 60 to 70 mph expected.  * WHERE...Eastern San Gabriel Mountains, Santa Barbara County Interior Mountains, Southern Ventura County Mountains, and Western San Gabriel Mountains and Highway 14 Corridor.  * WHEN...From 2 PM Monday to noon PST Tuesday.  * IMPACTS...Damaging winds will..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.43b94f5be121b688c304cc64a53500d92d555306.002.1",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Western Antelope Valley Foothills",
+      "states": [
+        "CA"
+      ],
+      "headline": "High Wind Warning issued December 20 at 12:13PM PST until December 22 at 12:00PM PST by NWS Los Angeles/Oxnard CA",
+      "sender": "NWS Los Angeles/Oxnard CA",
+      "effective": "2026-12-20T12:13:00-08:00",
+      "expires": "2026-12-21T13:00:00-08:00",
+      "summary": "* WHAT...Northwest winds 30 to 40 mph with gusts up to 60 mph expected.  * WHERE...Western Antelope Valley Foothills.  * WHEN...From 3 PM Monday to noon PST Tuesday.  * IMPACTS...Damaging winds will blow down trees and power lines. Widespread power outages are expected. Travel will be difficult, especially for high profile vehicles."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.bd4f6ccf2cfb010f152eff9b84f4e3cc912def13.001.2",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Central Coast of Oregon",
+      "states": [
+        "OR"
+      ],
+      "headline": "High Wind Warning issued December 20 at 12:12PM PST until December 21 at 4:00AM PST by NWS Portland OR",
+      "sender": "NWS Portland OR",
+      "effective": "2026-12-20T12:12:00-08:00",
+      "expires": "2026-12-21T00:15:00-08:00",
+      "summary": "* WHAT...West winds 30 to 40 mph with gusts up to 60 mph along beaches and headlands.  * WHERE...Central Coast of Oregon.  * WHEN...Until 4 AM PST Monday.  * IMPACTS...Damaging winds will blow down trees and power lines. Widespread power outages are expected. Travel will be difficult, especially for high profile vehicles.  * ADDITIONAL..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.3af6a7137dc22f8e9f162fd41319ab92ce4b4477.004.1",
@@ -282,180 +1376,36 @@
       "summary": "* WHAT...Heavy snow above 3500 feet. Total snow accumulations between 2 and 8 inches above 3500 feet, 8 to 18 inches above 5000 feet. Dusting of snow possible down to 2000 feet, 1500 feet north of I-80. Southwest winds could gust as high as 65 mph.  * WHERE...Northern Sierra, southern Cascades, Burney Basin above 3500 feet, northern..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.26ce848e1c6912d7d09d6ff4c01bc5d90c1164c1.003.2",
+      "id": "urn:oid:2.49.0.1.840.0.77eb225d62426012a1267911cd5d535438d58479.004.1",
       "event": "High Wind Watch",
       "severity": "Severe",
       "urgency": "Future",
       "certainty": "Possible",
-      "area": "South Laramie Range",
+      "area": "Northeast Johnson County; Southeast Johnson County",
       "states": [
         "WY"
       ],
-      "headline": "High Wind Watch issued December 20 at 12:00PM MST until December 22 at 12:00AM MST by NWS Cheyenne WY",
-      "sender": "NWS Cheyenne WY",
-      "effective": "2026-12-20T12:00:00-07:00",
-      "expires": "2026-12-20T20:00:00-07:00",
-      "summary": "* WHAT...West winds 35 to 45 mph with gusts up to 70 mph possible.  * WHERE...South Laramie Range including the Interstate 80 Summit between Cheyenne and Laramie.  * WHEN...From Monday morning through Monday evening.  * IMPACTS...Mainly to transportation. Strong cross winds will be hazardous to light weight or high profile vehicles,..."
+      "headline": "High Wind Watch issued December 20 at 11:59AM MST until December 21 at 5:00PM MST by NWS Riverton WY",
+      "sender": "NWS Riverton WY",
+      "effective": "2026-12-20T11:59:00-07:00",
+      "expires": "2026-12-21T07:00:00-07:00",
+      "summary": "* WHAT...Southwest winds 25 to 35 mph with gusts of 50 to 60 mph possible.  * WHERE...Northeast Johnson County and Southeast Johnson County.  * WHEN...From early Monday morning through Monday afternoon.  * IMPACTS...Travel could be difficult, especially for high profile vehicles."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.26ce848e1c6912d7d09d6ff4c01bc5d90c1164c1.005.2",
+      "id": "urn:oid:2.49.0.1.840.0.77eb225d62426012a1267911cd5d535438d58479.002.2",
       "event": "High Wind Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Converse County Lower Elevations",
+      "area": "Natrona County Lower Elevations",
       "states": [
         "WY"
       ],
-      "headline": "High Wind Warning issued December 20 at 12:00PM MST until December 20 at 2:00PM MST by NWS Cheyenne WY",
-      "sender": "NWS Cheyenne WY",
-      "effective": "2026-12-20T12:00:00-07:00",
-      "expires": "2026-12-20T20:00:00-07:00",
-      "summary": "* WHAT...West winds 30 to 40 mph with gusts up to 65 mph.  * WHERE...Converse County Lower Elevations.  * WHEN...For the first High Wind Warning, until 2 PM MST this afternoon. For the second High Wind Warning, from 8 PM this evening to 2 PM MST Monday.  * IMPACTS...Mainly to transportation. Strong cross winds will be hazardous to light..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.26ce848e1c6912d7d09d6ff4c01bc5d90c1164c1.006.2",
-      "event": "High Wind Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Ferris/Seminoe/Shirley Mountains",
-      "states": [
-        "WY"
-      ],
-      "headline": "High Wind Warning issued December 20 at 12:00PM MST until December 20 at 2:00PM MST by NWS Cheyenne WY",
-      "sender": "NWS Cheyenne WY",
-      "effective": "2026-12-20T12:00:00-07:00",
-      "expires": "2026-12-20T20:00:00-07:00",
-      "summary": "* WHAT...West winds 30 to 40 mph with gusts up to 65 mph.  * WHERE...Ferris/Seminoe/Shirley Mountains.  * WHEN...For the first High Wind Warning, until 2 PM MST this afternoon. For the second High Wind Warning, from 8 PM this evening to 3 PM MST Monday.  * IMPACTS...Mainly to transportation. Strong cross winds will be hazardous to light..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.26ce848e1c6912d7d09d6ff4c01bc5d90c1164c1.007.2",
-      "event": "High Wind Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "East Platte County",
-      "states": [
-        "WY"
-      ],
-      "headline": "High Wind Warning issued December 20 at 12:00PM MST until December 20 at 2:00PM MST by NWS Cheyenne WY",
-      "sender": "NWS Cheyenne WY",
-      "effective": "2026-12-20T12:00:00-07:00",
-      "expires": "2026-12-20T20:00:00-07:00",
-      "summary": "* WHAT...West winds 30 to 40 mph with gusts up to 65 mph possible.  * WHERE...East Platte County.  * WHEN...For the High Wind Warning, until 2 PM MST this afternoon. For the High Wind Watch, from Monday morning through Monday evening.  * IMPACTS...Mainly to transportation. Strong cross winds will be hazardous to light weight or high..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.26ce848e1c6912d7d09d6ff4c01bc5d90c1164c1.005.1",
-      "event": "High Wind Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Converse County Lower Elevations",
-      "states": [
-        "WY"
-      ],
-      "headline": "High Wind Warning issued December 20 at 12:00PM MST until December 21 at 2:00PM MST by NWS Cheyenne WY",
-      "sender": "NWS Cheyenne WY",
-      "effective": "2026-12-20T12:00:00-07:00",
-      "expires": "2026-12-20T20:00:00-07:00",
-      "summary": "* WHAT...West winds 30 to 40 mph with gusts up to 65 mph.  * WHERE...Converse County Lower Elevations.  * WHEN...For the first High Wind Warning, until 2 PM MST this afternoon. For the second High Wind Warning, from 8 PM this evening to 2 PM MST Monday.  * IMPACTS...Mainly to transportation. Strong cross winds will be hazardous to light..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.26ce848e1c6912d7d09d6ff4c01bc5d90c1164c1.001.2",
-      "event": "High Wind Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "North Snowy Range Foothills",
-      "states": [
-        "WY"
-      ],
-      "headline": "High Wind Warning issued December 20 at 12:00PM MST until December 21 at 3:00PM MST by NWS Cheyenne WY",
-      "sender": "NWS Cheyenne WY",
-      "effective": "2026-12-20T12:00:00-07:00",
-      "expires": "2026-12-20T20:00:00-07:00",
-      "summary": "* WHAT...Southwest winds 30 to 40 mph with gusts up to 65 mph expected.  * WHERE...North Snowy Range Foothills including Arlington and Elk Mountain along Interstate 80.  * WHEN...From 8 PM this evening to 3 PM MST Monday.  * IMPACTS...Mainly to transportation. Strong cross winds will be hazardous to light weight or high profile vehicles,..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.26ce848e1c6912d7d09d6ff4c01bc5d90c1164c1.009.1",
-      "event": "High Wind Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Shirley Basin; Laramie Valley",
-      "states": [
-        "WY"
-      ],
-      "headline": "High Wind Watch issued December 20 at 12:00PM MST until December 21 at 3:00PM MST by NWS Cheyenne WY",
-      "sender": "NWS Cheyenne WY",
-      "effective": "2026-12-20T12:00:00-07:00",
-      "expires": "2026-12-20T20:00:00-07:00",
-      "summary": "* WHAT...Southwest winds 30 to 40 mph with gusts up to 65 mph possible.  * WHERE...Shirley Basin and Laramie Valley.  * WHEN...From Monday morning through Monday afternoon.  * IMPACTS...Mainly to transportation. Strong cross winds will be hazardous to light weight or high profile vehicles, including campers and tractor trailers."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.26ce848e1c6912d7d09d6ff4c01bc5d90c1164c1.008.1",
-      "event": "High Wind Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Central Carbon County",
-      "states": [
-        "WY"
-      ],
-      "headline": "High Wind Warning issued December 20 at 12:00PM MST until December 21 at 3:00PM MST by NWS Cheyenne WY",
-      "sender": "NWS Cheyenne WY",
-      "effective": "2026-12-20T12:00:00-07:00",
-      "expires": "2026-12-20T20:00:00-07:00",
-      "summary": "* WHAT...Southwest winds 30 to 40 mph with gusts up to 65 mph expected.  * WHERE...Central Carbon County.  * WHEN...From 8 PM this evening to 3 PM MST Monday.  * IMPACTS...Mainly to transportation. Strong cross winds will be hazardous to light weight or high profile vehicles, including campers and tractor trailers."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.26ce848e1c6912d7d09d6ff4c01bc5d90c1164c1.006.1",
-      "event": "High Wind Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Ferris/Seminoe/Shirley Mountains",
-      "states": [
-        "WY"
-      ],
-      "headline": "High Wind Warning issued December 20 at 12:00PM MST until December 21 at 3:00PM MST by NWS Cheyenne WY",
-      "sender": "NWS Cheyenne WY",
-      "effective": "2026-12-20T12:00:00-07:00",
-      "expires": "2026-12-20T20:00:00-07:00",
-      "summary": "* WHAT...West winds 30 to 40 mph with gusts up to 65 mph.  * WHERE...Ferris/Seminoe/Shirley Mountains.  * WHEN...For the first High Wind Warning, until 2 PM MST this afternoon. For the second High Wind Warning, from 8 PM this evening to 3 PM MST Monday.  * IMPACTS...Mainly to transportation. Strong cross winds will be hazardous to light..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.26ce848e1c6912d7d09d6ff4c01bc5d90c1164c1.002.2",
-      "event": "High Wind Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Central Laramie Range and Southwest Platte County; South Laramie Range Foothills",
-      "states": [
-        "WY"
-      ],
-      "headline": "High Wind Watch issued December 20 at 12:00PM MST until December 22 at 12:00AM MST by NWS Cheyenne WY",
-      "sender": "NWS Cheyenne WY",
-      "effective": "2026-12-20T12:00:00-07:00",
-      "expires": "2026-12-20T20:00:00-07:00",
-      "summary": "* WHAT...West winds 30 to 40 mph with gusts up to 65 mph possible.  * WHERE...Bordeaux area along Interstate 25 between Chugwater and Wheatland, and South Laramie Range Foothills.  * WHEN...From Monday morning through Monday evening.  * IMPACTS...Mainly to transportation. Strong cross winds will be hazardous to light weight or high..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.26ce848e1c6912d7d09d6ff4c01bc5d90c1164c1.007.1",
-      "event": "High Wind Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "East Platte County",
-      "states": [
-        "WY"
-      ],
-      "headline": "High Wind Watch issued December 20 at 12:00PM MST until December 22 at 12:00AM MST by NWS Cheyenne WY",
-      "sender": "NWS Cheyenne WY",
-      "effective": "2026-12-20T12:00:00-07:00",
-      "expires": "2026-12-20T20:00:00-07:00",
-      "summary": "* WHAT...West winds 30 to 40 mph with gusts up to 65 mph possible.  * WHERE...East Platte County.  * WHEN...For the High Wind Warning, until 2 PM MST this afternoon. For the High Wind Watch, from Monday morning through Monday evening.  * IMPACTS...Mainly to transportation. Strong cross winds will be hazardous to light weight or high..."
+      "headline": "High Wind Warning issued December 20 at 11:59AM MST until December 21 at 3:00PM MST by NWS Riverton WY",
+      "sender": "NWS Riverton WY",
+      "effective": "2026-12-20T11:59:00-07:00",
+      "expires": "2026-12-21T07:00:00-07:00",
+      "summary": "* WHAT...Southwest winds 30 to 40 mph with gusts of 60 to 70 mph expected. The strongest winds are expected on the south side of Casper along Outer Drive.  * WHERE...Natrona County Lower Elevations.  * WHEN...From 11 PM this evening to 3 PM MST Monday. The strongest winds are expected through Monday morning.  * IMPACTS...Travel could be..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.77eb225d62426012a1267911cd5d535438d58479.001.2",
@@ -490,102 +1440,6 @@
       "summary": "* WHAT...Southwest winds 30 to 40 mph with gusts up to 65 mph expected.  * WHERE...Cody Foothills.  * WHEN...From 5 AM to 3 PM MST Monday.  * IMPACTS...Travel could be difficult, especially for high profile vehicles traveling along Highway 120 between Cody and Clark."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.77eb225d62426012a1267911cd5d535438d58479.004.1",
-      "event": "High Wind Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Northeast Johnson County; Southeast Johnson County",
-      "states": [
-        "WY"
-      ],
-      "headline": "High Wind Watch issued December 20 at 11:59AM MST until December 21 at 5:00PM MST by NWS Riverton WY",
-      "sender": "NWS Riverton WY",
-      "effective": "2026-12-20T11:59:00-07:00",
-      "expires": "2026-12-21T07:00:00-07:00",
-      "summary": "* WHAT...Southwest winds 25 to 35 mph with gusts of 50 to 60 mph possible.  * WHERE...Northeast Johnson County and Southeast Johnson County.  * WHEN...From early Monday morning through Monday afternoon.  * IMPACTS...Travel could be difficult, especially for high profile vehicles."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.77eb225d62426012a1267911cd5d535438d58479.002.2",
-      "event": "High Wind Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Natrona County Lower Elevations",
-      "states": [
-        "WY"
-      ],
-      "headline": "High Wind Warning issued December 20 at 11:59AM MST until December 21 at 3:00PM MST by NWS Riverton WY",
-      "sender": "NWS Riverton WY",
-      "effective": "2026-12-20T11:59:00-07:00",
-      "expires": "2026-12-21T07:00:00-07:00",
-      "summary": "* WHAT...Southwest winds 30 to 40 mph with gusts of 60 to 70 mph expected. The strongest winds are expected on the south side of Casper along Outer Drive.  * WHERE...Natrona County Lower Elevations.  * WHEN...From 11 PM this evening to 3 PM MST Monday. The strongest winds are expected through Monday morning.  * IMPACTS...Travel could be..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.bf710738ecfb16b347bc113f79bf274cf466c9cc.006.2",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Bitterroot/Sapphire Mountains",
-      "states": [
-        "MT"
-      ],
-      "headline": "Winter Storm Warning issued December 20 at 11:56AM MST until December 21 at 8:00AM MST by NWS Missoula MT",
-      "sender": "NWS Missoula MT",
-      "effective": "2026-12-20T11:56:00-07:00",
-      "expires": "2026-12-20T20:00:00-07:00",
-      "summary": "...A STRONG COLD FRONT ON THIS HILLS OF THE ATMOSPHERIC WITH BRING STRONG GUSTY WINDS, MODERATE TO BLOWING AND DRIFTING SNOW...  .As the Atmospheric River moves out of the region, a strong cold front will bring strong gusty winds, moderate to blowing and drifting snow. Moderately strong snow bands will develop behind the front producing..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.bf710738ecfb16b347bc113f79bf274cf466c9cc.003.2",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "West Glacier Region",
-      "states": [
-        "MT"
-      ],
-      "headline": "Winter Storm Warning issued December 20 at 11:56AM MST until December 21 at 8:00AM MST by NWS Missoula MT",
-      "sender": "NWS Missoula MT",
-      "effective": "2026-12-20T11:56:00-07:00",
-      "expires": "2026-12-20T20:00:00-07:00",
-      "summary": "...A STRONG COLD FRONT ON THIS HILLS OF THE ATMOSPHERIC WITH BRING STRONG GUSTY WINDS, MODERATE TO BLOWING AND DRIFTING SNOW...  .As the Atmospheric River moves out of the region, a strong cold front will bring strong gusty winds, moderate to blowing and drifting snow. Moderately strong snow bands will develop behind the front producing..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.bf710738ecfb16b347bc113f79bf274cf466c9cc.001.2",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Southern Clearwater Mountains",
-      "states": [
-        "ID"
-      ],
-      "headline": "Winter Storm Warning issued December 20 at 11:56AM MST until December 21 at 8:00AM MST by NWS Missoula MT",
-      "sender": "NWS Missoula MT",
-      "effective": "2026-12-20T11:56:00-07:00",
-      "expires": "2026-12-20T20:00:00-07:00",
-      "summary": "...A STRONG COLD FRONT ON THIS HILLS OF THE ATMOSPHERIC WITH BRING STRONG GUSTY WINDS, MODERATE TO BLOWING AND DRIFTING SNOW...  .As the Atmospheric River moves out of the region, a strong cold front will bring strong gusty winds, moderate to blowing and drifting snow. Moderately strong snow bands will develop behind the front producing..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.bf710738ecfb16b347bc113f79bf274cf466c9cc.004.2",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Flathead/Mission Valleys",
-      "states": [
-        "MT"
-      ],
-      "headline": "Winter Storm Warning issued December 20 at 11:56AM MST until December 21 at 8:00AM MST by NWS Missoula MT",
-      "sender": "NWS Missoula MT",
-      "effective": "2026-12-20T11:56:00-07:00",
-      "expires": "2026-12-20T20:00:00-07:00",
-      "summary": "...A STRONG COLD FRONT ON THIS HILLS OF THE ATMOSPHERIC WITH BRING STRONG GUSTY WINDS, MODERATE TO BLOWING AND DRIFTING SNOW...  .As the Atmospheric River moves out of the region, a strong cold front will bring strong gusty winds, moderate to blowing and drifting snow. Moderately strong snow bands will develop behind the front producing..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.bf710738ecfb16b347bc113f79bf274cf466c9cc.002.2",
       "event": "Winter Storm Warning",
       "severity": "Severe",
@@ -618,12 +1472,76 @@
       "summary": "...A STRONG COLD FRONT ON THIS HILLS OF THE ATMOSPHERIC WITH BRING STRONG GUSTY WINDS, MODERATE TO BLOWING AND DRIFTING SNOW...  .As the Atmospheric River moves out of the region, a strong cold front will bring strong gusty winds, moderate to blowing and drifting snow. Moderately strong snow bands will develop behind the front producing..."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.bf710738ecfb16b347bc113f79bf274cf466c9cc.006.2",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Bitterroot/Sapphire Mountains",
+      "states": [
+        "MT"
+      ],
+      "headline": "Winter Storm Warning issued December 20 at 11:56AM MST until December 21 at 8:00AM MST by NWS Missoula MT",
+      "sender": "NWS Missoula MT",
+      "effective": "2026-12-20T11:56:00-07:00",
+      "expires": "2026-12-20T20:00:00-07:00",
+      "summary": "...A STRONG COLD FRONT ON THIS HILLS OF THE ATMOSPHERIC WITH BRING STRONG GUSTY WINDS, MODERATE TO BLOWING AND DRIFTING SNOW...  .As the Atmospheric River moves out of the region, a strong cold front will bring strong gusty winds, moderate to blowing and drifting snow. Moderately strong snow bands will develop behind the front producing..."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.bf710738ecfb16b347bc113f79bf274cf466c9cc.005.2",
       "event": "Winter Storm Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
       "area": "Lower Clark Fork Region",
+      "states": [
+        "MT"
+      ],
+      "headline": "Winter Storm Warning issued December 20 at 11:56AM MST until December 21 at 8:00AM MST by NWS Missoula MT",
+      "sender": "NWS Missoula MT",
+      "effective": "2026-12-20T11:56:00-07:00",
+      "expires": "2026-12-20T20:00:00-07:00",
+      "summary": "...A STRONG COLD FRONT ON THIS HILLS OF THE ATMOSPHERIC WITH BRING STRONG GUSTY WINDS, MODERATE TO BLOWING AND DRIFTING SNOW...  .As the Atmospheric River moves out of the region, a strong cold front will bring strong gusty winds, moderate to blowing and drifting snow. Moderately strong snow bands will develop behind the front producing..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.bf710738ecfb16b347bc113f79bf274cf466c9cc.004.2",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Flathead/Mission Valleys",
+      "states": [
+        "MT"
+      ],
+      "headline": "Winter Storm Warning issued December 20 at 11:56AM MST until December 21 at 8:00AM MST by NWS Missoula MT",
+      "sender": "NWS Missoula MT",
+      "effective": "2026-12-20T11:56:00-07:00",
+      "expires": "2026-12-20T20:00:00-07:00",
+      "summary": "...A STRONG COLD FRONT ON THIS HILLS OF THE ATMOSPHERIC WITH BRING STRONG GUSTY WINDS, MODERATE TO BLOWING AND DRIFTING SNOW...  .As the Atmospheric River moves out of the region, a strong cold front will bring strong gusty winds, moderate to blowing and drifting snow. Moderately strong snow bands will develop behind the front producing..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.bf710738ecfb16b347bc113f79bf274cf466c9cc.001.2",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Southern Clearwater Mountains",
+      "states": [
+        "ID"
+      ],
+      "headline": "Winter Storm Warning issued December 20 at 11:56AM MST until December 21 at 8:00AM MST by NWS Missoula MT",
+      "sender": "NWS Missoula MT",
+      "effective": "2026-12-20T11:56:00-07:00",
+      "expires": "2026-12-20T20:00:00-07:00",
+      "summary": "...A STRONG COLD FRONT ON THIS HILLS OF THE ATMOSPHERIC WITH BRING STRONG GUSTY WINDS, MODERATE TO BLOWING AND DRIFTING SNOW...  .As the Atmospheric River moves out of the region, a strong cold front will bring strong gusty winds, moderate to blowing and drifting snow. Moderately strong snow bands will develop behind the front producing..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.bf710738ecfb16b347bc113f79bf274cf466c9cc.003.2",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "West Glacier Region",
       "states": [
         "MT"
       ],
@@ -698,22 +1616,6 @@
       "summary": "The National Weather Service in Denver CO has issued a Red Flag Warning in effect from 10 AM to 6 PM MST Monday.  * AFFECTED AREA...Fire Weather Zone 239.  * TIMING...From 10 AM to 6 PM MST Monday.  * WINDS...Southwest 15 to 30 mph with gusts up to 50 mph.  * RELATIVE HUMIDITY...Between 13 to 19 percent.  * IMPACTS...Conditions will be..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.600db5dc85941ee18b0f058d4f141c16956af3db.001.1",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Western Pima County Including Ajo/Organ Pipe Cactus National Monument; Tohono O'odham Nation including Sells; Tucson Metro Area including Tucson/Green Valley/Ma...",
-      "states": [
-        "AZ"
-      ],
-      "headline": "Freeze Warning issued December 20 at 11:26AM MST until December 25 at 9:00AM MST by NWS Tucson AZ",
-      "sender": "NWS Tucson AZ",
-      "effective": "2026-12-20T11:26:00-07:00",
-      "expires": "2026-12-21T05:00:00-07:00",
-      "summary": "* WHAT...Hard freeze conditions with morning low temperatures as low as 20 to 28 degrees.  * WHERE...South Central Pinal County, Southeast Pinal County, Tohono O'odham Nation, Tucson Metro Area, and Western Pima County.  * WHEN...From 11 PM Tuesday to 9 AM MST Friday.  * IMPACTS...Frost and freeze conditions could kill crops, other..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.600db5dc85941ee18b0f058d4f141c16956af3db.002.1",
       "event": "Freeze Warning",
       "severity": "Severe",
@@ -730,68 +1632,20 @@
       "summary": "* WHAT...Hard freeze conditions morning low temperatures as low as 12 to 20 degrees.  * WHERE...Eastern Cochise County below 5000 feet, Upper Gila River Valley, Upper San Pedro River Valley, and Upper Santa Cruz River Valley/Altar Valley.  * WHEN...From 11 PM Tuesday to 9 AM MST Friday.  * IMPACTS...Frost and freeze conditions could kill..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.86d47afb47edf5f7b3e692d59d3727042361c22d.004.1",
-      "event": "Winter Storm Warning",
+      "id": "urn:oid:2.49.0.1.840.0.600db5dc85941ee18b0f058d4f141c16956af3db.001.1",
+      "event": "Freeze Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Central Chelan County; Western Chelan County",
+      "area": "Western Pima County Including Ajo/Organ Pipe Cactus National Monument; Tohono O'odham Nation including Sells; Tucson Metro Area including Tucson/Green Valley/Ma...",
       "states": [
-        "WA"
+        "AZ"
       ],
-      "headline": "Winter Storm Warning issued December 20 at 10:13AM PST until December 21 at 12:00AM PST by NWS Spokane WA",
-      "sender": "NWS Spokane WA",
-      "effective": "2026-12-20T10:13:00-08:00",
-      "expires": "2026-12-20T23:15:00-08:00",
-      "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 6 to 10 inches.  Winds could gust as high as 20 to 35 mph before midnight.  Ridgetop winds will be gusting near 50 mph or stronger after midnight into Monday morning.  * WHERE...Leavenworth, Stevens Pass, Plain, Holden Village, and Stehekin.  * WHEN...Until midnight PST..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.86d47afb47edf5f7b3e692d59d3727042361c22d.005.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Northern Panhandle; Central Panhandle Mountains",
-      "states": [
-        "ID"
-      ],
-      "headline": "Winter Storm Warning issued December 20 at 10:13AM PST until December 21 at 10:00AM PST by NWS Spokane WA",
-      "sender": "NWS Spokane WA",
-      "effective": "2026-12-20T10:13:00-08:00",
-      "expires": "2026-12-20T23:15:00-08:00",
-      "summary": "* WHAT...Heavy snow. Additional snow accumulations between 6 and 12 inches in the valleys.  12 to 18 inches in the mountains. Winds gusting as high as 40 mph Monday morning.  * WHERE...Sandpoint, Clark Fork, Bonners Ferry, St. Maries, Kellogg, Fernwood, Wallace, Priest River, Dobson Pass, Mullan, Schweitzer Mountain Road, Lookout Pass,..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.86d47afb47edf5f7b3e692d59d3727042361c22d.007.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Wenatchee Area; Waterville Plateau",
-      "states": [
-        "WA"
-      ],
-      "headline": "Winter Storm Warning issued December 20 at 10:13AM PST until December 21 at 12:00AM PST by NWS Spokane WA",
-      "sender": "NWS Spokane WA",
-      "effective": "2026-12-20T10:13:00-08:00",
-      "expires": "2026-12-20T23:15:00-08:00",
-      "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 5 and 10 inches possible.  * WHERE...Waterville, Pangborn Airport, Entiat, Chelan, Number 2 Canyon, Cashmere, Mansfield, Wenatchee, Badger Mountain Road, and Number 1 Canyon.  * WHEN...Until midnight PST tonight.  * IMPACTS...Expected hazardous driving conditions Sunday and..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.86d47afb47edf5f7b3e692d59d3727042361c22d.006.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Northeast Mountains; Okanogan Highlands",
-      "states": [
-        "WA"
-      ],
-      "headline": "Winter Storm Warning issued December 20 at 10:13AM PST until December 21 at 10:00AM PST by NWS Spokane WA",
-      "sender": "NWS Spokane WA",
-      "effective": "2026-12-20T10:13:00-08:00",
-      "expires": "2026-12-20T23:15:00-08:00",
-      "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 6 and 11 inches.  * WHERE...Metaline Falls, Orin-Rice Road, Northport, Fruitland, Wauconda, Tiger, Chesaw Road, Flowery Trail Road, Boulder Creek Road, Springdale-Hunters Road, Deer Park, Newport, Republic, Highway 20 Wauconda Summit, Metaline, Sherman Pass, Colville,..."
+      "headline": "Freeze Warning issued December 20 at 11:26AM MST until December 25 at 9:00AM MST by NWS Tucson AZ",
+      "sender": "NWS Tucson AZ",
+      "effective": "2026-12-20T11:26:00-07:00",
+      "expires": "2026-12-21T05:00:00-07:00",
+      "summary": "* WHAT...Hard freeze conditions with morning low temperatures as low as 20 to 28 degrees.  * WHERE...South Central Pinal County, Southeast Pinal County, Tohono O'odham Nation, Tucson Metro Area, and Western Pima County.  * WHEN...From 11 PM Tuesday to 9 AM MST Friday.  * IMPACTS...Frost and freeze conditions could kill crops, other..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.7f2f8e4b513744a2473bdcfd4721cbfafbd25794.002.1",
@@ -828,12 +1682,12 @@
       "summary": "* WHAT...West winds 45 to 65 mph with gusts up to 95 mph possible.  * WHERE...Guadalupe and Delaware Mountains, as well as Carlsbad Caverns National Park.  * WHEN...From Monday afternoon through Wednesday afternoon.  * IMPACTS...Travel will be difficult, especially for high profile vehicles like campers, vans, and tractor trailers...."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.1f94831734e718b53cca8c0d466a346ec1aa1683.005.1",
+      "id": "urn:oid:2.49.0.1.840.0.1f94831734e718b53cca8c0d466a346ec1aa1683.003.1",
       "event": "Winter Storm Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Southern Rocky Mountain Front",
+      "area": "East Glacier Park Region",
       "states": [
         "MT"
       ],
@@ -841,23 +1695,7 @@
       "sender": "NWS Great Falls MT",
       "effective": "2026-12-20T10:59:00-07:00",
       "expires": "2026-12-21T02:00:00-07:00",
-      "summary": "* WHAT...Heavy snow expected. Additional snow accumulations between 6 and 10 inches. Winds gusting as high as 65 mph.  * WHERE...Southern Rocky Mountain Front.  * WHEN...Until 11 AM MST Monday.  * IMPACTS...Plan for winter driving conditions, including snow packed roads and significantly reduced visibility from snow and or blowing snow."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.1f94831734e718b53cca8c0d466a346ec1aa1683.006.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Southern High Plains",
-      "states": [
-        "MT"
-      ],
-      "headline": "Winter Storm Warning issued December 20 at 10:59AM MST until December 21 at 11:00AM MST by NWS Great Falls MT",
-      "sender": "NWS Great Falls MT",
-      "effective": "2026-12-20T10:59:00-07:00",
-      "expires": "2026-12-21T02:00:00-07:00",
-      "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 4 and 8 inches. Winds gusting as high as 40 mph.  * WHERE...Southern High Plains.  * WHEN...Until 11 AM MST Monday.  * IMPACTS...Plan for winter driving conditions, including snow packed roads and significantly reduced visibility from snow and or blowing snow."
+      "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 10 and 15 inches for the lower elevations with up to two feet in the mountains above pass level. Winds gusting as high as 40 mph.  * WHERE...East Glacier Park Region Zone.  * WHEN...Until 11 AM MST Monday.  * IMPACTS...Plan for winter driving conditions, including snow packed..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.1f94831734e718b53cca8c0d466a346ec1aa1683.004.1",
@@ -876,12 +1714,12 @@
       "summary": "* WHAT...Heavy snow expected. Additional snow accumulations between 6 and 10 inches, with isolated higher amounts near the mountains. Winds gusting as high as 40 mph.  * WHERE...Northern High Plains.  * WHEN...Until 11 AM MST Monday.  * IMPACTS...Plan for winter driving conditions, including snow packed roads and significantly reduced..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.1f94831734e718b53cca8c0d466a346ec1aa1683.003.1",
+      "id": "urn:oid:2.49.0.1.840.0.1f94831734e718b53cca8c0d466a346ec1aa1683.006.1",
       "event": "Winter Storm Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "East Glacier Park Region",
+      "area": "Southern High Plains",
       "states": [
         "MT"
       ],
@@ -889,7 +1727,23 @@
       "sender": "NWS Great Falls MT",
       "effective": "2026-12-20T10:59:00-07:00",
       "expires": "2026-12-21T02:00:00-07:00",
-      "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 10 and 15 inches for the lower elevations with up to two feet in the mountains above pass level. Winds gusting as high as 40 mph.  * WHERE...East Glacier Park Region Zone.  * WHEN...Until 11 AM MST Monday.  * IMPACTS...Plan for winter driving conditions, including snow packed..."
+      "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 4 and 8 inches. Winds gusting as high as 40 mph.  * WHERE...Southern High Plains.  * WHEN...Until 11 AM MST Monday.  * IMPACTS...Plan for winter driving conditions, including snow packed roads and significantly reduced visibility from snow and or blowing snow."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.1f94831734e718b53cca8c0d466a346ec1aa1683.005.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Southern Rocky Mountain Front",
+      "states": [
+        "MT"
+      ],
+      "headline": "Winter Storm Warning issued December 20 at 10:59AM MST until December 21 at 11:00AM MST by NWS Great Falls MT",
+      "sender": "NWS Great Falls MT",
+      "effective": "2026-12-20T10:59:00-07:00",
+      "expires": "2026-12-21T02:00:00-07:00",
+      "summary": "* WHAT...Heavy snow expected. Additional snow accumulations between 6 and 10 inches. Winds gusting as high as 65 mph.  * WHERE...Southern Rocky Mountain Front.  * WHEN...Until 11 AM MST Monday.  * IMPACTS...Plan for winter driving conditions, including snow packed roads and significantly reduced visibility from snow and or blowing snow."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.750be512edd3ef8168792fa5e8798dbace0eea32.003.1",
@@ -940,22 +1794,6 @@
       "summary": "* WHAT...Heavy snow. Additional snow accumulations of 2 to 6 inches.  * WHERE...Northwest Blue Mountains.  * WHEN...Until 10 AM PST Monday.  * IMPACTS...Significant snowfall with periods of heavy snowfall rates will combine with low visibility to create very difficult driving conditions."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.750be512edd3ef8168792fa5e8798dbace0eea32.005.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "East Slopes of the Oregon Cascades",
-      "states": [
-        "OR"
-      ],
-      "headline": "Winter Storm Warning issued December 20 at 9:43AM PST until December 22 at 4:00AM PST by NWS Pendleton OR",
-      "sender": "NWS Pendleton OR",
-      "effective": "2026-12-20T09:43:00-08:00",
-      "expires": "2026-12-20T23:00:00-08:00",
-      "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 10 to 18 inches. Wind gusts as high as 40 mph.  * WHERE...East Slopes of the Oregon Cascades.  * WHEN...Until 4 AM PST Tuesday.  * IMPACTS...Heavy snowfall and very low visibility will create extremely dangerous driving conditions. Strong winds could cause extensive damage to..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.750be512edd3ef8168792fa5e8798dbace0eea32.001.1",
       "event": "Winter Storm Warning",
       "severity": "Severe",
@@ -972,36 +1810,20 @@
       "summary": "* WHAT...Heavy snow expected. Total snow accumulations of 4 to 8 inches.  * WHERE...Kittitas Valley and Yakima Valley.  * WHEN...Until 10 AM PST Monday.  * IMPACTS...Periods of moderate and heavy snow will combine with low visibilities to create difficult driving conditions. The hazardous conditions will impact the Monday morning..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.73f160953abac783c06bf834bda3ada2a17de1aa.001.1",
-      "event": "High Wind Watch",
+      "id": "urn:oid:2.49.0.1.840.0.750be512edd3ef8168792fa5e8798dbace0eea32.005.1",
+      "event": "Winter Storm Warning",
       "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Sacramento Mountains Above 7500 Feet",
-      "states": [
-        "NM"
-      ],
-      "headline": "High Wind Watch issued December 20 at 10:41AM MST until December 22 at 8:00PM MST by NWS El Paso Tx/Santa Teresa NM",
-      "sender": "NWS El Paso Tx/Santa Teresa NM",
-      "effective": "2026-12-20T10:41:00-07:00",
-      "expires": "2026-12-20T23:00:00-07:00",
-      "summary": "* WHAT...For the High Wind Watch, southwest winds 25 to 35 mph with gusts up to 65 mph possible. For the Extreme Cold Watch, dangerously cold wind chills as low as 15 below zero possible.  * WHERE...Sacramento Mountains Above 7500 Feet.  * WHEN...For the High Wind Watch, from Monday evening through Tuesday evening. For the Extreme Cold..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.73f160953abac783c06bf834bda3ada2a17de1aa.002.1",
-      "event": "Extreme Cold Watch",
-      "severity": "Severe",
-      "urgency": "Future",
+      "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Southern Gila Region Highlands/Black Range",
+      "area": "East Slopes of the Oregon Cascades",
       "states": [
-        "NM"
+        "OR"
       ],
-      "headline": "Extreme Cold Watch issued December 20 at 10:41AM MST until December 24 at 8:00AM MST by NWS El Paso Tx/Santa Teresa NM",
-      "sender": "NWS El Paso Tx/Santa Teresa NM",
-      "effective": "2026-12-20T10:41:00-07:00",
-      "expires": "2026-12-20T23:00:00-07:00",
-      "summary": "* WHAT...Dangerously cold wind chills as low as 10 below zero possible.  * WHERE...Southern Gila Region Highlands/Black Range.  * WHEN...From late Tuesday night through Thursday morning.  * IMPACTS...Frostbite and hypothermia will occur if unprotected skin is exposed to these temperatures. An extended period of freezing temperatures..."
+      "headline": "Winter Storm Warning issued December 20 at 9:43AM PST until December 22 at 4:00AM PST by NWS Pendleton OR",
+      "sender": "NWS Pendleton OR",
+      "effective": "2026-12-20T09:43:00-08:00",
+      "expires": "2026-12-20T23:00:00-08:00",
+      "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 10 to 18 inches. Wind gusts as high as 40 mph.  * WHERE...East Slopes of the Oregon Cascades.  * WHEN...Until 4 AM PST Tuesday.  * IMPACTS...Heavy snowfall and very low visibility will create extremely dangerous driving conditions. Strong winds could cause extensive damage to..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.73f160953abac783c06bf834bda3ada2a17de1aa.003.1",
@@ -1020,6 +1842,22 @@
       "summary": "* WHAT...Southwest winds 25 to 35 mph with gusts up to 60 mph possible.  * WHERE...East Slopes Sacramento Mountains Below 7500 Feet, West Central Tularosa Basin/White Sands, and West Slopes Sacramento Mountains Below 7500 Feet Counties.  * WHEN...From Monday evening through Tuesday evening.  * IMPACTS...Damaging winds could blow down..."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.73f160953abac783c06bf834bda3ada2a17de1aa.002.1",
+      "event": "Extreme Cold Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Likely",
+      "area": "Southern Gila Region Highlands/Black Range",
+      "states": [
+        "NM"
+      ],
+      "headline": "Extreme Cold Watch issued December 20 at 10:41AM MST until December 24 at 8:00AM MST by NWS El Paso Tx/Santa Teresa NM",
+      "sender": "NWS El Paso Tx/Santa Teresa NM",
+      "effective": "2026-12-20T10:41:00-07:00",
+      "expires": "2026-12-20T23:00:00-07:00",
+      "summary": "* WHAT...Dangerously cold wind chills as low as 10 below zero possible.  * WHERE...Southern Gila Region Highlands/Black Range.  * WHEN...From late Tuesday night through Thursday morning.  * IMPACTS...Frostbite and hypothermia will occur if unprotected skin is exposed to these temperatures. An extended period of freezing temperatures..."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.73f160953abac783c06bf834bda3ada2a17de1aa.001.2",
       "event": "Extreme Cold Watch",
       "severity": "Severe",
@@ -1030,6 +1868,22 @@
         "NM"
       ],
       "headline": "Extreme Cold Watch issued December 20 at 10:41AM MST until December 24 at 8:00AM MST by NWS El Paso Tx/Santa Teresa NM",
+      "sender": "NWS El Paso Tx/Santa Teresa NM",
+      "effective": "2026-12-20T10:41:00-07:00",
+      "expires": "2026-12-20T23:00:00-07:00",
+      "summary": "* WHAT...For the High Wind Watch, southwest winds 25 to 35 mph with gusts up to 65 mph possible. For the Extreme Cold Watch, dangerously cold wind chills as low as 15 below zero possible.  * WHERE...Sacramento Mountains Above 7500 Feet.  * WHEN...For the High Wind Watch, from Monday evening through Tuesday evening. For the Extreme Cold..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.73f160953abac783c06bf834bda3ada2a17de1aa.001.1",
+      "event": "High Wind Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Sacramento Mountains Above 7500 Feet",
+      "states": [
+        "NM"
+      ],
+      "headline": "High Wind Watch issued December 20 at 10:41AM MST until December 22 at 8:00PM MST by NWS El Paso Tx/Santa Teresa NM",
       "sender": "NWS El Paso Tx/Santa Teresa NM",
       "effective": "2026-12-20T10:41:00-07:00",
       "expires": "2026-12-20T23:00:00-07:00",
@@ -1084,38 +1938,6 @@
       "summary": "* WHAT...Southwest winds 30 to 40 mph with gusts up to 65 mph possible.  * WHERE...South Central Mountains and Southwest Chaves County.  * WHEN...From Monday evening through Tuesday afternoon.  * IMPACTS...Damaging winds could blow down trees and power lines. Power outages are possible. Travel will be difficult, especially for high..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.7bed5486c293a9147055b0840f309c9d4f0247a8.003.2",
-      "event": "High Wind Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Western/Central Fremont County Below 8500 Ft; Wet Mountain Valley Below 8500 Ft; Canon City Vicinity/Eastern Fremont County; Walsenburg Vicinity/Upper Huerfano ...",
-      "states": [
-        "CO"
-      ],
-      "headline": "High Wind Warning issued December 20 at 9:55AM MST until December 21 at 8:00PM MST by NWS Pueblo CO",
-      "sender": "NWS Pueblo CO",
-      "effective": "2026-12-20T09:55:00-07:00",
-      "expires": "2026-12-20T18:00:00-07:00",
-      "summary": "* WHAT...Southwest winds 35 to 45 mph with gusts up to 65 mph possible.  * WHERE...Most of Fremont county, Western Las Animas County Below 7500 Feet, Huerfano county and the Wet Mountain Valley.  * WHEN...From 7 AM to 8 PM MST Monday.  * IMPACTS...Damaging winds could blow down trees and power lines. Power outages are possible. Travel..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.7bed5486c293a9147055b0840f309c9d4f0247a8.004.2",
-      "event": "High Wind Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Northern El Paso County/Monument Ridge/Rampart Range Below 7500 Ft; Colorado Springs Vicinity/Southern El Paso County/Rampart Range Below 7400 Ft; Pueblo Vicini...",
-      "states": [
-        "CO"
-      ],
-      "headline": "High Wind Warning issued December 20 at 9:55AM MST until December 21 at 7:00PM MST by NWS Pueblo CO",
-      "sender": "NWS Pueblo CO",
-      "effective": "2026-12-20T09:55:00-07:00",
-      "expires": "2026-12-20T18:00:00-07:00",
-      "summary": "* WHAT...Southwest winds 25 to 40 mph with gusts up to 60 mph expected.  * WHERE...El Paso county and Pueblo county.  * WHEN...From 10 AM to 7 PM MST Monday.  * IMPACTS...Damaging winds could blow down trees and power lines. Power outages are possible. Travel could be difficult, especially for high profile vehicles.  * ADDITIONAL..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.7bed5486c293a9147055b0840f309c9d4f0247a8.002.2",
       "event": "High Wind Warning",
       "severity": "Severe",
@@ -1130,6 +1952,22 @@
       "effective": "2026-12-20T09:55:00-07:00",
       "expires": "2026-12-20T18:00:00-07:00",
       "summary": "* WHAT...Southwest winds 30 to 40 mph with gusts up to 60 mph expected.  * WHERE...The San Luis valley.  * WHEN...From 7 AM to 8 PM MST Monday.  * IMPACTS...Damaging winds could blow down trees and power lines. Power outages are possible. Travel could be difficult, especially for high profile vehicles.  * ADDITIONAL DETAILS...Areas of..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.7bed5486c293a9147055b0840f309c9d4f0247a8.003.2",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Western/Central Fremont County Below 8500 Ft; Wet Mountain Valley Below 8500 Ft; Canon City Vicinity/Eastern Fremont County; Walsenburg Vicinity/Upper Huerfano ...",
+      "states": [
+        "CO"
+      ],
+      "headline": "High Wind Warning issued December 20 at 9:55AM MST until December 21 at 8:00PM MST by NWS Pueblo CO",
+      "sender": "NWS Pueblo CO",
+      "effective": "2026-12-20T09:55:00-07:00",
+      "expires": "2026-12-20T18:00:00-07:00",
+      "summary": "* WHAT...Southwest winds 35 to 45 mph with gusts up to 65 mph possible.  * WHERE...Most of Fremont county, Western Las Animas County Below 7500 Feet, Huerfano county and the Wet Mountain Valley.  * WHEN...From 7 AM to 8 PM MST Monday.  * IMPACTS...Damaging winds could blow down trees and power lines. Power outages are possible. Travel..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.7bed5486c293a9147055b0840f309c9d4f0247a8.001.2",
@@ -1148,53 +1986,20 @@
       "summary": "* WHAT...Southwest winds 35 to 45 mph with gusts up to 80 mph possible.  * WHERE...Higher elevations and the east facing slopes of the Pikes Peak region, the Wet Mountains and the Sangre De Cristo mountains.  * WHEN...From 5 AM Monday to midnight MST Monday Night.  * IMPACTS...Damaging winds could blow down trees and power lines. Power..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.b7e41bbbc979d3687c40d1f742d22d8cea1bed3c.003.1",
+      "id": "urn:oid:2.49.0.1.840.0.7bed5486c293a9147055b0840f309c9d4f0247a8.004.2",
       "event": "High Wind Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "South Central Oregon Coast; Curry County Coast",
+      "area": "Northern El Paso County/Monument Ridge/Rampart Range Below 7500 Ft; Colorado Springs Vicinity/Southern El Paso County/Rampart Range Below 7400 Ft; Pueblo Vicini...",
       "states": [
-        "OR"
+        "CO"
       ],
-      "headline": "High Wind Warning issued December 20 at 8:47AM PST until December 20 at 4:00PM PST by NWS Medford OR",
-      "sender": "NWS Medford OR",
-      "effective": "2026-12-20T08:47:00-08:00",
-      "expires": "2026-12-20T16:00:00-08:00",
-      "summary": "* WHAT...South to southwest winds 25 to 35 mph with gusts to around 60 to 70 mph possible. Winds shifting rapidly to northwest late Sunday. Peak gusts near 80 mph are possible at the headlands.  * WHERE...The coastlines of Coos, Curry, and Douglas counties, including Reedsport, Coos Bay, North Bend, Bandon, Gold Beach Port Orford and..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.b7e41bbbc979d3687c40d1f742d22d8cea1bed3c.002.1",
-      "event": "High Wind Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Western Siskiyou County; Central Siskiyou County",
-      "states": [
-        "CA"
-      ],
-      "headline": "High Wind Warning issued December 20 at 8:47AM PST until December 20 at 10:00PM PST by NWS Medford OR",
-      "sender": "NWS Medford OR",
-      "effective": "2026-12-20T08:47:00-08:00",
-      "expires": "2026-12-20T22:00:00-08:00",
-      "summary": "* WHAT...South winds 30 to 40 mph with gusts up to 70 mph expected.  * WHERE...The Shasta Valley in central Siskiyou County, including Weed, Montague, and the Interstate 5 corridor.  * WHEN...Until 10 PM PST this evening.  * IMPACTS...Damaging winds could blow down trees and power lines, and damage outdoor holiday decorations. Power..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.b7e41bbbc979d3687c40d1f742d22d8cea1bed3c.001.1",
-      "event": "High Wind Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Northeast Siskiyou and Northwest Modoc Counties; Modoc County; Klamath Basin; Northern and Eastern Klamath County and Western Lake County; Central and Eastern L...",
-      "states": [
-        "CA",
-        "OR"
-      ],
-      "headline": "High Wind Warning issued December 20 at 8:47AM PST until December 21 at 4:00AM PST by NWS Medford OR",
-      "sender": "NWS Medford OR",
-      "effective": "2026-12-20T08:47:00-08:00",
-      "expires": "2026-12-21T04:00:00-08:00",
-      "summary": "* WHAT...Southwest winds 35 to 45 mph with gusts up to 70 mph expected.  * WHERE...Portions of Modoc and northeast Siskiyou counties in California and  Klamath and Lake counties in Oregon, including Klamath Falls, Bly, Fort Rock, Summer Lake, Valley Falls, Lakeview, Tulelake, Alturas, and surrounding areas. This also includes portions of..."
+      "headline": "High Wind Warning issued December 20 at 9:55AM MST until December 21 at 7:00PM MST by NWS Pueblo CO",
+      "sender": "NWS Pueblo CO",
+      "effective": "2026-12-20T09:55:00-07:00",
+      "expires": "2026-12-20T18:00:00-07:00",
+      "summary": "* WHAT...Southwest winds 25 to 40 mph with gusts up to 60 mph expected.  * WHERE...El Paso county and Pueblo county.  * WHEN...From 10 AM to 7 PM MST Monday.  * IMPACTS...Damaging winds could blow down trees and power lines. Power outages are possible. Travel could be difficult, especially for high profile vehicles.  * ADDITIONAL..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.0aedd428430e591c974e86dcf20cc146814c1367.001.1",
@@ -1229,70 +2034,6 @@
       "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Sanford affecting Seminole County.  .Water levels on the St Johns River near Sanford remain in Major Flood Stage, and will continue a gradual decline as upstream heavy rainfall drains through the basin. It will be several more weeks before levels..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.b5a97478f9e736b035dc51fa0c3ca9952b396808.002.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Coastal waters from Cape Mendocino to Pt. Arena CA out 10 nm",
-      "states": [
-        "PZ"
-      ],
-      "headline": "Storm Warning issued December 20 at 8:19AM PST until December 20 at 11:00PM PST by NWS Eureka CA",
-      "sender": "NWS Eureka CA",
-      "effective": "2026-12-20T08:19:00-08:00",
-      "expires": "2026-12-20T16:30:00-08:00",
-      "summary": "* WHAT...Southwest winds 30 to 40 kt with gusts up to 50 kt and seas 15 to 20 feet.  * WHERE...Coastal waters from Cape Mendocino to Pt. Arena CA out 10 nm.  * WHEN...Until 11 PM PST this evening.  * IMPACTS...Very strong winds will cause hazardous seas which could capsize or damage vessels and reduce visibility."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.b5a97478f9e736b035dc51fa0c3ca9952b396808.003.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Waters from Pt. St. George to Cape Mendocino CA from 10 to 60 nm",
-      "states": [
-        "PZ"
-      ],
-      "headline": "Storm Warning issued December 20 at 8:19AM PST until December 20 at 11:00PM PST by NWS Eureka CA",
-      "sender": "NWS Eureka CA",
-      "effective": "2026-12-20T08:19:00-08:00",
-      "expires": "2026-12-20T16:30:00-08:00",
-      "summary": "* WHAT...Southwest winds 30 to 40 kt with gusts up to 60 kt and seas 19 to 21 feet.  * WHERE...Waters from Pt. St. George to Cape Mendocino CA from 10 to 60 nm.  * WHEN...Until 11 PM PST this evening.  * IMPACTS...Very strong winds will cause hazardous seas which could capsize or damage vessels and reduce visibility."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.b5a97478f9e736b035dc51fa0c3ca9952b396808.001.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Coastal waters from Pt. St. George to Cape Mendocino CA out 10 nm",
-      "states": [
-        "PZ"
-      ],
-      "headline": "Storm Warning issued December 20 at 8:19AM PST until December 20 at 11:00PM PST by NWS Eureka CA",
-      "sender": "NWS Eureka CA",
-      "effective": "2026-12-20T08:19:00-08:00",
-      "expires": "2026-12-20T16:30:00-08:00",
-      "summary": "* WHAT...Southwest winds 35 to 45 kt with gusts up to 60 kt and seas 16 to 21 feet.  * WHERE...Coastal waters from Pt. St. George to Cape Mendocino CA out 10 nm.  * WHEN...Until 11 PM PST this evening.  * IMPACTS...Very strong winds will cause hazardous seas which could capsize or damage vessels and reduce visibility."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.b5a97478f9e736b035dc51fa0c3ca9952b396808.004.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Waters from Cape Mendocino to Pt. Arena CA from 10 to 60 nm",
-      "states": [
-        "PZ"
-      ],
-      "headline": "Storm Warning issued December 20 at 8:19AM PST until December 20 at 11:00PM PST by NWS Eureka CA",
-      "sender": "NWS Eureka CA",
-      "effective": "2026-12-20T08:19:00-08:00",
-      "expires": "2026-12-20T16:30:00-08:00",
-      "summary": "* WHAT...West winds 35 to 45 kt with gusts up to 60 kt and seas 17 to 20 feet.  * WHERE...Waters from Cape Mendocino to Pt. Arena CA from 10 to 60 nm.  * WHEN...Until 11 PM PST this evening.  * IMPACTS...Very strong winds will cause hazardous seas which could capsize or damage vessels and reduce visibility."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.dacf78a014876429577f1999d1671f41f7c06aee.001.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -1307,747 +2048,6 @@
       "effective": "2026-12-20T11:18:00-05:00",
       "expires": "2026-12-21T00:15:00-05:00",
       "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Above Lake Harney affecting Seminole County.  .Water levels on the St Johns River near Geneva above Lake Harney remain in Major Flood Stage, and will continue a very slow decline as near and upstream heavy rainfall drains through the basin. It will..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.ab1fb2e6ca9d20bce2aa11d03bf1ea7582e168b0.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Brevard, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 20 at 11:11AM EST by NWS Melbourne FL",
-      "sender": "NWS Melbourne FL",
-      "effective": "2026-12-20T11:11:00-05:00",
-      "expires": "2026-12-21T00:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Cocoa 9w affecting Brevard County.  .Water levels on the St Johns River near Cocoa will continue a gradual decline as heavy rainfall near and upstream the points continues to drain through the basin. It will be several more weeks before levels drop..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.a9d32b8fef77f400f6b6516dfa823d6688cb5060.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Lake, FL; Volusia, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 20 at 11:09AM EST by NWS Melbourne FL",
-      "sender": "NWS Melbourne FL",
-      "effective": "2026-12-20T11:09:00-05:00",
-      "expires": "2026-12-21T00:15:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Astor affecting Volusia and Lake Counties.  .Water levels on the St Johns River at Astor will continue a very slow decline as upstream heavy rainfall drains through the basin. It will be weeks to months before levels drop below flood stage...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.691a52d958b91d56fa12649d5ae18f452ce0ae3d.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Dixie, FL; Taylor, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 20 at 9:49AM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-20T09:49:00-05:00",
-      "expires": "2026-12-20T23:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  Steinhatchee River near Steinhatchee (US 19) affecting Taylor and Dixie Counties.  * WHAT...Minor flooding is occurring.  * WHERE...Steinhatchee River near Steinhatchee (US 19).  * WHEN...Until further notice.  * IMPACTS...At 19.5 feet, Water begins to flood..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.212f3ea7e9209764cff0b2bb14796563220f1d6a.001.1",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Western Arctic Coast",
-      "states": [
-        "AK"
-      ],
-      "headline": "Winter Storm Watch issued December 20 at 5:47AM AKST until December 24 at 9:00AM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2026-12-20T05:47:00-09:00",
-      "expires": "2026-12-20T16:00:00-09:00",
-      "summary": "* WHAT...Blizzard conditions possible. Total snow accumulations of 1 to 2 inches possible. Winds could gust as high as 60 mph. Blowing and falling snow could reduce visibilities to 1/4 of a mile or less at times.  * WHERE...Point Hope.  * WHEN...From Monday evening through Thursday morning.  * IMPACTS...Travel may be impacted. Areas of..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.d6d49d05521a6d836162ddef2aa468e2c79fed31.004.1",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Shishmaref; Bering Strait Coast",
-      "states": [
-        "AK"
-      ],
-      "headline": "Winter Storm Watch issued December 20 at 5:46AM AKST until December 24 at 9:00AM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2026-12-20T05:46:00-09:00",
-      "expires": "2026-12-20T16:00:00-09:00",
-      "summary": "* WHAT...Blizzard conditions possible. Total snow accumulations between 2 and 5 inches possible. Winds could gust as high as 60 mph.  * WHERE...Bering Strait Coast and Diomede.  * WHEN...From Monday evening through Thursday morning.  * IMPACTS...Travel could be very difficult. Areas of blowing snow could significantly reduce visibility..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.d6d49d05521a6d836162ddef2aa468e2c79fed31.003.1",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Lower Yukon River",
-      "states": [
-        "AK"
-      ],
-      "headline": "Winter Storm Watch issued December 20 at 5:46AM AKST until December 24 at 9:00AM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2026-12-20T05:46:00-09:00",
-      "expires": "2026-12-20T16:00:00-09:00",
-      "summary": "* WHAT...Blizzard conditions possible. Total snow accumulations between 1 and 3 inches possible. Winds could gust as high as 50 mph.  * WHERE...Lower Yukon River.  * WHEN...From Monday morning through Thursday morning.  * IMPACTS...Travel could be very difficult. Areas of blowing snow could significantly reduce visibility and blizzard..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.d6d49d05521a6d836162ddef2aa468e2c79fed31.001.2",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Yukon Delta Coast",
-      "states": [
-        "AK"
-      ],
-      "headline": "Winter Storm Watch issued December 20 at 5:46AM AKST until December 24 at 9:00AM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2026-12-20T05:46:00-09:00",
-      "expires": "2026-12-20T16:00:00-09:00",
-      "summary": "* WHAT...For the Winter Weather Advisory, snow and blowing snow expected. Total snow accumulations up to 2 inches. Winds gusting as high as 40 mph. For the Winter Storm Watch, blizzard conditions possible. Total snow accumulations between 3 and 6 inches possible. Winds could gust as high as 55 mph.  * WHERE...Yukon Delta Coast.  *..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.d6d49d05521a6d836162ddef2aa468e2c79fed31.002.2",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "St Lawrence Island",
-      "states": [
-        "AK"
-      ],
-      "headline": "Winter Storm Watch issued December 20 at 5:46AM AKST until December 24 at 9:00AM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2026-12-20T05:46:00-09:00",
-      "expires": "2026-12-20T16:00:00-09:00",
-      "summary": "* WHAT...For the Winter Weather Advisory, snow and blowing snow expected. Total snow accumulations up to 2 inches. Winds gusting as high as 55 mph. For the Winter Storm Watch, blizzard conditions possible. Total snow accumulations between 3 and 6 inches possible. Winds could gust as high as 70 mph.  * WHERE...St Lawrence Island.  *..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.7a858ed589abd19013455caf95c92450cb588cc8.003.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Alachua, FL; Union, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 20 at 9:33AM EST until December 21 at 1:00PM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-20T09:33:00-05:00",
-      "expires": "2026-12-21T09:45:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  Santa Fe River At Fort White affecting Gilchrist and Columbia Counties.  Santa Fe River Near O'Leno State Park affecting Alachua and Columbia Counties.  Santa Fe River Near Worthington Springs affecting Alachua and Union Counties.  Additional information is available..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.7a858ed589abd19013455caf95c92450cb588cc8.002.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Alachua, FL; Columbia, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 20 at 9:33AM EST until December 25 at 7:00AM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-20T09:33:00-05:00",
-      "expires": "2026-12-21T09:45:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  Santa Fe River At Fort White affecting Gilchrist and Columbia Counties.  Santa Fe River Near O'Leno State Park affecting Alachua and Columbia Counties.  Santa Fe River Near Worthington Springs affecting Alachua and Union Counties.  Additional information is available..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.7a858ed589abd19013455caf95c92450cb588cc8.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Columbia, FL; Gilchrist, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 20 at 9:33AM EST until December 22 at 1:00AM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-20T09:33:00-05:00",
-      "expires": "2026-12-21T09:45:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  Santa Fe River At Fort White affecting Gilchrist and Columbia Counties.  Santa Fe River Near O'Leno State Park affecting Alachua and Columbia Counties.  Santa Fe River Near Worthington Springs affecting Alachua and Union Counties.  Additional information is available..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.ada858e7d58e4b27698441374a54cfe422cb7022.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Jackson, AR; Woodruff, AR",
-      "states": [
-        "AR"
-      ],
-      "headline": "Flood Warning issued December 20 at 8:31AM CST until December 25 at 6:00AM CST by NWS Little Rock AR",
-      "sender": "NWS Little Rock AR",
-      "effective": "2026-12-20T08:31:00-06:00",
-      "expires": "2026-12-20T20:45:00-06:00",
-      "summary": "...The Flood Warning continues for the following rivers in Arkansas...  Cache River Near Patterson affecting Woodruff and Jackson Counties.  For the Cache River...including Patterson...Minor flooding is forecast.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Cache River near Patterson.  * WHEN...Until..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.dbcda9df87dfc1966e50b48b18fef1abce95790d.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Baker, FL; Nassau, FL; Charlton, GA",
-      "states": [
-        "FL",
-        "GA"
-      ],
-      "headline": "Flood Warning issued December 20 at 9:30AM EST until December 23 at 1:00AM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-20T09:30:00-05:00",
-      "expires": "2026-12-21T09:30:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Georgia... Florida...  St Mary's River At Macclenny affecting Baker, Charlton and Nassau Counties.  Additional information is available at https://water.weather.gov/wfo/JAX  The next statement will be issued Monday morning at 930 AM EST.  * WHAT...Minor flooding is occurring and..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.da14d9fa6575fc16b24f26e20a6954e64cf1b78f.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "DeSoto, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 20 at 9:19AM EST until December 22 at 1:00AM EST by NWS Tampa Bay Ruskin FL",
-      "sender": "NWS Tampa Bay Ruskin FL",
-      "effective": "2026-12-20T09:19:00-05:00",
-      "expires": "2026-12-21T00:30:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  Horse Creek Near Arcadia at SR 72 affecting DeSoto County.  .Heavy rain over the last week has caused Horse Creek Near Arcadia to rise to minor flood stage.  For the Horse Creek...including Arcadia at SR 72...Minor flooding is forecast.  * WHAT...Minor flooding is..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.aadab81f0a65b18d5239eecd038758f3bb2e5eb4.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "DeSoto, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 20 at 9:18AM EST until December 23 at 10:00PM EST by NWS Tampa Bay Ruskin FL",
-      "sender": "NWS Tampa Bay Ruskin FL",
-      "effective": "2026-12-20T09:18:00-05:00",
-      "expires": "2026-12-21T00:30:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  Peace River At Arcadia at SR 70 affecting DeSoto County.  .Heavy rain over the last week has caused the Peace River At Arcadia to rise to minor flood stage.  For the Peace...including Bartow, Zolfo Springs at SR 17, Arcadia at SR 70...Minor flooding is forecast.  *..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.6a0d6e710ea26600f396ac724ff37b3a6032c1ab.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Pasco, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 20 at 9:17AM EST until December 21 at 1:00PM EST by NWS Tampa Bay Ruskin FL",
-      "sender": "NWS Tampa Bay Ruskin FL",
-      "effective": "2026-12-20T09:17:00-05:00",
-      "expires": "2026-12-21T00:30:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Cypress Creek At SR 54 Worthington Gardens affecting Pasco County.  .Heavy rain over the last week has caused Cypress Creek At Worthington Gardens to rise to minor flood stage.  For the Cypress Creek...including SR 54 Worthington Gardens...Minor flooding is..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.f7a3f7f3dbbe77b6700a7f36a5947b24b9ab4050.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Sarasota, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 20 at 9:16AM EST until December 22 at 1:00PM EST by NWS Tampa Bay Ruskin FL",
-      "sender": "NWS Tampa Bay Ruskin FL",
-      "effective": "2026-12-20T09:16:00-05:00",
-      "expires": "2026-12-21T00:30:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Myakka River At Myakka River State Park affecting Sarasota County.  .Recent rainfall over the last 7 days has caused the Myakka River at Myakka River State Park to rise into Minor Flood Stage.  For the Myakka...including Myakka River State Park...Minor flooding is..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.838b27c180a0eb29760bc37b554751e763b62801.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Brantley, GA",
-      "states": [
-        "GA"
-      ],
-      "headline": "Flood Warning issued December 20 at 9:11AM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-20T09:11:00-05:00",
-      "expires": "2026-12-21T09:15:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Georgia...  Satilla River At Atkinson affecting Brantley County.  Additional information is available at https://water.weather.gov/wfo/JAX  The next statement will be issued Monday morning at 915 AM EST.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  *..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2c53bff24ddfcba3fb0edd33f8b786b8252e3ad4.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Berkeley, SC; Georgetown, SC; Williamsburg, SC",
-      "states": [
-        "SC"
-      ],
-      "headline": "Flood Warning issued December 20 at 8:31AM EST by NWS Charleston SC",
-      "sender": "NWS Charleston SC",
-      "effective": "2026-12-20T08:31:00-05:00",
-      "expires": "2026-12-21T08:45:00-05:00",
-      "summary": "* WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Santee River near Jamestown.  * WHEN...Until further notice.  * IMPACTS...At 12.0 feet, several dirt logging roads are impassable.  * ADDITIONAL DETAILS... - At 730 AM EST Sunday, the stage was 12.5 feet. - Forecast...The river is expected to rise to a crest..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.cea36b152feff2ab794b438839ac6a2017e3dfb2.016.1",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Kwemeluk Pass to Kwikpak Pass from 15 to 90 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 20 at 4:17AM AKST until December 21 at 5:00AM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2026-12-20T04:17:00-09:00",
-      "expires": "2026-12-20T18:00:00-09:00",
-      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...E winds 25 kt. Seas 5 ft. Blowing snow. Extreme freezing spray. .TONIGHT...E winds 25 kt. Seas 5 ft...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.cea36b152feff2ab794b438839ac6a2017e3dfb2.014.2",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Southwest of Saint Lawrence Island from 15 to 100 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 20 at 4:17AM AKST until December 21 at 5:00AM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2026-12-20T04:17:00-09:00",
-      "expires": "2026-12-20T18:00:00-09:00",
-      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...E winds 45 kt. Seas 20 ft. Snow. Extreme freezing spray. .TONIGHT...E winds 40 kt. Seas 19 ft. Extreme..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.cea36b152feff2ab794b438839ac6a2017e3dfb2.013.1",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Etolin Strait to Kwemeluk Pass from 15 to 90 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 20 at 4:17AM AKST until December 21 at 5:00AM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2026-12-20T04:17:00-09:00",
-      "expires": "2026-12-20T18:00:00-09:00",
-      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TODAY...E winds 35 kt. Seas 7 ft. Blowing snow. Extreme freezing spray. .TONIGHT...E winds 30 kt. Seas 6 ft...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.1239593fa8fd3b217efe576e74fb784d00dca382.033.2",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Bristol Bay from Cape Chichagof to Cape Pierce out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 20 at 3:08AM AKST until December 20 at 5:00PM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-20T03:08:00-09:00",
-      "expires": "2026-12-20T15:30:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...E wind 35 kt. Seas in ice..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.1239593fa8fd3b217efe576e74fb784d00dca382.017.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Unalga Pass to Nikolski Pacific Side from 15 to 85 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 20 at 3:08AM AKST until December 21 at 5:00PM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-20T03:08:00-09:00",
-      "expires": "2026-12-20T15:30:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...SW wind 25 kt. Seas 15 ft...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.1239593fa8fd3b217efe576e74fb784d00dca382.021.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Nikolski to Seguam Pacific Side from 15 to 75 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 20 at 3:08AM AKST until December 21 at 5:00PM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-20T03:08:00-09:00",
-      "expires": "2026-12-20T15:30:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...SE wind 30 kt. Seas 17 ft...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.1239593fa8fd3b217efe576e74fb784d00dca382.020.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Nikolski to Seguam Pacfic Side out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 20 at 3:08AM AKST until December 21 at 5:00PM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-20T03:08:00-09:00",
-      "expires": "2026-12-20T15:30:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...SE wind 30 kt. Seas 14 ft...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.1239593fa8fd3b217efe576e74fb784d00dca382.024.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Seguam to Adak Pacific Side out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 20 at 3:08AM AKST until December 21 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-20T03:08:00-09:00",
-      "expires": "2026-12-20T15:30:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...E wind 30 kt. Seas 16 ft...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.1239593fa8fd3b217efe576e74fb784d00dca382.025.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Seguam to Adak Pacific Side from 15 to 75 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 20 at 3:08AM AKST until December 21 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-20T03:08:00-09:00",
-      "expires": "2026-12-20T15:30:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...E wind 30 kt. Seas 20 ft...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.9ca5823b11d8020a6227819f0ffa9c42b25ce453.001.1",
-      "event": "Coastal Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "San Luis Obispo County Beaches; Santa Barbara County Central Coast Beaches",
-      "states": [
-        "CA"
-      ],
-      "headline": "Coastal Flood Warning issued December 20 at 2:48AM PST until December 21 at 10:00AM PST by NWS Los Angeles/Oxnard CA",
-      "sender": "NWS Los Angeles/Oxnard CA",
-      "effective": "2026-12-20T02:48:00-08:00",
-      "expires": "2026-12-20T21:00:00-08:00",
-      "summary": "* WHAT...For the High Surf Advisory, large breaking waves of 10 to 16 feet with dangerous rip currents. For the Coastal Flood Advisory, minor coastal flooding expected. For the Coastal Flood Warning, significant coastal flooding expected. For the High Surf Warning, dangerously large breaking waves of 15 to 22 feet with dangerous rip..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.1ec2eebe25cd867d928a9cd665da9b951a3468d1.001.1",
-      "event": "Red Flag Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Southern Mono County; Southern Sierra Front - Alpine/Northern Mono/Southern Lyon/Western Mineral Counties",
-      "states": [
-        "CA",
-        "NV"
-      ],
-      "headline": "Red Flag Warning issued December 20 at 2:41AM PST until December 20 at 7:00PM PST by NWS Reno NV",
-      "sender": "NWS Reno NV",
-      "effective": "2026-12-20T02:41:00-08:00",
-      "expires": "2026-12-20T19:00:00-08:00",
-      "summary": "...RED FLAG WARNING REMAINS IN EFFECT FROM 7 AM THIS MORNING TO 7 PM PST THIS EVENING DUE TO WIND AND LOW RELATIVE HUMIDITY FOR SOUTHERN MONO COUNTY AND SOUTHERN SIERRA FRONT INCLUDING ALPINE, NORTHERN MONO, SOUTHERN LYON, AND WESTERN MINERAL COUNTIES...  * CHANGES...None.  * AFFECTED AREA...Foothill and valley locations not covered by..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.7b0921c990251b8e51dbb2a79947966b21fb4f69.002.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Mono",
-      "states": [
-        "CA"
-      ],
-      "headline": "Winter Storm Warning issued December 20 at 2:32AM PST until December 21 at 10:00AM PST by NWS Reno NV",
-      "sender": "NWS Reno NV",
-      "effective": "2026-12-20T02:32:00-08:00",
-      "expires": "2026-12-21T10:00:00-08:00",
-      "summary": "* CHANGES...Updated timing wording.  * WHAT...Heavy snow. Snow accumulations between 2 and 8 inches near and west of Highway 395, with 8 to 14 inches near the Sierra crest above 8000 feet. Locally higher snowfall totals south and east of larger lakes and in heavier snow bands. Winds gusting as high as 65 mph, with ridge top gusts over..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.7b0921c990251b8e51dbb2a79947966b21fb4f69.001.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Greater Lake Tahoe Area; Greater Lake Tahoe Area",
-      "states": [
-        "CA",
-        "NV"
-      ],
-      "headline": "Winter Storm Warning issued December 20 at 2:32AM PST until December 21 at 10:00AM PST by NWS Reno NV",
-      "sender": "NWS Reno NV",
-      "effective": "2026-12-20T02:32:00-08:00",
-      "expires": "2026-12-21T10:00:00-08:00",
-      "summary": "* CHANGES...Updated timing wording.  * WHAT...Heavy snow. Snow accumulations between 3 and 8 inches, with 8 to 18 inches above 7000 feet. Locally higher snowfall totals south and east of Lake Tahoe and in heavier snow bands. Winds gusting as high as 65 mph, with ridge top gusts over 100 mph.  * WHERE...Greater Lake Tahoe Area.  *..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.de482abae1ba9c8731db076930d7e50a594dd031.001.2",
-      "event": "High Wind Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Northern Elko County; Ruby Mountains and East Humboldt Range; South Central Elko County",
-      "states": [
-        "NV"
-      ],
-      "headline": "High Wind Warning issued December 20 at 2:19AM PST until December 21 at 9:00AM PST by NWS Elko NV",
-      "sender": "NWS Elko NV",
-      "effective": "2026-12-20T02:19:00-08:00",
-      "expires": "2026-12-20T16:15:00-08:00",
-      "summary": "* WHAT...For the High Wind Warning, sustained southwest winds 35 to 45 mph with gusts up to 60 mph expected. For the Cold Weather Advisory, apparent temperatures dropping below zero degrees.  * WHERE...Northern Elko, Ruby Mountains and East Humboldt Range in Elko, and South Central Elko Counties.  * WHEN...For the High Wind Warning, from..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.de482abae1ba9c8731db076930d7e50a594dd031.002.1",
-      "event": "High Wind Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Humboldt County; Southeastern Elko County",
-      "states": [
-        "NV"
-      ],
-      "headline": "High Wind Warning issued December 20 at 2:19AM PST until December 21 at 9:00AM PST by NWS Elko NV",
-      "sender": "NWS Elko NV",
-      "effective": "2026-12-20T02:19:00-08:00",
-      "expires": "2026-12-20T16:15:00-08:00",
-      "summary": "* WHAT...Sustained southwest winds 35 to 45 mph with gusts up to 60 mph expected.  * WHERE...Southeastern Elko and Humboldt Counties.  * WHEN...From 10 AM this morning to 9 AM PST Monday.  * IMPACTS...Damaging winds will blow down trees and power lines. Blowing snow will reduce visibility at times. Travel will be difficult, especially..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.8ae2eaf29548162e6e914b770fc934d4fd10f03f.004.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Jackson County",
-      "states": [
-        "OR"
-      ],
-      "headline": "Winter Storm Warning issued December 20 at 2:13AM PST until December 22 at 4:00AM PST by NWS Medford OR",
-      "sender": "NWS Medford OR",
-      "effective": "2026-12-20T02:13:00-08:00",
-      "expires": "2026-12-20T16:00:00-08:00",
-      "summary": "* WHAT...For the Winter Storm Warning above 2200 feet in Jackson County, heavy snow expected. Total snow accumulations between 4 and 14 inches. Winds gusting as high as 35 mph. For the Winter Weather Advisory between the valley floors and 2200 feet in Jackson County, total snow accumulations of generally less than 1 inch on valley..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.8ae2eaf29548162e6e914b770fc934d4fd10f03f.002.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Central Siskiyou County",
-      "states": [
-        "CA"
-      ],
-      "headline": "Winter Storm Warning issued December 20 at 2:13AM PST until December 22 at 4:00AM PST by NWS Medford OR",
-      "sender": "NWS Medford OR",
-      "effective": "2026-12-20T02:13:00-08:00",
-      "expires": "2026-12-20T16:00:00-08:00",
-      "summary": "* WHAT...Heavy snow expected above 4000 feet. Total snow accumulations between 5 and 9 inches. Winds gusting as high as 50 mph. Below 4000 feet, total snow accumulations generally less than 1 inch on valley floors, but locally up to 3 inches.  * WHERE...A Winter Storm Warning is in effect above 4000 feet in central Siskiyou County. A..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.8ae2eaf29548162e6e914b770fc934d4fd10f03f.005.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "South Central Siskiyou County; North Central and Southeast Siskiyou County",
-      "states": [
-        "CA"
-      ],
-      "headline": "Winter Storm Warning issued December 20 at 2:13AM PST until December 22 at 4:00AM PST by NWS Medford OR",
-      "sender": "NWS Medford OR",
-      "effective": "2026-12-20T02:13:00-08:00",
-      "expires": "2026-12-20T16:00:00-08:00",
-      "summary": "* WHAT...Heavy snow expected above 4000 feet in central and eastern Siskiyou County. Total snow accumulations of 5 to 10 inches. Winds gusting as high as 60 mph.  * WHERE...Above 4000 feet in central and eastern Siskiyou County, including Snowman Summit, Dead Horse Summit, Tennant, and the Shasta and Medicine Lake highlands.  *..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.8ae2eaf29548162e6e914b770fc934d4fd10f03f.006.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Central Douglas County",
-      "states": [
-        "OR"
-      ],
-      "headline": "Winter Storm Warning issued December 20 at 2:13AM PST until December 22 at 4:00AM PST by NWS Medford OR",
-      "sender": "NWS Medford OR",
-      "effective": "2026-12-20T02:13:00-08:00",
-      "expires": "2026-12-20T16:00:00-08:00",
-      "summary": "* WHAT...Heavy snow expected above 1500 feet in central Douglas County. Total snow accumulations between 3 and 6 inches. Winds gusting up to 50 mph.  * WHERE...Above 1500 feet in Douglas County, including Tiller, Glendale, portions of the highway 42 corridor near Camas Valley, and the Interstate 5 passes between Canyonville and Grants..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.8ae2eaf29548162e6e914b770fc934d4fd10f03f.007.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Eastern Douglas County Foothills; South Central Oregon Cascades; Siskiyou Mountains and Southern Oregon Cascades",
-      "states": [
-        "OR"
-      ],
-      "headline": "Winter Storm Warning issued December 20 at 2:13AM PST until December 22 at 4:00AM PST by NWS Medford OR",
-      "sender": "NWS Medford OR",
-      "effective": "2026-12-20T02:13:00-08:00",
-      "expires": "2026-12-20T16:00:00-08:00",
-      "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 8 and 24 inches. Amounts will be highest near Crater Lake National Park, the Diamond Lake interchange, and Willamette Pass. Winds gusting as high as 60 to 65 mph.  * WHERE...The southern Oregon Cascades, Cascade Foothills, and the Siskiyous, including all Cascade passes at..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.8ae2eaf29548162e6e914b770fc934d4fd10f03f.003.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Eastern Curry County and Josephine County",
-      "states": [
-        "OR"
-      ],
-      "headline": "Winter Storm Warning issued December 20 at 2:13AM PST until December 22 at 4:00AM PST by NWS Medford OR",
-      "sender": "NWS Medford OR",
-      "effective": "2026-12-20T02:13:00-08:00",
-      "expires": "2026-12-20T16:00:00-08:00",
-      "summary": "* WHAT...For the Winter Storm Warning above 2000 feet in Josephine County, heavy snow expected. Total snow accumulations between 3 and 12 inches. Winds gusting as high as 45 mph. For the Winter Weather Advisory between the valleys floors and 2000 feet in Josephine County, wet snow expected. Total snow accumulations generally less than 1..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.8ae2eaf29548162e6e914b770fc934d4fd10f03f.001.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Western Siskiyou County",
-      "states": [
-        "CA"
-      ],
-      "headline": "Winter Storm Warning issued December 20 at 2:13AM PST until December 22 at 4:00AM PST by NWS Medford OR",
-      "sender": "NWS Medford OR",
-      "effective": "2026-12-20T02:13:00-08:00",
-      "expires": "2026-12-20T16:00:00-08:00",
-      "summary": "* WHAT...Heavy snow expected above 3000 feet in Western Siskiyou County. Total snow accumulations between 8 and 15 inches. Winds gusting as high as 50 mph. Below 3000 feet, total snow accumulations generally less than 1 inch on valley floors, but locally up to 4 inches.  * WHERE...A Winter Storm Warning is in effect for western Siskiyou..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.7755a174dbe89e50da8b0af9aabf82761b522b10.005.1",
-      "event": "High Wind Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Mineral and Southern Lyon Counties; Western Nevada Basin and Range including Pyramid Lake",
-      "states": [
-        "NV"
-      ],
-      "headline": "High Wind Warning issued December 20 at 1:54AM PST until December 21 at 4:00AM PST by NWS Reno NV",
-      "sender": "NWS Reno NV",
-      "effective": "2026-12-20T01:54:00-08:00",
-      "expires": "2026-12-21T04:00:00-08:00",
-      "summary": "* CHANGES...None.  * WHAT...Southwest winds 30 to 40 mph with gusts up to 65 mph. Wind prone areas along US-50, Alt-95, and US-95 near Walker Lake could see gusts near 75 mph. Wave heights of 3 to 6 feet on Pyramid Lake, highest along eastern shores.  * WHERE...Western Nevada Basin and Range including Pyramid Lake and Mineral and..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.7755a174dbe89e50da8b0af9aabf82761b522b10.003.1",
-      "event": "High Wind Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Greater Reno-Carson City-Minden Area",
-      "states": [
-        "NV"
-      ],
-      "headline": "High Wind Warning issued December 20 at 1:54AM PST until December 20 at 7:00PM PST by NWS Reno NV",
-      "sender": "NWS Reno NV",
-      "effective": "2026-12-20T01:54:00-08:00",
-      "expires": "2026-12-20T19:00:00-08:00",
-      "summary": "* CHANGES...None.  * WHAT...Southwest winds 30 to 40 mph with gusts up to 65 mph. Wind prone areas along I-580 through Washoe Valley and Highway 395 near Stead and Cold Springs could see gusts of 70-80 mph.  * WHERE...Greater Reno-Carson City-Minden Area.  * WHEN...Until 7 PM PST this evening.  * IMPACTS...Damaging winds could blow down..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.7755a174dbe89e50da8b0af9aabf82761b522b10.002.1",
-      "event": "High Wind Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Greater Lake Tahoe Area; Greater Lake Tahoe Area",
-      "states": [
-        "CA",
-        "NV"
-      ],
-      "headline": "High Wind Warning issued December 20 at 1:54AM PST until December 20 at 7:00PM PST by NWS Reno NV",
-      "sender": "NWS Reno NV",
-      "effective": "2026-12-20T01:54:00-08:00",
-      "expires": "2026-12-20T19:00:00-08:00",
-      "summary": "* CHANGES...None.  * WHAT...Southwest winds 30 to 40 mph with gusts up to 65 mph. Waves on Lake Tahoe 3 to 6 feet. Highest waves along northeastern shores. Ridge top winds over 100 mph.  * WHERE...Greater Lake Tahoe Area.  * WHEN...Until 7 PM PST this evening.  * IMPACTS...Gusty winds will blow around unsecured objects. Strong winds and..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.7755a174dbe89e50da8b0af9aabf82761b522b10.001.1",
-      "event": "High Wind Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Surprise Valley California; Lassen-Eastern Plumas-Eastern Sierra Counties; Northern Washoe County",
-      "states": [
-        "CA",
-        "NV"
-      ],
-      "headline": "High Wind Warning issued December 20 at 1:54AM PST until December 20 at 7:00PM PST by NWS Reno NV",
-      "sender": "NWS Reno NV",
-      "effective": "2026-12-20T01:54:00-08:00",
-      "expires": "2026-12-20T19:00:00-08:00",
-      "summary": "* CHANGES...None.  * WHAT...Southwest winds 30 to 40 mph with gusts up to 65 mph. Wind prone areas near Highway 395 may see stronger gusts up to 75 mph.  * WHERE...In California, Lassen-Eastern Plumas-Eastern Sierra Counties and Surprise Valley California. In Nevada, Northern Washoe County.  * WHEN...Until 7 PM PST this evening.  *..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.7755a174dbe89e50da8b0af9aabf82761b522b10.004.1",
-      "event": "High Wind Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Mono",
-      "states": [
-        "CA"
-      ],
-      "headline": "High Wind Warning issued December 20 at 1:54AM PST until December 20 at 7:00PM PST by NWS Reno NV",
-      "sender": "NWS Reno NV",
-      "effective": "2026-12-20T01:54:00-08:00",
-      "expires": "2026-12-20T19:00:00-08:00",
-      "summary": "* CHANGES...None.  * WHAT...Southwest winds 25 to 35 mph with gusts up to 65 mph. Wind prone canyons along Highway 395 could see wind gusts of 70-80 mph. Ridge top gusts over 100 mph.  * WHERE...Mono County.  * WHEN...From 7 AM this morning to 7 PM PST this evening.  * IMPACTS...Damaging winds could blow down trees and power lines...."
     }
   ]
 }
