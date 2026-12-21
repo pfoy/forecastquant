@@ -84,3 +84,12 @@
   - `new-years-week-outlook-favors-70-percent-warm-odds-new-england` [Climate & Outlooks] (exhibits: official NOAA CPC 6-10d figure, table; cover: NASA GSFC_20171208_Archive_e001617)
   - `december-cold-moon-peaks-dec-23-closest-supermoon-since-2018` [Space Weather & Skywatch] (exhibits: hbar chart, agenda; cover: NASA NHQ202003090004)
 - QA: `news_qa.py --strict-times` 4/4 passed; `npm run build` 273 pages.
+
+## 2026-12-21 08:10Z | FULL (Iteration 23)
+- Telemetry: 563 active NWS alerts (Extreme 4, Severe 187, Moderate 372; Winter Storm Watch jumped 4->10), 107 USGS M4.5+ (max M7.1), SWPC Kp 2.33 (24h max 3.0, solar wind 361 km/s, Bt 7.0 nT, Bz -6.0 nT, F10.7 82), 20-city avg HDD 19.3 (Anchorage 59.8 HDD / -3.6F).
+- Published (4 NEW):
+  - `twin-cities-duluth-kansas-under-christmas-winter-storm-watches` [Severe Weather] (exhibits: hbar chart, table; cover: NASA GSFC_20171208_Archive_e000828)
+  - `spc-warns-strong-tornadoes-tuesday-southern-plains-gulf-coast` [Severe Weather] (exhibits: official NOAA SPC Day 2 figure, @NWSSPC X embed; cover: NASA PIA16488)
+  - `colorado-high-plains-placed-under-critical-fire-weather-red-flag` [Weather Impacts] (exhibits: official NOAA SPC Day 1 FireWX figure, table, @NWSSPC X embed; cover: NASA PIA03713)
+  - `alaska-panhandle-atmospheric-river-snow-watches-anchorage-598-hdd` [Climate & Outlooks] (exhibits: hbar chart, table; cover: NASA GSFC_20171208_Archive_e000507)
+- QA: `news_qa.py --strict-times` 4/4 passed; `npm run build` 277 pages.
