@@ -102,3 +102,12 @@
   - `shallow-m50-earthquake-strikes-tucuman-near-la-cocha-argentina` [Earthquakes & Volcanoes] (exhibits: 4-event global USGS table; cover: NASA iss058e006004)
   - `winter-solstice-2026-arrives-2050-utc-shortest-day-northern-hemisphere` [Space Weather & Skywatch] (exhibits: US latitude daylight hbar chart, USNO 2026 seasons table; cover: NASA GSFC_20171208_Archive_e001807)
 - QA: `news_qa.py --strict-times` 4/4 passed; `npm run build` 281 pages.
+
+## 2026-12-21 14:09Z | FULL (Iteration 25)
+- Telemetry: 573 active NWS alerts (new weekly high; Extreme 5, Severe 167, Moderate 401; Gale Warning surged to 218), 104 USGS M4.5+ (new shallow M5.3 aftershock Ercis, Turkey at 12:40Z; max M7.1), SWPC Kp 2.33 (24h max 3.0, solar wind 361 km/s, Bt 3.0 nT, Bz -2.0 nT, F10.7 82), 20-city avg HDD 19.3.
+- Published (4 NEW):
+  - `m53-shallow-aftershock-strikes-ercis-turkey-days-after-m58-quake` [Earthquakes & Volcanoes] (exhibits: 4-event Ercis/global USGS table; cover: NASA iss037e015845)
+  - `wpc-slight-risk-excessive-rainfall-targets-central-gulf-coast-tuesday` [Severe Weather] (exhibits: official NOAA WPC Day 2 ERO figure, @NWSWPC X embed; cover: NASA GSFC_20171208_Archive_e001971)
+  - `tug-hill-adirondacks-maine-snow-advisories-bring-8-inches-monday` [Weather Impacts] (exhibits: 4-zone Northeast NWS advisory table; cover: NASA s45-72-013)
+  - `des-moines-central-iowa-winter-storm-watch-6-inches-snow-45-mph-gusts` [Severe Weather] (exhibits: Iowa/SW MN alert table, Top-6 US NWS alert hbar chart; cover: NASA GSFC_20171208_Archive_e001268)
+- QA: `news_qa.py --strict-times` 4/4 passed; `npm run build` 285 pages.
