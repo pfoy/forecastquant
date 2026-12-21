@@ -93,3 +93,12 @@
   - `colorado-high-plains-placed-under-critical-fire-weather-red-flag` [Weather Impacts] (exhibits: official NOAA SPC Day 1 FireWX figure, table, @NWSSPC X embed; cover: NASA PIA03713)
   - `alaska-panhandle-atmospheric-river-snow-watches-anchorage-598-hdd` [Climate & Outlooks] (exhibits: hbar chart, table; cover: NASA GSFC_20171208_Archive_e000507)
 - QA: `news_qa.py --strict-times` 4/4 passed; `npm run build` 277 pages.
+
+## 2026-12-21 11:09Z | FULL (Iteration 24)
+- Telemetry: 568 active NWS alerts (Extreme 5, Severe 189, Moderate 374; Winter Storm Watch 10->12, Blizzard Warning 4->5), 103 USGS M4.5+ (new shallow M5.0 La Cocha, Argentina; max M7.1), SWPC Kp 1.0 (24h max 3.0, solar wind 354 km/s, Bt 4.0 nT, Bz -1.0 nT, F10.7 82), 20-city avg HDD 19.2.
+- Published (4 NEW):
+  - `spc-day-3-slight-risk-targets-illinois-indiana-gulf-coast-wednesday` [Severe Weather] (exhibits: official NOAA SPC Day 3 figure, @NWSSPC X embed; cover: NASA iss01e5011)
+  - `omaha-southwest-iowa-northwest-missouri-added-christmas-snow-watches` [Weather Impacts] (exhibits: table, @NWSWPC X embed; cover: NASA GSFC_20171208_Archive_e001806)
+  - `shallow-m50-earthquake-strikes-tucuman-near-la-cocha-argentina` [Earthquakes & Volcanoes] (exhibits: 4-event global USGS table; cover: NASA iss058e006004)
+  - `winter-solstice-2026-arrives-2050-utc-shortest-day-northern-hemisphere` [Space Weather & Skywatch] (exhibits: US latitude daylight hbar chart, USNO 2026 seasons table; cover: NASA GSFC_20171208_Archive_e001807)
+- QA: `news_qa.py --strict-times` 4/4 passed; `npm run build` 281 pages.
