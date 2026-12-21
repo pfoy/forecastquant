@@ -111,3 +111,12 @@
   - `tug-hill-adirondacks-maine-snow-advisories-bring-8-inches-monday` [Weather Impacts] (exhibits: 4-zone Northeast NWS advisory table; cover: NASA s45-72-013)
   - `des-moines-central-iowa-winter-storm-watch-6-inches-snow-45-mph-gusts` [Severe Weather] (exhibits: Iowa/SW MN alert table, Top-6 US NWS alert hbar chart; cover: NASA GSFC_20171208_Archive_e001268)
 - QA: `news_qa.py --strict-times` 4/4 passed; `npm run build` 285 pages.
+
+## 2026-12-21 17:09Z | FULL (Iteration 26)
+- Telemetry: 549 active NWS alerts (Extreme jumped 5->6 with new New Mexico Sacramento Mountains Blizzard Warning; Severe 156, Moderate 387; Gale Warning 217), 104 USGS M4.5+ (max M7.1), SWPC Kp 1.33 (24h max 3.0, solar wind 352 km/s, Bt 3.0 nT, Bz 0.0 nT, F10.7 82), 20-city avg HDD 19.2.
+- Published (4 NEW):
+  - `new-mexico-sacramento-mountains-upgraded-extreme-blizzard-warning` [Severe Weather] (exhibits: table, agenda; cover: NASA GSFC_20171208_Archive_e000729)
+  - `spc-issues-snow-squall-mesoscale-discussion-montana-northern-idaho` [Severe Weather] (exhibits: official NOAA SPC MD 2557 figure, @NWSSPC X embed; cover: NASA iss073e0420598)
+  - `wpc-storm-summary-leavenworth-hits-105-inches-seattle-suburbs-6-inches` [Weather Impacts] (exhibits: 7-station observed snow hbar chart, @NWSWPC X embed; cover: NASA sl2-05-458)
+  - `goes-19-tracks-christmas-winter-storm-nws-white-christmas-odds` [Climate & Outlooks] (exhibits: @NWS White Christmas X embed, 4-region table, @NOAASatellites GOES-19 X embed; cover: NASA GSFC_20171208_Archive_e000841)
+- QA: `news_qa.py --strict-times` 4/4 passed; `npm run build` 289 pages.
