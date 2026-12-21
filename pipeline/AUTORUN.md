@@ -18,6 +18,13 @@ the last slot, write every item that clears the bar, and take 3-8 hit-shaped sho
 NEW in a FULL slot needs a reason in the desk log (genuinely quiet news day). Never invent facts to fill; every number sourced.
 Rules for stories, desks and visuals: `pipeline/WRITER_BRIEF.md`; hits: `pipeline/HITS.md`.
 
+**Second publisher (owner 2026-12-21: "both should stay, there is a different model running, you lead").** Another
+model publishes here every 3 hours at about :09 CET (00:09, 03:09 ... 21:09; commits "news: publish N ForecastQuant
+stories"). This rotation leads; never touch its stories or files, read what it shipped before triage (step 2 git log)
+and never duplicate it. Stamp ONLY this slot's slugs (`stamp_live.py <slugs>`), QA only your slugs, and don't start a
+build/deploy between :05 and :20 of hours 0,3,6,9,12,15,18,21 CET (wait it out). Its uncommitted working-tree changes
+(e.g. src/pages, src/components) are not yours: never stage them.
+
 **One Claude newsroom.** Only one Claude session runs these slots. If ListAgents shows another Claude session
 holding ForecastQuant newsroom crons, message it to delete them. Another publisher has committed stories here
 ("news: publish N ForecastQuant stories"): never touch its files; read what it shipped (step 2) and never duplicate it.
@@ -90,7 +97,7 @@ rumors, opinion.
 5. **Review + QA.** Remove anything a writer flags unverified; fix premises they flag wrong. Read every new story
    once; re-check own math. `python3 pipeline/news_figures.py` then `python3 pipeline/news_qa.py <every new/updated
    slug>`: no FAIL; act on every NOTE (visual, homepage source) unless there is a stated reason.
-6. **Stamp + build.** Right before building, `python3 pipeline/stamp_live.py` (PENDING publishedAt/updatedAt become
+6. **Stamp + build.** Right before building, `python3 pipeline/stamp_live.py <this slot's slugs>` (PENDING publishedAt/updatedAt become
    now; never type times by hand, never backdate, never future-date), then
    `python3 pipeline/news_qa.py --strict-times && npm run build && python3 scripts/check_facts.py`. Go straight on to
    commit and deploy so the stamped time is when the story went live.
