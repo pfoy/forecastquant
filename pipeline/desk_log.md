@@ -120,3 +120,12 @@
   - `wpc-storm-summary-leavenworth-hits-105-inches-seattle-suburbs-6-inches` [Weather Impacts] (exhibits: 7-station observed snow hbar chart, @NWSWPC X embed; cover: NASA sl2-05-458)
   - `goes-19-tracks-christmas-winter-storm-nws-white-christmas-odds` [Climate & Outlooks] (exhibits: @NWS White Christmas X embed, 4-region table, @NOAASatellites GOES-19 X embed; cover: NASA GSFC_20171208_Archive_e000841)
 - QA: `news_qa.py --strict-times` 4/4 passed; `npm run build` 289 pages.
+
+## 2026-12-21 20:09Z | FULL (Iteration 27)
+- Telemetry: 574 active NWS alerts (new weekly peak; Extreme 6, Severe 160, Moderate 408; Cold Weather Advisory jumped 7->18, Coastal Flood Warning 3), 107 USGS M4.5+ (24h count 7->10; M5.1 Izu Islands, M4.9 Liuli Tanzania; 7d max M7.1), SWPC Kp 1.67 (24h max 3.0, solar wind 344 km/s, Bt 1.0 nT, Bz 0.0 nT, F10.7 82), 20-city avg HDD 18.8.
+- Published (4 NEW):
+  - `san-francisco-bay-monterey-upgraded-coastal-flood-warnings-35-foot-surf` [Severe Weather] (exhibits: 3-zone table, 5-zone inundation hbar chart; cover: NASA iss017e014158)
+  - `boston-rhode-island-cape-cod-placed-under-christmas-eve-flood-watch` [Weather Impacts] (exhibits: Flood Watch summary table, @NWSWPC Eastern US X embed; cover: NASA PIA02633)
+  - `nevada-new-mexico-issued-extreme-cold-warnings-minus-15f-wind-chills` [Severe Weather] (exhibits: 3-office Extreme Cold table; cover: NASA GSFC_20171208_Archive_e001576)
+  - `m51-izu-islands-japan-m49-tanzania-rift-lead-monday-seismic-surge` [Earthquakes & Volcanoes] (exhibits: 4-event Monday afternoon USGS seismic table; cover: NASA iss073e0379903)
+- QA: `news_qa.py --strict-times` 4/4 passed; `npm run build` 293 pages.
