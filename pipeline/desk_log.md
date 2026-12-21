@@ -75,3 +75,12 @@
 2026-12-20 20:10Z | FULL | 4 NEW | guadalupe-mountains-carlsbad-caverns-95-mph-high-wind-watch [table+chart], hard-freeze-warnings-drop-tucson-southern-arizona-12f-christmas [table], extreme-cold-watches-warn-minus-15f-wind-chills-new-mexico-mountains [table], denver-boulder-upgraded-monday-red-flag-warning-50-mph-gusts [table+embed]
 2026-12-20 23:10Z | FULL | 4 NEW | four-extreme-blizzard-warnings-hit-western-alaska-70-mph-gusts [table+chart], phoenix-metro-placed-under-27f-freeze-watch-cold-sweeps-arizona [table], wpc-issues-key-messages-plains-midwest-christmas-winter-storm [embed+embed], wet-snow-dusts-seattle-triggers-flight-delays-sea-tac-airport [agenda]
 2026-12-21 02:10Z | FULL | 4 NEW | noaa-kp-index-climbs-30-southward-bz-opens-winter-solstice-aurora [chart+table], cold-weather-advisories-drop-bay-area-san-jose-into-20s-30s [table], shallow-m48-earthquake-strikes-galapagos-islands-ahead-m49-tonga [table], active-us-weather-alerts-hit-559-60-mph-winds-blue-mountains [chart+table]
+
+## 2026-12-21 05:11Z | FULL (Iteration 22)
+- Telemetry: 565 active NWS alerts (Extreme 4, Severe 187, Moderate 374), 108 USGS M4.5+ (max M7.1), SWPC Kp 2.33 (24h max 3.0, solar wind 365 km/s, Bt 7.0 nT, Bz +7.0 nT, F10.7 82), 20-city avg HDD 18.8.
+- Published (4 NEW):
+  - `22-foot-surf-coastal-flood-warnings-hit-california-central-coast` [Severe Weather] (exhibits: table, agenda; cover: NASA GSFC_20171208_Archive_e001627)
+  - `sierra-nevada-winter-storm-warnings-bring-18-inches-snow-65-mph-gusts` [Weather Impacts] (exhibits: hbar chart, table; cover: NASA PIA21209)
+  - `new-years-week-outlook-favors-70-percent-warm-odds-new-england` [Climate & Outlooks] (exhibits: official NOAA CPC 6-10d figure, table; cover: NASA GSFC_20171208_Archive_e001617)
+  - `december-cold-moon-peaks-dec-23-closest-supermoon-since-2018` [Space Weather & Skywatch] (exhibits: hbar chart, agenda; cover: NASA NHQ202003090004)
+- QA: `news_qa.py --strict-times` 4/4 passed; `npm run build` 273 pages.
