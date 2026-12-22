@@ -317,3 +317,11 @@
 - 1 updated: southwest-jetblue waivers, retitled "Delta, American and 2 more airlines waive fees at 65+ airports for storms" (Delta 61, Southwest 23, JetBlue 18 from airline pages; American 13 per Yahoo + FlightGlobal; United single-source, left out of the count)
 - Writer b tried two guessed URLs once each (Alaska, Hawaiian; both 404). They weren't used, and the writer was told not to guess.
 - QA 4/4, strict-times 308/308, check_facts 0 errors.
+
+## 2026-12-22 23:15 CET severe+impacts (pair)
+- 3 new:
+  - el-paso-62-mph-gust (premise fixed: no city snow per EPZ; KELP 62 mph gust, ~20F wind chill, 59F weekend; gust table + chart, temperature line)
+  - southern-oregon-highway-140-up-to-12-inches (MFR point forecasts summed, labelled; Siskiyou County watch 8-14 in; no Oregon alert in effect)
+  - seocheon-m36-earthquake (KMA list + SBS/FN/SEDaily; crisis level 경계, not 주의; intensity table, felt chart; desk retitled "near midnight")
+- No updates. WW 731/732 have 25 wind and 1 hail reports, no tornadoes as of 22:10Z; carried to the 01:07 slot.
+- No blocks. QA 3/3, strict-times 311/311, check_facts 0 errors.
