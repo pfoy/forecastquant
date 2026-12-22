@@ -173,3 +173,10 @@
 - UPDATED (4): oklahoma (SPC 0600Z Day 1: OKC wind 30%, new 30% hail, Day 1 + tornado maps, NWSNorman embed); grapevine (retitled: 56 mph Gorman gust, no closure reported, gust chart); puget-sound (Snohomish PUD 75k peak table); western-maine (no GYX watch yet; gauge headroom table+chart).
 - Skipped: Delta (same waiver, no change); SE Wednesday update (SPC Day 2 not reissued by 06:40Z -> carryover). Cover backlog = other publisher's stories, skipped.
 - Blocks: koin.com 403, lincolnchronicle 403, bbc.com refused, clpud.org timeout, desk_scan NWS alerts HTTP 500 (fetch_data OK). QA 9/9, strict-times 266/266, check_facts 0 errors.
+
+## 2026-12-22 08:44 CET quakes+space (pair)
+- Quakes/space quiet: no new M5.5+ near people (M4.9 Chile only), SWPC G1 watch already ours (07:42), Great Sitkin ORANGE unchanged since Dec 18. Other publisher: nothing new since 06:09.
+- NEW (1): vermont-northern-new-york-65-mph-christmas-eve-gusts-high-wind-watches (BTV/BUF/BOX High Wind Watches table, gust hbar, agenda, NWSBurlington embed; wind angle only, links other publisher's flood stories). Gemini cover (peter.foy5).
+- UPDATED (3): gulf-coast-to-macon (SPC 0700Z Day 2: Slight Gulf Coast states w/ possibly strong tornadoes near coast, city point table from PTSDY2, Charlotte/Greenville dropped from Marginal, Atlanta Marginal; Day 2 map + NWSSPC embed); florida-cold-front (Day 2 map + SPC Panhandle line; Tampa/Orlando outside risk); western-maine (retitled: GYX Flood Watch Thu 7am-Fri 7pm, 2-4 in + 0.5-0.75 in melt, 9-gauge table; NWPS forecasts don't reach Dec 24 yet -> carryover).
+- Carryover cleared: SPC Day 2, GYX watch. Added: NWPS storm crests, SPC 1730Z + NE wind warning upgrades.
+- Blocks: none. SPC day2otlk_0700.gif 404 (used _prt.png). QA 4/4, strict-times 267/267, check_facts 0 errors, 4/4 pages 200.
