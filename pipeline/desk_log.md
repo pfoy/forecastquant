@@ -264,3 +264,18 @@
   - PSE Tuesday count: MyNorthwest only, no second outlet.
   - Polk County cold plan: no 2026 activation found; polkcountyiowa.gov and who13 returned 403.
 - Blocks: polkcountyiowa.gov, who13.com, iowadot.gov/news (403). QA 7/7, strict-times 297/297, check_facts 0 errors.
+
+## 2026-12-22 18:49 CET HITS
+- 3 new:
+  - kanlaon-volcano-alert-level-3 (Phivolcs catalog/status + 3 outlets; swarm table, hourly chart, alert-level table)
+  - granada-m48 (USGS + DYFI figure; IGN values via outlets)
+  - cincinnati-level-1-storm-risk (SPC 1730Z D2 + ILN; wind-prob figure, hourly temp chart)
+- 2 updated:
+  - gulf-coast-to-macon (1730Z: same odds, sig-tor area now Jackson/Montgomery/Columbus/Macon, Tupelo to Marginal; Raleigh 2% error fixed)
+  - oregon-storm (85 mph Gold Beach per NWS via JPR/OPB; not retitled, as no NWS product has it)
+- Skipped:
+  - Marin flooding: gauges ran +0.6-0.7 ft, but no second outlet; marincounty.gov 403.
+  - Sea-Tac FAA review: KOMO only.
+- Writer a misreported an elDiario 403 (it was elmira.es). The desk dropped elDiario from Granada and the body was re-attributed.
+- Blocks: marincounty.gov, rappler, GVP, elmira.es (403). QA 5/5, strict-times 300/300, check_facts 0 errors.
+- Other publisher: no commit at 15:09 or 18:09.
