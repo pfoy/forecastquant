@@ -189,3 +189,9 @@
   - `phoenix-metro-las-vegas-upgraded-23-freeze-warnings-us-alerts-hit-622` [Weather Impacts] (exhibits: Top-6 US NWS alerts hbar chart, 23 Freeze Warnings breakdown table; cover: NASA iss073e0251994)
   - `spc-day-1-slight-risk-activates-plains-to-gulf-coast-tuesday` [Severe Weather] (exhibits: official NOAA SPC Day 1 Slight Risk figure, @NWSSPC X embed; cover: NASA s31-77-078)
 - QA: `news_qa.py --strict-times` 4/4 passed; `npm run build` 336 pages.
+
+## 2026-12-22 09:45 CET tropics+impacts (pair)
+- Other publisher 09:09: WPC Moderate ERO/11 flood watches, OC/SD coastal flood warnings, Phoenix/Vegas freeze, SPC Day 1 activates. No overlap.
+- NEW (3): tuamotu-atolls-brace-150-kmh-gusts-tropical-depression-04f-mataiva (RSMC Nadi A08 forecast table, GDACS, Polynésie la 1ère/Tahiti Infos/TNTV agree on ORSEC + Mataiva evacuations; Rochatte quote); salt-lake-valley-up-to-6-inches-lake-effect-snow-then-coldest-in-years (no SLC headline yet, said so; NWS SLC graphic, 8-city table+chart, -30F wind chill quote); southwest-jetblue-waive-fare-differences-22-airports-christmas-storms (airline pages, waiver table + agenda). 3 Gemini covers (peter.foy5).
+- UPDATED (1): lake-tahoe-donner-summit (retitled 25 to 40 in; Caltrans I-80/US 50 chain controls, observed totals table+hbar).
+- Blocks: JTWC jtwc.html 403 (desk curl; not used), radio1.pf 403, udottraffic.utah.gov 403, FlightAware 403, United timeout, Alaska 404, spirit.com DNS fail, meteo.pf/MetService JS-only. QA 4/4, strict-times 274/274, check_facts 0 errors, 4/4 pages 200.
