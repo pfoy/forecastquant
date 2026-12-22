@@ -218,3 +218,9 @@
   - `pennsylvania-southern-tier-northern-maine-added-12-christmas-flood-watches` [Weather Impacts] (exhibits: 4-office Flood Watch table, 30-hour US alert surge line chart; cover: NASA iss074e0315614)
   - `m50-earthquake-strikes-off-bandar-lampung-indonesia-after-m49-chile` [Earthquakes & Volcanoes] (exhibits: 5-event Dec 22 global USGS table; cover: NASA/ASTER PIA13567)
 - QA: `news_qa.py --strict-times` 4/4 passed; `npm run build` 352 pages.
+
+## 2026-12-22 12:42 CET severe+impacts (pair)
+- Other publisher 12:10: Wyoming -40F, Smokies 60 mph, PA/ME flood watches, Indonesia M5.0. No overlap.
+- NEW (1): upstate-south-carolina-brevard-up-to-6-inches-rain-wednesday-flood-risk (WPC D2 Moderate escarpment, GSP 4-6 in Transylvania; no flood watch yet, stated; NWPS Congaree minor flood Sat; WPC ERO figure, 9-city table + hbar, agenda, NWSColumbia embed). Gemini cover (peter.foy5). Unused writer fig -1.jpg deleted (untracked, unreferenced).
+- Skipped: Nebraska/Kansas/Omaha snow (covered), MS/LA Tue night severe (other publisher's SPC Day 1 story; SPC 1300Z due next slot), Green Bay/DC Christmas Eve (covered by national + flood/wind stories).
+- Blocks: none. QA 1/1, strict-times 288/288, check_facts 0 errors.
