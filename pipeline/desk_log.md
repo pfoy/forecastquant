@@ -308,3 +308,12 @@
 - Writer a called the hatched area CIG1 (lowest tier) and avoided "strong-tornado" wording, per SPC's text.
 - Deploy waited until after 21:20 for the other publisher's window. It has had no commit since 12:10.
 - QA 6/6, strict-times 305/305, check_facts 0 errors.
+
+## 2026-12-22 22:19 CET HITS
+- 3 new:
+  - oklahoma-city-tulsa-tornado-watch-731 (watch radar figure, probability table + chart, counties by office; 80 mph Altus/Mangum warning; 90 mph Turkey TX gust)
+  - houston-tornado-watch-732 (radar figure, WW731 vs WW732 probability chart, parishes/counties table, agenda)
+  - m27-san-ramon (USGS + DYFI 24 responses; swarm table/chart)
+- 1 updated: southwest-jetblue waivers, retitled "Delta, American and 2 more airlines waive fees at 65+ airports for storms" (Delta 61, Southwest 23, JetBlue 18 from airline pages; American 13 per Yahoo + FlightGlobal; United single-source, left out of the count)
+- Writer b tried two guessed URLs once each (Alaska, Hawaiian; both 404). They weren't used, and the writer was told not to guess.
+- QA 4/4, strict-times 308/308, check_facts 0 errors.
