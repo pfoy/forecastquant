@@ -152,3 +152,9 @@
   - `noaa-swpc-forecasts-christmas-eve-kp-40-active-aurora-window` [Space Weather & Skywatch] (exhibits: 8-point Dec 24 Kp forecast line chart, live SWPC table; cover: NASA iss006e18372)
   - `m49-kamchatka-quake-off-vilyuchinsk-extends-north-pacific-sequence` [Earthquakes & Volcanoes] (exhibits: 3-event North Pacific Rim seismic table; cover: NASA/ASTER PIA13888)
 - QA: `news_qa.py --strict-times` 4/4 passed; `npm run build` 316 pages.
+
+## 2026-12-22 03:48 CET severe+space (rotation lead; other publisher shipped 4 at 03:09, none duplicated)
+- NEW (6): oklahoma-two-rounds-severe-storms-tuesday-then-snow-wednesday (SPC Day 2 map, city probability table, NWS OUN timeline; OKC itself at 2%/15%, stated); gulf-coast-to-macon-level-2-severe-risk-wednesday-atlanta-charlotte-heavy-rain (SPC Day 3 map + table, NWS Atlanta/GSP X embeds; Atlanta/Charlotte only Marginal, led with Slight area; retitled to 60 chars); grapevine-i-5-winter-storm-warning-60-mph-gusts-closure-risk-tuesday (LOX WSW until 9am Tue, 5-product table, agenda; no closure claim); denver-up-to-1-5-inches-snow-tuesday-commute-foothills-7-inches-cold (BOU hazards map, snow table, NWSBoulder embed, agenda); kilauea-episode-59-lava-fountains-forecast-dec-27-to-jan-5 (lead premise "downgrade" was wrong: still ADVISORY/YELLOW since Dec 14; USGS photo cover + figure); ecuador-san-vicente-flash-flood-kills-at-least-9-homes-swept-away (AP/AFP/Primicias + SNGR via Primicias; figures table).
+- UPDATED (2): calgary-snowfall-warning (ECCC 20-45 cm, YYC 65 cancellations per Herald, precip chart; retitled); usgs-raises-kilauea (one-line Dec 21 note + link).
+- Covers: 5 Gemini (peter.foy5), Kilauea real USGS photo. Space desk: quiet (G0, SWPC Christmas Eve Kp covered by other publisher).
+- Blocks: volcanoes.usgs.gov HANS 403 (one writer), roads.dot.ca.gov connection reset; not retried. QA 8/8, strict-times 257/257, build 322 pages, check_facts 0 errors, 8/8 pages 200.
