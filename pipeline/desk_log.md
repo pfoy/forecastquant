@@ -228,3 +228,9 @@
 ## 2026-12-22 13:40 CET quakes+space (pair)
 - 0 new, 0 updated (quiet). Quakes: M5.5 W of Atka AK (Aleutians, PAGER green, no NTWC message) = routine, skipped; M5.1 Izu, M5.0 Indonesia (other publisher covered). Space: R0 S0 G0, G1 watch Dec 24 already ours. Volcanoes unchanged.
 - Carryover checks: SPC 1300Z Day 1 not yet issued at 12:38Z (Oklahoma waits); no GSP/CAE Flood Watch yet; SLC only an SPS (no advisory). Nothing built or deployed.
+
+## 2026-12-22 14:18 CET US Morning (FULL)
+- NEW (3): jackson-monroe-5-percent-tornado-risk-tonight-spc-trims-ark-la-tex (SPC 1300Z split Slight; Shreveport/Texarkana/Tyler/El Dorado cut to Marginal; tor map, 8-city table, NWSJacksonMS embed, agenda); north-metro-atlanta-30-percent-christmas-eve-rain-snow-showers-marietta (FFC: Marietta 30% rain/snow showers, Hartsfield rain only, no accumulation; ACIS count 0 measurable Christmas Eve snows since 1929, labelled ours; retitled by desk to 69 chars); mt-bachelor-up-to-11-inches-christmas-eve-snow-bend-little-accumulation (PDT/PQR/MFR points; NBM 12+ in odds 5-25% stated). 3 Gemini covers (peter.foy5).
+- UPDATED (3): oklahoma (retitled OKC tornado 5%, 1300Z maps, Tulsa embed, wind advisory + WWA); new-jersey-new-york (retitled NYC flood watch 2-4 in, tide table, ERO D3 figure, gust table); southwest-jetblue waivers (23 airports, MHT added; Delta unchanged; Sun Country via MPR only).
+- Skipped: NBC "tens of thousands without power" = Puget Sound outages already ours, no new citable count; Colorado coldest temps (ours 11:15), Minnesota/Omaha snow (covered), Maine/Boston Christmas Eve (covered).
+- Blocks: none (United timeout, Alaska/Frontier 404, suncountry JS). QA 6/6, strict-times 291/291, check_facts 0 errors.
