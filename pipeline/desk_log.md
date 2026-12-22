@@ -180,3 +180,12 @@
 - UPDATED (3): gulf-coast-to-macon (SPC 0700Z Day 2: Slight Gulf Coast states w/ possibly strong tornadoes near coast, city point table from PTSDY2, Charlotte/Greenville dropped from Marginal, Atlanta Marginal; Day 2 map + NWSSPC embed); florida-cold-front (Day 2 map + SPC Panhandle line; Tampa/Orlando outside risk); western-maine (retitled: GYX Flood Watch Thu 7am-Fri 7pm, 2-4 in + 0.5-0.75 in melt, 9-gauge table; NWPS forecasts don't reach Dec 24 yet -> carryover).
 - Carryover cleared: SPC Day 2, GYX watch. Added: NWPS storm crests, SPC 1730Z + NE wind warning upgrades.
 - Blocks: none. SPC day2otlk_0700.gif 404 (used _prt.png). QA 4/4, strict-times 267/267, check_facts 0 errors, 4/4 pages 200.
+
+## 2026-12-22 08:09Z | FULL (Iteration 31)
+- Telemetry: 622 active NWS alerts (new weekly all-time peak; Extreme 6, Severe 158, Moderate 458; Flood Watch surged 3->11, Freeze Warning surged 4->23, Coastal Flood Warning 3->5, Gale Watch 13->51, Storm Watch 7->19), 102 USGS M4.5+ (max M7.1), SWPC Kp 1.0 (solar wind 317 km/s, Bt 3.0 nT, Bz -1.0 nT, F10.7 84), 20-city avg HDD 20.4.
+- Published (4 NEW):
+  - `wpc-moderate-risk-excessive-rainfall-11-flood-watches-nyc-philly-gulf` [Severe Weather] (exhibits: official NOAA WPC Day 2 Moderate Risk figure, 5-office East Coast Flood Watch table, @NWSWPC X embed; cover: NASA iss003e5388)
+  - `orange-county-san-diego-coasts-upgraded-coastal-flood-warnings-christmas` [Severe Weather] (exhibits: 2-county NWS San Diego Coastal Flood Warning table; cover: NASA sl4-142-4542)
+  - `phoenix-metro-las-vegas-upgraded-23-freeze-warnings-us-alerts-hit-622` [Weather Impacts] (exhibits: Top-6 US NWS alerts hbar chart, 23 Freeze Warnings breakdown table; cover: NASA iss073e0251994)
+  - `spc-day-1-slight-risk-activates-plains-to-gulf-coast-tuesday` [Severe Weather] (exhibits: official NOAA SPC Day 1 Slight Risk figure, @NWSSPC X embed; cover: NASA s31-77-078)
+- QA: `news_qa.py --strict-times` 4/4 passed; `npm run build` 336 pages.
