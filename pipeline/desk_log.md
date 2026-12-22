@@ -293,3 +293,18 @@
   - twin-cities (retitled "...up to 10 inches"; MPX/ARX 12:29-12:42 CST amounts, MPX snowfall map figure, MSP 2.1 in season-to-date)
 - Skipped: Michigan (MRGL 2/5, no hatch); Virginia disaster request (vaemergency.gov and VDEM 403; one outlet).
 - QA 3/3, strict-times 302/302, check_facts 0 errors.
+
+## 2026-12-22 21:20 CET US Afternoon (FULL)
+- 3 new:
+  - indianapolis-level-2 (1730Z D2 point check, 11-city table, IND hourly chart, 34F drop)
+  - virginia-major-disaster-declaration-request (FOX5 DC + WSLS + Alexandria Brief; programs and localities tables)
+  - northern-plains-70-80-percent-warm-odds (CPC 6-10/8-14 Dec 22; temp + precip maps, regional table, Collow quote)
+- 3 updated:
+  - chicago (retitled 57 degrees; 1730Z hatched, LOT noon-8pm line)
+  - dc-to-tampa (1930Z D3 still MRGL; Greensboro, Lynchburg and Columbia now outside; new map)
+  - lubbock (retitled "Lubbock airport clocks 76 mph gust..."; 12 TX wind reports, D1 20Z map, MD 2560; no WW 731 as of 20:12Z)
+- Backlog covers (3): minnesota-impactful, colorado-springs-fort-carson, coeur-dalene-palouse.
+- Fewer than 4 new: Minnesota closures had one source only (MPR); Michigan was MRGL.
+- Writer a called the hatched area CIG1 (lowest tier) and avoided "strong-tornado" wording, per SPC's text.
+- Deploy waited until after 21:20 for the other publisher's window. It has had no commit since 12:10.
+- QA 6/6, strict-times 305/305, check_facts 0 errors.
