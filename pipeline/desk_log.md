@@ -243,3 +243,7 @@
 - UPDATED (2): twin-cities (retitled up to 8 in Twin Cities-Eau Claire; ARX cut Rochester 5-8, new warnings; WSSI figure; 13:40Z NWSTwinCities embed); kansas-city (retitled by desk to 70 chars: advisory up to 2 in Wed; EAX advisory + snowband caveat; SPC D1 1300Z map; WSSI).
 - Skipped: Western U.P./Marquette snow (small), SoCal wind/cold after storm, Arizona front (Flagstaff ours), Boston Christmas Eve (covered).
 - Blocks: none. QA 3/3, strict-times 292/292, check_facts 0 errors.
+
+## 2026-12-22 16:50 CET climate+tropics (pair)
+- 0 new, 1 updated: tuamotu (retitled: Nadi upgraded 04F to TC Zita Cat 1 at 12:47Z, A10 table, sea ban + Air Tahiti cancellations). Cape York 04U: no watch, no second outlet -> no change. Climate: nothing new (CPC 6-10 due 20Z).
+- Blocks: rnz DNS fail; none else. strict-times OK, check_facts 0.
