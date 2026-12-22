@@ -325,3 +325,13 @@
   - seocheon-m36-earthquake (KMA list + SBS/FN/SEDaily; crisis level 경계, not 주의; intensity table, felt chart; desk retitled "near midnight")
 - No updates. WW 731/732 have 25 wind and 1 hail reports, no tornadoes as of 22:10Z; carried to the 01:07 slot.
 - No blocks. QA 3/3, strict-times 311/311, check_facts 0 errors.
+
+## 2026-12-23 00:20 CET HITS
+- 1 new: philadelphia-flood-watch-2-to-4-inches (PHI watch, Wind Advisory NJ coast; WPC D2 ERO figure, 9-city table, gridded-rain hbar labelled ours, crest table)
+- 3 updated:
+  - western-maine, retitled "Pemigewasset River at Plymouth, NH, forecast to hit 20 feet, moderate flood" (NWPS; 20-gauge crest table + chart; Skowhegan was flow, not feet, fixed)
+  - okc-tulsa watch 731 (retitled 61 counties after NWS trims; 28 wind/2 hail/0 tor)
+  - houston watch 732 (8 TX counties left; MD 2563; no reports)
+- Writer premises corrected: WW 732 not reissued; MD 2562 is KS/MO, not Lower Mississippi Valley.
+- Deploy waited until 00:20. Other publisher: no commit since 12:10 Dec 22.
+- QA 4/4, strict-times 312/312, check_facts 0 errors.
