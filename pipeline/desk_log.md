@@ -167,3 +167,9 @@
   - `pacific-trench-quakes-hit-tonga-m47-and-chile-m45-early-tuesday` [Earthquakes & Volcanoes] (exhibits: 3-event Dec 22 Pacific trench USGS table; cover: NASA iss058e000188)
   - `winter-solstice-us-temperature-spread-hits-87-degrees-texas-minnesota` [Climate & Outlooks] (exhibits: 6-city live GFS temp/HDD hbar chart, @NWSWPC extremes X embed; cover: NASA GSFC_20171208_Archive_e000237)
 - QA: `news_qa.py --strict-times` 4/4 passed; `npm run build` 326 pages.
+
+## 2026-12-22 07:42 CET Overnight FULL (other publisher shipped 4 at 06:09: CT/Hudson flood watches, both-coast storm watches, Tonga/Chile quakes, solstice spread; none duplicated)
+- NEW (5): highway-18-big-bear-about-100-cars-stuck-snow-chain-controls (ABC7+NBC LA, Caltrans chains; no SGX winter product, said so); noaa-g1-geomagnetic-storm-watch-dec-24-kp-5-coronal-hole-stream (SWPC WATA20, Kp 5 at 03-06Z Dec 24, 2-series Kp chart); turnagain-pass-20-inches-snow-cordova-85-mph-gusts-back-to-back-alaska-storms (AFC weather-story graphic, NWSFairbanks embed); florida-cold-front-drops-tampa-orlando-82f-to-49f-by-christmas (8-city NWS point table + hbar, TAE EF2+ quote); oregon-storm-cut-power-117000-pacific-power-coast-wind-king-tides (KATU/KLCC/OPB agree, PQR tides table).
+- UPDATED (4): oklahoma (SPC 0600Z Day 1: OKC wind 30%, new 30% hail, Day 1 + tornado maps, NWSNorman embed); grapevine (retitled: 56 mph Gorman gust, no closure reported, gust chart); puget-sound (Snohomish PUD 75k peak table); western-maine (no GYX watch yet; gauge headroom table+chart).
+- Skipped: Delta (same waiver, no change); SE Wednesday update (SPC Day 2 not reissued by 06:40Z -> carryover). Cover backlog = other publisher's stories, skipped.
+- Blocks: koin.com 403, lincolnchronicle 403, bbc.com refused, clpud.org timeout, desk_scan NWS alerts HTTP 500 (fetch_data OK). QA 9/9, strict-times 266/266, check_facts 0 errors.
