@@ -279,3 +279,9 @@
 - Writer a misreported an elDiario 403 (it was elmira.es). The desk dropped elDiario from Granada and the body was re-attributed.
 - Blocks: marincounty.gov, rappler, GVP, elmira.es (403). QA 5/5, strict-times 300/300, check_facts 0 errors.
 - Other publisher: no commit at 15:09 or 18:09.
+
+## 2026-12-22 19:46 CET space+quakes (pair)
+- 1 new: iceland-bardarbunga-m54 (IMO notice + USGS; ShakeMap figure, USGS/IMO table, recent-quakes table + chart)
+- 1 updated: denver (retitled by desk: "Denver's top snow report hits 3.2 inches Tuesday as lows near 13F follow"; BOU LSR totals table + hbar, cold section; DIA daily figure pending CLIDEN)
+- Space: quiet. SWPC 3-day still forecasts isolated G1 on Dec 24 (Kp 5), so the existing watch story stands.
+- Blocks: mbl.is (403). QA 2/2, strict-times 301/301, check_facts 0 errors.
