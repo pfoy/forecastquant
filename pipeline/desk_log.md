@@ -247,3 +247,20 @@
 ## 2026-12-22 16:50 CET climate+tropics (pair)
 - 0 new, 1 updated: tuamotu (retitled: Nadi upgraded 04F to TC Zita Cat 1 at 12:47Z, A10 table, sea ban + Air Tahiti cancellations). Cape York 04U: no watch, no second outlet -> no change. Climate: nothing new (CPC 6-10 due 20Z).
 - Blocks: rnz DNS fail; none else. strict-times OK, check_facts 0.
+
+## 2026-12-22 17:49 CET US Midday (FULL)
+- 5 new:
+  - us-tornado-activity-30-percent-rise (UIUC release + npj Natural Hazards paper; findings table, regional hbar, quote)
+  - ironwood-western-up (MQT warning Gogebic/Ontonagon 6-10 in; snow-prob figure, town table, chart)
+  - iowa-i-35-i-80-up-to-10-inches (DMX 3-7, local 10 in, <1/4 mi vis; wind-chill figure, table, embed)
+  - massachusetts-coast-60-mph (BOX High Wind Watch Cape/Islands/S coast; weatherstory figure, 11-place gust table + chart)
+  - north-bay-2-inches (MTR point QPF, STO Delta coastal flood advisory; city table, tide chart, NWSSacramento embed)
+- 2 updated:
+  - houston (retitled to "33-degree low"; SPC 1630Z 15/15/5 hatched, two-round HGX timeline)
+  - jackson-monroe (1630Z unchanged odds, Hattiesburg row, SPC embed)
+- Backlog covers (3): kilauea-episode-59, southern-oregon-coast, detroit-near-record-60f. A Cincinnati-like skyline was regenerated for Detroit.
+- Skipped:
+  - Dec 22 flight counts: only aggregator/AP rewrites; NBC and Al Jazeera have no Tuesday counts.
+  - PSE Tuesday count: MyNorthwest only, no second outlet.
+  - Polk County cold plan: no 2026 activation found; polkcountyiowa.gov and who13 returned 403.
+- Blocks: polkcountyiowa.gov, who13.com, iowadot.gov/news (403). QA 7/7, strict-times 297/297, check_facts 0 errors.
