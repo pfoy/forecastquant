@@ -158,3 +158,12 @@
 - UPDATED (2): calgary-snowfall-warning (ECCC 20-45 cm, YYC 65 cancellations per Herald, precip chart; retitled); usgs-raises-kilauea (one-line Dec 21 note + link).
 - Covers: 5 Gemini (peter.foy5), Kilauea real USGS photo. Space desk: quiet (G0, SWPC Christmas Eve Kp covered by other publisher).
 - Blocks: volcanoes.usgs.gov HANS 403 (one writer), roads.dot.ca.gov connection reset; not retried. QA 8/8, strict-times 257/257, build 322 pages, check_facts 0 errors, 8/8 pages 200.
+
+## 2026-12-22 05:09Z | FULL (Iteration 30)
+- Telemetry: 575 active NWS alerts (Extreme 6, Severe 155, Moderate 414; Gale Warning 228, Storm Warning 27, Storm Watch 7, Flood Watch expanded 1->3 across all of southern New England & Mid-Hudson Valley), 104 USGS M4.5+ (11 in 24h; new M4.7 Tonga & M4.5 Chile; 7d max M7.1), SWPC Kp 0.33 (24h max 2.33, solar wind 318 km/s, Bt 2.0 nT, Bz 0.0 nT, F10.7 84), 20-city avg HDD 19.2 (Anchorage 64.9 HDD).
+- Published (4 NEW):
+  - `christmas-eve-flood-watches-expand-hartford-hudson-valley-6-inches-rain` [Severe Weather] (exhibits: 2-office Northeast Flood Watch table; cover: NASA s39-88-054)
+  - `boston-harbor-cape-cod-columbia-river-bar-under-christmas-storm-watches` [Weather Impacts] (exhibits: 3-corridor Atlantic/Pacific Storm Watch table; cover: NASA sts058-105-016)
+  - `pacific-trench-quakes-hit-tonga-m47-and-chile-m45-early-tuesday` [Earthquakes & Volcanoes] (exhibits: 3-event Dec 22 Pacific trench USGS table; cover: NASA iss058e000188)
+  - `winter-solstice-us-temperature-spread-hits-87-degrees-texas-minnesota` [Climate & Outlooks] (exhibits: 6-city live GFS temp/HDD hbar chart, @NWSWPC extremes X embed; cover: NASA GSFC_20171208_Archive_e000237)
+- QA: `news_qa.py --strict-times` 4/4 passed; `npm run build` 326 pages.
