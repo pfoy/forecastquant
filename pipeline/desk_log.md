@@ -285,3 +285,11 @@
 - 1 updated: denver (retitled by desk: "Denver's top snow report hits 3.2 inches Tuesday as lows near 13F follow"; BOU LSR totals table + hbar, cold section; DIA daily figure pending CLIDEN)
 - Space: quiet. SWPC 3-day still forecasts isolated G1 on Dec 24 (Kp 5), so the existing watch story stands.
 - Blocks: mbl.is (403). QA 2/2, strict-times 301/301, check_facts 0 errors.
+
+## 2026-12-22 20:23 CET HITS
+- 1 new: lubbock-70-mph-severe-storms-spc-watch-730 (WW 730 radar figure, watch/MD table, gust hbar)
+- 2 updated:
+  - upstate-sc (retitled "Upstate SC and Brevard under flood watch..."; GSP + RNK watches; Charlotte not in a watch, despite WBTV's framing)
+  - twin-cities (retitled "...up to 10 inches"; MPX/ARX 12:29-12:42 CST amounts, MPX snowfall map figure, MSP 2.1 in season-to-date)
+- Skipped: Michigan (MRGL 2/5, no hatch); Virginia disaster request (vaemergency.gov and VDEM 403; one outlet).
+- QA 3/3, strict-times 302/302, check_facts 0 errors.
