@@ -237,3 +237,9 @@
 
 ## 2026-12-22 14:57 CET HITS
 - 0 new, 1 updated (central-florida-zoo: reopening ~new year, 8.3 ft). Puget outage follow-up: no citable Tuesday count -> carryover. Deployed 14:58 before :05 window. QA 1/1, strict-times 291/291, check_facts 0.
+
+## 2026-12-22 15:43 CET severe+impacts (pair)
+- NEW (1): south-alabama-6-to-12-inches-rain-flood-watch-wiregrass-aema (AEMA briefing primary; MOB/TAE/BMX flood watches 21 counties; SPC D2 point check; WPC ERO figure, 8-city table + gridded-rain hbar labelled ours, AEMA waves agenda, NWSMobile embed). Gemini cover (peter.foy5).
+- UPDATED (2): twin-cities (retitled up to 8 in Twin Cities-Eau Claire; ARX cut Rochester 5-8, new warnings; WSSI figure; 13:40Z NWSTwinCities embed); kansas-city (retitled by desk to 70 chars: advisory up to 2 in Wed; EAX advisory + snowband caveat; SPC D1 1300Z map; WSSI).
+- Skipped: Western U.P./Marquette snow (small), SoCal wind/cold after storm, Arizona front (Flagstaff ours), Boston Christmas Eve (covered).
+- Blocks: none. QA 3/3, strict-times 292/292, check_facts 0 errors.
