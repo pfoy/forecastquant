@@ -234,3 +234,6 @@
 - UPDATED (3): oklahoma (retitled OKC tornado 5%, 1300Z maps, Tulsa embed, wind advisory + WWA); new-jersey-new-york (retitled NYC flood watch 2-4 in, tide table, ERO D3 figure, gust table); southwest-jetblue waivers (23 airports, MHT added; Delta unchanged; Sun Country via MPR only).
 - Skipped: NBC "tens of thousands without power" = Puget Sound outages already ours, no new citable count; Colorado coldest temps (ours 11:15), Minnesota/Omaha snow (covered), Maine/Boston Christmas Eve (covered).
 - Blocks: none (United timeout, Alaska/Frontier 404, suncountry JS). QA 6/6, strict-times 291/291, check_facts 0 errors.
+
+## 2026-12-22 14:57 CET HITS
+- 0 new, 1 updated (central-florida-zoo: reopening ~new year, 8.3 ft). Puget outage follow-up: no citable Tuesday count -> carryover. Deployed 14:58 before :05 window. QA 1/1, strict-times 291/291, check_facts 0.
