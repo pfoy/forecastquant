@@ -209,3 +209,12 @@
 ## 2026-12-22 11:58 CET HITS
 - NEW (3): m31-ontario-earthquake-felt-313-inland-empire-dec-22; cape-york-christmas-soaking-tropical-low-04u-35-percent-cyclone-chance; texas-panhandle-up-to-4-inches-snow-tuesday-night-before-christmas. UPDATED (1): flagstaff (7.2 in observed). 3 Gemini covers (peter.foy5). Built/deployed 11:58 before the :05 window.
 - Blocks: bom.gov.au (IDQ10810 404, cyclone page 403/JS). QA 4/4, strict-times 283/283, check_facts 0 errors.
+
+## 2026-12-22 11:09Z | FULL (Iteration 32)
+- Telemetry: 652 active NWS alerts (new weekly all-time peak; Extreme 6, Severe 160, Moderate 486; Extreme Cold Warning 3->5, Flood Watch 11->12, Gale Watch 51->68, Blowing Dust Advisory 4), 102 USGS M4.5+ (11 in 24h; new M5.0 Bandar Lampung, Indonesia at 09:30Z & M4.9 Carahue, Chile at 05:42Z; 7d max M7.1), SWPC Kp 1.0 (solar wind 313 km/s, Bt 2.0 nT, Bz +1.0 nT, F10.7 84), 20-city avg HDD 19.9.
+- Published (4 NEW):
+  - `wyoming-snowy-range-minus-40f-extreme-cold-warning-glorieta-pass` [Severe Weather] (exhibits: 5-zone US Extreme Cold Warning table; cover: NASA sl4-138-3875)
+  - `great-smoky-mountains-tennessee-60-mph-high-wind-warning-christmas-eve` [Severe Weather] (exhibits: 4-office High Wind Warning table; cover: NASA/MISR PIA02601)
+  - `pennsylvania-southern-tier-northern-maine-added-12-christmas-flood-watches` [Weather Impacts] (exhibits: 4-office Flood Watch table, 30-hour US alert surge line chart; cover: NASA iss074e0315614)
+  - `m50-earthquake-strikes-off-bandar-lampung-indonesia-after-m49-chile` [Earthquakes & Volcanoes] (exhibits: 5-event Dec 22 global USGS table; cover: NASA/ASTER PIA13567)
+- QA: `news_qa.py --strict-times` 4/4 passed; `npm run build` 352 pages.
