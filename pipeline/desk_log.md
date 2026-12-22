@@ -224,3 +224,7 @@
 - NEW (1): upstate-south-carolina-brevard-up-to-6-inches-rain-wednesday-flood-risk (WPC D2 Moderate escarpment, GSP 4-6 in Transylvania; no flood watch yet, stated; NWPS Congaree minor flood Sat; WPC ERO figure, 9-city table + hbar, agenda, NWSColumbia embed). Gemini cover (peter.foy5). Unused writer fig -1.jpg deleted (untracked, unreferenced).
 - Skipped: Nebraska/Kansas/Omaha snow (covered), MS/LA Tue night severe (other publisher's SPC Day 1 story; SPC 1300Z due next slot), Green Bay/DC Christmas Eve (covered by national + flood/wind stories).
 - Blocks: none. QA 1/1, strict-times 288/288, check_facts 0 errors.
+
+## 2026-12-22 13:40 CET quakes+space (pair)
+- 0 new, 0 updated (quiet). Quakes: M5.5 W of Atka AK (Aleutians, PAGER green, no NTWC message) = routine, skipped; M5.1 Izu, M5.0 Indonesia (other publisher covered). Space: R0 S0 G0, G1 watch Dec 24 already ours. Volcanoes unchanged.
+- Carryover checks: SPC 1300Z Day 1 not yet issued at 12:38Z (Oklahoma waits); no GSP/CAE Flood Watch yet; SLC only an SPS (no advisory). Nothing built or deployed.
