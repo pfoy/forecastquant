@@ -350,3 +350,11 @@
 - Backlog covers (3): banda-sea, western-washington-lowland-snow, guatemala.
 - Blocks: WDSU 451, WGNO 403; WWL redirected to YouTube.
 - QA 8/8, strict-times 315/315, check_facts 0 errors.
+
+## 2026-12-23 02:14 CET HITS
+- 2 new:
+  - buna-tornado-confirmed-north-of-beaumont (NWS LCH radar-confirmed, PDS 6:51 pm; warning table, agenda, NWSLakeCharles embed; 12NewsNow's south-of-Beaumont report attributed as unconfirmed)
+  - i-35-closing-south-of-albert-lea-to-ames (3 outlets; DOT releases 403; closures table, agenda)
+- 1 updated: houston watch (Buna tornado lead)
+- Blocks: spc.noaa.gov reports page 403 for writer a (first SPC block; watch next slot), iowadot.gov 403, Albert Lea Tribune 403, KCCI 451.
+- QA 3/3, strict-times 317/317, check_facts 0 errors.
