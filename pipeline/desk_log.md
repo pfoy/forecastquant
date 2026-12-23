@@ -335,3 +335,18 @@
 - Writer premises corrected: WW 732 not reissued; MD 2562 is KS/MO, not Lower Mississippi Valley.
 - Deploy waited until 00:20. Other publisher: no commit since 12:10 Dec 22.
 - QA 4/4, strict-times 312/312, check_facts 0 errors.
+
+## 2026-12-23 01:20 CET US Evening (FULL)
+- 3 new:
+  - spokane-1-to-3-inches (OTX advisory + Stevens/NE Mtns watches; WPC WSO figure, 6-product table)
+  - kansas-city-severe-thunderstorm-watch-733 (radar figure, probability table + chart, county table)
+  - new-orleans-5-percent-tornado-risk-overnight (SPC D1 tornado map, city table, hourly-chance line, Causeway quote via FOX 8)
+- 5 updated:
+  - san-ramon (retitled "Magnitude 3.8 quake near San Ramon felt by 775 as East Bay swarm grows"; DYFI map, 15-quake table)
+  - houston-watch (status #2: threat east of Beaumont line; front at IAH 2-4 a.m.)
+  - texas-panhandle (retitled up to 5 inches, Amarillo 1-2; MD 2565 figure)
+  - kansas-city snow (retitled "Kansas City snow forecast rises to 2 to 4 inches near I-35 Wednesday")
+  - okc watch (retitled by desk "Tornado warnings hit Oklahoma City and Norman as watch runs until 9 p.m."; radar-indicated, no tornado reports yet)
+- Backlog covers (3): banda-sea, western-washington-lowland-snow, guatemala.
+- Blocks: WDSU 451, WGNO 403; WWL redirected to YouTube.
+- QA 8/8, strict-times 315/315, check_facts 0 errors.
