@@ -1,28 +1,28 @@
 {
-  "fetchedAt": "2026-12-22T23:07:22Z",
+  "fetchedAt": "2026-12-23T00:07:20Z",
   "source": "NOAA National Weather Service API (api.weather.gov)",
-  "totalActive": 746,
+  "totalActive": 831,
   "severityCounts": {
-    "Extreme": 13,
-    "Severe": 240,
-    "Moderate": 493
+    "Extreme": 16,
+    "Severe": 274,
+    "Moderate": 541
   },
   "topEvents": [
     {
       "event": "Gale Warning",
-      "count": 233
+      "count": 286
+    },
+    {
+      "event": "Storm Warning",
+      "count": 79
     },
     {
       "event": "Winter Weather Advisory",
-      "count": 82
+      "count": 76
     },
     {
       "event": "Wind Advisory",
       "count": 66
-    },
-    {
-      "event": "Storm Warning",
-      "count": 52
     },
     {
       "event": "Gale Watch",
@@ -30,7 +30,7 @@
     },
     {
       "event": "Winter Storm Warning",
-      "count": 31
+      "count": 32
     },
     {
       "event": "Cold Weather Advisory",
@@ -49,18 +49,18 @@
       "count": 18
     },
     {
-      "event": "High Wind Warning",
+      "event": "Winter Storm Watch",
       "count": 16
     },
     {
-      "event": "Winter Storm Watch",
+      "event": "High Wind Warning",
       "count": 16
     }
   ],
   "topStates": [
     {
       "state": "PK",
-      "count": 232
+      "count": 313
     },
     {
       "state": "CA",
@@ -68,7 +68,7 @@
     },
     {
       "state": "TX",
-      "count": 40
+      "count": 41
     },
     {
       "state": "NM",
@@ -76,23 +76,31 @@
     },
     {
       "state": "AK",
-      "count": 30
+      "count": 29
     },
     {
       "state": "AN",
       "count": 27
     },
     {
+      "state": "KS",
+      "count": 23
+    },
+    {
       "state": "MN",
       "count": 23
     },
     {
-      "state": "AZ",
-      "count": 22
-    },
-    {
       "state": "FL",
       "count": 21
+    },
+    {
+      "state": "AZ",
+      "count": 21
+    },
+    {
+      "state": "OK",
+      "count": 20
     },
     {
       "state": "PZ",
@@ -107,19 +115,92 @@
       "count": 20
     },
     {
-      "state": "KS",
-      "count": 19
-    },
-    {
       "state": "IA",
       "count": 19
-    },
-    {
-      "state": "LS",
-      "count": 15
     }
   ],
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.754c25a7a3902aa1b599fdd2bcc5d57c36f7e430.001.1",
+      "event": "Tornado Warning",
+      "severity": "Extreme",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Canadian, OK; Grady, OK",
+      "states": [
+        "OK"
+      ],
+      "headline": "Tornado Warning issued December 22 at 6:03PM CST until December 22 at 6:30PM CST by NWS Norman OK",
+      "sender": "NWS Norman OK",
+      "effective": "2026-12-22T18:03:00-06:00",
+      "expires": "2026-12-22T18:30:00-06:00",
+      "summary": "TOROUN  The National Weather Service in Norman has issued a  * Tornado Warning for... Southeastern Canadian County in central Oklahoma... North Central Grady County in central Oklahoma...  * Until 630 PM CST.  * At 603 PM CST, a severe thunderstorm capable of producing a tornado was located over Minco, or 12 miles south of El Reno,..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.953364f176bc13a2e4c0a7214c5e691eaf1f29ec.001.1",
+      "event": "Tornado Warning",
+      "severity": "Extreme",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Grady, OK; McClain, OK",
+      "states": [
+        "OK"
+      ],
+      "headline": "Tornado Warning issued December 22 at 5:59PM CST until December 22 at 6:30PM CST by NWS Norman OK",
+      "sender": "NWS Norman OK",
+      "effective": "2026-12-22T17:59:00-06:00",
+      "expires": "2026-12-22T18:30:00-06:00",
+      "summary": "TOROUN  The National Weather Service in Norman has issued a  * Tornado Warning for... Southeastern Grady County in central Oklahoma... Southwestern McClain County in central Oklahoma...  * Until 630 PM CST.  * At 559 PM CST, a severe thunderstorm capable of producing a tornado was located over Agawam, or 12 miles south of Chickasha,..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.30f9a039063420ff75f6b80ff9a3205ad0f8b1e9.002.1",
+      "event": "Tornado Warning",
+      "severity": "Extreme",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Grady, OK",
+      "states": [
+        "OK"
+      ],
+      "headline": "Tornado Warning issued December 22 at 5:54PM CST until December 22 at 6:15PM CST by NWS Norman OK",
+      "sender": "NWS Norman OK",
+      "effective": "2026-12-22T17:54:00-06:00",
+      "expires": "2026-12-22T18:15:00-06:00",
+      "summary": "At 554 PM CST, a severe thunderstorm capable of producing a tornado was located over Chickasha, moving east at 50 mph.  HAZARD...Tornado and quarter size hail.  SOURCE...Radar indicated rotation.  IMPACT...Flying debris will be dangerous to those caught without shelter. Mobile homes will be damaged or destroyed. Damage to roofs, windows..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.aa1515a044660d2bd37764aaec4ae304fde762aa.001.1",
+      "event": "Tornado Warning",
+      "severity": "Extreme",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Canadian, OK; Grady, OK",
+      "states": [
+        "OK"
+      ],
+      "headline": "Tornado Warning issued December 22 at 5:52PM CST until December 22 at 6:15PM CST by NWS Norman OK",
+      "sender": "NWS Norman OK",
+      "effective": "2026-12-22T17:52:00-06:00",
+      "expires": "2026-12-22T18:15:00-06:00",
+      "summary": "TOROUN  The National Weather Service in Norman has issued a  * Tornado Warning for... Southeastern Canadian County in central Oklahoma... Northern Grady County in central Oklahoma...  * Until 615 PM CST.  * At 552 PM CST, a severe thunderstorm capable of producing a tornado was located 8 miles southeast of Cogar, or 15 miles northwest of..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.b66a8b4d6b6d8fdf4bfc0b89efca686e6a0f6cbd.002.1",
+      "event": "Tornado Watch",
+      "severity": "Extreme",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Blaine, OK; Caddo, OK; Canadian, OK; Carter, OK; Cleveland, OK; Comanche, OK; Cotton, OK; Custer, OK; Dewey, OK; Garfield, OK; Garvin, OK; Grady, OK; Grant, OK;...",
+      "states": [
+        "OK",
+        "TX"
+      ],
+      "headline": "Tornado Watch issued December 22 at 5:06PM CST until December 22 at 9:00PM CST by NWS Norman OK",
+      "sender": "NWS Norman OK",
+      "effective": "2026-12-22T17:06:00-06:00",
+      "expires": "2026-12-22T21:00:00-06:00",
+      "summary": "TORNADO WATCH 731 REMAINS VALID UNTIL 9 PM CST THIS EVENING FOR THE FOLLOWING AREAS  IN OKLAHOMA THIS WATCH INCLUDES 34 COUNTIES  IN CENTRAL OKLAHOMA  CANADIAN              CLEVELAND             GRADY KINGFISHER            LINCOLN               LOGAN MCCLAIN               OKLAHOMA              PAYNE POTTAWATOMIE  IN EAST CENTRAL OKLAHOMA..."
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.0677e5fa7d928c859854b1716cbedbb72669fb58.003.1",
       "event": "Tornado Watch",
@@ -135,39 +216,6 @@
       "effective": "2026-12-22T16:55:00-06:00",
       "expires": "2026-12-22T21:00:00-06:00",
       "summary": "Tornado Watch 732 remains valid until 9 PM CST this evening for the following areas  In Texas this watch includes 8 counties  In southeast Texas  Chambers              Grimes                Harris Liberty               Montgomery            Polk San Jacinto           Walker  This includes the cities of Anahuac, Cleveland, Coldspring,..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.fee33204eaa8d1e481d6bf5a92578cfcfe3722c2.002.1",
-      "event": "Tornado Watch",
-      "severity": "Extreme",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Alfalfa, OK; Beckham, OK; Blaine, OK; Caddo, OK; Canadian, OK; Carter, OK; Cleveland, OK; Comanche, OK; Cotton, OK; Custer, OK; Dewey, OK; Garfield, OK; Garvin,...",
-      "states": [
-        "OK",
-        "TX"
-      ],
-      "headline": "Tornado Watch issued December 22 at 4:22PM CST until December 22 at 9:00PM CST by NWS Norman OK",
-      "sender": "NWS Norman OK",
-      "effective": "2026-12-22T16:22:00-06:00",
-      "expires": "2026-12-22T21:00:00-06:00",
-      "summary": "TORNADO WATCH 731 REMAINS VALID UNTIL 9 PM CST THIS EVENING FOR THE FOLLOWING AREAS  IN OKLAHOMA THIS WATCH INCLUDES 41 COUNTIES  IN CENTRAL OKLAHOMA  CANADIAN              CLEVELAND             GRADY KINGFISHER            LINCOLN               LOGAN MCCLAIN               OKLAHOMA              PAYNE POTTAWATOMIE  IN EAST CENTRAL OKLAHOMA..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.fee33204eaa8d1e481d6bf5a92578cfcfe3722c2.001.1",
-      "event": "Tornado Watch",
-      "severity": "Extreme",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Archer, TX; Baylor, TX",
-      "states": [
-        "TX"
-      ],
-      "headline": "Tornado Watch issued December 22 at 4:22PM CST until December 22 at 9:00PM CST by NWS Norman OK",
-      "sender": "NWS Norman OK",
-      "effective": "2026-12-22T16:22:00-06:00",
-      "expires": "2026-12-22T21:00:00-06:00",
-      "summary": "THE NATIONAL WEATHER SERVICE HAS EXTENDED TORNADO WATCH 731 TO INCLUDE THE FOLLOWING AREAS UNTIL 9 PM CST THIS EVENING  IN TEXAS THIS WATCH INCLUDES 2 COUNTIES  IN NORTHERN TEXAS  ARCHER                BAYLOR  THIS INCLUDES THE CITIES OF ARCHER CITY, HOLLIDAY, LAKESIDE CITY, SCOTLAND, AND SEYMOUR."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.7fad6fd42428de0f13f3ca1965fde98bb05b17f1.001.1",
@@ -218,6 +266,22 @@
       "summary": "* WHAT...Blizzard conditions. Additional snow accumulations of up to around 2 inches. Winds gusting as high as 55 mph.  * WHERE...Bering Strait Coast, Diomede, and Shishmaref.  * WHEN...Until 9 AM AKST Thursday.  * IMPACTS...Travel could be very difficult. Areas of blowing snow could significantly reduce visibility to 1/4 mile or less at..."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.40a76c0ec05e311ab22f96e5a6a573b27ab65bef.002.1",
+      "event": "Tornado Watch",
+      "severity": "Extreme",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Sabine Lake; Calcasieu Lake; Vermilion and West Cote Blanche Bays; Atchafalaya and East Cote Blanche Bays; Coastal waters from Cameron LA to High Island TX out ...",
+      "states": [
+        "GM"
+      ],
+      "headline": "Tornado Watch issued December 22 at 2:38PM CST until December 22 at 9:00PM CST by NWS Lake Charles LA",
+      "sender": "NWS Lake Charles LA",
+      "effective": "2026-12-22T14:38:00-06:00",
+      "expires": "2026-12-22T21:00:00-06:00",
+      "summary": "THE NATIONAL WEATHER SERVICE HAS ISSUED TORNADO WATCH 732 IN EFFECT UNTIL 9 PM CST THIS EVENING FOR THE FOLLOWING AREAS  THIS WATCH INCLUDES THE FOLLOWING ADJACENT COASTAL WATERS  SABINE LAKE           CALCASIEU LAKE VERMILION AND WEST COTE BLANCHE BAYS ATCHAFALAYA AND EAST COTE BLANCHE BAYS COASTAL WATERS FROM CAMERON LA TO HIGH ISLAND..."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.40a76c0ec05e311ab22f96e5a6a573b27ab65bef.001.1",
       "event": "Tornado Watch",
       "severity": "Extreme",
@@ -235,20 +299,20 @@
       "summary": "THE NATIONAL WEATHER SERVICE HAS ISSUED TORNADO WATCH 732 IN EFFECT UNTIL 9 PM CST THIS EVENING FOR THE FOLLOWING AREAS  IN LOUISIANA THIS WATCH INCLUDES 16 PARISHES  IN CENTRAL LOUISIANA  AVOYELLES             EVANGELINE            RAPIDES ST. LANDRY  IN SOUTH CENTRAL LOUISIANA  IBERIA                LAFAYETTE             ST. MARTIN ST...."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.40a76c0ec05e311ab22f96e5a6a573b27ab65bef.002.1",
-      "event": "Tornado Watch",
+      "id": "urn:oid:2.49.0.1.840.0.ea6a6935c7a38508ccf27c8fc06cf9500a5219e2.001.2",
+      "event": "Blizzard Warning",
       "severity": "Extreme",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Sabine Lake; Calcasieu Lake; Vermilion and West Cote Blanche Bays; Atchafalaya and East Cote Blanche Bays; Coastal waters from Cameron LA to High Island TX out ...",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Worth; Cerro Gordo; Wright; Franklin; Hamilton; Hardin; Boone; Story",
       "states": [
-        "GM"
+        "IA"
       ],
-      "headline": "Tornado Watch issued December 22 at 2:38PM CST until December 22 at 9:00PM CST by NWS Lake Charles LA",
-      "sender": "NWS Lake Charles LA",
-      "effective": "2026-12-22T14:38:00-06:00",
-      "expires": "2026-12-22T21:00:00-06:00",
-      "summary": "THE NATIONAL WEATHER SERVICE HAS ISSUED TORNADO WATCH 732 IN EFFECT UNTIL 9 PM CST THIS EVENING FOR THE FOLLOWING AREAS  THIS WATCH INCLUDES THE FOLLOWING ADJACENT COASTAL WATERS  SABINE LAKE           CALCASIEU LAKE VERMILION AND WEST COTE BLANCHE BAYS ATCHAFALAYA AND EAST COTE BLANCHE BAYS COASTAL WATERS FROM CAMERON LA TO HIGH ISLAND..."
+      "headline": "Blizzard Warning issued December 22 at 2:25PM CST until December 24 at 6:00AM CST by NWS Des Moines IA",
+      "sender": "NWS Des Moines IA",
+      "effective": "2026-12-22T14:25:00-06:00",
+      "expires": "2026-12-23T02:00:00-06:00",
+      "summary": "* WHAT...Blizzard conditions expected. Total snow accumulations between 4 and 10 inches. Winds gusting as high as 45 mph.  * WHERE...Portions of central and north central Iowa.  * WHEN...From midnight tonight to 6 AM CST Thursday.  * IMPACTS...Travel could be very difficult. The hazardous conditions will impact the Wednesday morning and..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.ea6a6935c7a38508ccf27c8fc06cf9500a5219e2.002.1",
@@ -265,22 +329,6 @@
       "effective": "2026-12-22T14:25:00-06:00",
       "expires": "2026-12-23T02:00:00-06:00",
       "summary": "* WHAT...Blizzard conditions expected. Total snow accumulations between 3 and 6 inches. Winds gusting as high as 45 mph.  * WHERE...Portions of north central, northwest, and west central Iowa.  * WHEN...From 3 AM Wednesday to 6 AM CST Thursday.  * IMPACTS...Travel could be very difficult. The hazardous conditions will impact the..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.ea6a6935c7a38508ccf27c8fc06cf9500a5219e2.001.2",
-      "event": "Blizzard Warning",
-      "severity": "Extreme",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Worth; Cerro Gordo; Wright; Franklin; Hamilton; Hardin; Boone; Story",
-      "states": [
-        "IA"
-      ],
-      "headline": "Blizzard Warning issued December 22 at 2:25PM CST until December 24 at 6:00AM CST by NWS Des Moines IA",
-      "sender": "NWS Des Moines IA",
-      "effective": "2026-12-22T14:25:00-06:00",
-      "expires": "2026-12-23T02:00:00-06:00",
-      "summary": "* WHAT...Blizzard conditions expected. Total snow accumulations between 4 and 10 inches. Winds gusting as high as 45 mph.  * WHERE...Portions of central and north central Iowa.  * WHEN...From midnight tonight to 6 AM CST Thursday.  * IMPACTS...Travel could be very difficult. The hazardous conditions will impact the Wednesday morning and..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.4b00e77f8220efbcb612a97e7c5632218ffe1d9c.001.1",
@@ -331,69 +379,856 @@
       "summary": "THE NATIONAL WEATHER SERVICE HAS ISSUED TORNADO WATCH 731 IN EFFECT UNTIL 9 PM CST THIS EVENING FOR THE FOLLOWING AREAS  IN KANSAS THIS WATCH INCLUDES 10 COUNTIES  IN SOUTH CENTRAL KANSAS  COWLEY  IN SOUTHEAST KANSAS  ALLEN                 CHAUTAUQUA            ELK GREENWOOD             LABETTE               MONTGOMERY NEOSHO            ..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.1585469268e3bb16aff8866c5e55a0bb8a1930db.001.1",
+      "id": "urn:oid:2.49.0.1.840.0.6304416d0a6a7e35a2c15f5d8c3a2661f91a6560.002.1",
       "event": "Severe Thunderstorm Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Neosho, KS; Wilson, KS",
+      "area": "Canadian, OK; Grady, OK",
+      "states": [
+        "OK"
+      ],
+      "headline": "Severe Thunderstorm Warning issued December 22 at 6:06PM CST until December 22 at 6:30PM CST by NWS Norman OK",
+      "sender": "NWS Norman OK",
+      "effective": "2026-12-22T18:06:00-06:00",
+      "expires": "2026-12-22T18:30:00-06:00",
+      "summary": "At 606 PM CST, severe thunderstorms were located along a line from near Union City to near Agawam, or along a line from near El Reno to 14 miles south of Chickasha, moving east at 50 mph.  HAZARD...70 mph wind gusts and quarter size hail.  SOURCE...Radar indicated.  IMPACT...Hail damage to vehicles is expected. Expect considerable tree..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.9f1b4b1c39af9ce27be530bf8701e5b9d3142c7a.037.2",
+      "event": "Heavy Freezing Spray Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Saint Matthew Island Waters",
+      "states": [
+        "PK"
+      ],
+      "headline": "Heavy Freezing Spray Warning issued December 22 at 3:01PM AKST until December 24 at 5:00AM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-22T15:01:00-09:00",
+      "expires": "2026-12-23T03:45:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...E wind 30 kt E of Saint..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.9f1b4b1c39af9ce27be530bf8701e5b9d3142c7a.018.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Nikolski to Seguam Bering Side out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 3:01PM AKST until December 24 at 5:00AM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-22T15:01:00-09:00",
+      "expires": "2026-12-23T03:45:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...W wind 40 kt. Seas 22 ft...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.9f1b4b1c39af9ce27be530bf8701e5b9d3142c7a.020.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Nikolski to Seguam Pacfic Side out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 3:01PM AKST until December 24 at 5:00AM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-22T15:01:00-09:00",
+      "expires": "2026-12-23T03:45:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...W wind 40 kt. Seas 21 ft...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.9f1b4b1c39af9ce27be530bf8701e5b9d3142c7a.019.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Nikolski to Seguam Bering Side from 15 to 85 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 3:01PM AKST until December 23 at 5:00PM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-22T15:01:00-09:00",
+      "expires": "2026-12-23T03:45:00-09:00",
+      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...W wind 40 kt. Seas 23 ft...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.f4a9b694bcd3b8877ca80f895433fa0d69159f3b.001.1",
+      "event": "Special Marine Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Likely",
+      "area": "Coastal waters from Pensacola FL to Pascagoula MS out 20 NM; Coastal waters from Okaloosa-Walton County Line to Pensacola FL out 20 NM; Waters from Pensacola FL...",
+      "states": [
+        "GM"
+      ],
+      "headline": "Special Marine Warning issued December 22 at 6:00PM CST until December 22 at 7:30PM CST by NWS Mobile AL",
+      "sender": "NWS Mobile AL",
+      "effective": "2026-12-22T18:00:00-06:00",
+      "expires": "2026-12-22T19:30:00-06:00",
+      "summary": "SMWMOB  The National Weather Service in Mobile has issued a  * Special Marine Warning for... Coastal waters from Pensacola FL to Pascagoula MS out 20 NM... Coastal waters from Okaloosa-Walton County Line to Pensacola FL out 20 NM... Waters from Pensacola FL to Pascagoula MS from 20 to 60 NM... Waters from Okaloosa-Walton County Line to..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.a3873b317a9908a0d7dff62a1b837745f447e302.001.1",
+      "event": "High Wind Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Cordova",
+      "states": [
+        "AK"
+      ],
+      "headline": "High Wind Watch issued December 22 at 2:58PM AKST until December 23 at 6:00PM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-22T14:58:00-09:00",
+      "expires": "2026-12-23T06:00:00-09:00",
+      "summary": "* WHAT...East winds 30 to 50 mph with gusts up to 85 mph possible.  * WHERE...Cordova.  * WHEN...From Wednesday morning through Wednesday afternoon.  * IMPACTS...High winds could move loose debris, damage property, and cause power outages. Travel could be difficult.  * ADDITIONAL DETAILS...A potent storm-force low will move from the..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.83df34938a982b54c04dae7ed1b44de7296145d2.001.1",
+      "event": "Severe Thunderstorm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Montgomery, KS",
       "states": [
         "KS"
       ],
-      "headline": "Severe Thunderstorm Warning issued December 22 at 5:05PM CST until December 22 at 5:45PM CST by NWS Wichita KS",
+      "headline": "Severe Thunderstorm Warning issued December 22 at 5:57PM CST until December 22 at 6:30PM CST by NWS Wichita KS",
       "sender": "NWS Wichita KS",
-      "effective": "2026-12-22T17:05:00-06:00",
-      "expires": "2026-12-22T17:45:00-06:00",
-      "summary": "SVRICT  The National Weather Service in Wichita has issued a  * Severe Thunderstorm Warning for... Western Neosho County in southeastern Kansas... Eastern Wilson County in southeastern Kansas...  * Until 545 PM CST.  * At 505 PM CST, a severe thunderstorm was located near Neodesha, moving northeast at 35 mph.  HAZARD...60 mph wind gusts..."
+      "effective": "2026-12-22T17:57:00-06:00",
+      "expires": "2026-12-22T18:30:00-06:00",
+      "summary": "At 557 PM CST, a severe thunderstorm was located 7 miles southwest of Independence, moving northeast at 35 mph.  HAZARD...Two inch hail and 60 mph wind gusts.  SOURCE...Radar indicated.  IMPACT...People and animals outdoors will be injured. Expect hail damage to roofs, siding, windows, and vehicles. Expect wind damage to roofs, siding,..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.e17c8ba30490442c84feb29522733f644ece91e7.001.1",
+      "id": "urn:oid:2.49.0.1.840.0.c7a047a0d253fa226e6e6f3fd908bb0635b93064.001.1",
       "event": "Severe Thunderstorm Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Osage, OK; Washington, OK",
+      "area": "Linn, KS; Miami, KS",
       "states": [
-        "OK"
+        "KS"
       ],
-      "headline": "Severe Thunderstorm Warning issued December 22 at 4:57PM CST until December 22 at 5:30PM CST by NWS Tulsa OK",
-      "sender": "NWS Tulsa OK",
-      "effective": "2026-12-22T16:57:00-06:00",
-      "expires": "2026-12-22T17:30:00-06:00",
-      "summary": "At 457 PM CST, a severe thunderstorm was located near Pawhuska, moving northeast at 45 mph.  HAZARD...Ping pong ball size hail and 60 mph wind gusts.  SOURCE...Radar indicated.  IMPACT...People and animals outdoors will be injured. Expect hail damage to roofs, siding, windows, and vehicles. Expect wind damage to roofs, siding, and trees...."
+      "headline": "Severe Thunderstorm Warning issued December 22 at 5:56PM CST until December 22 at 6:30PM CST by NWS Kansas City/Pleasant Hill MO",
+      "sender": "NWS Kansas City/Pleasant Hill MO",
+      "effective": "2026-12-22T17:56:00-06:00",
+      "expires": "2026-12-22T18:30:00-06:00",
+      "summary": "SVREAX  The National Weather Service in Pleasant Hill has issued a  * Severe Thunderstorm Warning for... Western Linn County in east central Kansas... Southwestern Miami County in east central Kansas...  * Until 630 PM CST.  * At 556 PM CST, a severe thunderstorm was located 6 miles southwest of Parker, or 16 miles northwest of Mound..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.44acf566828d5e3bebdf1162a91f2a94b8e92071.001.1",
+      "id": "urn:oid:2.49.0.1.840.0.3b0ba902ec82ae05861c226cdc06b4bc31429a79.005.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Ernestine",
+      "states": [
+        "AK"
+      ],
+      "headline": "Winter Storm Watch issued December 22 at 2:55PM AKST until December 24 at 3:00AM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-22T14:55:00-09:00",
+      "expires": "2026-12-23T01:00:00-09:00",
+      "summary": "* WHAT...Heavy snow and blowing snow possible. Total snow accumulations between 8 and 16 inches possible. Winds could gust as high as 35 mph. Visibility as low as one half mile.  * WHERE...Ernestine.  * WHEN...From late tonight through late Wednesday night.  * IMPACTS...Travel could be very difficult.  * ADDITIONAL DETAILS...A strong..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.3b0ba902ec82ae05861c226cdc06b4bc31429a79.004.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Thompson Pass",
+      "states": [
+        "AK"
+      ],
+      "headline": "Winter Storm Watch issued December 22 at 2:55PM AKST until December 24 at 3:00AM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-22T14:55:00-09:00",
+      "expires": "2026-12-23T01:00:00-09:00",
+      "summary": "* WHAT...Blizzard conditions possible. Total snow accumulations between 10 and 16 inches possible. Winds could gust as high as 60 mph. Visibility as low as one quarter mile.  * WHERE...Thompson Pass.  * WHEN...From late tonight through late Wednesday night.  * IMPACTS...Travel could be very difficult. Areas of blowing snow could..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.9c196ad8fe5808772de7301aeedb8b0c62bc5673.008.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Cape Spencer to Cape Fairweather out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:53PM AKST until December 23 at 5:00AM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-22T14:53:00-09:00",
+      "expires": "2026-12-23T09:00:00-09:00",
+      "summary": "Southeast Alaska Coastal Waters from Dixon Entrance to Cape Suckling out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Seas forecasts represent the average of the highest one-third of the combined windwave and swell height.  .TONIGHT...E wind 40 kt increasing to 55 kt. Seas 17 ft building to 22 ft late...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.9c196ad8fe5808772de7301aeedb8b0c62bc5673.012.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Icy Cape to Cape Suckling out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:53PM AKST until December 23 at 5:00PM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-22T14:53:00-09:00",
+      "expires": "2026-12-23T09:00:00-09:00",
+      "summary": "Southeast Alaska Coastal Waters from Dixon Entrance to Cape Suckling out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Seas forecasts represent the average of the highest one-third of the combined windwave and swell height.  .TONIGHT...E wind 45 kt increasing to 60 kt late. Gusts to 75 kt late. Seas 21 ft...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.9c196ad8fe5808772de7301aeedb8b0c62bc5673.011.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Cape Fairweather to Icy Cape from 15 to 80 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:53PM AKST until December 23 at 5:00PM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-22T14:53:00-09:00",
+      "expires": "2026-12-23T09:00:00-09:00",
+      "summary": "Southeast Alaska Coastal Waters from Dixon Entrance to Cape Suckling out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Seas forecasts represent the average of the highest one-third of the combined windwave and swell height.  .TONIGHT...SE wind 40 kt becoming E 55 kt. Seas 21 ft building to 29 ft late. Rain...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.9c196ad8fe5808772de7301aeedb8b0c62bc5673.010.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Cape Fairweather to Icy Cape out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:53PM AKST until December 23 at 5:00PM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-22T14:53:00-09:00",
+      "expires": "2026-12-23T09:00:00-09:00",
+      "summary": "Southeast Alaska Coastal Waters from Dixon Entrance to Cape Suckling out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Seas forecasts represent the average of the highest one-third of the combined windwave and swell height.  .TONIGHT...E wind 40 kt increasing to 50 kt late. Gusts to 65 kt late. Seas 17 ft..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.9c196ad8fe5808772de7301aeedb8b0c62bc5673.004.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Cape Decision to Cape Edgecumbe out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:53PM AKST until December 23 at 5:00AM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-22T14:53:00-09:00",
+      "expires": "2026-12-23T09:00:00-09:00",
+      "summary": "Southeast Alaska Coastal Waters from Dixon Entrance to Cape Suckling out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Seas forecasts represent the average of the highest one-third of the combined windwave and swell height.  .TONIGHT...SE wind 35 kt increasing to 50 kt. Seas 18 ft building to 23 ft late...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.9c196ad8fe5808772de7301aeedb8b0c62bc5673.013.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Icy Cape to Cape Suckling from 15 to 80 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:53PM AKST until December 23 at 5:00PM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-22T14:53:00-09:00",
+      "expires": "2026-12-23T09:00:00-09:00",
+      "summary": "Southeast Alaska Coastal Waters from Dixon Entrance to Cape Suckling out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Seas forecasts represent the average of the highest one-third of the combined windwave and swell height.  .TONIGHT...E wind 40 kt increasing to 55 kt late. Seas 20 ft building to 28 ft..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.9c196ad8fe5808772de7301aeedb8b0c62bc5673.003.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Dixon Entrance to Cape Decision from 15 to 90 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:53PM AKST until December 23 at 5:00AM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-22T14:53:00-09:00",
+      "expires": "2026-12-23T09:00:00-09:00",
+      "summary": "Southeast Alaska Coastal Waters from Dixon Entrance to Cape Suckling out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Seas forecasts represent the average of the highest one-third of the combined windwave and swell height.  .TONIGHT...SE wind 35 kt becoming S 50 kt. Seas 16 ft building to 24 ft. Rain...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.9c196ad8fe5808772de7301aeedb8b0c62bc5673.002.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Dixon Entrance to Cape Decision out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:53PM AKST until December 23 at 5:00AM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-22T14:53:00-09:00",
+      "expires": "2026-12-23T09:00:00-09:00",
+      "summary": "Southeast Alaska Coastal Waters from Dixon Entrance to Cape Suckling out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Seas forecasts represent the average of the highest one-third of the combined windwave and swell height.  .TONIGHT...SE wind 40 kt increasing to 50 kt. Seas 14 ft building to 21 ft. Rain...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.9c196ad8fe5808772de7301aeedb8b0c62bc5673.009.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Cape Spencer to Cape Fairweather from 15 to 85 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:53PM AKST until December 23 at 5:00AM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-22T14:53:00-09:00",
+      "expires": "2026-12-23T09:00:00-09:00",
+      "summary": "Southeast Alaska Coastal Waters from Dixon Entrance to Cape Suckling out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Seas forecasts represent the average of the highest one-third of the combined windwave and swell height.  .TONIGHT...SE wind 40 kt increasing to 50 kt. Seas 25 ft. Rain. .WED...S wind 45 kt..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.9c196ad8fe5808772de7301aeedb8b0c62bc5673.007.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Cape Edgecumbe to Cape Spencer from 15 to 80 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:53PM AKST until December 23 at 5:00AM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-22T14:53:00-09:00",
+      "expires": "2026-12-23T09:00:00-09:00",
+      "summary": "Southeast Alaska Coastal Waters from Dixon Entrance to Cape Suckling out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Seas forecasts represent the average of the highest one-third of the combined windwave and swell height.  .TONIGHT...SE wind 35 kt increasing to 50 kt. Seas 17 ft building to 25 ft. Rain in..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.9c196ad8fe5808772de7301aeedb8b0c62bc5673.006.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Cape Edgecumbe to Cape Spencer out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:53PM AKST until December 23 at 5:00AM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-22T14:53:00-09:00",
+      "expires": "2026-12-23T09:00:00-09:00",
+      "summary": "Southeast Alaska Coastal Waters from Dixon Entrance to Cape Suckling out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Seas forecasts represent the average of the highest one-third of the combined windwave and swell height.  .TONIGHT...SE wind 30 kt increasing to 50 kt. Seas 16 ft building to 21 ft late...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.746960626eee80ef18b2c4bc56cd7ef7e62acfea.012.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Clarence Strait",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:52PM AKST until December 23 at 5:00PM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-22T14:52:00-09:00",
+      "expires": "2026-12-23T06:45:00-09:00",
+      "summary": "Southeast Alaska Inside Waters from Dixon Entrance to Skagway  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height.  .TONIGHT...SE wind 30 kt increasing to 50 kt. Gusts to 65 kt. Seas building to 9 ft. Near and south of..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.1560c62c11d0c7244aa06098c0257399727a2db3.002.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Gulf of Alaska North of 57 Degrees North and East of 144 W",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:51PM AKST until December 23 at 5:00AM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-22T14:51:00-09:00",
+      "expires": "2026-12-23T09:00:00-09:00",
+      "summary": "Offshore waters forecast for Gulf of Alaska east of 144W  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height.  .TONIGHT...SE wind 15 kt increasing to 50 kt. Seas 17 ft building to 24 ft late. Rain. .WED...S wind 45 kt..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.1560c62c11d0c7244aa06098c0257399727a2db3.003.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Gulf of Alaska South of 57 Degrees North and East of 144 W",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:51PM AKST until December 23 at 5:00AM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-22T14:51:00-09:00",
+      "expires": "2026-12-23T09:00:00-09:00",
+      "summary": "Offshore waters forecast for Gulf of Alaska east of 144W  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height.  .TONIGHT...E wind 25 kt becoming S 45 kt. Seas 15 ft building to 24 ft. Rain in the evening. .WED...S wind..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d670d1288636555096cd88668148f914f859be9d.003.2",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Cape Spencer to Cape Fairweather out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:51PM AKST until December 23 at 6:00AM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-22T14:51:00-09:00",
+      "expires": "2026-12-22T23:00:00-09:00",
+      "summary": "* WHAT...For the first Gale Warning, east winds 30 to 40 kt with gusts up to 50 kt and seas 11 to 16 ft. For the Storm Warning, east winds 35 to 55 kt with gusts up to 65 kt and seas 17 to 22 ft expected. For the second Gale Warning, southeast winds 40 to 50 kt with gusts up to 65 kt and seas 20 to 25 ft expected.  * WHERE...Cape Spencer..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d670d1288636555096cd88668148f914f859be9d.017.2",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Cape Decision to Cape Edgecumbe out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:51PM AKST until December 23 at 6:00AM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-22T14:51:00-09:00",
+      "expires": "2026-12-22T23:00:00-09:00",
+      "summary": "* WHAT...For the Gale Warning, southeast winds 30 to 40 kt with gusts up to 45 kt and seas 11 to 16 ft. For the Storm Warning, southeast winds 40 to 50 kt with gusts up to 60 kt and seas 18 to 23 ft expected.  * WHERE...Cape Decision to Cape Edgecumbe out to 15 NM.  * WHEN...For the Gale Warning, until 6 PM AKST this evening. For the..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d670d1288636555096cd88668148f914f859be9d.007.2",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Dixon Entrance to Cape Decision out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:51PM AKST until December 23 at 3:00AM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-22T14:51:00-09:00",
+      "expires": "2026-12-22T23:00:00-09:00",
+      "summary": "* WHAT...For the first Gale Warning, southeast winds 35 to 45 kt and seas 10 to 15 ft. For the Storm Warning, southeast winds 35 to 55 kt with gusts up to 60 kt and seas 18 to 23 ft expected. For the second Gale Warning, south winds 35 to 55 kt with gusts up to 65 kt and seas 18 to 23 ft expected.  * WHERE...Dixon Entrance to Cape..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d670d1288636555096cd88668148f914f859be9d.004.2",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Cape Decision to Cape Edgecumbe from 15 to 80 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:51PM AKST until December 23 at 12:00AM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-22T14:51:00-09:00",
+      "expires": "2026-12-22T23:00:00-09:00",
+      "summary": "* WHAT...For the first Gale Warning, southeast winds 30 to 40 kt with gusts up to 45 kt and seas 13 to 17 ft. For the Storm Warning, southeast winds 40 to 50 kt with gusts up to 60 kt and seas 17 to 22 ft expected. For the second Gale Warning, south winds 40 to 50 kt with gusts up to 55 kt and seas 22 to 25 ft expected.  * WHERE...Cape..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d670d1288636555096cd88668148f914f859be9d.005.2",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Cape Edgecumbe to Cape Spencer from 15 to 80 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:51PM AKST until December 23 at 3:00AM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-22T14:51:00-09:00",
+      "expires": "2026-12-22T23:00:00-09:00",
+      "summary": "* WHAT...For the first Gale Warning, southeast winds 30 to 40 kt and seas 12 to 17 ft. For the Storm Warning, southeast winds 35 to 55 kt with gusts up to 60 kt and seas 21 to 26 ft expected. For the second Gale Warning, south winds 35 to 45 kt with gusts up to 55 kt and seas 23 to 28 ft expected.  * WHERE...Cape Edgecumbe to Cape..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d670d1288636555096cd88668148f914f859be9d.013.2",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Dixon Entrance to Cape Decision from 15 to 90 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:51PM AKST until December 23 at 3:00AM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-22T14:51:00-09:00",
+      "expires": "2026-12-22T23:00:00-09:00",
+      "summary": "* WHAT...For the Gale Warning, southeast winds 30 to 40 kt and seas 11 to 16 ft. For the Storm Warning, southeast winds 40 to 50 kt with gusts up to 55 kt and seas 20 to 25 ft expected.  * WHERE...Dixon Entrance to Cape Decision from 15 to 90 NM.  * WHEN...For the Gale Warning, until 6 PM AKST this evening. For the Storm Warning, from 6..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d670d1288636555096cd88668148f914f859be9d.014.2",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Icy Cape to Cape Suckling out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:51PM AKST until December 23 at 6:00PM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-22T14:51:00-09:00",
+      "expires": "2026-12-22T23:00:00-09:00",
+      "summary": "* WHAT...For the Gale Warning, east winds 35 to 45 kt with gusts up to 55 kt and seas 15 to 20 ft. For the Storm Warning, southeast winds 40 to 60 kt with gusts up to 85 kt and seas 23 to 28 ft expected.  * WHERE...Icy Cape to Cape Suckling out to 15 NM.  * WHEN...For the Gale Warning, until 9 PM AKST this evening. For the Storm Warning,..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d670d1288636555096cd88668148f914f859be9d.001.3",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Clarence Strait",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:51PM AKST until December 23 at 9:00AM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-22T14:51:00-09:00",
+      "expires": "2026-12-22T23:00:00-09:00",
+      "summary": "* WHAT...For the Gale Warning, southeast winds 40 to 50 kt with gusts up to 60 kt and seas 11 to 16 ft expected. For the Storm Warning, southeast winds 35 to 55 kt with gusts up to 65 kt and seas 19 to 24 ft expected.  * WHERE...Clarence Strait.  * WHEN...For the Gale Warning, until 9 PM AKST this evening. For the Storm Warning, from 9..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d670d1288636555096cd88668148f914f859be9d.009.2",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Cape Fairweather to Icy Cape out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:51PM AKST until December 23 at 9:00AM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-22T14:51:00-09:00",
+      "expires": "2026-12-22T23:00:00-09:00",
+      "summary": "* WHAT...For the first Gale Warning, east winds 30 to 40 kt with gusts up to 45 kt and seas 14 to 19 ft. For the Storm Warning, east winds 35 to 55 kt with gusts up to 65 kt and seas 22 to 27 ft expected. For the second Gale Warning, south winds 30 to 50 kt with gusts up to 60 kt and seas 23 to 28 ft expected.  * WHERE...Cape Fairweather..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d670d1288636555096cd88668148f914f859be9d.008.2",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Cape Fairweather to Icy Cape from 15 to 80 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:51PM AKST until December 23 at 9:00AM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-22T14:51:00-09:00",
+      "expires": "2026-12-22T23:00:00-09:00",
+      "summary": "* WHAT...For the first Gale Warning, southeast winds 35 to 45 kt with gusts up to 50 kt and seas 15 to 20 ft. For the Storm Warning, southeast winds 40 to 60 kt with gusts up to 70 kt and seas 25 to 30 ft expected. For the second Gale Warning, south winds 40 to 50 kt with gusts up to 55 kt and seas 23 to 28 ft expected.  * WHERE...Cape..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d670d1288636555096cd88668148f914f859be9d.006.2",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Cape Spencer to Cape Fairweather from 15 to 85 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:51PM AKST until December 23 at 6:00AM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-22T14:51:00-09:00",
+      "expires": "2026-12-22T23:00:00-09:00",
+      "summary": "* WHAT...For the first Gale Warning, southeast winds 30 to 40 kt with gusts up to 50 kt and seas 14 to 19 ft. For the Storm Warning, southeast winds 35 to 55 kt with gusts up to 70 kt and seas 23 to 28 ft expected. For the second Gale Warning, south winds 35 to 45 kt with gusts up to 55 kt and seas 24 to 29 ft expected.  * WHERE...Cape..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d670d1288636555096cd88668148f914f859be9d.015.2",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Icy Cape to Cape Suckling from 15 to 80 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:51PM AKST until December 23 at 3:00PM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-22T14:51:00-09:00",
+      "expires": "2026-12-22T23:00:00-09:00",
+      "summary": "* WHAT...For the Gale Warning, southeast winds 30 to 40 kt with gusts up to 50 kt and seas 16 to 21 ft. For the Storm Warning, southeast winds 40 to 60 kt with gusts up to 70 kt and seas 25 to 30 ft expected.  * WHERE...Icy Cape to Cape Suckling from 15 to 80 NM.  * WHEN...For the Gale Warning, until 9 PM AKST this evening. For the Storm..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d670d1288636555096cd88668148f914f859be9d.018.2",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Cape Edgecumbe to Cape Spencer out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:51PM AKST until December 23 at 6:00AM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-22T14:51:00-09:00",
+      "expires": "2026-12-22T23:00:00-09:00",
+      "summary": "* WHAT...For the Gale Warning, southeast winds 30 to 40 kt and seas 12 to 17 ft. For the Storm Warning, southeast winds 40 to 50 kt with gusts up to 55 kt and seas 17 to 22 ft expected.  * WHERE...Cape Edgecumbe to Cape Spencer out to 15 NM.  * WHEN...For the Gale Warning, until 9 PM AKST this evening. For the Storm Warning, from 9 PM..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.2f70421e4bcae8d9e6f436ec734dc02cc52d2667.001.1",
       "event": "Severe Thunderstorm Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Blaine, OK; Caddo, OK; Canadian, OK; Comanche, OK; Custer, OK; Grady, OK; Kiowa, OK; Washita, OK",
+      "area": "Alfalfa, OK; Blaine, OK; Garfield, OK; Kingfisher, OK; Major, OK",
       "states": [
         "OK"
       ],
-      "headline": "Severe Thunderstorm Warning issued December 22 at 4:57PM CST until December 22 at 5:45PM CST by NWS Norman OK",
+      "headline": "Severe Thunderstorm Warning issued December 22 at 5:51PM CST until December 22 at 6:30PM CST by NWS Norman OK",
       "sender": "NWS Norman OK",
-      "effective": "2026-12-22T16:57:00-06:00",
-      "expires": "2026-12-22T17:45:00-06:00",
-      "summary": "SVROUN  The National Weather Service in Norman has issued a  * Severe Thunderstorm Warning for... Southwestern Canadian County in central Oklahoma... Western Grady County in central Oklahoma... Southwestern Blaine County in northwestern Oklahoma... Caddo County in southwestern Oklahoma... Northern Comanche County in southwestern..."
+      "effective": "2026-12-22T17:51:00-06:00",
+      "expires": "2026-12-22T18:30:00-06:00",
+      "summary": "SVROUN  The National Weather Service in Norman has issued a  * Severe Thunderstorm Warning for... Northwestern Kingfisher County in central Oklahoma... Southwestern Garfield County in northern Oklahoma... Southeastern Alfalfa County in northwestern Oklahoma... Northern Blaine County in northwestern Oklahoma... Major County in..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.54f91be6e2e506f106553e60fdd1bdd3f19805f8.001.1",
+      "id": "urn:oid:2.49.0.1.840.0.f75b1ec5bc6d048616416447c133a04d6b0c09f2.001.1",
       "event": "Severe Thunderstorm Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Comanche, OK; Cotton, OK; Tillman, OK; Archer, TX; Baylor, TX; Wichita, TX; Wilbarger, TX",
+      "area": "Anderson, KS",
+      "states": [
+        "KS"
+      ],
+      "headline": "Severe Thunderstorm Warning issued December 22 at 5:46PM CST until December 22 at 6:15PM CST by NWS Topeka KS",
+      "sender": "NWS Topeka KS",
+      "effective": "2026-12-22T17:46:00-06:00",
+      "expires": "2026-12-22T18:15:00-06:00",
+      "summary": "At 546 PM CST, a severe thunderstorm was located 5 miles northeast of Lone Elm, moving northeast at 40 mph.  HAZARD...Quarter size hail.  SOURCE...Radar indicated.  IMPACT...Damage to vehicles is expected.  Locations impacted include... Kincaid and Lone Elm."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.11b951da437929d1148778b4b3b7fcdcd1cbd71b.001.1",
+      "event": "Severe Thunderstorm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Linn, KS; Miami, KS; Bates, MO; Carroll, MO; Cass, MO; Chariton, MO; Henry, MO; Jackson, MO; Johnson, MO; Lafayette, MO; Pettis, MO; Ray, MO; Saline, MO",
+      "states": [
+        "KS",
+        "MO"
+      ],
+      "headline": "Severe Thunderstorm Watch issued December 22 at 5:44PM CST until December 23 at 12:00AM CST by NWS Kansas City/Pleasant Hill MO",
+      "sender": "NWS Kansas City/Pleasant Hill MO",
+      "effective": "2026-12-22T17:44:00-06:00",
+      "expires": "2026-12-23T00:00:00-06:00",
+      "summary": "THE NATIONAL WEATHER SERVICE HAS ISSUED SEVERE THUNDERSTORM WATCH 733 IN EFFECT UNTIL MIDNIGHT CST TONIGHT FOR THE FOLLOWING AREAS  IN KANSAS THIS WATCH INCLUDES 2 COUNTIES  IN EAST CENTRAL KANSAS  LINN                  MIAMI  IN MISSOURI THIS WATCH INCLUDES 11 COUNTIES  IN CENTRAL MISSOURI  PETTIS                SALINE  IN NORTH CENTRAL..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.c8a792412ef6d1288bde93234798e037d57fb282.001.1",
+      "event": "Severe Thunderstorm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Bourbon, KS; Cherokee, KS; Crawford, KS; Barton, MO; Benton, MO; Cedar, MO; Dade, MO; Jasper, MO; St. Clair, MO; Vernon, MO",
+      "states": [
+        "KS",
+        "MO"
+      ],
+      "headline": "Severe Thunderstorm Watch issued December 22 at 5:41PM CST until December 23 at 12:00AM CST by NWS Springfield MO",
+      "sender": "NWS Springfield MO",
+      "effective": "2026-12-22T17:41:00-06:00",
+      "expires": "2026-12-23T00:00:00-06:00",
+      "summary": "THE NATIONAL WEATHER SERVICE HAS ISSUED SEVERE THUNDERSTORM WATCH 733 IN EFFECT UNTIL MIDNIGHT CST TONIGHT FOR THE FOLLOWING AREAS  IN KANSAS THIS WATCH INCLUDES 3 COUNTIES  IN SOUTHEAST KANSAS  BOURBON               CHEROKEE              CRAWFORD  IN MISSOURI THIS WATCH INCLUDES 7 COUNTIES  IN CENTRAL MISSOURI  BENTON  IN SOUTHWEST..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.c3e25cd9e9a52e132b8e994a3262c2765c907ffb.001.1",
+      "event": "Severe Thunderstorm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Blaine, OK; Caddo, OK; Canadian, OK; Custer, OK; Kingfisher, OK; Washita, OK",
+      "states": [
+        "OK"
+      ],
+      "headline": "Severe Thunderstorm Warning issued December 22 at 5:40PM CST until December 22 at 6:30PM CST by NWS Norman OK",
+      "sender": "NWS Norman OK",
+      "effective": "2026-12-22T17:40:00-06:00",
+      "expires": "2026-12-22T18:30:00-06:00",
+      "summary": "SVROUN  The National Weather Service in Norman has issued a  * Severe Thunderstorm Warning for... Northern Canadian County in central Oklahoma... Southwestern Kingfisher County in central Oklahoma... Southern Blaine County in northwestern Oklahoma... Northwestern Caddo County in southwestern Oklahoma... Southeastern Custer County in..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ec3e33640c2170dfaaf980acbe5efbe1f6becfc8.001.1",
+      "event": "Severe Thunderstorm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Comanche, OK; Cotton, OK; Grady, OK; Jefferson, OK; Stephens, OK; Archer, TX; Clay, TX; Wichita, TX",
       "states": [
         "OK",
         "TX"
       ],
-      "headline": "Severe Thunderstorm Warning issued December 22 at 4:55PM CST until December 22 at 5:45PM CST by NWS Norman OK",
+      "headline": "Severe Thunderstorm Warning issued December 22 at 5:38PM CST until December 22 at 6:30PM CST by NWS Norman OK",
       "sender": "NWS Norman OK",
-      "effective": "2026-12-22T16:55:00-06:00",
-      "expires": "2026-12-22T17:45:00-06:00",
-      "summary": "SVROUN  The National Weather Service in Norman has issued a  * Severe Thunderstorm Warning for... Southwestern Comanche County in southwestern Oklahoma... Western Cotton County in southwestern Oklahoma... Tillman County in southwestern Oklahoma... Archer County in northern Texas... Eastern Baylor County in northern Texas... Wichita..."
+      "effective": "2026-12-22T17:38:00-06:00",
+      "expires": "2026-12-22T18:30:00-06:00",
+      "summary": "SVROUN  The National Weather Service in Norman has issued a  * Severe Thunderstorm Warning for... Southern Grady County in central Oklahoma... Jefferson County in southern Oklahoma... Stephens County in southern Oklahoma... Southeastern Comanche County in southwestern Oklahoma... Cotton County in southwestern Oklahoma... Archer County in..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.271757818ee5d4c918340bdde12834f4ef3e3e16.002.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Gulf of Alaska Offshore North of 57N and West of 144W",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:34PM AKST until December 23 at 5:00PM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-22T14:34:00-09:00",
+      "expires": "2026-12-23T05:15:00-09:00",
+      "summary": "Offshore waters forecast for the Gulf of Alaska West of 144W  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...E wind 15 to 25 kt becoming NE 30 to 45 kt after midnight. Seas 14 to 19 ft. Rain. .WED...W..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.cb2321dbc5ef0b9cb06e8644ff1322b3de71a8a1.003.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Gravel Point to Cape Cleare out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:34PM AKST until December 23 at 5:00PM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-22T14:34:00-09:00",
+      "expires": "2026-12-23T03:15:00-09:00",
+      "summary": "Coastal Waters Forecast for the Northern Gulf of Alaska Coast up to 100 nm out including Kodiak Island and Cook Inlet.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...E wind 30 kt. Seas 15 ft. Rain...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.cb2321dbc5ef0b9cb06e8644ff1322b3de71a8a1.009.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Central and Eastern Prince William Sound",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:34PM AKST until December 23 at 5:00PM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-22T14:34:00-09:00",
+      "expires": "2026-12-23T03:15:00-09:00",
+      "summary": "Coastal Waters Forecast for the Northern Gulf of Alaska Coast up to 100 nm out including Kodiak Island and Cook Inlet.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...E wind 25 kt. Seas 6 ft. Rain and..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.cb2321dbc5ef0b9cb06e8644ff1322b3de71a8a1.004.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Cape Suckling to Cape Cleare from 15 to 75 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:34PM AKST until December 23 at 5:00PM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-22T14:34:00-09:00",
+      "expires": "2026-12-23T03:15:00-09:00",
+      "summary": "Coastal Waters Forecast for the Northern Gulf of Alaska Coast up to 100 nm out including Kodiak Island and Cook Inlet.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...E wind 40 kt increasing to 55 kt..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.cb2321dbc5ef0b9cb06e8644ff1322b3de71a8a1.008.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Northwest Prince William Sound",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:34PM AKST until December 23 at 5:00PM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-22T14:34:00-09:00",
+      "expires": "2026-12-23T03:15:00-09:00",
+      "summary": "Coastal Waters Forecast for the Northern Gulf of Alaska Coast up to 100 nm out including Kodiak Island and Cook Inlet.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...E wind 25 kt becoming N 15 kt..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.cb2321dbc5ef0b9cb06e8644ff1322b3de71a8a1.002.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Cape Suckling to Gravel Point out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 22 at 2:34PM AKST until December 23 at 5:00PM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-22T14:34:00-09:00",
+      "expires": "2026-12-23T03:15:00-09:00",
+      "summary": "Coastal Waters Forecast for the Northern Gulf of Alaska Coast up to 100 nm out including Kodiak Island and Cook Inlet.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NE wind 45 kt. Seas 19 ft. Rain...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.2dfb645a8432ba2974dc35ebebcaa260b70102ba.001.2",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Harper; Woods; Ellis; Woodward",
+      "states": [
+        "OK"
+      ],
+      "headline": "Winter Storm Warning issued December 22 at 5:17PM CST until December 23 at 9:00AM CST by NWS Norman OK",
+      "sender": "NWS Norman OK",
+      "effective": "2026-12-22T17:17:00-06:00",
+      "expires": "2026-12-23T07:30:00-06:00",
+      "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 1 and 3 inches. Winds gusting as high as 50 mph.  * WHERE...Ellis, Harper, Woods, and Woodward Counties.  * WHEN...Until 9 AM CST Wednesday.  * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Wednesday morning commute. Gusty winds could..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d5240a32d0b993c495cd51be4b0a6c5be89d97c5.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Baker, FL; Nassau, FL; Charlton, GA",
+      "states": [
+        "FL",
+        "GA"
+      ],
+      "headline": "Flood Warning issued December 22 at 6:17PM EST until December 23 at 1:00AM EST by NWS Jacksonville FL",
+      "sender": "NWS Jacksonville FL",
+      "effective": "2026-12-22T18:17:00-05:00",
+      "expires": "2026-12-23T01:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Florida... Georgia...  St Mary's River At Macclenny affecting Nassau, Charlton and Baker Counties.  Additional information is available at https://water.weather.gov/wfo/JAX  The next statement will be issued late tonight at 100 AM EST.  * WHAT...Minor flooding is occurring and..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.78c1a2ec845e04f02908e5cce64b6ff63b59dbd0.001.1",
+      "event": "Special Marine Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Likely",
+      "area": "Coastal waters from Intracoastal City to Cameron LA out 20 NM; Coastal waters from Lower Atchafalaya River to Intracoastal City LA out 20 NM; Waters from Intrac...",
+      "states": [
+        "GM"
+      ],
+      "headline": "Special Marine Warning issued December 22 at 5:08PM CST until December 22 at 6:15PM CST by NWS Lake Charles LA",
+      "sender": "NWS Lake Charles LA",
+      "effective": "2026-12-22T17:08:00-06:00",
+      "expires": "2026-12-22T18:15:00-06:00",
+      "summary": "SMWLCH  The National Weather Service in Lake Charles has issued a  * Special Marine Warning for... Coastal waters from Intracoastal City to Cameron LA out 20 NM... Coastal waters from Lower Atchafalaya River to Intracoastal City LA out 20 NM... Coastal waters from Intracoastal City to Cameron LA from 20 to 60 NM... Coastal waters from..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.17f109ee28273f603c43002b0fa182915dd93512.001.2",
@@ -412,22 +1247,6 @@
       "summary": "* WHAT...Heavy snow and blowing snow expected. Total snow accumulations between 4 and 5 inches. Winds gusting as high as 50 mph. Visibility falling to 1/4 miles at times.  * WHERE...Beaver and Texas Counties.  * WHEN...Until 9 AM CST Wednesday.  * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.030d297c40e9ebc8a41b6c028b0edb6f87b137eb.001.1",
-      "event": "Special Marine Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Likely",
-      "area": "Coastal waters from Intracoastal City to Cameron LA out 20 NM; Waters from Intracoastal City to Cameron LA from 20 to 60 NM",
-      "states": [
-        "GM"
-      ],
-      "headline": "Special Marine Warning issued December 22 at 4:35PM CST until December 22 at 5:15PM CST by NWS Lake Charles LA",
-      "sender": "NWS Lake Charles LA",
-      "effective": "2026-12-22T16:35:00-06:00",
-      "expires": "2026-12-22T17:15:00-06:00",
-      "summary": "For the following areas... Coastal waters from Intracoastal City to Cameron LA out 20 NM... Coastal waters from Intracoastal City to Cameron LA from 20 to 60 NM...  At 435 PM CST, strong thunderstorms were located along a line from 7 NM northeast of West Cameron 248 to 10 NM southeast of East Cameron 222, or 41 NM south of Cameron,..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.f357a10690d2d91f64b672e8ae6660a0b0b84103.005.1",
       "event": "High Wind Warning",
       "severity": "Severe",
@@ -444,20 +1263,20 @@
       "summary": "* WHAT...For the High Wind Warning, west winds 30 to 40 mph with gusts up to 60 mph. For the Blowing Dust Advisory, visibility less than one mile in blowing dust.  * WHERE...Garza, Lynn, Terry, and Yoakum Counties.  * WHEN...Until 8 PM CST this evening.  * IMPACTS...Hazardous driving conditions are expected due to reduced visibility...."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.80ab4ed6f53a2b9692dff3a62e8b819d5b4f1628.001.1",
+      "id": "urn:oid:2.49.0.1.840.0.80ab4ed6f53a2b9692dff3a62e8b819d5b4f1628.005.1",
       "event": "Winter Storm Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "North St. Louis; Northern Cook/Northern Lake; Central St. Louis",
+      "area": "Douglas; Bayfield; Burnett; Washburn; Sawyer",
       "states": [
-        "MN"
+        "WI"
       ],
-      "headline": "Winter Storm Warning issued December 22 at 4:30PM CST until December 24 at 6:00PM CST by NWS Duluth MN",
+      "headline": "Winter Storm Warning issued December 22 at 4:30PM CST until December 24 at 3:00PM CST by NWS Duluth MN",
       "sender": "NWS Duluth MN",
       "effective": "2026-12-22T16:30:00-06:00",
       "expires": "2026-12-23T04:30:00-06:00",
-      "summary": "* WHAT...For the Winter Weather Advisory, snow. Additional snow accumulations up to 3 inches. For the Winter Storm Warning, heavy snow expected. Total snow accumulations between 4 and 12 inches except between 7 and 10 inches for the higher terrain of the North Shore. Winds gusting as high as 40 mph.  * WHERE...Central St. Louis, North..."
+      "summary": "* WHAT...Heavy mixed precipitation expected. Total snow accumulations between 7 and 13 inches and ice accumulations around a light glaze. Winds gusting as high as 40 mph.  * WHERE...Bayfield, Burnett, Douglas, Sawyer, and Washburn Counties.  * WHEN...From 6 AM Wednesday to 3 PM CST Thursday.  * IMPACTS...Travel could be very difficult to..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.80ab4ed6f53a2b9692dff3a62e8b819d5b4f1628.002.1",
@@ -474,22 +1293,6 @@
       "effective": "2026-12-22T16:30:00-06:00",
       "expires": "2026-12-23T04:30:00-06:00",
       "summary": "* WHAT...For the Winter Weather Advisory, snow. Additional snow accumulations up to one inch. For the Winter Storm Warning, heavy snow expected. Total snow accumulations between 4 and 7 inches. Winds gusting as high as 45 mph.  * WHERE...Carlton and South St. Louis County.  * WHEN...For the Winter Weather Advisory, until 9 PM CST this..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.80ab4ed6f53a2b9692dff3a62e8b819d5b4f1628.005.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Douglas; Bayfield; Burnett; Washburn; Sawyer",
-      "states": [
-        "WI"
-      ],
-      "headline": "Winter Storm Warning issued December 22 at 4:30PM CST until December 24 at 3:00PM CST by NWS Duluth MN",
-      "sender": "NWS Duluth MN",
-      "effective": "2026-12-22T16:30:00-06:00",
-      "expires": "2026-12-23T04:30:00-06:00",
-      "summary": "* WHAT...Heavy mixed precipitation expected. Total snow accumulations between 7 and 13 inches and ice accumulations around a light glaze. Winds gusting as high as 40 mph.  * WHERE...Bayfield, Burnett, Douglas, Sawyer, and Washburn Counties.  * WHEN...From 6 AM Wednesday to 3 PM CST Thursday.  * IMPACTS...Travel could be very difficult to..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.80ab4ed6f53a2b9692dff3a62e8b819d5b4f1628.004.1",
@@ -538,6 +1341,22 @@
       "effective": "2026-12-22T16:30:00-06:00",
       "expires": "2026-12-23T04:30:00-06:00",
       "summary": "* WHAT...Heavy mixed precipitation expected. Total snow accumulations between 6 and 9 inches and ice accumulations around a light glaze. Winds gusting as high as 55 mph.  * WHERE...Southern Cook and Southern Lake Counties.  * WHEN...From 6 AM Wednesday to 6 PM CST Thursday.  * IMPACTS...Travel could be very difficult. The hazardous..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.80ab4ed6f53a2b9692dff3a62e8b819d5b4f1628.001.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "North St. Louis; Northern Cook/Northern Lake; Central St. Louis",
+      "states": [
+        "MN"
+      ],
+      "headline": "Winter Storm Warning issued December 22 at 4:30PM CST until December 24 at 6:00PM CST by NWS Duluth MN",
+      "sender": "NWS Duluth MN",
+      "effective": "2026-12-22T16:30:00-06:00",
+      "expires": "2026-12-23T04:30:00-06:00",
+      "summary": "* WHAT...For the Winter Weather Advisory, snow. Additional snow accumulations up to 3 inches. For the Winter Storm Warning, heavy snow expected. Total snow accumulations between 4 and 12 inches except between 7 and 10 inches for the higher terrain of the North Shore. Winds gusting as high as 40 mph.  * WHERE...Central St. Louis, North..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.4965cd907c26f4a0b2d3485a06dfe5edf92a0840.001.1",
@@ -618,22 +1437,6 @@
       "effective": "2026-12-22T14:12:00-08:00",
       "expires": "2026-12-22T22:15:00-08:00",
       "summary": "* WHAT...For the Gale Warning, south winds 30 to 35 kt with gusts up to 45 kt and seas 10 to 15 feet expected. For the first Small Craft Advisory, seas 9 to 11 feet. For the second Small Craft Advisory, south winds 20 to 30 kt with gusts up to 35 kt and seas 7 to 10 feet expected. For the Storm Watch, south winds 35 to 45 kt with gusts..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.0734ffb3ac30f9a49bdd9076c947b3cb5552ffe9.001.1",
-      "event": "Special Marine Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Likely",
-      "area": "Coastal waters from Pensacola FL to Pascagoula MS out 20 NM; Waters from Pensacola FL to Pascagoula MS from 20 to 60 NM",
-      "states": [
-        "GM"
-      ],
-      "headline": "Special Marine Warning issued December 22 at 4:12PM CST until December 22 at 5:45PM CST by NWS Mobile AL",
-      "sender": "NWS Mobile AL",
-      "effective": "2026-12-22T16:12:00-06:00",
-      "expires": "2026-12-22T17:45:00-06:00",
-      "summary": "SMWMOB  The National Weather Service in Mobile has issued a  * Special Marine Warning for... Coastal waters from Pensacola FL to Pascagoula MS out 20 NM... Waters from Pensacola FL to Pascagoula MS from 20 to 60 NM...  * Until 545 PM CST.  * At 412 PM CST, a severe thunderstorm capable of producing waterspouts was located 22 NM southwest..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.deb9d45338c3802912582ffcb2373b6d3b1a3656.001.1",
@@ -733,22 +1536,6 @@
       "summary": "* WHAT...South winds 25 to 35 mph with gusts up to 65 mph possible.  * WHERE...Shasta Valley in Central Siskiyou County. This includes the communities of Yreka, Montague, Gazelle, and Weed. This covers parts of Interstate 5 through the Shasta Valley and Highway 97 west of Carrick.  * WHEN...From late Wednesday night through Thursday..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.e2ef654ca072d5f6eb71243a6a082d7465c10f24.004.1",
-      "event": "Extreme Cold Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Southwest Mountains",
-      "states": [
-        "NM"
-      ],
-      "headline": "Extreme Cold Warning issued December 22 at 2:04PM MST until December 24 at 8:00AM MST by NWS Albuquerque NM",
-      "sender": "NWS Albuquerque NM",
-      "effective": "2026-12-22T14:04:00-07:00",
-      "expires": "2026-12-23T02:15:00-07:00",
-      "summary": "* WHAT...Dangerously cold wind chills as low as 10 below expected.  * WHERE...Southwest Mountains.  * WHEN...Until 8 AM MST Thursday.  * IMPACTS...The cold wind chills as low as 10 below zero could result in hypothermia if precautions are not taken."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.e2ef654ca072d5f6eb71243a6a082d7465c10f24.005.1",
       "event": "Extreme Cold Warning",
       "severity": "Severe",
@@ -763,6 +1550,22 @@
       "effective": "2026-12-22T14:04:00-07:00",
       "expires": "2026-12-23T02:15:00-07:00",
       "summary": "* WHAT...Dangerously cold wind chills as low as 13 below expected.  * WHERE...Glorieta Mesa Including Glorieta Pass.  * WHEN...From 5 PM Wednesday to 8 AM MST Thursday.  * IMPACTS...The very cold wind chills as low as 15 below zero could result in hypothermia if precautions are not taken."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.e2ef654ca072d5f6eb71243a6a082d7465c10f24.004.1",
+      "event": "Extreme Cold Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Southwest Mountains",
+      "states": [
+        "NM"
+      ],
+      "headline": "Extreme Cold Warning issued December 22 at 2:04PM MST until December 24 at 8:00AM MST by NWS Albuquerque NM",
+      "sender": "NWS Albuquerque NM",
+      "effective": "2026-12-22T14:04:00-07:00",
+      "expires": "2026-12-23T02:15:00-07:00",
+      "summary": "* WHAT...Dangerously cold wind chills as low as 10 below expected.  * WHERE...Southwest Mountains.  * WHEN...Until 8 AM MST Thursday.  * IMPACTS...The cold wind chills as low as 10 below zero could result in hypothermia if precautions are not taken."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.323010493f2c44d4ae9ae1700fa9c1bc4c7b55d8.002.2",
@@ -797,22 +1600,6 @@
       "summary": "* WHAT...For the Small Craft Advisory, seas 8 to 11 ft at 11 seconds and southwest winds 5 kt or less. For the Gale Warning, seas 10 to 15 ft at 17 seconds and south winds 25 to 35 kt with gusts up to 45 kt expected. For the Storm Watch, seas 19 to 24 ft at 15 seconds and south winds 30 to 40 kt with gusts up to 50 kt possible.  *..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.f7ee9c87fc89b8a192b80309b1ebd4c623dd1e45.003.4",
-      "event": "Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm; Waters from Cape Foulweather...",
-      "states": [
-        "PZ"
-      ],
-      "headline": "Storm Watch issued December 22 at 12:48PM PST until December 24 at 10:00AM PST by NWS Portland OR",
-      "sender": "NWS Portland OR",
-      "effective": "2026-12-22T12:48:00-08:00",
-      "expires": "2026-12-23T05:00:00-08:00",
-      "summary": "* WHAT...For the Small Craft Advisory, seas 9 to 11 ft at 11 seconds and southwest winds 5 to 10 kt. For the Gale Warning, seas 9 to 14 ft at 12 seconds and south winds 25 to 35 kt with gusts up to 45 kt expected. For the Storm Watch, seas 21 to 26 ft at 15 seconds and south winds 35 to 45 kt with gusts up to 55 kt possible.  *..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.f7ee9c87fc89b8a192b80309b1ebd4c623dd1e45.001.4",
       "event": "Storm Watch",
       "severity": "Severe",
@@ -827,6 +1614,22 @@
       "effective": "2026-12-22T12:48:00-08:00",
       "expires": "2026-12-23T05:00:00-08:00",
       "summary": "* WHAT...For the Small Craft Advisory, Rough bar conditions expected. For the Gale Warning, seas 10 to 14 ft at 15 seconds and south winds 25 to 35 kt with gusts up to 40 kt expected. For the Storm Watch, seas 17 to 22 ft at 15 seconds and south winds 35 to 40 kt with gusts up to 50 kt possible.  * WHERE...In the Main Channel of the..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.f7ee9c87fc89b8a192b80309b1ebd4c623dd1e45.003.4",
+      "event": "Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm; Waters from Cape Foulweather...",
+      "states": [
+        "PZ"
+      ],
+      "headline": "Storm Watch issued December 22 at 12:48PM PST until December 24 at 10:00AM PST by NWS Portland OR",
+      "sender": "NWS Portland OR",
+      "effective": "2026-12-22T12:48:00-08:00",
+      "expires": "2026-12-23T05:00:00-08:00",
+      "summary": "* WHAT...For the Small Craft Advisory, seas 9 to 11 ft at 11 seconds and southwest winds 5 to 10 kt. For the Gale Warning, seas 9 to 14 ft at 12 seconds and south winds 25 to 35 kt with gusts up to 45 kt expected. For the Storm Watch, seas 21 to 26 ft at 15 seconds and south winds 35 to 45 kt with gusts up to 55 kt possible.  *..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.35546d403a98817e639dc66d16260446efeb68a7.002.1",
@@ -877,22 +1680,6 @@
       "summary": "...AN APPROACHING ATMOSPHERIC RIVER WILL BRING SNOW TO THE PANHANDLE...  .An approaching atmospheric river will bring moisture to the panhandle for the middle part of the week. The snow looks to start out light Tuesday before increasing into Tuesday evening and Wednesday. Accumulating snow could potentially persist through Wednesday..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.84019d6fa89d63ce44cd4c21836a35997801801a.001.2",
-      "event": "High Wind Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Borden; Scurry; Howard; Mitchell",
-      "states": [
-        "TX"
-      ],
-      "headline": "High Wind Warning issued December 22 at 2:32PM CST until December 22 at 8:00PM CST by NWS Midland/Odessa TX",
-      "sender": "NWS Midland/Odessa TX",
-      "effective": "2026-12-22T14:32:00-06:00",
-      "expires": "2026-12-22T20:00:00-06:00",
-      "summary": "* WHAT...For the High Wind Warning, southwest winds 30 to 40 mph with gusts up to 60 mph. For the Blowing Dust Advisory, visibility between one-quarter and one mile in blowing dust.  * WHERE...Western low rolling plains, Borden, and Howard.  * WHEN...Until 8 PM CST this evening.  * IMPACTS...Hazardous driving conditions due to reduced..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.84019d6fa89d63ce44cd4c21836a35997801801a.002.1",
       "event": "High Wind Warning",
       "severity": "Severe",
@@ -908,6 +1695,22 @@
       "effective": "2026-12-22T14:32:00-06:00",
       "expires": "2026-12-22T22:45:00-06:00",
       "summary": "* WHAT...For the High Wind Warning, west winds 35 to 55 mph with gusts up to 75 mph. For the Blowing Dust Advisory, visibility between one-quarter and one mile in blowing dust.  * WHERE...Guadalupe Mountains of west Texas and Southeast New Mexico.  * WHEN...For the High Wind Warning, until 9 AM MST /10 AM CST/ Wednesday. For the Blowing..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.84019d6fa89d63ce44cd4c21836a35997801801a.004.1",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Gaines; Dawson; Andrews; Martin; Loving; Winkler; Ector; Midland; Ward; Crane; Upton",
+      "states": [
+        "TX"
+      ],
+      "headline": "High Wind Warning issued December 22 at 2:32PM CST until December 22 at 8:00PM CST by NWS Midland/Odessa TX",
+      "sender": "NWS Midland/Odessa TX",
+      "effective": "2026-12-22T14:32:00-06:00",
+      "expires": "2026-12-22T20:00:00-06:00",
+      "summary": "* WHAT...For the High Wind Warning, west winds 30 to 40 mph with gusts up to 60 mph. For the Blowing Dust Advisory, visibility between one-quarter and one mile in blowing dust.  * WHERE...A portion of western Texas.  * WHEN...Until 8 PM CST this evening.  * IMPACTS...Hazardous driving conditions due to reduced visibility. In addition to..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.84019d6fa89d63ce44cd4c21836a35997801801a.003.1",
@@ -927,6 +1730,22 @@
       "summary": "* WHAT...For the High Wind Warning, west winds 30 to 40 mph with gusts up to 60 mph. For the Blowing Dust Advisory, visibility between one-quarter and one mile in blowing dust.  * WHERE...Portions of southeast New Mexico and southwest and western Texas.  * WHEN...For the High Wind Warning, until midnight MST /1 AM CST/ tonight. For the..."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.84019d6fa89d63ce44cd4c21836a35997801801a.001.2",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Borden; Scurry; Howard; Mitchell",
+      "states": [
+        "TX"
+      ],
+      "headline": "High Wind Warning issued December 22 at 2:32PM CST until December 22 at 8:00PM CST by NWS Midland/Odessa TX",
+      "sender": "NWS Midland/Odessa TX",
+      "effective": "2026-12-22T14:32:00-06:00",
+      "expires": "2026-12-22T20:00:00-06:00",
+      "summary": "* WHAT...For the High Wind Warning, southwest winds 30 to 40 mph with gusts up to 60 mph. For the Blowing Dust Advisory, visibility between one-quarter and one mile in blowing dust.  * WHERE...Western low rolling plains, Borden, and Howard.  * WHEN...Until 8 PM CST this evening.  * IMPACTS...Hazardous driving conditions due to reduced..."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.84019d6fa89d63ce44cd4c21836a35997801801a.005.1",
       "event": "High Wind Warning",
       "severity": "Severe",
@@ -943,20 +1762,20 @@
       "summary": "* WHAT...West winds 30 to 40 mph with gusts up to 60 mph.  * WHERE...Chisos Basin.  * WHEN...Until 1 AM CST Wednesday.  * IMPACTS...Blowing dust can reduce visibility suddenly to zero, especially in areas where bare fields exist. Damaging winds may topple a few trees and possibly knock out some power lines. Damage to weaker structures is..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.84019d6fa89d63ce44cd4c21836a35997801801a.004.1",
-      "event": "High Wind Warning",
+      "id": "urn:oid:2.49.0.1.840.0.7e177e38707b812ce73c3560a7fc270c76b674f7.002.1",
+      "event": "Flood Watch",
       "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Gaines; Dawson; Andrews; Martin; Loving; Winkler; Ector; Midland; Ward; Crane; Upton",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Avery; Alexander; Yancey; Mitchell; Catawba; Caldwell Mountains; Greater Caldwell; Burke Mountains; Greater Burke; McDowell Mountains; Eastern McDowell",
       "states": [
-        "TX"
+        "NC"
       ],
-      "headline": "High Wind Warning issued December 22 at 2:32PM CST until December 22 at 8:00PM CST by NWS Midland/Odessa TX",
-      "sender": "NWS Midland/Odessa TX",
-      "effective": "2026-12-22T14:32:00-06:00",
-      "expires": "2026-12-22T20:00:00-06:00",
-      "summary": "* WHAT...For the High Wind Warning, west winds 30 to 40 mph with gusts up to 60 mph. For the Blowing Dust Advisory, visibility between one-quarter and one mile in blowing dust.  * WHERE...A portion of western Texas.  * WHEN...Until 8 PM CST this evening.  * IMPACTS...Hazardous driving conditions due to reduced visibility. In addition to..."
+      "headline": "Flood Watch issued December 22 at 3:32PM EST until December 24 at 1:00PM EST by NWS Greenville-Spartanburg SC",
+      "sender": "NWS Greenville-Spartanburg SC",
+      "effective": "2026-12-22T15:32:00-05:00",
+      "expires": "2026-12-23T01:15:00-05:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...In western North Carolina, the following counties. Alexander, Avery, Burke, Caldwell, Catawba, McDowell, Mitchell and Yancey.  * WHEN...From Wednesday morning through Thursday afternoon.  * IMPACTS...Excessive runoff may result in flooding of rivers,..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.7e177e38707b812ce73c3560a7fc270c76b674f7.001.1",
@@ -977,36 +1796,21 @@
       "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...Portions of northeast Georgia, including the following areas, Franklin, Habersham, Rabun and Stephens, western North Carolina, including the following areas, Buncombe, Eastern Polk, Greater Rutherford, Haywood, Henderson, Macon, Northern Jackson, Polk..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.7e177e38707b812ce73c3560a7fc270c76b674f7.002.1",
-      "event": "Flood Watch",
+      "id": "urn:oid:2.49.0.1.840.0.1ad2375cd7a48ee0d2d61567dea6c84067fd1d11.006.1",
+      "event": "Winter Storm Watch",
       "severity": "Severe",
       "urgency": "Future",
       "certainty": "Possible",
-      "area": "Avery; Alexander; Yancey; Mitchell; Catawba; Caldwell Mountains; Greater Caldwell; Burke Mountains; Greater Burke; McDowell Mountains; Eastern McDowell",
+      "area": "Northern Panhandle; Northeast Mountains",
       "states": [
-        "NC"
-      ],
-      "headline": "Flood Watch issued December 22 at 3:32PM EST until December 24 at 1:00PM EST by NWS Greenville-Spartanburg SC",
-      "sender": "NWS Greenville-Spartanburg SC",
-      "effective": "2026-12-22T15:32:00-05:00",
-      "expires": "2026-12-23T01:15:00-05:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...In western North Carolina, the following counties. Alexander, Avery, Burke, Caldwell, Catawba, McDowell, Mitchell and Yancey.  * WHEN...From Wednesday morning through Thursday afternoon.  * IMPACTS...Excessive runoff may result in flooding of rivers,..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2395543b460f08cc9e52373839e112630b2c8493.001.1",
-      "event": "Coastal Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Grays Harbor County Coast",
-      "states": [
+        "ID",
         "WA"
       ],
-      "headline": "Coastal Flood Warning issued December 22 at 12:28PM PST until December 23 at 2:00PM PST by NWS Seattle WA",
-      "sender": "NWS Seattle WA",
+      "headline": "Winter Storm Watch issued December 22 at 12:28PM PST until December 25 at 4:00AM PST by NWS Spokane WA",
+      "sender": "NWS Spokane WA",
       "effective": "2026-12-22T12:28:00-08:00",
-      "expires": "2026-12-22T23:00:00-08:00",
-      "summary": "* WHAT...For the Coastal Flood Advisory, minor coastal flooding. Inundation of around 2 feet above ground level is possible along shorelines and low-lying coastal areas. For the Coastal Flood Warning, significant coastal flooding expected. Inundation of around 2.5 feet above ground level is possible along shorelines and low- lying..."
+      "expires": "2026-12-23T01:30:00-08:00",
+      "summary": "* WHAT...Heavy snow possible. Total snow accumulations between 4 and 8 inches in the valleys.  6 to 12 inches in the mountains.  * WHERE...Springdale-Hunters Road, Newport, Ione, Sandpoint, Colville, Athol, Schweitzer Mountain Road, Flowery Trail Road, Kettle Falls, Metaline Falls, Clark Fork, Orin-Rice Road, Priest River, Metaline,..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.1ad2375cd7a48ee0d2d61567dea6c84067fd1d11.005.1",
@@ -1025,37 +1829,20 @@
       "summary": "* WHAT...Heavy snow possible. Total snow accumulations between 10 and 15 inches in the mountains.  6 to 9 inches in the valleys. Ridgetop winds could gust as high as 35 mph.  * WHERE...Holden Village, Stehekin, and Stevens Pass.  * WHEN...From Wednesday afternoon through Friday afternoon.  * IMPACTS...Travel could be very difficult to..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.1ad2375cd7a48ee0d2d61567dea6c84067fd1d11.006.1",
-      "event": "Winter Storm Watch",
+      "id": "urn:oid:2.49.0.1.840.0.2395543b460f08cc9e52373839e112630b2c8493.001.1",
+      "event": "Coastal Flood Warning",
       "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Northern Panhandle; Northeast Mountains",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Grays Harbor County Coast",
       "states": [
-        "ID",
         "WA"
       ],
-      "headline": "Winter Storm Watch issued December 22 at 12:28PM PST until December 25 at 4:00AM PST by NWS Spokane WA",
-      "sender": "NWS Spokane WA",
+      "headline": "Coastal Flood Warning issued December 22 at 12:28PM PST until December 23 at 2:00PM PST by NWS Seattle WA",
+      "sender": "NWS Seattle WA",
       "effective": "2026-12-22T12:28:00-08:00",
-      "expires": "2026-12-23T01:30:00-08:00",
-      "summary": "* WHAT...Heavy snow possible. Total snow accumulations between 4 and 8 inches in the valleys.  6 to 12 inches in the mountains.  * WHERE...Springdale-Hunters Road, Newport, Ione, Sandpoint, Colville, Athol, Schweitzer Mountain Road, Flowery Trail Road, Kettle Falls, Metaline Falls, Clark Fork, Orin-Rice Road, Priest River, Metaline,..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.ea6a6935c7a38508ccf27c8fc06cf9500a5219e2.001.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Past",
-      "certainty": "Observed",
-      "area": "Worth; Cerro Gordo; Wright; Franklin; Hamilton; Hardin; Boone; Story",
-      "states": [
-        "IA"
-      ],
-      "headline": "The Winter Storm Warning has been replaced. Please see the latest information from NWS Des Moines IA on this developing situation.",
-      "sender": "NWS Des Moines IA",
-      "effective": "2026-12-22T14:25:00-06:00",
-      "expires": "2026-12-22T14:41:06-06:00",
-      "summary": "The Winter Storm Warning has been replaced. Please see the latest information from NWS Des Moines IA on this developing situation."
+      "expires": "2026-12-22T23:00:00-08:00",
+      "summary": "* WHAT...For the Coastal Flood Advisory, minor coastal flooding. Inundation of around 2 feet above ground level is possible along shorelines and low-lying coastal areas. For the Coastal Flood Warning, significant coastal flooding expected. Inundation of around 2.5 feet above ground level is possible along shorelines and low- lying..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.ea6a6935c7a38508ccf27c8fc06cf9500a5219e2.004.2",
@@ -1074,20 +1861,20 @@
       "summary": "* WHAT...Snow and with a light glaze of ice. Total snow accumulations between 2 and 5 inches and ice accumulations around a light glaze. Winds gusting as high as 35 mph.  * WHERE...Tama and Black Hawk Counties.  * WHEN...From midnight tonight to 6 AM CST Thursday.  * IMPACTS...Travel could be very difficult. The hazardous conditions will..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.ea6a6935c7a38508ccf27c8fc06cf9500a5219e2.003.1",
+      "id": "urn:oid:2.49.0.1.840.0.ea6a6935c7a38508ccf27c8fc06cf9500a5219e2.001.1",
       "event": "Winter Storm Warning",
       "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Audubon; Guthrie; Cass; Adair; Adams; Taylor",
+      "urgency": "Past",
+      "certainty": "Observed",
+      "area": "Worth; Cerro Gordo; Wright; Franklin; Hamilton; Hardin; Boone; Story",
       "states": [
         "IA"
       ],
-      "headline": "Winter Storm Warning issued December 22 at 2:25PM CST until December 24 at 6:00AM CST by NWS Des Moines IA",
+      "headline": "The Winter Storm Warning has been replaced. Please see the latest information from NWS Des Moines IA on this developing situation.",
       "sender": "NWS Des Moines IA",
       "effective": "2026-12-22T14:25:00-06:00",
-      "expires": "2026-12-23T02:00:00-06:00",
-      "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 4 and 8 inches. Winds gusting as high as 35 mph.  * WHERE...Portions of southwest and west central Iowa.  * WHEN...From 9 PM this evening to 6 AM CST Thursday.  * IMPACTS...Travel could be very difficult. Areas of blowing snow could significantly reduce visibility. The..."
+      "expires": "2026-12-22T14:41:06-06:00",
+      "summary": "The Winter Storm Warning has been replaced. Please see the latest information from NWS Des Moines IA on this developing situation."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.ea6a6935c7a38508ccf27c8fc06cf9500a5219e2.005.1",
@@ -1104,6 +1891,22 @@
       "effective": "2026-12-22T14:25:00-06:00",
       "expires": "2026-12-23T02:00:00-06:00",
       "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 4 and 8 inches with localized totals up to 10 inches near the I-35 corridor. Winds gusting as high as 35 mph.  * WHERE...Portions of central, northern, and south central Iowa.  * WHEN...From midnight tonight to 6 AM CST Thursday.  * IMPACTS...Travel could be very difficult...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ea6a6935c7a38508ccf27c8fc06cf9500a5219e2.003.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Audubon; Guthrie; Cass; Adair; Adams; Taylor",
+      "states": [
+        "IA"
+      ],
+      "headline": "Winter Storm Warning issued December 22 at 2:25PM CST until December 24 at 6:00AM CST by NWS Des Moines IA",
+      "sender": "NWS Des Moines IA",
+      "effective": "2026-12-22T14:25:00-06:00",
+      "expires": "2026-12-23T02:00:00-06:00",
+      "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 4 and 8 inches. Winds gusting as high as 35 mph.  * WHERE...Portions of southwest and west central Iowa.  * WHEN...From 9 PM this evening to 6 AM CST Thursday.  * IMPACTS...Travel could be very difficult. Areas of blowing snow could significantly reduce visibility. The..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.f70e8e97e1691b4a950a35950d246c1d986fd33f.005.1",
@@ -1248,813 +2051,6 @@
       "effective": "2026-12-22T11:57:00-08:00",
       "expires": "2026-12-22T22:00:00-08:00",
       "summary": "* WHAT...Heavy snow possible for elevations above 2000 feet. Total snow accumulations of 4 to 8 inches along highway passes on 299 and 36. Up to 14 inches at Scott Mountain Pass on highway 3. 2 to 4 inches as low as valley bottom around Weaverville.  * WHERE...Trinity County.  * WHEN...From late Wednesday night through late Thursday..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.056be2566e31360875ee9f0e55b899aa10ca50d2.002.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Russell; Lincoln; Barton; Ellsworth; Saline; Rice; McPherson",
-      "states": [
-        "KS"
-      ],
-      "headline": "Winter Storm Warning issued December 22 at 1:30PM CST until December 23 at 12:00PM CST by NWS Wichita KS",
-      "sender": "NWS Wichita KS",
-      "effective": "2026-12-22T13:30:00-06:00",
-      "expires": "2026-12-23T03:30:00-06:00",
-      "summary": "* WHAT...Heavy snow and blowing snow expected. Total snow accumulations between 4 and 6 inches with locally higher amounts possible. Winds gusting as high as 50 mph.  * WHERE...A portion of central Kansas.  * WHEN...From 6 PM this evening to noon CST Wednesday.  * IMPACTS...Travel could be very difficult. Widespread blowing snow could..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.056be2566e31360875ee9f0e55b899aa10ca50d2.001.2",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Reno",
-      "states": [
-        "KS"
-      ],
-      "headline": "Winter Storm Warning issued December 22 at 1:30PM CST until December 23 at 12:00PM CST by NWS Wichita KS",
-      "sender": "NWS Wichita KS",
-      "effective": "2026-12-22T13:30:00-06:00",
-      "expires": "2026-12-23T03:30:00-06:00",
-      "summary": "* WHAT...Heavy snow and blowing snow expected. Total snow accumulations between 4 and 6 inches with locally higher amounts possible. Winds gusting as high as 50 mph.  * WHERE...Reno County.  * WHEN...From 9 PM this evening to noon CST Wednesday.  * IMPACTS...Plan on slippery road conditions. Widespread blowing snow could significantly..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.900ba6382152d8f56c13d53d47c949e4a6471daa.001.1",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Western Pima County Including Ajo/Organ Pipe Cactus National Monument; Tohono O'odham Nation including Sells; Tucson Metro Area including Tucson/Green Valley/Ma...",
-      "states": [
-        "AZ"
-      ],
-      "headline": "Freeze Warning issued December 22 at 12:28PM MST until December 25 at 9:00AM MST by NWS Tucson AZ",
-      "sender": "NWS Tucson AZ",
-      "effective": "2026-12-22T12:28:00-07:00",
-      "expires": "2026-12-23T05:00:00-07:00",
-      "summary": "* WHAT...Hard freeze conditions with morning low temperatures as low as 20 to 28 degrees. Upper teens possible along washes and usual cold spots Thursday morning.  * WHERE...South Central Pinal County, Southeast Pinal County, Tohono O'odham Nation, Tucson Metro Area, and Western Pima County.  * WHEN...From 11 PM this evening to 9 AM MST..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.900ba6382152d8f56c13d53d47c949e4a6471daa.002.1",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Upper Santa Cruz River and Altar Valleys including Nogales; Upper San Pedro River Valley including Sierra Vista/Benson; Eastern Cochise County Below 5000 Feet i...",
-      "states": [
-        "AZ"
-      ],
-      "headline": "Freeze Warning issued December 22 at 12:28PM MST until December 25 at 9:00AM MST by NWS Tucson AZ",
-      "sender": "NWS Tucson AZ",
-      "effective": "2026-12-22T12:28:00-07:00",
-      "expires": "2026-12-23T05:00:00-07:00",
-      "summary": "* WHAT...Hard freeze conditions with morning low temperatures as low as 12 to 20 degrees.  * WHERE...Eastern Cochise County below 5000 feet, Upper Gila River Valley, Upper San Pedro River Valley, and Upper Santa Cruz River Valley/Altar Valley.  * WHEN...From 11 PM this evening to 9 AM MST Friday.  * IMPACTS...Frost and freeze conditions..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.b5b2da369f6e867fd589c324e7d1eb296cf8f45d.001.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Potter; Cameron; Northern Clinton; Northern Centre; Southern Centre; Blair; Huntingdon; Mifflin; Juniata; Bedford; Fulton; Franklin; Tioga; Northern Lycoming; S...",
-      "states": [
-        "PA"
-      ],
-      "headline": "Flood Watch issued December 22 at 2:25PM EST until December 25 at 1:00AM EST by NWS State College PA",
-      "sender": "NWS State College PA",
-      "effective": "2026-12-22T14:25:00-05:00",
-      "expires": "2026-12-23T05:15:00-05:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of central Pennsylvania, including the following areas, Adams, Bedford, Blair, Cameron, Columbia, Cumberland, Dauphin, Franklin, Fulton, Huntingdon, Juniata, Lancaster, Lebanon, Mifflin, Montour, Northern Centre, Northern Clinton, Northern..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.820f7cd64a60af1a336e7ec3462aef941db32f13.001.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Nelson; Albemarle; Greene; Madison; Rappahannock; Northern Virginia Blue Ridge; Central Virginia Blue Ridge",
-      "states": [
-        "VA"
-      ],
-      "headline": "Flood Watch issued December 22 at 2:23PM EST until December 24 at 1:00PM EST by NWS Baltimore MD/Washington DC",
-      "sender": "NWS Baltimore MD/Washington DC",
-      "effective": "2026-12-22T14:23:00-05:00",
-      "expires": "2026-12-22T22:30:00-05:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...Portions of central and northwest Virginia, including the following areas, in central Virginia, Albemarle, Central Virginia Blue Ridge, Greene and Nelson. In northwest Virginia, Madison, Northern Virginia Blue Ridge and Rappahannock.  * WHEN...From..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.66573358bcb0f7dfca98bc202af7bae42837c12f.002.1",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Cascades of Whatcom and Skagit Counties; Cascades of Snohomish and Northern King Counties; Cascades of Southern King County; Cascades of Pierce and Lewis Counti...",
-      "states": [
-        "WA"
-      ],
-      "headline": "Winter Storm Watch issued December 22 at 11:21AM PST until December 25 at 4:00PM PST by NWS Seattle WA",
-      "sender": "NWS Seattle WA",
-      "effective": "2026-12-22T11:21:00-08:00",
-      "expires": "2026-12-23T04:00:00-08:00",
-      "summary": "* WHAT...Heavy snow. Total snow accumulations 12 to 16 inches possible. Winds could gust as high as 45 mph.  * WHERE...Cascades of Snohomish and Northern King Counties, Cascades of Whatcom and Skagit Counties, Cascades of Pierce and Lewis Counties, and Cascades of Southern King County.  * WHEN...From Wednesday afternoon through Friday..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.66573358bcb0f7dfca98bc202af7bae42837c12f.001.1",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Olympics",
-      "states": [
-        "WA"
-      ],
-      "headline": "Winter Storm Watch issued December 22 at 11:21AM PST until December 25 at 10:00AM PST by NWS Seattle WA",
-      "sender": "NWS Seattle WA",
-      "effective": "2026-12-22T11:21:00-08:00",
-      "expires": "2026-12-23T04:00:00-08:00",
-      "summary": "* WHAT...Heavy snow. Total snow accumulations of 12 to 15 inches possible. Winds could gust as high as 50 mph.  * WHERE...Olympics.  * WHEN...From Wednesday morning through Friday morning.  * IMPACTS...Travel could be very difficult. Gusty winds could bring down tree branches.  * ADDITIONAL DETAILS...Higher accumulations between 20-24..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.ac057914f014a8afc696110a076702f00ab65466.001.1",
-      "event": "Extreme Cold Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Apple and Lucerne Valleys",
-      "states": [
-        "CA"
-      ],
-      "headline": "Extreme Cold Warning issued December 22 at 11:18AM PST until December 23 at 9:00AM PST by NWS San Diego CA",
-      "sender": "NWS San Diego CA",
-      "effective": "2026-12-22T11:18:00-08:00",
-      "expires": "2026-12-22T22:30:00-08:00",
-      "summary": "* WHAT...Cold temperatures of 20 to 24 degrees expected.  * WHERE...Apple and Lucerne Valleys.  * WHEN...From 11 PM this evening to 9 AM PST Wednesday.  * IMPACTS...Take action to protect pipes, plants, and outdoor pets. Wear proper clothing if outside.  * ADDITIONAL DETAILS...Cold conditions expected again Wednesday night into Thursday..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.422a333e66a0e6256e101544e2ac218624f7cd2b.001.2",
-      "event": "Coastal Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Northern Coastal Humboldt",
-      "states": [
-        "CA"
-      ],
-      "headline": "Coastal Flood Warning issued December 22 at 11:18AM PST until December 23 at 12:00PM PST by NWS Eureka CA",
-      "sender": "NWS Eureka CA",
-      "effective": "2026-12-22T11:18:00-08:00",
-      "expires": "2026-12-23T12:00:00-08:00",
-      "summary": "* WHAT...For the Coastal Flood Warning, high astronomical tides will cause moderate flooding in low lying areas around Humboldt Bay. Up to one foot of saltwater inundation above ground level is possible near shorelines and tidal waterways. Between 9.4 and 9.6 feet MLLW at the North Spit tide gauge is predicted.  * WHERE...Northern..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.c54102e61467fa976730a67e6b9872bd1ecc290a.001.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Western Norfolk; Southeast Middlesex; Suffolk; Eastern Norfolk; Northern Bristol; Western Plymouth; Eastern Plymouth; Southern Bristol; Southern Plymouth; Barns...",
-      "states": [
-        "MA",
-        "RI"
-      ],
-      "headline": "Flood Watch issued December 22 at 2:18PM EST until December 25 at 10:00AM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-22T14:18:00-05:00",
-      "expires": "2026-12-23T07:00:00-05:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...Portions of Massachusetts, including the following areas, Barnstable MA, Dukes MA, Eastern Norfolk MA, Eastern Plymouth MA, Nantucket MA, Northern Bristol MA, Southeast Middlesex MA, Southern Bristol MA, Southern Plymouth MA, Suffolk MA, Western Norfolk..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.c54102e61467fa976730a67e6b9872bd1ecc290a.002.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Hartford; Tolland; Windham; Western Franklin; Eastern Franklin; Northern Worcester; Central Middlesex County; Western Essex; Eastern Essex; Western Hampshire; W...",
-      "states": [
-        "CT",
-        "MA"
-      ],
-      "headline": "Flood Watch issued December 22 at 2:18PM EST until December 25 at 10:00AM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-22T14:18:00-05:00",
-      "expires": "2026-12-23T07:00:00-05:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...Portions of northern Connecticut, including the following areas, Hartford CT, Tolland CT and Windham CT and Massachusetts, including the following areas, Central Middlesex MA, Eastern Essex MA, Eastern Franklin MA, Eastern Hampden MA, Eastern Hampshire..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2afaaff9275662c3722d27bb9b6c84d585f53586.006.1",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Ernestine",
-      "states": [
-        "AK"
-      ],
-      "headline": "Winter Storm Watch issued December 22 at 10:16AM AKST until December 24 at 3:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-22T10:16:00-09:00",
-      "expires": "2026-12-22T15:15:00-09:00",
-      "summary": "* WHAT...Heavy snow and blowing snow possible. Total snow accumulations between 8 and 16 inches possible. Winds could gust as high as 35 mph. Visibility as low as one half mile.  * WHERE...Ernestine.  * WHEN...From late tonight through late Wednesday night.  * IMPACTS...Travel could be very difficult.  * ADDITIONAL DETAILS...A strong..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2afaaff9275662c3722d27bb9b6c84d585f53586.005.1",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Thompson Pass",
-      "states": [
-        "AK"
-      ],
-      "headline": "Winter Storm Watch issued December 22 at 10:16AM AKST until December 24 at 3:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-22T10:16:00-09:00",
-      "expires": "2026-12-22T15:15:00-09:00",
-      "summary": "* WHAT...Blizzard conditions possible. Total snow accumulations between 10 and 16 inches possible. Winds could gust as high as 60 mph. Visibility as low as one quarter mile.  * WHERE...Thompson Pass.  * WHEN...From late tonight through late Wednesday night.  * IMPACTS...Travel could be very difficult. Areas of blowing snow could..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.1dc43f3be37031a4ba0d0cd6d8dfd9175c3b3971.001.1",
-      "event": "High Wind Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Clatsop County Coast; Tillamook County Coast; Central Coast of Oregon; South Washington Coast",
-      "states": [
-        "OR",
-        "WA"
-      ],
-      "headline": "High Wind Watch issued December 22 at 11:12AM PST until December 24 at 4:00PM PST by NWS Portland OR",
-      "sender": "NWS Portland OR",
-      "effective": "2026-12-22T11:12:00-08:00",
-      "expires": "2026-12-23T02:00:00-08:00",
-      "summary": "* WHAT...South winds 20 to 40 mph with gusts up to 60 mph possible.  * WHERE...In Oregon, Clatsop County Coast, Tillamook County Coast, and Central Coast of Oregon. In Washington, South Washington Coast.  * WHEN...From Wednesday afternoon through Thursday afternoon.  * IMPACTS...Damaging winds could blow down trees and power lines...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.880f0368225aa1201f3fb9bd43110d05423721a6.001.1",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Central La Paz",
-      "states": [
-        "AZ"
-      ],
-      "headline": "Freeze Warning issued December 22 at 12:10PM MST until December 23 at 9:00AM MST by NWS Phoenix AZ",
-      "sender": "NWS Phoenix AZ",
-      "effective": "2026-12-22T12:10:00-07:00",
-      "expires": "2026-12-23T09:00:00-07:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 25 expected.  * WHERE...Central La Paz County.  * WHEN...For the first Freeze Warning, from midnight tonight to 9 AM MST Wednesday. For the second Freeze Warning, from midnight Wednesday Night to 9 AM MST Thursday. For the third Freeze Warning, from midnight Thursday Night to 9 AM MST Friday. ..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.880f0368225aa1201f3fb9bd43110d05423721a6.004.1",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Rio Verde/Salt River; Apache Junction/Gold Canyon",
-      "states": [
-        "AZ"
-      ],
-      "headline": "Freeze Warning issued December 22 at 12:10PM MST until December 23 at 9:00AM MST by NWS Phoenix AZ",
-      "sender": "NWS Phoenix AZ",
-      "effective": "2026-12-22T12:10:00-07:00",
-      "expires": "2026-12-23T09:00:00-07:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 26 expected.  * WHERE...Apache Junction/Gold Canyon and Rio Verde/Salt River.  * WHEN...For the first Freeze Warning, from midnight tonight to 9 AM MST Wednesday. For the second Freeze Warning, from midnight Wednesday Night to 9 AM MST Thursday.  * IMPACTS...Hard freeze conditions will kill..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.880f0368225aa1201f3fb9bd43110d05423721a6.008.1",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "San Carlos; Globe/Miami",
-      "states": [
-        "AZ"
-      ],
-      "headline": "Freeze Warning issued December 22 at 12:10PM MST until December 23 at 9:00AM MST by NWS Phoenix AZ",
-      "sender": "NWS Phoenix AZ",
-      "effective": "2026-12-22T12:10:00-07:00",
-      "expires": "2026-12-23T09:00:00-07:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 22 expected.  * WHERE...Globe/Miami and San Carlos.  * WHEN...From midnight tonight to 9 AM MST Wednesday.  * IMPACTS...Hard freeze conditions will kill sensitive plants and can damage pipes. People and pets outside could suffer from frostbite and hypothermia."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.880f0368225aa1201f3fb9bd43110d05423721a6.002.1",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Northwest Pinal County",
-      "states": [
-        "AZ"
-      ],
-      "headline": "Freeze Warning issued December 22 at 12:10PM MST until December 23 at 9:00AM MST by NWS Phoenix AZ",
-      "sender": "NWS Phoenix AZ",
-      "effective": "2026-12-22T12:10:00-07:00",
-      "expires": "2026-12-23T09:00:00-07:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 23 degrees possible.  * WHERE...Northwest Pinal County.  * WHEN...For the first Freeze Warning, from midnight tonight to 9 AM MST Wednesday. For the second Freeze Warning, from midnight Wednesday Night to 9 AM MST Thursday. For the third Freeze Warning, from midnight Thursday Night to 9 AM MST..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.880f0368225aa1201f3fb9bd43110d05423721a6.003.1",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Aguila Valley; Tonto Basin; Dripping Springs",
-      "states": [
-        "AZ"
-      ],
-      "headline": "Freeze Warning issued December 22 at 12:10PM MST until December 23 at 9:00AM MST by NWS Phoenix AZ",
-      "sender": "NWS Phoenix AZ",
-      "effective": "2026-12-22T12:10:00-07:00",
-      "expires": "2026-12-23T09:00:00-07:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 22 expected.  * WHERE...Aguila Valley, Dripping Springs, and Tonto Basin.  * WHEN...For the first Freeze Warning, from midnight tonight to 9 AM MST Wednesday. For the second Freeze Warning, from midnight Wednesday Night to 9 AM MST Thursday.  * IMPACTS...Hard freeze conditions will kill..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.880f0368225aa1201f3fb9bd43110d05423721a6.002.2",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Northwest Pinal County",
-      "states": [
-        "AZ"
-      ],
-      "headline": "Freeze Warning issued December 22 at 12:10PM MST until December 24 at 9:00AM MST by NWS Phoenix AZ",
-      "sender": "NWS Phoenix AZ",
-      "effective": "2026-12-22T12:10:00-07:00",
-      "expires": "2026-12-23T09:00:00-07:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 23 degrees possible.  * WHERE...Northwest Pinal County.  * WHEN...For the first Freeze Warning, from midnight tonight to 9 AM MST Wednesday. For the second Freeze Warning, from midnight Wednesday Night to 9 AM MST Thursday. For the third Freeze Warning, from midnight Thursday Night to 9 AM MST..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.880f0368225aa1201f3fb9bd43110d05423721a6.005.1",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Superior",
-      "states": [
-        "AZ"
-      ],
-      "headline": "Freeze Warning issued December 22 at 12:10PM MST until December 23 at 9:00AM MST by NWS Phoenix AZ",
-      "sender": "NWS Phoenix AZ",
-      "effective": "2026-12-22T12:10:00-07:00",
-      "expires": "2026-12-23T09:00:00-07:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 26 expected.  * WHERE...Superior.  * WHEN...For the first Freeze Warning, from midnight tonight to 9 AM MST Wednesday. For the second Freeze Warning, from midnight Wednesday Night to 9 AM MST Thursday.  * IMPACTS...Hard freeze conditions will kill sensitive plants and can damage pipes. People..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.880f0368225aa1201f3fb9bd43110d05423721a6.003.2",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Aguila Valley; Tonto Basin; Dripping Springs",
-      "states": [
-        "AZ"
-      ],
-      "headline": "Freeze Warning issued December 22 at 12:10PM MST until December 24 at 9:00AM MST by NWS Phoenix AZ",
-      "sender": "NWS Phoenix AZ",
-      "effective": "2026-12-22T12:10:00-07:00",
-      "expires": "2026-12-23T09:00:00-07:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 22 expected.  * WHERE...Aguila Valley, Dripping Springs, and Tonto Basin.  * WHEN...For the first Freeze Warning, from midnight tonight to 9 AM MST Wednesday. For the second Freeze Warning, from midnight Wednesday Night to 9 AM MST Thursday.  * IMPACTS...Hard freeze conditions will kill..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.880f0368225aa1201f3fb9bd43110d05423721a6.006.2",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Parker Valley; Southeast Yuma County; Gila River Valley; Tonopah Desert; Gila Bend; West Pinal County; Sonoran Desert Natl Monument",
-      "states": [
-        "AZ"
-      ],
-      "headline": "Freeze Warning issued December 22 at 12:10PM MST until December 25 at 9:00AM MST by NWS Phoenix AZ",
-      "sender": "NWS Phoenix AZ",
-      "effective": "2026-12-22T12:10:00-07:00",
-      "expires": "2026-12-23T09:00:00-07:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 27 expected.  * WHERE...Gila Bend, Sonoran Desert Natl Monument, Tonopah Desert, West Pinal County, Gila River Valley, Parker Valley, and Southeast Yuma County.  * WHEN...For the first Freeze Warning, from midnight Wednesday Night to 9 AM MST Thursday. For the second Freeze Warning, from..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.880f0368225aa1201f3fb9bd43110d05423721a6.007.2",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Imperial Valley; Palo Verde Valley",
-      "states": [
-        "CA"
-      ],
-      "headline": "Freeze Warning issued December 22 at 12:10PM MST until December 25 at 9:00AM MST by NWS Phoenix AZ",
-      "sender": "NWS Phoenix AZ",
-      "effective": "2026-12-22T12:10:00-07:00",
-      "expires": "2026-12-23T09:00:00-07:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 27 expected.  * WHERE...Imperial Valley and Palo Verde Valley.  * WHEN...For the first Freeze Warning, from 11 PM Wednesday to 8 AM PST Thursday. For the second Freeze Warning, from 11 PM Thursday to 8 AM PST Friday.  * IMPACTS...Hard freeze conditions will kill sensitive plants and can damage..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.880f0368225aa1201f3fb9bd43110d05423721a6.001.3",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Central La Paz",
-      "states": [
-        "AZ"
-      ],
-      "headline": "Freeze Warning issued December 22 at 12:10PM MST until December 25 at 9:00AM MST by NWS Phoenix AZ",
-      "sender": "NWS Phoenix AZ",
-      "effective": "2026-12-22T12:10:00-07:00",
-      "expires": "2026-12-23T09:00:00-07:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 25 expected.  * WHERE...Central La Paz County.  * WHEN...For the first Freeze Warning, from midnight tonight to 9 AM MST Wednesday. For the second Freeze Warning, from midnight Wednesday Night to 9 AM MST Thursday. For the third Freeze Warning, from midnight Thursday Night to 9 AM MST Friday. ..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.880f0368225aa1201f3fb9bd43110d05423721a6.002.3",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Northwest Pinal County",
-      "states": [
-        "AZ"
-      ],
-      "headline": "Freeze Warning issued December 22 at 12:10PM MST until December 25 at 9:00AM MST by NWS Phoenix AZ",
-      "sender": "NWS Phoenix AZ",
-      "effective": "2026-12-22T12:10:00-07:00",
-      "expires": "2026-12-23T09:00:00-07:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 23 degrees possible.  * WHERE...Northwest Pinal County.  * WHEN...For the first Freeze Warning, from midnight tonight to 9 AM MST Wednesday. For the second Freeze Warning, from midnight Wednesday Night to 9 AM MST Thursday. For the third Freeze Warning, from midnight Thursday Night to 9 AM MST..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.880f0368225aa1201f3fb9bd43110d05423721a6.005.2",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Superior",
-      "states": [
-        "AZ"
-      ],
-      "headline": "Freeze Warning issued December 22 at 12:10PM MST until December 24 at 9:00AM MST by NWS Phoenix AZ",
-      "sender": "NWS Phoenix AZ",
-      "effective": "2026-12-22T12:10:00-07:00",
-      "expires": "2026-12-23T09:00:00-07:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 26 expected.  * WHERE...Superior.  * WHEN...For the first Freeze Warning, from midnight tonight to 9 AM MST Wednesday. For the second Freeze Warning, from midnight Wednesday Night to 9 AM MST Thursday.  * IMPACTS...Hard freeze conditions will kill sensitive plants and can damage pipes. People..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.880f0368225aa1201f3fb9bd43110d05423721a6.009.1",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Kofa; Cave Creek/New River; New River Mesa; Fountain Hills/East Mesa",
-      "states": [
-        "AZ"
-      ],
-      "headline": "Freeze Warning issued December 22 at 12:10PM MST until December 24 at 9:00AM MST by NWS Phoenix AZ",
-      "sender": "NWS Phoenix AZ",
-      "effective": "2026-12-22T12:10:00-07:00",
-      "expires": "2026-12-23T09:00:00-07:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 29 expected.  * WHERE...Cave Creek/New River, Fountain Hills/East Mesa, New River Mesa, and Kofa.  * WHEN...From midnight Wednesday Night to 9 AM MST Thursday.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.880f0368225aa1201f3fb9bd43110d05423721a6.004.2",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Rio Verde/Salt River; Apache Junction/Gold Canyon",
-      "states": [
-        "AZ"
-      ],
-      "headline": "Freeze Warning issued December 22 at 12:10PM MST until December 24 at 9:00AM MST by NWS Phoenix AZ",
-      "sender": "NWS Phoenix AZ",
-      "effective": "2026-12-22T12:10:00-07:00",
-      "expires": "2026-12-23T09:00:00-07:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 26 expected.  * WHERE...Apache Junction/Gold Canyon and Rio Verde/Salt River.  * WHEN...For the first Freeze Warning, from midnight tonight to 9 AM MST Wednesday. For the second Freeze Warning, from midnight Wednesday Night to 9 AM MST Thursday.  * IMPACTS...Hard freeze conditions will kill..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.880f0368225aa1201f3fb9bd43110d05423721a6.007.1",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Imperial Valley; Palo Verde Valley",
-      "states": [
-        "CA"
-      ],
-      "headline": "Freeze Warning issued December 22 at 12:10PM MST until December 24 at 9:00AM MST by NWS Phoenix AZ",
-      "sender": "NWS Phoenix AZ",
-      "effective": "2026-12-22T12:10:00-07:00",
-      "expires": "2026-12-23T09:00:00-07:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 27 expected.  * WHERE...Imperial Valley and Palo Verde Valley.  * WHEN...For the first Freeze Warning, from 11 PM Wednesday to 8 AM PST Thursday. For the second Freeze Warning, from 11 PM Thursday to 8 AM PST Friday.  * IMPACTS...Hard freeze conditions will kill sensitive plants and can damage..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.880f0368225aa1201f3fb9bd43110d05423721a6.010.1",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Northwest Valley; Buckeye/Avondale; Deer Valley; Central Phoenix; North Phoenix/Glendale; Scottsdale/Paradise Valley; East Valley; South Mountain/Ahwatukee; Sou...",
-      "states": [
-        "AZ"
-      ],
-      "headline": "Freeze Warning issued December 22 at 12:10PM MST until December 24 at 9:00AM MST by NWS Phoenix AZ",
-      "sender": "NWS Phoenix AZ",
-      "effective": "2026-12-22T12:10:00-07:00",
-      "expires": "2026-12-23T09:00:00-07:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 27 expected.  * WHERE...Buckeye/Avondale, Central Phoenix, Deer Valley, East Valley, North Phoenix/Glendale, Northwest Valley, Scottsdale/Paradise Valley, South Mountain/Ahwatukee, and Southeast Valley/Queen Creek.  * WHEN...From midnight Wednesday Night to 9 AM MST Thursday.  *..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.880f0368225aa1201f3fb9bd43110d05423721a6.006.1",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Parker Valley; Southeast Yuma County; Gila River Valley; Tonopah Desert; Gila Bend; West Pinal County; Sonoran Desert Natl Monument",
-      "states": [
-        "AZ"
-      ],
-      "headline": "Freeze Warning issued December 22 at 12:10PM MST until December 24 at 9:00AM MST by NWS Phoenix AZ",
-      "sender": "NWS Phoenix AZ",
-      "effective": "2026-12-22T12:10:00-07:00",
-      "expires": "2026-12-23T09:00:00-07:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 27 expected.  * WHERE...Gila Bend, Sonoran Desert Natl Monument, Tonopah Desert, West Pinal County, Gila River Valley, Parker Valley, and Southeast Yuma County.  * WHEN...For the first Freeze Warning, from midnight Wednesday Night to 9 AM MST Thursday. For the second Freeze Warning, from..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.880f0368225aa1201f3fb9bd43110d05423721a6.001.2",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Central La Paz",
-      "states": [
-        "AZ"
-      ],
-      "headline": "Freeze Warning issued December 22 at 12:10PM MST until December 24 at 9:00AM MST by NWS Phoenix AZ",
-      "sender": "NWS Phoenix AZ",
-      "effective": "2026-12-22T12:10:00-07:00",
-      "expires": "2026-12-23T09:00:00-07:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 25 expected.  * WHERE...Central La Paz County.  * WHEN...For the first Freeze Warning, from midnight tonight to 9 AM MST Wednesday. For the second Freeze Warning, from midnight Wednesday Night to 9 AM MST Thursday. For the third Freeze Warning, from midnight Thursday Night to 9 AM MST Friday. ..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.944536cf157b7d06d7f1b45d224ed66a2cc50e74.003.1",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "South Washington Cascades",
-      "states": [
-        "WA"
-      ],
-      "headline": "Winter Storm Watch issued December 22 at 11:09AM PST until December 25 at 4:00PM PST by NWS Portland OR",
-      "sender": "NWS Portland OR",
-      "effective": "2026-12-22T11:09:00-08:00",
-      "expires": "2026-12-23T02:00:00-08:00",
-      "summary": "* WHAT...Heavy snow possible. Total snow accumulations up to 10 to 20 inches possible. Winds could gust as high as 45 mph.  * WHERE...South Washington Cascades.  * WHEN...From Wednesday afternoon through Friday afternoon.  * IMPACTS...Roads, and especially bridges and overpasses, will likely become slick and hazardous."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.4d122fe9214d5571ef981f601cdc305f58b235a8.001.1",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Lassen-Eastern Plumas-Eastern Sierra Counties",
-      "states": [
-        "CA"
-      ],
-      "headline": "Winter Storm Watch issued December 22 at 11:07AM PST until December 25 at 4:00PM PST by NWS Reno NV",
-      "sender": "NWS Reno NV",
-      "effective": "2026-12-22T11:07:00-08:00",
-      "expires": "2026-12-23T15:15:00-08:00",
-      "summary": "* WHAT...Heavy snow. Snow accumulations between 2 and 6 inches, with 6 to 12 inches above 5000 feet west of Highway 395. Winds gusting as high as 45 mph.  * WHERE...Lassen-Eastern Plumas-Eastern Sierra Counties.  * WHEN...From Thursday afternoon through Friday afternoon.  * IMPACTS...Travel could be very difficult, with hazardous..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.4d122fe9214d5571ef981f601cdc305f58b235a8.002.1",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Greater Lake Tahoe Area; Greater Lake Tahoe Area",
-      "states": [
-        "CA",
-        "NV"
-      ],
-      "headline": "Winter Storm Watch issued December 22 at 11:07AM PST until December 25 at 4:00PM PST by NWS Reno NV",
-      "sender": "NWS Reno NV",
-      "effective": "2026-12-22T11:07:00-08:00",
-      "expires": "2026-12-23T15:15:00-08:00",
-      "summary": "* WHAT...Heavy snow. Snow accumulations between 5 and 10 inches, with 10 to 16 inches above 7000 feet. Winds gusting as high as 45 mph, with ridge top gusts up to 80 mph.  * WHERE...Greater Lake Tahoe Area.  * WHEN...From Thursday afternoon through Friday afternoon.  * IMPACTS...Travel could be very difficult, with hazardous conditions..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.8970e09f32abce9ab1f53ce94f02aa488e18225a.001.1",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Mason; Lake; Oceana; Newaygo; Muskegon; Ottawa; Kent; Allegan; Barry; Van Buren",
-      "states": [
-        "MI"
-      ],
-      "headline": "Winter Storm Watch issued December 22 at 1:58PM EST until December 25 at 4:00AM EST by NWS Grand Rapids MI",
-      "sender": "NWS Grand Rapids MI",
-      "effective": "2026-12-22T13:58:00-05:00",
-      "expires": "2026-12-22T22:00:00-05:00",
-      "summary": "* WHAT...Hazardous travel likely due to snow, winds over 40 mph, flash freeze, and reduced visibilities. Widespread snowfall of 1-3 inches with locally higher amounts possible.  * WHERE...Portions of southwest and west central Michigan.  * WHEN...From late Wednesday night through late Thursday night.  * IMPACTS...Roads, and especially..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.eb1e897be97461cf37eeb1630f7561590eb1c24b.001.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Houghton",
-      "states": [
-        "MI"
-      ],
-      "headline": "Winter Storm Warning issued December 22 at 1:55PM EST until December 25 at 7:00AM EST by NWS Marquette MI",
-      "sender": "NWS Marquette MI",
-      "effective": "2026-12-22T13:55:00-05:00",
-      "expires": "2026-12-23T05:00:00-05:00",
-      "summary": "* WHAT...Heavy snow and blowing snow expected. Total snow accumulations between 6 and 14 inches, highest south of the Portage Canal. Winds gusting as high as 45 mph.  * WHERE...Northern Houghton County.  * WHEN...From 1 AM Thursday to 7 AM EST Friday.  * IMPACTS...Travel could be very difficult due to snow and blowing snow resulting in..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.eb1e897be97461cf37eeb1630f7561590eb1c24b.003.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Gogebic",
-      "states": [
-        "MI"
-      ],
-      "headline": "Winter Storm Warning issued December 22 at 1:55PM EST until December 25 at 1:00AM EST by NWS Marquette MI",
-      "sender": "NWS Marquette MI",
-      "effective": "2026-12-22T13:55:00-05:00",
-      "expires": "2026-12-23T05:00:00-05:00",
-      "summary": "* WHAT...Heavy mixed precipitation expected. Total snow accumulations from 6 to 14 inches in the western half of the county and 2 to 6 inches in the eastern half. Ice accumulations around a light glaze. Winds gusting as high as 40 mph.  * WHERE...Gogebic County.  * WHEN...From 6 AM Wednesday to midnight CST Thursday Night.  *..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.eb1e897be97461cf37eeb1630f7561590eb1c24b.002.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Ontonagon",
-      "states": [
-        "MI"
-      ],
-      "headline": "Winter Storm Warning issued December 22 at 1:55PM EST until December 25 at 1:00AM EST by NWS Marquette MI",
-      "sender": "NWS Marquette MI",
-      "effective": "2026-12-22T13:55:00-05:00",
-      "expires": "2026-12-23T05:00:00-05:00",
-      "summary": "* WHAT...Heavy snow and blowing snow expected. Total snow accumulations of 8 to 14 inches in the northern part of the county and 3 to 8 inches in the southern part. Winds gusting as high as 40 mph.  * WHERE...Ontonagon County.  * WHEN...From 7 PM Wednesday to 1 AM EST Friday.  * IMPACTS...Travel could be very difficult due to snow and..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.423fda068853dadac3571443f289c7d816438fc7.005.1",
-      "event": "Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Long Island Sound East of the Mouth of the Connecticut River",
-      "states": [
-        "AN"
-      ],
-      "headline": "Storm Watch issued December 22 at 1:53PM EST until December 25 at 1:00AM EST by NWS Upton NY",
-      "sender": "NWS Upton NY",
-      "effective": "2026-12-22T13:53:00-05:00",
-      "expires": "2026-12-23T03:00:00-05:00",
-      "summary": "* WHAT...South winds 30 to 40 kt with gusts up to 50 kt and seas 6 to 9 feet possible.  * WHERE...Long Island Sound east of Orient Point and the Connecticut River.  * WHEN...From late Wednesday night through late Thursday night.  * IMPACTS...Storm force winds and hazardous seas could capsize or damage vessels and reduce visibility."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.423fda068853dadac3571443f289c7d816438fc7.001.2",
-      "event": "Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Long Island Sound East of New Haven CT/Port Jefferson NY to the Mouth of the Connecticut River",
-      "states": [
-        "AN"
-      ],
-      "headline": "Storm Watch issued December 22 at 1:53PM EST until December 25 at 1:00AM EST by NWS Upton NY",
-      "sender": "NWS Upton NY",
-      "effective": "2026-12-22T13:53:00-05:00",
-      "expires": "2026-12-23T03:00:00-05:00",
-      "summary": "* WHAT...South winds 25 to 35 kt with gusts up to 50 kt and seas 4 to 7 feet possible.  * WHERE...Long Island Sound from Port Jefferson and New Haven east to Orient Point and the Connecticut River.  * WHEN...From late Wednesday night through late Thursday night.  * IMPACTS...Storm force winds and hazardous seas could capsize or damage..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.423fda068853dadac3571443f289c7d816438fc7.004.1",
-      "event": "Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Moriches Inlet NY to Montauk Point NY out 20 NM; Fire Island Inlet NY to Moriches Inlet NY out 20 NM; Sandy Hook NJ to Fire Island Inlet NY out 20 NM; Waters fr...",
-      "states": [
-        "AN"
-      ],
-      "headline": "Storm Watch issued December 22 at 1:53PM EST until December 25 at 1:00AM EST by NWS Upton NY",
-      "sender": "NWS Upton NY",
-      "effective": "2026-12-22T13:53:00-05:00",
-      "expires": "2026-12-23T03:00:00-05:00",
-      "summary": "* WHAT...South winds 30 to 40 kt with gusts up to 50 kt and seas 18 to 23 feet possible.  * WHERE...Sandy Hook NJ to Montauk Point NY out 60 nm.  * WHEN...From late Wednesday night through late Thursday night.  * IMPACTS...Storm force winds and hazardous seas could capsize or damage vessels and reduce visibility."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.423fda068853dadac3571443f289c7d816438fc7.006.1",
-      "event": "Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Peconic and Gardiners Bays; South Shore Bays from Jones Inlet through Shinnecock Bay",
-      "states": [
-        "AN"
-      ],
-      "headline": "Storm Watch issued December 22 at 1:53PM EST until December 25 at 1:00AM EST by NWS Upton NY",
-      "sender": "NWS Upton NY",
-      "effective": "2026-12-22T13:53:00-05:00",
-      "expires": "2026-12-23T03:00:00-05:00",
-      "summary": "* WHAT...South winds 25 to 35 kt with gusts up to 50 kt and waves 3 to 5 feet possible.  * WHERE...The south shore and eastern bays of Long Island.  * WHEN...From late Wednesday night through late Thursday night.  * IMPACTS...Storm force winds and hazardous waves could capsize or damage vessels and reduce visibility."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.0a346c4ababd856085a20acbe28e02399cc4a4da.001.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Northern Fairfield; Northern New Haven; Northern Middlesex; Northern New London; Southern Fairfield; Southern New Haven; Southern Middlesex; Southern New London...",
-      "states": [
-        "CT",
-        "NJ",
-        "NY"
-      ],
-      "headline": "Flood Watch issued December 22 at 1:49PM EST until December 25 at 7:00AM EST by NWS Upton NY",
-      "sender": "NWS Upton NY",
-      "effective": "2026-12-22T13:49:00-05:00",
-      "expires": "2026-12-23T04:00:00-05:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...Portions of southern Connecticut, including the following areas, Northern Fairfield, Northern Middlesex, Northern New Haven, Northern New London, Southern Fairfield, Southern Middlesex, Southern New Haven and Southern New London, northeast New Jersey,..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.de559ef3ecccccc11bac758c395b7b8da74e02f6.002.1",
-      "event": "Fire Weather Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "McMullen; Duval",
-      "states": [
-        "TX"
-      ],
-      "headline": "Fire Weather Watch issued December 22 at 12:48PM CST until December 23 at 6:00PM CST by NWS Corpus Christi TX",
-      "sender": "NWS Corpus Christi TX",
-      "effective": "2026-12-22T12:48:00-06:00",
-      "expires": "2026-12-22T21:00:00-06:00",
-      "summary": "...RED FLAG WARNING IN EFFECT FROM 6 AM TO 6 PM CST WEDNESDAY DUE TO WIND AND LOW RELATIVE HUMIDITY FOR A PORTION OF SOUTH TEXAS...  ...FIRE WEATHER WATCH REMAINS IN EFFECT FROM WEDNESDAY MORNING THROUGH WEDNESDAY AFTERNOON DUE TO WIND AND LOW RELATIVE HUMIDITY FOR A PORTION OF SOUTH TEXAS...  * AFFECTED AREA...A portion of south Texas. ..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.de559ef3ecccccc11bac758c395b7b8da74e02f6.001.2",
-      "event": "Red Flag Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "La Salle; Webb",
-      "states": [
-        "TX"
-      ],
-      "headline": "Red Flag Warning issued December 22 at 12:48PM CST until December 23 at 6:00PM CST by NWS Corpus Christi TX",
-      "sender": "NWS Corpus Christi TX",
-      "effective": "2026-12-22T12:48:00-06:00",
-      "expires": "2026-12-22T21:00:00-06:00",
-      "summary": "...RED FLAG WARNING IN EFFECT FROM 6 AM TO 6 PM CST WEDNESDAY DUE TO WIND AND LOW RELATIVE HUMIDITY FOR A PORTION OF SOUTH TEXAS...  ...FIRE WEATHER WATCH REMAINS IN EFFECT FROM WEDNESDAY MORNING THROUGH WEDNESDAY AFTERNOON DUE TO WIND AND LOW RELATIVE HUMIDITY FOR A PORTION OF SOUTH TEXAS...  The National Weather Service in Corpus..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.5bfbd97788d753b4595a4b6a736eead0224cb7df.001.1",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Emmet; Cheboygan; Leelanau; Benzie; Grand Traverse; Manistee; Wexford; Eastern Mackinac",
-      "states": [
-        "MI"
-      ],
-      "headline": "Winter Storm Watch issued December 22 at 1:48PM EST until December 25 at 4:00AM EST by NWS Gaylord MI",
-      "sender": "NWS Gaylord MI",
-      "effective": "2026-12-22T13:48:00-05:00",
-      "expires": "2026-12-23T02:00:00-05:00",
-      "summary": "* WHAT...Lake effect snow showers and blowing snow. Total snow accumulations of two to six inches expected...with locally higher amounts possible. Winds could gust as high as 45 mph, producing widespread blowing snow and periods of whiteout conditions.  * WHERE...Portions of Eastern Upper and Northern Lower Michigan.  * WHEN...From late..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.b4ca742f86818eb807599c64ff0ff9bc58c9efe1.001.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Northern Oxford; Northern Franklin; Central Somerset; Southern Oxford; Southern Franklin; Southern Somerset; Interior York; Central Interior Cumberland; Androsc...",
-      "states": [
-        "ME",
-        "NH"
-      ],
-      "headline": "Flood Watch issued December 22 at 1:48PM EST until December 25 at 7:00PM EST by NWS Gray ME",
-      "sender": "NWS Gray ME",
-      "effective": "2026-12-22T13:48:00-05:00",
-      "expires": "2026-12-23T02:00:00-05:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall and melting snow is likely.  * WHERE...Portions of Maine, including the following areas, Androscoggin, Central Interior Cumberland, Central Somerset, Coastal Cumberland, Coastal Waldo, Coastal York, Interior Cumberland Highlands, Interior Waldo, Interior York, Kennebec, Knox, Lincoln,..."
     }
   ]
 }
