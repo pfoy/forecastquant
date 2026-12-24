@@ -1,31 +1,35 @@
 {
-  "fetchedAt": "2026-12-24T18:37:19Z",
+  "fetchedAt": "2026-12-24T19:17:17Z",
   "source": "NOAA National Weather Service API (api.weather.gov)",
-  "totalActive": 527,
+  "totalActive": 526,
   "severityCounts": {
     "Extreme": 6,
-    "Severe": 286,
-    "Moderate": 235
+    "Severe": 289,
+    "Moderate": 231
   },
   "topEvents": [
     {
       "event": "Flood Warning",
-      "count": 135
+      "count": 137
     },
     {
       "event": "Gale Warning",
-      "count": 103
+      "count": 105
     },
     {
       "event": "Winter Weather Advisory",
-      "count": 47
+      "count": 50
     },
     {
       "event": "Wind Advisory",
-      "count": 25
+      "count": 26
     },
     {
       "event": "Winter Storm Warning",
+      "count": 22
+    },
+    {
+      "event": "Freeze Warning",
       "count": 20
     },
     {
@@ -34,26 +38,22 @@
     },
     {
       "event": "Flood Watch",
-      "count": 17
-    },
-    {
-      "event": "Freeze Warning",
-      "count": 17
-    },
-    {
-      "event": "Gale Watch",
-      "count": 16
-    },
-    {
-      "event": "Coastal Flood Warning",
-      "count": 15
+      "count": 19
     },
     {
       "event": "Freeze Watch",
-      "count": 15
+      "count": 13
     },
     {
-      "event": "Storm Warning",
+      "event": "Coastal Flood Warning",
+      "count": 13
+    },
+    {
+      "event": "Rip Current Statement",
+      "count": 11
+    },
+    {
+      "event": "High Wind Watch",
       "count": 11
     }
   ],
@@ -64,11 +64,11 @@
     },
     {
       "state": "FL",
-      "count": 47
+      "count": 46
     },
     {
       "state": "GA",
-      "count": 35
+      "count": 34
     },
     {
       "state": "CA",
@@ -76,31 +76,31 @@
     },
     {
       "state": "NJ",
-      "count": 31
+      "count": 30
     },
     {
       "state": "NY",
-      "count": 28
-    },
-    {
-      "state": "AN",
       "count": 26
     },
     {
       "state": "AM",
-      "count": 25
-    },
-    {
-      "state": "PA",
-      "count": 20
+      "count": 24
     },
     {
       "state": "CT",
-      "count": 20
+      "count": 22
+    },
+    {
+      "state": "AN",
+      "count": 21
     },
     {
       "state": "WA",
-      "count": 19
+      "count": 21
+    },
+    {
+      "state": "PA",
+      "count": 18
     },
     {
       "state": "ME",
@@ -111,15 +111,47 @@
       "count": 17
     },
     {
-      "state": "MT",
-      "count": 15
+      "state": "OR",
+      "count": 17
     },
     {
-      "state": "OR",
-      "count": 14
+      "state": "MT",
+      "count": 15
     }
   ],
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.39547d33964447d7d5b1784cab5c387530af680e.001.1",
+      "event": "Lake Effect Snow Warning",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Northern Erie; Genesee; Wyoming; Southern Erie",
+      "states": [
+        "NY"
+      ],
+      "headline": "Lake Effect Snow Warning issued December 24 at 1:57PM EST until December 26 at 7:00AM EST by NWS Buffalo NY",
+      "sender": "NWS Buffalo NY",
+      "effective": "2026-12-24T13:57:00-05:00",
+      "expires": "2026-12-25T05:00:00-05:00",
+      "summary": "* WHAT...Heavy lake effect snow expected. Total snow accumulations 8 to 14 inches in the most persistent lake snows, with very localized amounts of 15 to 20 inches. Winds gusting as high as 50 mph will produce blowing and drifting snow and very poor visibility, especially in open areas.  * WHERE...Erie, Genesee, and Wyoming Counties. The..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.39547d33964447d7d5b1784cab5c387530af680e.002.1",
+      "event": "Lake Effect Snow Warning",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Oswego; Jefferson; Lewis",
+      "states": [
+        "NY"
+      ],
+      "headline": "Lake Effect Snow Warning issued December 24 at 1:57PM EST until December 26 at 7:00AM EST by NWS Buffalo NY",
+      "sender": "NWS Buffalo NY",
+      "effective": "2026-12-24T13:57:00-05:00",
+      "expires": "2026-12-25T05:00:00-05:00",
+      "summary": "* WHAT...Heavy lake effect snow expected. Total snow accumulations 6 to 12 inches in the most persistent lake snows across the Tug Hill Plateau. Lesser total accumulations expected elsewhere, including 3 to 6 inches of snow expected along the Watertown to Fort Drum corridor. Winds gusting as high as 40 mph will produce some blowing and..."
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.2c582656caa67b6d8cce4f0738f5497fa166c7c1.001.1",
       "event": "Blizzard Warning",
@@ -185,36 +217,766 @@
       "summary": "* WHAT...Blizzard conditions. Additional snow accumulations up to two inches. Northeast winds gusting as high as 60 mph.  * WHERE...Western Arctic Coast.  * WHEN...Until 3 AM AKST Friday.  * IMPACTS...Travel could be very difficult. Areas of blowing snow could significantly reduce visibility to 1/4 mile or less at times."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.83753ec5556a81e0c497e2e548f079f45ad00fd9.001.1",
-      "event": "Lake Effect Snow Warning",
-      "severity": "Extreme",
+      "id": "urn:oid:2.49.0.1.840.0.e39bafea4e0672bf95127799d685023a68fc07d5.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Northern Erie; Genesee; Wyoming; Southern Erie",
+      "area": "Hartford, CT; Tolland, CT; Franklin, MA; Hampden, MA; Hampshire, MA",
       "states": [
-        "NY"
+        "CT",
+        "MA"
       ],
-      "headline": "Lake Effect Snow Warning issued December 24 at 2:16AM EST until December 26 at 7:00AM EST by NWS Buffalo NY",
-      "sender": "NWS Buffalo NY",
-      "effective": "2026-12-24T02:16:00-05:00",
-      "expires": "2026-12-24T16:00:00-05:00",
-      "summary": "* WHAT...Heavy lake effect snow expected. Total snow accumulations 8 to 14 inches in the most persistent lake snows, with very localized amounts of 15 to 20 inches. Winds gusting as high as 50 mph will produce blowing and drifting snow and very poor visibility, especially in open areas.  * WHERE...Erie, Genesee, and Wyoming Counties.  *..."
+      "headline": "Flood Warning issued December 24 at 2:16PM EST until December 24 at 8:15PM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-24T14:16:00-05:00",
+      "expires": "2026-12-24T20:15:00-05:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall is expected.  * WHERE...Hartford County in northern Connecticut... Southwestern Tolland County in northern Connecticut... Central Franklin County in western Massachusetts... Western Hampden County in western Massachusetts... Hampshire County in western Massachusetts...  * WHEN...Until 815 PM..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.83753ec5556a81e0c497e2e548f079f45ad00fd9.002.1",
-      "event": "Lake Effect Snow Warning",
-      "severity": "Extreme",
+      "id": "urn:oid:2.49.0.1.840.0.64180069b1a357e548edb0d845c0f9bf467459d8.001.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Warren; Clarke; Jefferson",
+      "states": [
+        "VA",
+        "WV"
+      ],
+      "headline": "Flood Watch issued December 24 at 2:16PM EST until December 26 at 4:00AM EST by NWS Baltimore MD/Washington DC",
+      "sender": "NWS Baltimore MD/Washington DC",
+      "effective": "2026-12-24T14:16:00-05:00",
+      "expires": "2026-12-24T22:30:00-05:00",
+      "summary": "...The National Weather Service in Baltimore MD/Washington has issued a Flood Watch for the following rivers in West Virginia...Virginia... Maryland...  Shenandoah River at Millville affecting Clarke, Warren and Jefferson Counties.  Conococheague Creek at Fairview affecting Washington County.  Monocacy River near Frederick affecting..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.64180069b1a357e548edb0d845c0f9bf467459d8.002.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Washington",
+      "states": [
+        "MD"
+      ],
+      "headline": "Flood Watch issued December 24 at 2:16PM EST until December 25 at 7:00AM EST by NWS Baltimore MD/Washington DC",
+      "sender": "NWS Baltimore MD/Washington DC",
+      "effective": "2026-12-24T14:16:00-05:00",
+      "expires": "2026-12-24T22:30:00-05:00",
+      "summary": "...The National Weather Service in Baltimore MD/Washington has issued a Flood Watch for the following rivers in West Virginia...Virginia... Maryland...  Shenandoah River at Millville affecting Clarke, Warren and Jefferson Counties.  Conococheague Creek at Fairview affecting Washington County.  Monocacy River near Frederick affecting..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.64180069b1a357e548edb0d845c0f9bf467459d8.003.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Frederick",
+      "states": [
+        "MD"
+      ],
+      "headline": "Flood Watch issued December 24 at 2:16PM EST until December 25 at 7:00AM EST by NWS Baltimore MD/Washington DC",
+      "sender": "NWS Baltimore MD/Washington DC",
+      "effective": "2026-12-24T14:16:00-05:00",
+      "expires": "2026-12-24T22:30:00-05:00",
+      "summary": "...The National Weather Service in Baltimore MD/Washington has issued a Flood Watch for the following rivers in West Virginia...Virginia... Maryland...  Shenandoah River at Millville affecting Clarke, Warren and Jefferson Counties.  Conococheague Creek at Fairview affecting Washington County.  Monocacy River near Frederick affecting..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.76f18d6724e40b623267d9fac5655061fcac7508.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Oswego; Jefferson; Lewis",
+      "area": "Walton, FL",
       "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued December 24 at 2:15PM EST until December 26 at 5:51AM EST by NWS Tallahassee FL",
+      "sender": "NWS Tallahassee FL",
+      "effective": "2026-12-24T14:15:00-05:00",
+      "expires": "2026-12-25T02:15:00-05:00",
+      "summary": "...Forecast flooding changed from Moderate to Major severity and increased in duration for the following rivers in Florida...  Shoal River near Mossy Head (CR 1087) affecting Walton County.  * WHAT...Major flooding is forecast.  * WHERE...Shoal River near Mossy Head (CR 1087).  * WHEN...Until late Friday night.  * IMPACTS...At 22.0 feet,..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.832bebd9af8905ffd5ed2273b46b4234664b486e.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Berkeley, SC; Georgetown, SC; Williamsburg, SC",
+      "states": [
+        "SC"
+      ],
+      "headline": "Flood Warning issued December 24 at 2:14PM EST by NWS Charleston SC",
+      "sender": "NWS Charleston SC",
+      "effective": "2026-12-24T14:14:00-05:00",
+      "expires": "2026-12-25T14:15:00-05:00",
+      "summary": "* WHAT...Minor flooding is occurring.  * WHERE...Santee River near Jamestown.  * WHEN...Until further notice.  * IMPACTS...At 16.0 feet, water surrounds the residence at the end of Harris Landing Road and the adjacent boat ramp is inaccessible.  * ADDITIONAL DETAILS... - At 130 PM EST Thursday, the stage was 13.2 feet. - Forecast...The..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.87c0a3676bffab4d89af0bf22c9a046449f2c5f6.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Mercer, NJ",
+      "states": [
+        "NJ"
+      ],
+      "headline": "Flood Warning issued December 24 at 2:13PM EST until December 25 at 4:00PM EST by NWS Mount Holly NJ",
+      "sender": "NWS Mount Holly NJ",
+      "effective": "2026-12-24T14:13:00-05:00",
+      "expires": "2026-12-25T02:15:00-05:00",
+      "summary": "...Forecast flooding changed from Minor to Moderate severity for the following rivers in New Jersey...  Assunpink Creek At Trenton affecting Mercer County.  For the Assunpink Creek...including Trenton...Moderate flooding is forecast.  * WHAT...Minor flooding is occurring and moderate flooding is forecast.  * WHERE...Assunpink Creek at..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.cb3cfae261ce765a689d342d127a79efe71d5c75.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Culpeper, VA; Fauquier, VA",
+      "states": [
+        "VA"
+      ],
+      "headline": "Flood Warning issued December 24 at 2:09PM EST until December 25 at 4:00AM EST by NWS Baltimore MD/Washington DC",
+      "sender": "NWS Baltimore MD/Washington DC",
+      "effective": "2026-12-24T14:09:00-05:00",
+      "expires": "2026-12-25T02:15:00-05:00",
+      "summary": "...The National Weather Service in Baltimore MD/Washington has issued a Flood Warning for the following rivers in West Virginia... Virginia...  South Branch Potomac River at Franklin affecting Pendleton County.  Rappahannock River at Remington affecting Fauquier and Culpeper Counties.  For the Rappahannock River...including Remington,..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.cb3cfae261ce765a689d342d127a79efe71d5c75.002.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Pendleton, WV",
+      "states": [
+        "WV"
+      ],
+      "headline": "Flood Warning issued December 24 at 2:09PM EST until December 25 at 12:00AM EST by NWS Baltimore MD/Washington DC",
+      "sender": "NWS Baltimore MD/Washington DC",
+      "effective": "2026-12-24T14:09:00-05:00",
+      "expires": "2026-12-25T00:00:00-05:00",
+      "summary": "...The National Weather Service in Baltimore MD/Washington has issued a Flood Warning for the following rivers in West Virginia... Virginia...  South Branch Potomac River at Franklin affecting Pendleton County.  Rappahannock River at Remington affecting Fauquier and Culpeper Counties.  For the Rappahannock River...including Remington,..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ae4d4b85c9a71959f142cd3084685655d34db3f0.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "New London, CT",
+      "states": [
+        "CT"
+      ],
+      "headline": "Flood Warning issued December 24 at 2:07PM EST until December 27 at 8:00AM EST by NWS Upton NY",
+      "sender": "NWS Upton NY",
+      "effective": "2026-12-24T14:07:00-05:00",
+      "expires": "2026-12-25T02:15:00-05:00",
+      "summary": "...The National Weather Service in Upton has issued a Flood Warning for the following rivers in Connecticut...  Quinebaug River near Jewett City affecting New London County.  For the Quinebaug...including Jewett City...Minor flooding is forecast.  * WHAT...Minor flooding is forecast.  * WHERE...Quinebaug River near Jewett City.  *..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.4e4f7a100a5d62fd8768347166a09b07a6f5c7da.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Berkshire, MA",
+      "states": [
+        "MA"
+      ],
+      "headline": "Flood Warning issued December 24 at 2:06PM EST until December 25 at 7:00PM EST by NWS Albany NY",
+      "sender": "NWS Albany NY",
+      "effective": "2026-12-24T14:06:00-05:00",
+      "expires": "2026-12-25T02:15:00-05:00",
+      "summary": "* WHAT...Minor flooding is forecast.  * WHERE...Hoosic River at Williamstown.  * WHEN...Until Friday evening.  * IMPACTS...At 10.0 feet, Water covers the lowest portions of Cole Field.  * ADDITIONAL DETAILS... - At 1:00 PM EST Thursday the stage was 7.9 feet. - Bankfull stage is 8.0 feet. - Forecast...The river is expected to rise above..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.a5f6a9e366b56e4e385a39cab9f6c97eabe3db02.001.1",
+      "event": "Freeze Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "La Salle; McMullen; Live Oak; Bee; Goliad; Victoria",
+      "states": [
+        "TX"
+      ],
+      "headline": "Freeze Warning issued December 24 at 1:05PM CST until December 25 at 9:00AM CST by NWS Corpus Christi TX",
+      "sender": "NWS Corpus Christi TX",
+      "effective": "2026-12-24T13:05:00-06:00",
+      "expires": "2026-12-25T09:00:00-06:00",
+      "summary": "* WHAT...Sub-freezing temperatures as low as 25 expected.  * WHERE...Bee, Goliad, La Salle, Live Oak, McMullen, and Victoria Counties.  * WHEN...From midnight tonight to 9 AM CST Friday.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.a5f6a9e366b56e4e385a39cab9f6c97eabe3db02.002.1",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Webb; Duval; Jim Wells; Inland Kleberg; Inland Nueces; Inland San Patricio; Inland Refugio; Inland Calhoun",
+      "states": [
+        "TX"
+      ],
+      "headline": "Freeze Watch issued December 24 at 1:05PM CST until December 25 at 9:00AM CST by NWS Corpus Christi TX",
+      "sender": "NWS Corpus Christi TX",
+      "effective": "2026-12-24T13:05:00-06:00",
+      "expires": "2026-12-25T09:00:00-06:00",
+      "summary": "* WHAT...Sub-freezing temperatures as low as 29 possible.  * WHERE...Duval, Inland Calhoun, Inland Kleberg, Inland Nueces, Inland Refugio, Inland San Patricio, Jim Wells, and Webb Counties.  * WHEN...From midnight CST tonight through Friday morning.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.8b19cab4e3611a3284145ff074365984e43911e8.001.1",
+      "event": "Flash Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Likely",
+      "area": "New London, CT",
+      "states": [
+        "CT"
+      ],
+      "headline": "Flash Flood Warning issued December 24 at 2:05PM EST until December 24 at 4:30PM EST by NWS Upton NY",
+      "sender": "NWS Upton NY",
+      "effective": "2026-12-24T14:05:00-05:00",
+      "expires": "2026-12-24T16:30:00-05:00",
+      "summary": "FFWOKX  The National Weather Service in Upton has extended the  * Flash Flood Warning for... New London County in southern Connecticut...  * Until 430 PM EST.  * At 205 PM EST, Doppler radar and automated rain gauges indicated heavy rain falling across the warned area. Between 1 and 2 inches of rain have fallen. The expected rainfall..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.8d72b7118e646aba8643f3330fd410aee7ed1833.001.1",
+      "event": "Severe Thunderstorm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Brevard, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Severe Thunderstorm Warning issued December 24 at 2:04PM EST until December 24 at 2:45PM EST by NWS Melbourne FL",
+      "sender": "NWS Melbourne FL",
+      "effective": "2026-12-24T14:04:00-05:00",
+      "expires": "2026-12-24T14:45:00-05:00",
+      "summary": "SVRMLB  The National Weather Service in Melbourne has issued a  * Severe Thunderstorm Warning for... Southeastern Brevard County in east central Florida...  * Until 245 PM EST.  * At 204 PM EST, a severe thunderstorm was located 6 miles southwest of Palm Bay, moving northeast at 40 mph.  HAZARD...60 mph wind gusts.  SOURCE...Radar..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.be56830a4115802f3f224730bd7d4ff74e05509b.002.2",
+      "event": "Freeze Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Zapata; Jim Hogg; Brooks; Inland Kenedy",
+      "states": [
+        "TX"
+      ],
+      "headline": "Freeze Warning issued December 24 at 1:01PM CST until December 25 at 8:00AM CST by NWS Brownsville TX",
+      "sender": "NWS Brownsville TX",
+      "effective": "2026-12-24T13:01:00-06:00",
+      "expires": "2026-12-25T08:00:00-06:00",
+      "summary": "* WHAT...Sub-freezing temperatures as low as 29 expected.  * WHERE...Brooks, Inland Kenedy, Jim Hogg, and Zapata Counties.  * WHEN...From 3 AM to 8 AM CST Friday.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.be56830a4115802f3f224730bd7d4ff74e05509b.002.1",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Past",
+      "certainty": "Observed",
+      "area": "Zapata; Jim Hogg; Brooks; Inland Kenedy",
+      "states": [
+        "TX"
+      ],
+      "headline": "The Freeze Watch has been replaced. Please see the latest information from NWS Brownsville TX on this developing situation.",
+      "sender": "NWS Brownsville TX",
+      "effective": "2026-12-24T13:01:00-06:00",
+      "expires": "2026-12-24T13:16:26-06:00",
+      "summary": "The Freeze Watch has been replaced. Please see the latest information from NWS Brownsville TX on this developing situation."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.76967121ed6a647fd83afd3a9627e56236a58bad.001.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Western Shasta County Mountains Above 3000 ft; Western Shasta County Foothills Between 1000-3000 ft; Shasta Lake Area and Interstate 5 Between 1000-3000 ft; Eas...",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Warning issued December 24 at 11:00AM PST until December 26 at 10:00PM PST by NWS Sacramento CA",
+      "sender": "NWS Sacramento CA",
+      "effective": "2026-12-24T11:00:00-08:00",
+      "expires": "2026-12-25T10:00:00-08:00",
+      "summary": "* WHAT...Heavy snow expected. For Shasta County and the Coast Range, total snow accumulations up to 1 foot above 2000 feet and up to 2 feet over peaks through Sunday morning. Southerly winds could gust as high as 50 mph.  * WHERE...Shasta County and Coast Range above 2000 feet, including portions of Interstate 5.  * WHEN...Until 10 PM..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.76967121ed6a647fd83afd3a9627e56236a58bad.002.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Lassen Volcanic National Park; Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft; Sierra Nevada of Yuba-Sierra-Nevada-Placer Counties Between 3000-500...",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Warning issued December 24 at 11:00AM PST until December 27 at 10:00AM PST by NWS Sacramento CA",
+      "sender": "NWS Sacramento CA",
+      "effective": "2026-12-24T11:00:00-08:00",
+      "expires": "2026-12-25T10:00:00-08:00",
+      "summary": "* WHAT...Heavy snow expected. For the Sierra and southern Cascades, total snow accumulations of 1 to 3 feet above 5000' and up to 1 foot between 4000 to 5000 feet through Sunday morning. Minor accumulations possible down to 3500 ft. Southwest wind gusts could gust as high as 60 mph.  * WHERE...Northern Sierra and Southern Cascades above..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.12a0c119a0e3bb7f7a12318b70ceda00468d9929.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Somerset, NJ",
+      "states": [
+        "NJ"
+      ],
+      "headline": "Flood Warning issued December 24 at 2:00PM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
+      "sender": "NWS Mount Holly NJ",
+      "effective": "2026-12-24T14:00:00-05:00",
+      "expires": "2026-12-25T02:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in New Jersey...  North Branch Raritan River At Raritan affecting Somerset County.  For the Raritan River...including Raritan...Minor flooding is forecast.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...North Branch Raritan River at Raritan.  *..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.5539ea465649560a9fe94f6578be45c7e80089f4.001.1",
+      "event": "Flash Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Likely",
+      "area": "Carteret, NC; Craven, NC; Jones, NC",
+      "states": [
+        "NC"
+      ],
+      "headline": "Flash Flood Warning issued December 24 at 1:57PM EST until December 24 at 4:15PM EST by NWS Newport/Morehead City NC",
+      "sender": "NWS Newport/Morehead City NC",
+      "effective": "2026-12-24T13:57:00-05:00",
+      "expires": "2026-12-24T16:15:00-05:00",
+      "summary": "FFWMHX  The National Weather Service in Newport/Morehead City has extended the  * Flash Flood Warning for... West Central Carteret County in eastern North Carolina... Southeastern Craven County in eastern North Carolina... Southeastern Jones County in eastern North Carolina...  * Until 415 PM EST.  * At 157 PM EST, the public reported..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.1cf4a183d891ab58cda3a2927dd6f47bd160880e.001.1",
+      "event": "Special Marine Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Likely",
+      "area": "Flagler Beach to Volusia-Brevard County Line 0-20 nm; Volusia-Brevard County Line to Sebastian Inlet 0-20 nm; Volusia-Brevard County Line to Sebastian Inlet 20-...",
+      "states": [
+        "AM"
+      ],
+      "headline": "Special Marine Warning issued December 24 at 1:57PM EST until December 24 at 3:30PM EST by NWS Melbourne FL",
+      "sender": "NWS Melbourne FL",
+      "effective": "2026-12-24T13:57:00-05:00",
+      "expires": "2026-12-24T15:30:00-05:00",
+      "summary": "SMWMLB  The National Weather Service in Melbourne has issued a  * Special Marine Warning for... Flagler Beach to Volusia-Brevard County Line 0-20 nm... Volusia-Brevard County Line to Sebastian Inlet 0-20 nm... Volusia-Brevard County Line to Sebastian Inlet 20-60 nm...  * Until 330 PM EST.  * At 157 PM EST, a severe thunderstorm capable..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.34662b1bd2b1d8db3ce0c3f680f2e0f882b9a2a2.001.1",
+      "event": "Flash Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Likely",
+      "area": "Carteret, NC; Onslow, NC",
+      "states": [
+        "NC"
+      ],
+      "headline": "Flash Flood Warning issued December 24 at 1:56PM EST until December 24 at 4:00PM EST by NWS Newport/Morehead City NC",
+      "sender": "NWS Newport/Morehead City NC",
+      "effective": "2026-12-24T13:56:00-05:00",
+      "expires": "2026-12-24T16:00:00-05:00",
+      "summary": "FFWMHX  The National Weather Service in Newport/Morehead City has extended the  * Flash Flood Warning for... Southwestern Carteret County in eastern North Carolina... Southeastern Onslow County in eastern North Carolina...  * Until 400 PM EST.  * At 156 PM EST, the public reported widespread flooding in Coastal Onslow County. Between 5..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.3370001d4cb62708d17f4510c2519735b1a00156.002.2",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Greater Lake Tahoe Area; Greater Lake Tahoe Area",
+      "states": [
+        "CA",
+        "NV"
+      ],
+      "headline": "Winter Storm Warning issued December 24 at 10:54AM PST until December 26 at 10:00PM PST by NWS Reno NV",
+      "sender": "NWS Reno NV",
+      "effective": "2026-12-24T10:54:00-08:00",
+      "expires": "2026-12-25T15:00:00-08:00",
+      "summary": "...TWO QUICK MOVING STORMS BRING SNOW, GUSTY WINDS AND TRAVEL IMPACTS FOR THE CHRISTMAS HOLIDAY WEEKEND...  * CHANGES...Upgraded Saturday's Watch to Winter Storm Warning.  * WHAT...For the Winter Weather Advisory, snow. Snow accumulations between 2 and 6 inches, with 6 to 10 inches above 7000 feet and locally up to 12 inches along the..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.3370001d4cb62708d17f4510c2519735b1a00156.001.2",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Lassen-Eastern Plumas-Eastern Sierra Counties",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Warning issued December 24 at 10:54AM PST until December 26 at 10:00PM PST by NWS Reno NV",
+      "sender": "NWS Reno NV",
+      "effective": "2026-12-24T10:54:00-08:00",
+      "expires": "2026-12-25T15:00:00-08:00",
+      "summary": "...TWO QUICK MOVING STORMS BRING SNOW, GUSTY WINDS AND TRAVEL IMPACTS FOR THE CHRISTMAS HOLIDAY WEEKEND...  * CHANGES...Upgraded Saturday's Watch to Winter Storm Warning, raised the elevation of heavier snow totals to above 5500 feet.  * WHAT...For the Winter Weather Advisory, snow. Snow accumulations between 1 and 4 inches, with 4 to 10..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.af14fb4b50c91ef5c57ffad1b1c79283aadd4030.002.1",
+      "event": "Coastal Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Gloucester; Camden; Delaware; Philadelphia",
+      "states": [
+        "NJ",
+        "PA"
+      ],
+      "headline": "Coastal Flood Warning issued December 24 at 1:53PM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
+      "sender": "NWS Mount Holly NJ",
+      "effective": "2026-12-24T13:53:00-05:00",
+      "expires": "2026-12-24T17:00:00-05:00",
+      "summary": "* WHAT...One to two feet of inundation above ground level in low- lying areas near shorelines and tidal waterways.  * WHERE...In New Jersey, Gloucester and Camden. In Pennsylvania, Delaware and Philadelphia.  * WHEN...Until 5 PM EST this afternoon.  * IMPACTS...At this level, widespread roadway flooding occurs along tidal waterways. Some..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.af14fb4b50c91ef5c57ffad1b1c79283aadd4030.003.1",
+      "event": "Coastal Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Mercer; Northwestern Burlington; Lower Bucks",
+      "states": [
+        "NJ",
+        "PA"
+      ],
+      "headline": "Coastal Flood Warning issued December 24 at 1:53PM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
+      "sender": "NWS Mount Holly NJ",
+      "effective": "2026-12-24T13:53:00-05:00",
+      "expires": "2026-12-24T17:00:00-05:00",
+      "summary": "* WHAT...One to two feet of inundation above ground level in low- lying areas near shorelines and tidal waterways.  * WHERE...In New Jersey, Mercer and Northwestern Burlington. In Pennsylvania, Lower Bucks.  * WHEN...Until 5 PM EST this afternoon.  * IMPACTS...At this level, widespread roadway flooding occurs along tidal waterways. Some..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.b039037fd9ed68a9dd0b4a1adb76d781cff7f6b0.002.1",
+      "event": "High Wind Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Foothills of the Blue Mountains of Washington",
+      "states": [
+        "WA"
+      ],
+      "headline": "High Wind Watch issued December 24 at 10:52AM PST until December 26 at 4:00PM PST by NWS Pendleton OR",
+      "sender": "NWS Pendleton OR",
+      "effective": "2026-12-24T10:52:00-08:00",
+      "expires": "2026-12-24T22:15:00-08:00",
+      "summary": "* WHAT...For the Wind Advisory, south winds 25 to 35 mph with gusts up to 55 mph. For the High Wind Watch, southeast winds 30 to 45 mph with gusts up to 75 mph possible.  * WHERE...Foothills of the Blue Mountains of Washington.  * WHEN...For the Wind Advisory, until 10 PM PST this evening. For the High Wind Watch, from Friday evening..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.b039037fd9ed68a9dd0b4a1adb76d781cff7f6b0.004.1",
+      "event": "High Wind Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Foothills of the Northern Blue Mountains of Oregon; Foothills of the Southern Blue Mountains of Oregon",
+      "states": [
+        "OR"
+      ],
+      "headline": "High Wind Watch issued December 24 at 10:52AM PST until December 26 at 4:00PM PST by NWS Pendleton OR",
+      "sender": "NWS Pendleton OR",
+      "effective": "2026-12-24T10:52:00-08:00",
+      "expires": "2026-12-24T22:15:00-08:00",
+      "summary": "* WHAT...For the Wind Advisory, south winds 25 to 35 mph with gusts up to 55 mph. For the High Wind Watch, southeast winds 30 to 45 mph with gusts up to 75 mph possible.  * WHERE...Foothills of the Blue Mountains of Oregon.  * WHEN...For the Wind Advisory, until 10 PM PST this evening. For the High Wind Watch, from Friday evening through..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.b039037fd9ed68a9dd0b4a1adb76d781cff7f6b0.003.1",
+      "event": "High Wind Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Grande Ronde Valley",
+      "states": [
+        "OR"
+      ],
+      "headline": "High Wind Watch issued December 24 at 10:52AM PST until December 26 at 4:00PM PST by NWS Pendleton OR",
+      "sender": "NWS Pendleton OR",
+      "effective": "2026-12-24T10:52:00-08:00",
+      "expires": "2026-12-24T22:15:00-08:00",
+      "summary": "* WHAT...For the Wind Advisory, south winds 25 to 35 mph with gusts up to 45 mph. For the High Wind Watch, south winds 30 to 40 mph with gusts up to 60 mph possible.  * WHERE...Grande Ronde Valley.  * WHEN...For the Wind Advisory, until 10 PM PST this evening. For the High Wind Watch, from Friday evening through Saturday afternoon.  *..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.a6a289a0f17fb6ee89c005a27272908fc155ef1f.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Okaloosa, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued December 24 at 12:52PM CST until December 29 at 12:00AM CST by NWS Mobile AL",
+      "sender": "NWS Mobile AL",
+      "effective": "2026-12-24T12:52:00-06:00",
+      "expires": "2026-12-25T01:00:00-06:00",
+      "summary": "...Forecast flooding changed from Minor to Moderate severity and increased in duration for the following rivers in Florida...  Shoal River Near Crestview affecting Okaloosa County.  For the Shoal River...including Crestview...Moderate flooding is forecast.  * WHAT...Minor flooding is occurring and moderate flooding is forecast.  *..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.57a3f1a2972ae45800b5668c71000b409321ddb4.001.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Ontonagon",
+      "states": [
+        "MI"
+      ],
+      "headline": "Winter Storm Warning issued December 24 at 1:52PM EST until December 25 at 1:00AM EST by NWS Marquette MI",
+      "sender": "NWS Marquette MI",
+      "effective": "2026-12-24T13:52:00-05:00",
+      "expires": "2026-12-25T01:00:00-05:00",
+      "summary": "* WHAT...Heavy snow. Additional snow accumulations between 3 and 8 inches in the north half and 1 to 3 inches in the south half. Winds gusting as high as 40 mph.  * WHERE...Ontonagon County.  * WHEN...Until 1 AM EST Friday.  * IMPACTS...Travel could be very difficult to impossible. Periods of whiteout conditions are likely in the north..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.57a3f1a2972ae45800b5668c71000b409321ddb4.003.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Gogebic",
+      "states": [
+        "MI"
+      ],
+      "headline": "Winter Storm Warning issued December 24 at 1:52PM EST until December 25 at 1:00AM EST by NWS Marquette MI",
+      "sender": "NWS Marquette MI",
+      "effective": "2026-12-24T13:52:00-05:00",
+      "expires": "2026-12-25T01:00:00-05:00",
+      "summary": "* WHAT...Heavy snow. Additional snow accumulations 3 to 6 inches along and north of US-2 and M-28 and between 1 and 3 inches elsewhere. Winds gusting as high as 40 mph.  * WHERE...Gogebic County.  * WHEN...Until midnight CST tonight.  * IMPACTS...Travel could be very difficult. Periods of whiteout conditions are possible in the west half..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.57a3f1a2972ae45800b5668c71000b409321ddb4.002.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Houghton",
+      "states": [
+        "MI"
+      ],
+      "headline": "Winter Storm Warning issued December 24 at 1:52PM EST until December 25 at 7:00AM EST by NWS Marquette MI",
+      "sender": "NWS Marquette MI",
+      "effective": "2026-12-24T13:52:00-05:00",
+      "expires": "2026-12-25T03:00:00-05:00",
+      "summary": "* WHAT...Heavy snow. Additional snow accumulations between 3 and 6 inches near and north of the Portage Canal and between 5 and 10 inches south of the Portage Canal. Winds gusting as high as 45 mph.  * WHERE...Northern Houghton County.  * WHEN...Until 7 AM EST Friday.  * IMPACTS...Travel could be very difficult to impossible. Periods of..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.6226e6526f2cd85c3da28fdcb3bee6ca1bddd832.002.1",
+      "event": "Freeze Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Yuma; Imperial Valley",
+      "states": [
+        "AZ",
+        "CA"
+      ],
+      "headline": "Freeze Warning issued December 24 at 11:50AM MST until December 25 at 9:00AM MST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2026-12-24T11:50:00-07:00",
+      "expires": "2026-12-25T03:00:00-07:00",
+      "summary": "* WHAT...Sub-freezing temperatures as low as 28 expected.  * WHERE...In Arizona, Yuma. In California, Imperial Valley.  * WHEN...From midnight MST /11 PM PST/ tonight to 9 AM MST /8 AM PST/ Friday.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.6226e6526f2cd85c3da28fdcb3bee6ca1bddd832.004.1",
+      "event": "Freeze Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Northwest Valley; Buckeye/Avondale; Deer Valley; Central Phoenix; North Phoenix/Glendale; Scottsdale/Paradise Valley; East Valley; South Mountain/Ahwatukee; Sou...",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Freeze Warning issued December 24 at 11:50AM MST until December 25 at 9:00AM MST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2026-12-24T11:50:00-07:00",
+      "expires": "2026-12-25T03:00:00-07:00",
+      "summary": "* WHAT...Sub-freezing temperatures as low as 29 expected.  * WHERE...Buckeye/Avondale, Central Phoenix, Deer Valley, East Valley, North Phoenix/Glendale, Northwest Valley, Scottsdale/Paradise Valley, South Mountain/Ahwatukee, and Southeast Valley/Queen Creek.  * WHEN...From midnight tonight to 9 AM MST Friday.  * IMPACTS...Frost and..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.6226e6526f2cd85c3da28fdcb3bee6ca1bddd832.001.1",
+      "event": "Freeze Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Parker Valley; Palo Verde Valley",
+      "states": [
+        "AZ",
+        "CA"
+      ],
+      "headline": "Freeze Warning issued December 24 at 11:50AM MST until December 25 at 9:00AM MST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2026-12-24T11:50:00-07:00",
+      "expires": "2026-12-25T03:00:00-07:00",
+      "summary": "* WHAT...Sub-freezing temperatures as low as 25 expected.  * WHERE...In Arizona, Parker Valley. In California, Palo Verde Valley.  * WHEN...From midnight MST /11 PM PST/ tonight to 9 AM MST /8 AM PST/ Friday.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.6226e6526f2cd85c3da28fdcb3bee6ca1bddd832.003.1",
+      "event": "Freeze Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Central La Paz; Southeast Yuma County; Gila River Valley; Tonopah Desert; Gila Bend; Northwest Pinal County; West Pinal County; Sonoran Desert Natl Monument",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Freeze Warning issued December 24 at 11:50AM MST until December 25 at 9:00AM MST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2026-12-24T11:50:00-07:00",
+      "expires": "2026-12-25T03:00:00-07:00",
+      "summary": "* WHAT...Sub-freezing temperatures as low as 25 expected.  * WHERE...Gila Bend, Northwest Pinal County, Sonoran Desert Natl Monument, Tonopah Desert, West Pinal County, Central La Paz, Gila River Valley, and Southeast Yuma County.  * WHEN...From midnight tonight to 9 AM MST Friday.  * IMPACTS...Frost and freeze conditions could kill..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.79b6016b0b5beaaa7a85375dead6a6f6772f66a9.001.1",
+      "event": "Flash Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Likely",
+      "area": "Middlesex, CT; New Haven, CT",
+      "states": [
+        "CT"
+      ],
+      "headline": "Flash Flood Warning issued December 24 at 1:50PM EST until December 24 at 4:00PM EST by NWS Upton NY",
+      "sender": "NWS Upton NY",
+      "effective": "2026-12-24T13:50:00-05:00",
+      "expires": "2026-12-24T16:00:00-05:00",
+      "summary": "FFWOKX  The National Weather Service in Upton has extended the  * Flash Flood Warning for... Middlesex County in southern Connecticut... New Haven County in southern Connecticut...  * Until 400 PM EST.  * At 150 PM EST, Doppler radar and automated rain gauges indicated heavy rain falling across the warned area. Between 2 and 4 inches of..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.b1a9e8247c1da44b2fb7115e9ddf34c005804a27.001.2",
+      "event": "Freeze Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Inland Harris; Chambers; Wharton; Fort Bend; Inland Jackson; Inland Matagorda; Inland Brazoria; Inland Galveston; Coastal Harris; Coastal Jackson; Coastal Matag...",
+      "states": [
+        "TX"
+      ],
+      "headline": "Freeze Warning issued December 24 at 12:49PM CST until December 25 at 9:00AM CST by NWS Houston/Galveston TX",
+      "sender": "NWS Houston/Galveston TX",
+      "effective": "2026-12-24T12:49:00-06:00",
+      "expires": "2026-12-24T21:00:00-06:00",
+      "summary": "* WHAT...Sub-freezing temperatures as low as 28 expected.  * WHERE...Portions of south central and southeast Texas.  * WHEN...From 10 PM this evening to 9 AM CST Friday.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.b1a9e8247c1da44b2fb7115e9ddf34c005804a27.002.1",
+      "event": "Freeze Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Houston; Trinity; Madison; Polk",
+      "states": [
+        "TX"
+      ],
+      "headline": "Freeze Warning issued December 24 at 12:49PM CST until December 25 at 9:00AM CST by NWS Houston/Galveston TX",
+      "sender": "NWS Houston/Galveston TX",
+      "effective": "2026-12-24T12:49:00-06:00",
+      "expires": "2026-12-24T21:00:00-06:00",
+      "summary": "* WHAT...Hard freeze with temperatures as low as 21 expected.  * WHERE...Houston, Madison, Polk, and Trinity Counties.  * WHEN...From 10 PM this evening to 9 AM CST Friday.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.b1a9e8247c1da44b2fb7115e9ddf34c005804a27.001.1",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Past",
+      "certainty": "Observed",
+      "area": "Inland Harris; Chambers; Wharton; Fort Bend; Inland Jackson; Inland Matagorda; Inland Brazoria; Inland Galveston; Coastal Harris; Coastal Jackson; Coastal Matag...",
+      "states": [
+        "TX"
+      ],
+      "headline": "The Freeze Watch has been replaced. Please see the latest information from NWS Houston/Galveston TX on this developing situation.",
+      "sender": "NWS Houston/Galveston TX",
+      "effective": "2026-12-24T12:49:00-06:00",
+      "expires": "2026-12-24T13:04:13-06:00",
+      "summary": "The Freeze Watch has been replaced. Please see the latest information from NWS Houston/Galveston TX on this developing situation."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.2b831e9533ece6d1a2857d4c1511ee06dd8c8c05.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Robeson, NC",
+      "states": [
+        "NC"
+      ],
+      "headline": "Flood Warning issued December 24 at 1:48PM EST by NWS Wilmington NC",
+      "sender": "NWS Wilmington NC",
+      "effective": "2026-12-24T13:48:00-05:00",
+      "expires": "2026-12-25T02:00:00-05:00",
+      "summary": "...The National Weather Service in Wilmington has issued a Flood Warning for the following rivers in North Carolina...  Lumber River Near Lumberton affecting Robeson County.  * WHAT...Minor flooding is forecast.  * WHERE...Lumber River near Lumberton.  * WHEN...From this evening until further notice.  * IMPACTS...At 13.0 feet, Low land..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.618e0e414e570179f79c0786f58644b8e510ccb8.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Cumberland, PA; Dauphin, PA; Franklin, PA; Northumberland, PA; Perry, PA",
+      "states": [
+        "PA"
+      ],
+      "headline": "Flood Warning issued December 24 at 1:44PM EST until December 24 at 3:30PM EST by NWS State College PA",
+      "sender": "NWS State College PA",
+      "effective": "2026-12-24T13:44:00-05:00",
+      "expires": "2026-12-24T15:30:00-05:00",
+      "summary": "* WHAT...Urban areas and small streams flooding caused by excessive rainfall is expected.  * WHERE...Southwestern Northumberland County in central Pennsylvania... Western Cumberland County in south central Pennsylvania... Northern Dauphin County in south central Pennsylvania... Central Franklin County in south central Pennsylvania......"
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.e9e752326f8591247a4fd8efa4b49242ba6f1c82.001.1",
+      "event": "Flash Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Likely",
+      "area": "Fairfield, CT; New Haven, CT; Bergen, NJ; Essex, NJ; Hudson, NJ; Passaic, NJ; Union, NJ; Orange, NY; Putnam, NY; Rockland, NY; Westchester, NY",
+      "states": [
+        "CT",
+        "NJ",
         "NY"
       ],
-      "headline": "Lake Effect Snow Warning issued December 24 at 2:16AM EST until December 26 at 7:00AM EST by NWS Buffalo NY",
-      "sender": "NWS Buffalo NY",
-      "effective": "2026-12-24T02:16:00-05:00",
+      "headline": "Flash Flood Warning issued December 24 at 1:39PM EST until December 24 at 3:45PM EST by NWS Upton NY",
+      "sender": "NWS Upton NY",
+      "effective": "2026-12-24T13:39:00-05:00",
+      "expires": "2026-12-24T15:45:00-05:00",
+      "summary": "FFWOKX  The National Weather Service in Upton has extended the  * Flash Flood Warning for... Fairfield County in southern Connecticut... Southwestern New Haven County in southern Connecticut... Bergen County in northeastern New Jersey... Essex County in northeastern New Jersey... Hudson County in northeastern New Jersey... Passaic County..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.fcc65cf30014f25764491ee51d58be09e44a4ad6.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Wahkiakum, WA",
+      "states": [
+        "WA"
+      ],
+      "headline": "Flood Warning issued December 24 at 10:38AM PST until December 24 at 7:00PM PST by NWS Portland OR",
+      "sender": "NWS Portland OR",
+      "effective": "2026-12-24T10:38:00-08:00",
+      "expires": "2026-12-24T19:00:00-08:00",
+      "summary": "...The National Weather Service in Portland has issued a Flood Warning for the following rivers in Washington...  Grays River at Covered Bridge near Rosburg affecting Wahkiakum County.  .Heavy rain will fall on a primed snowpack leading to snowmelt and increased runoff. Flows in rivers will increase quickly and minor flood stage is..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.aa00a133cb911943b1b3bcf8ff368593def23e21.001.1",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Northern Franklin; Southern Franklin; Western Clinton; Western Essex; Lamoille; Eastern Franklin; Eastern Chittenden",
+      "states": [
+        "NY",
+        "VT"
+      ],
+      "headline": "High Wind Warning issued December 24 at 1:37PM EST until December 24 at 4:00PM EST by NWS Burlington VT",
+      "sender": "NWS Burlington VT",
+      "effective": "2026-12-24T13:37:00-05:00",
       "expires": "2026-12-24T16:00:00-05:00",
-      "summary": "* WHAT...Heavy lake effect snow expected. Total snow accumulations 6 to 12 inches in the most persistent lake snows across the Tug Hill Plateau. Lesser total accumulations expected elsewhere, including 3 to 6 inches of snow expected along the Watertown to Fort Drum corridor. Winds gusting as high as 40 mph will produce some blowing and..."
+      "summary": "* WHAT...South winds 15 to 25 mph with gusts up to 55 mph.  * WHERE...In New York, the Northern Slopes of the Adirondack Mountains and the Western Slopes of the northern Green Mountains in Vermont.  * WHEN...Until 4 PM EST this afternoon.  * IMPACTS...Damaging winds will blow down trees and power lines. Widespread power outages are..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.7e08e5c786ccf87455c120c704e6a04f63149154.002.1",
@@ -247,6 +1009,22 @@
       "effective": "2026-12-24T10:36:00-08:00",
       "expires": "2026-12-24T21:00:00-08:00",
       "summary": "* WHAT...Heavy snow. Additional snow accumulations between 4 to 8 inches.  * WHERE...Cascades of Snohomish and Northern King Counties, Cascades of Whatcom and Skagit Counties, Cascades of Pierce and Lewis Counties, and Cascades of Southern King County.  * WHEN...Until 4 PM PST Friday.  * IMPACTS...Travel could be very difficult.  *..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.61c6b5819a1b6462316c17b5c502944f01cb2490.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Jackson, IN; Lawrence, IN; Washington, IN",
+      "states": [
+        "IN"
+      ],
+      "headline": "Flood Warning issued December 24 at 1:36PM EST until December 28 at 9:24PM EST by NWS Indianapolis IN",
+      "sender": "NWS Indianapolis IN",
+      "effective": "2026-12-24T13:36:00-05:00",
+      "expires": "2026-12-25T01:45:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Indiana...  East Fork White River at Seymour.  .Widespread rainfall from yesterday has pushed the East Fork White River at Seymour into minor flood stage.  The river is expected to rise until it reaches a crest of 15.6 feet Saturday morning.  * WHAT...Minor flooding is..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.7d811fb2db9589329544cf4634ddb2d91176b276.001.1",
@@ -300,22 +1078,6 @@
       "effective": "2026-12-24T13:34:00-05:00",
       "expires": "2026-12-24T21:45:00-05:00",
       "summary": "* WHAT...South winds 20 to 30 mph with gusts up to 50 mph.  * WHERE...In Connecticut, Northern New London and Southern New London Counties. In New York, Northeast Suffolk, Northwest Suffolk, Southeast Suffolk, and Southwest Suffolk Counties.  * WHEN...Until midnight EST tonight.  * IMPACTS...Damaging winds will blow down trees and power..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.917309dd735bf4dcc66a05ce30c1fb93ef193afb.001.1",
-      "event": "Severe Thunderstorm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Brevard, FL; Indian River, FL; Osceola, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Severe Thunderstorm Warning issued December 24 at 1:34PM EST until December 24 at 2:15PM EST by NWS Melbourne FL",
-      "sender": "NWS Melbourne FL",
-      "effective": "2026-12-24T13:34:00-05:00",
-      "expires": "2026-12-24T14:15:00-05:00",
-      "summary": "SVRMLB  The National Weather Service in Melbourne has issued a  * Severe Thunderstorm Warning for... Southwestern Brevard County in east central Florida... Northwestern Indian River County in east central Florida... Southeastern Osceola County in east central Florida...  * Until 215 PM EST.  * At 134 PM EST, a severe thunderstorm was..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.bdeab5325ee9f75b0f6e0be276504244feb58c8f.001.1",
@@ -433,22 +1195,6 @@
       "summary": "* WHAT...Flooding caused by excessive rainfall is expected.  * WHERE...South Central Morris County in northern New Jersey... North Central Somerset County in northern New Jersey...  * WHEN...Until 715 PM EST Thursday.  * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring...."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.d4dc1a6188890026e5be2a333df9239336ffdf74.001.1",
-      "event": "Special Marine Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Likely",
-      "area": "Coastal waters from Fernandina Beach to St. Augustine FL out 20 NM; Coastal waters from St. Augustine to Flagler Beach FL out 20 NM; Waters from Fernandina Beac...",
-      "states": [
-        "AM"
-      ],
-      "headline": "Special Marine Warning issued December 24 at 1:12PM EST until December 24 at 2:00PM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-24T13:12:00-05:00",
-      "expires": "2026-12-24T14:00:00-05:00",
-      "summary": "SMWJAX  The National Weather Service in Jacksonville has issued a  * Special Marine Warning for... Northeast Florida coastal waters from Fernandina Beach FL to Flagler Beach FL out to 20 NM... Waters from Fernandina Beach to St. Augustine FL from 20 to 60 NM...  * Until 200 PM EST.  * At 112 PM EST, a strong thunderstorm was located near..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.50fa4b3266ec2771ddcdf0a355d4968dd2e5fe57.001.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -481,6 +1227,38 @@
       "effective": "2026-12-24T13:08:00-05:00",
       "expires": "2026-12-24T16:00:00-05:00",
       "summary": "* WHAT...Southeast winds 15 to 30 mph with gusts up to 60 mph expected.  * WHERE...In Massachusetts, Northern Berkshire County. In New York, Eastern Rensselaer County. In Vermont, Bennington County.  * WHEN...Until 4 PM EST this afternoon.  * IMPACTS...Damaging winds will blow down trees and power lines. Widespread power outages are..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.b9deea3353bb5518456c6e7e51f699ec412c90cd.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Dooly, GA",
+      "states": [
+        "GA"
+      ],
+      "headline": "Flood Warning issued December 24 at 1:07PM EST until December 25 at 3:00AM EST by NWS Peachtree City GA",
+      "sender": "NWS Peachtree City GA",
+      "effective": "2026-12-24T13:07:00-05:00",
+      "expires": "2026-12-25T03:00:00-05:00",
+      "summary": "...The National Weather Service in Peachtree City GA has issued a Flood Warning for the following rivers in Georgia...  Turkey Creek at Byromville affecting Dooly County.  Additional information is available at weather.gov/atlanta.  * WHAT...Minor flooding is occurring and minor flooding is forecast to continue.  * WHERE...Turkey Creek..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.38da635e54d023975cd823e07a80efb5315bdb0c.005.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Long Island Sound East of the Mouth of the Connecticut River; Peconic and Gardiners Bays; South Shore Bays from Jones Inlet through Shinnecock Bay; Moriches Inl...",
+      "states": [
+        "AN"
+      ],
+      "headline": "Storm Warning issued December 24 at 1:07PM EST until December 25 at 1:00AM EST by NWS Upton NY",
+      "sender": "NWS Upton NY",
+      "effective": "2026-12-24T13:07:00-05:00",
+      "expires": "2026-12-24T19:00:00-05:00",
+      "summary": "* WHAT...South winds 30 to 40 kt with gusts up to 60 kt and seas 17 to 22 feet.  * WHERE...Fire Island Inlet NY to Montauk Point NY out 60 nm, Long Island Sound East of the Mouth of the Connecticut River, Peconic and Gardiners Bays, and South Shore Bays from Jones Inlet through Shinnecock Bay.  * WHEN...Until 1 AM EST Friday.  *..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.c8e349ddfe78277e164a836d23efce8a8bdb9593.001.1",
@@ -516,36 +1294,21 @@
       "summary": "* WHAT...South winds 25 to 35 kt with gusts up to 50 kt and seas 3 to 6 feet.  * WHERE...Long Island Sound from Port Jefferson and New Haven east to Orient Point and the Connecticut River.  * WHEN...Until 10 PM EST this evening.  * IMPACTS...Storm force winds and hazardous seas will capsize or damage vessels and reduce visibility."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.b9deea3353bb5518456c6e7e51f699ec412c90cd.001.1",
-      "event": "Flood Warning",
+      "id": "urn:oid:2.49.0.1.840.0.19ab78671ebbc5bf8ec7b18d640855c86b2c66ee.001.1",
+      "event": "Flood Watch",
       "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Dooly, GA",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Dorchester; Wicomico; Somerset; Inland Worcester; Maryland Beaches; Greensville; Sussex; Surry; Accomack; Northampton",
       "states": [
-        "GA"
+        "MD",
+        "VA"
       ],
-      "headline": "Flood Warning issued December 24 at 1:07PM EST until December 25 at 3:00AM EST by NWS Peachtree City GA",
-      "sender": "NWS Peachtree City GA",
-      "effective": "2026-12-24T13:07:00-05:00",
-      "expires": "2026-12-25T03:00:00-05:00",
-      "summary": "...The National Weather Service in Peachtree City GA has issued a Flood Warning for the following rivers in Georgia...  Turkey Creek at Byromville affecting Dooly County.  Additional information is available at weather.gov/atlanta.  * WHAT...Minor flooding is occurring and minor flooding is forecast to continue.  * WHERE...Turkey Creek..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.38da635e54d023975cd823e07a80efb5315bdb0c.005.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Long Island Sound East of the Mouth of the Connecticut River; Peconic and Gardiners Bays; South Shore Bays from Jones Inlet through Shinnecock Bay; Moriches Inl...",
-      "states": [
-        "AN"
-      ],
-      "headline": "Storm Warning issued December 24 at 1:07PM EST until December 25 at 1:00AM EST by NWS Upton NY",
-      "sender": "NWS Upton NY",
-      "effective": "2026-12-24T13:07:00-05:00",
-      "expires": "2026-12-24T19:00:00-05:00",
-      "summary": "* WHAT...South winds 30 to 40 kt with gusts up to 60 kt and seas 17 to 22 feet.  * WHERE...Fire Island Inlet NY to Montauk Point NY out 60 nm, Long Island Sound East of the Mouth of the Connecticut River, Peconic and Gardiners Bays, and South Shore Bays from Jones Inlet through Shinnecock Bay.  * WHEN...Until 1 AM EST Friday.  *..."
+      "headline": "Flood Watch issued December 24 at 1:06PM EST until December 25 at 12:00AM EST by NWS Wakefield VA",
+      "sender": "NWS Wakefield VA",
+      "effective": "2026-12-24T13:06:00-05:00",
+      "expires": "2026-12-25T00:00:00-05:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...Portions of southeast Maryland, including the following areas, Dorchester, Inland Worcester, Maryland Beaches, Somerset and Wicomico and Virginia, including the following areas, Accomack, Greensville, Northampton, Surry and Sussex.  * WHEN...Until..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.19ab78671ebbc5bf8ec7b18d640855c86b2c66ee.002.1",
@@ -563,23 +1326,6 @@
       "effective": "2026-12-24T13:06:00-05:00",
       "expires": "2026-12-25T00:00:00-05:00",
       "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...Portions of northeast North Carolina, including the following areas, Bertie, Camden, Chowan, Eastern Currituck, Gates, Hertford, Northampton, Pasquotank, Perquimans and Western Currituck and southeast Virginia, including the following areas, Chesapeake,..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.19ab78671ebbc5bf8ec7b18d640855c86b2c66ee.001.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Dorchester; Wicomico; Somerset; Inland Worcester; Maryland Beaches; Greensville; Sussex; Surry; Accomack; Northampton",
-      "states": [
-        "MD",
-        "VA"
-      ],
-      "headline": "Flood Watch issued December 24 at 1:06PM EST until December 25 at 12:00AM EST by NWS Wakefield VA",
-      "sender": "NWS Wakefield VA",
-      "effective": "2026-12-24T13:06:00-05:00",
-      "expires": "2026-12-25T00:00:00-05:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...Portions of southeast Maryland, including the following areas, Dorchester, Inland Worcester, Maryland Beaches, Somerset and Wicomico and Virginia, including the following areas, Accomack, Greensville, Northampton, Surry and Sussex.  * WHEN...Until..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.c14f152641055699ea7c449dd3e31e0444a76db2.001.1",
@@ -662,57 +1408,6 @@
       "summary": "* WHAT...Lake effect snow showers and blowing snow. Total snow accumulations of 3 to 6 inches expected...with locally higher amounts as high as 9 inches possible closer to the Straits. Winds gusts as high as 45 mph will produce widespread blowing snow and periods of whiteout conditions.  * WHERE...Portions of Eastern Upper and Northern..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.c8c9e5eda3df0accb1f3ece8bf76c7a24b213582.003.1",
-      "event": "Coastal Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Gloucester; Camden; Delaware; Philadelphia",
-      "states": [
-        "NJ",
-        "PA"
-      ],
-      "headline": "Coastal Flood Warning issued December 24 at 12:57PM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
-      "sender": "NWS Mount Holly NJ",
-      "effective": "2026-12-24T12:57:00-05:00",
-      "expires": "2026-12-24T17:00:00-05:00",
-      "summary": "* WHAT...One to two feet of inundation above ground level in low- lying areas near shorelines and tidal waterways.  * WHERE...In New Jersey, Gloucester and Camden. In Pennsylvania, Delaware and Philadelphia.  * WHEN...Until 5 PM EST this afternoon.  * IMPACTS...At this level, widespread roadway flooding occurs along tidal waterways. Some..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.c8c9e5eda3df0accb1f3ece8bf76c7a24b213582.004.1",
-      "event": "Coastal Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Mercer; Northwestern Burlington; Lower Bucks",
-      "states": [
-        "NJ",
-        "PA"
-      ],
-      "headline": "Coastal Flood Warning issued December 24 at 12:57PM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
-      "sender": "NWS Mount Holly NJ",
-      "effective": "2026-12-24T12:57:00-05:00",
-      "expires": "2026-12-24T17:00:00-05:00",
-      "summary": "* WHAT...One to two feet of inundation above ground level in low- lying areas near shorelines and tidal waterways.  * WHERE...In New Jersey, Mercer and Northwestern Burlington. In Pennsylvania, Lower Bucks.  * WHEN...Until 5 PM EST this afternoon.  * IMPACTS...At this level, widespread roadway flooding occurs along tidal waterways. Some..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.c8c9e5eda3df0accb1f3ece8bf76c7a24b213582.002.1",
-      "event": "Coastal Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "New Castle; Salem",
-      "states": [
-        "DE",
-        "NJ"
-      ],
-      "headline": "Coastal Flood Warning issued December 24 at 12:57PM EST until December 24 at 2:00PM EST by NWS Mount Holly NJ",
-      "sender": "NWS Mount Holly NJ",
-      "effective": "2026-12-24T12:57:00-05:00",
-      "expires": "2026-12-24T14:00:00-05:00",
-      "summary": "* WHAT...One to two feet of inundation above ground level in low- lying areas near shorelines and tidal waterways.  * WHERE...In Delaware, New Castle. In New Jersey, Salem.  * WHEN...Until 2 PM EST this afternoon.  * IMPACTS...Numerous roads may be closed. Low lying property including homes, businesses, and some critical infrastructure..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.07af06ecbeaefa6acfb5b454713b98715a364e28.002.1",
       "event": "Winter Storm Warning",
       "severity": "Severe",
@@ -743,22 +1438,6 @@
       "effective": "2026-12-24T12:57:00-05:00",
       "expires": "2026-12-25T01:00:00-05:00",
       "summary": "* WHAT...Lake effect snow showers and blowing snow. Total snow accumulations of 2 to 5 inches expected...with locally higher amounts possible. Winds gusts as high as 45 mph, producing widespread blowing snow and periods of whiteout conditions.  * WHERE...Western Chippewa and Western Mackinac Counties.  * WHEN...Until 1 AM EST Friday.  *..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.58d104c0b78f141ab25e93c06d1138f0c3c0a3e2.001.1",
-      "event": "Special Marine Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Likely",
-      "area": "Flagler Beach to Volusia-Brevard County Line 0-20 nm; Volusia-Brevard County Line to Sebastian Inlet 0-20 nm; Flagler Beach to Volusia-Brevard County Line 20-60...",
-      "states": [
-        "AM"
-      ],
-      "headline": "Special Marine Warning issued December 24 at 12:53PM EST until December 24 at 2:00PM EST by NWS Melbourne FL",
-      "sender": "NWS Melbourne FL",
-      "effective": "2026-12-24T12:53:00-05:00",
-      "expires": "2026-12-24T14:00:00-05:00",
-      "summary": "SMWMLB  The National Weather Service in Melbourne has issued a  * Special Marine Warning for... Flagler Beach to Volusia-Brevard County Line 0-20 nm... Volusia-Brevard County Line to Sebastian Inlet 0-20 nm... Flagler Beach to Volusia-Brevard County Line 20-60 nm...  * Until 200 PM EST.  * At 1253 PM EST, a strong thunderstorm was..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.ec97c323e91f74ade3be9e16883db62c37ccf31b.001.1",
@@ -906,22 +1585,6 @@
       "summary": "* WHAT...Urban areas and small streams flooding caused by excessive rainfall continues.  * WHERE...Southern Columbia County in central Pennsylvania... Southeastern Montour County in central Pennsylvania... Northumberland County in central Pennsylvania... Schuylkill County in central Pennsylvania... Northeastern Dauphin County in south..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.ce6148773bdde64edb89c4bc9d8c912965c03104.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Mercer, NJ",
-      "states": [
-        "NJ"
-      ],
-      "headline": "Flood Warning issued December 24 at 12:29PM EST until December 25 at 4:00PM EST by NWS Mount Holly NJ",
-      "sender": "NWS Mount Holly NJ",
-      "effective": "2026-12-24T12:29:00-05:00",
-      "expires": "2026-12-25T00:30:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in New Jersey...  Assunpink Creek At Trenton affecting Mercer County.  For the Assunpink Creek...including Trenton...Minor flooding is forecast.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Assunpink Creek at Trenton.  * WHEN...Until Friday..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.1696a2956691d7ebf12915e582040315e6f577d3.001.1",
       "event": "Coastal Flood Warning",
       "severity": "Severe",
@@ -954,22 +1617,6 @@
       "summary": "...The Flood Warning continues for the following rivers in Connecticut...  Yantic River near Yantic affecting New London County.  For the Yantic River...including Yantic...Major flooding is forecast.  * WHAT...Major flooding is forecast. This approaches the flood of record.  * WHERE...Yantic River near Yantic.  * WHEN...From this..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.82921c96edba804d690db311a5292eb7e61e9257.001.1",
-      "event": "Flash Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Likely",
-      "area": "New London, CT",
-      "states": [
-        "CT"
-      ],
-      "headline": "Flash Flood Warning issued December 24 at 12:26PM EST until December 24 at 2:30PM EST by NWS Upton NY",
-      "sender": "NWS Upton NY",
-      "effective": "2026-12-24T12:26:00-05:00",
-      "expires": "2026-12-24T14:30:00-05:00",
-      "summary": "FFWOKX  The National Weather Service in Upton has extended the  * Flash Flood Warning for... New London County in southern Connecticut...  * Until 230 PM EST.  * At 1226 PM EST, Doppler radar and automated rain gauges indicated heavy rain falling across the warned area. Between 0.5 and 1.5 inches of rain have fallen. The expected..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.d76f1578e2e381d36d03bd76f640e4e5553b2a28.001.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -984,6 +1631,122 @@
       "effective": "2026-12-24T12:16:00-05:00",
       "expires": "2026-12-24T15:30:00-05:00",
       "summary": "* WHAT...Small stream flooding caused by excessive rainfall continues.  * WHERE...Northern Columbia County in central Pennsylvania... Montour County in central Pennsylvania... North Central Northumberland County in central Pennsylvania... Southeastern Lycoming County in north central Pennsylvania... Sullivan County in north central..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d6555da2ad9f36884264a31206631a902096c4ec.005.2",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Coastal Gulf; Coastal Franklin; Coastal Jefferson; Coastal Wakulla; Coastal Taylor; Coastal Dixie",
+      "states": [
+        "FL"
+      ],
+      "headline": "Freeze Watch issued December 24 at 12:11PM EST until December 26 at 9:00AM EST by NWS Tallahassee FL",
+      "sender": "NWS Tallahassee FL",
+      "effective": "2026-12-24T12:11:00-05:00",
+      "expires": "2026-12-25T09:00:00-05:00",
+      "summary": "* WHAT...For the Freeze Warning, sub-freezing temperatures as low as 30 expected. For the Freeze Watch, sub-freezing temperatures as low as 27 possible.  * WHERE...Coastal Dixie, Coastal Franklin, Coastal Jefferson, Coastal Taylor, Coastal Wakulla, and Coastal Gulf Counties.  * WHEN...For the Freeze Warning, from 1 AM EST /midnight CST/..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d6555da2ad9f36884264a31206631a902096c4ec.004.2",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Inland Gulf; Inland Franklin; Inland Wakulla; Inland Taylor; Lafayette; Inland Dixie; Southern Liberty; Turner; Tift; Ben Hill; Irwin; Miller; Mitchell; Colquit...",
+      "states": [
+        "FL",
+        "GA"
+      ],
+      "headline": "Freeze Watch issued December 24 at 12:11PM EST until December 26 at 9:00AM EST by NWS Tallahassee FL",
+      "sender": "NWS Tallahassee FL",
+      "effective": "2026-12-24T12:11:00-05:00",
+      "expires": "2026-12-25T09:00:00-05:00",
+      "summary": "* WHAT...For the Freeze Warning, sub-freezing temperatures as low as 28 expected. For the Freeze Watch, a hard freeze, or sub-freezing temperatures as low as 25 possible.  * WHERE...Portions of Big Bend and Panhandle Florida and south central and southwest Georgia.  * WHEN...For the Freeze Warning, from 1 AM EST /midnight CST/ to 8 AM..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d6555da2ad9f36884264a31206631a902096c4ec.002.3",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Geneva; Houston; North Walton; Central Walton; Holmes; Washington; Jackson; Inland Bay; Calhoun; Gadsden; Leon; Inland Jefferson; Madison; Northern Liberty; Dou...",
+      "states": [
+        "AL",
+        "FL",
+        "GA"
+      ],
+      "headline": "Freeze Watch issued December 24 at 12:11PM EST until December 26 at 9:00AM EST by NWS Tallahassee FL",
+      "sender": "NWS Tallahassee FL",
+      "effective": "2026-12-24T12:11:00-05:00",
+      "expires": "2026-12-25T09:00:00-05:00",
+      "summary": "* WHAT...For the Cold Weather Advisory, very cold wind chills as low as 20 expected. For the Freeze Warning, sub-freezing temperatures as low as 26 expected. For the Freeze Watch, a hard freeze, or sub-freezing temperatures as low as 24 possible.  * WHERE...Portions of southeast Alabama, Big Bend and Panhandle Florida, and south central..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d6555da2ad9f36884264a31206631a902096c4ec.003.2",
+      "event": "Freeze Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "South Walton; Coastal Bay",
+      "states": [
+        "FL"
+      ],
+      "headline": "Freeze Warning issued December 24 at 12:11PM EST until December 25 at 8:00AM EST by NWS Tallahassee FL",
+      "sender": "NWS Tallahassee FL",
+      "effective": "2026-12-24T12:11:00-05:00",
+      "expires": "2026-12-25T09:00:00-05:00",
+      "summary": "* WHAT...For the Cold Weather Advisory, very cold wind chills as low as 24 expected. For the Freeze Warning, sub-freezing temperatures as low as 29 expected. For the Freeze Watch, sub-freezing temperatures as low as 27 possible.  * WHERE...Coastal Bay and South Walton Counties.  * WHEN...For the Cold Weather Advisory, from 11 PM this..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d6555da2ad9f36884264a31206631a902096c4ec.003.3",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "South Walton; Coastal Bay",
+      "states": [
+        "FL"
+      ],
+      "headline": "Freeze Watch issued December 24 at 12:11PM EST until December 26 at 9:00AM EST by NWS Tallahassee FL",
+      "sender": "NWS Tallahassee FL",
+      "effective": "2026-12-24T12:11:00-05:00",
+      "expires": "2026-12-25T09:00:00-05:00",
+      "summary": "* WHAT...For the Cold Weather Advisory, very cold wind chills as low as 24 expected. For the Freeze Warning, sub-freezing temperatures as low as 29 expected. For the Freeze Watch, sub-freezing temperatures as low as 27 possible.  * WHERE...Coastal Bay and South Walton Counties.  * WHEN...For the Cold Weather Advisory, from 11 PM this..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d6555da2ad9f36884264a31206631a902096c4ec.005.1",
+      "event": "Freeze Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Coastal Gulf; Coastal Franklin; Coastal Jefferson; Coastal Wakulla; Coastal Taylor; Coastal Dixie",
+      "states": [
+        "FL"
+      ],
+      "headline": "Freeze Warning issued December 24 at 12:11PM EST until December 25 at 8:00AM EST by NWS Tallahassee FL",
+      "sender": "NWS Tallahassee FL",
+      "effective": "2026-12-24T12:11:00-05:00",
+      "expires": "2026-12-25T09:00:00-05:00",
+      "summary": "* WHAT...For the Freeze Warning, sub-freezing temperatures as low as 30 expected. For the Freeze Watch, sub-freezing temperatures as low as 27 possible.  * WHERE...Coastal Dixie, Coastal Franklin, Coastal Jefferson, Coastal Taylor, Coastal Wakulla, and Coastal Gulf Counties.  * WHEN...For the Freeze Warning, from 1 AM EST /midnight CST/..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d6555da2ad9f36884264a31206631a902096c4ec.001.3",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Coffee; Dale; Henry; Quitman; Clay; Randolph; Calhoun; Terrell; Early",
+      "states": [
+        "AL",
+        "GA"
+      ],
+      "headline": "Freeze Watch issued December 24 at 12:11PM EST until December 26 at 9:00AM EST by NWS Tallahassee FL",
+      "sender": "NWS Tallahassee FL",
+      "effective": "2026-12-24T12:11:00-05:00",
+      "expires": "2026-12-25T09:00:00-05:00",
+      "summary": "* WHAT...For the Cold Weather Advisory, very cold wind chills as low as 18 expected. For the Freeze Warning, a hard freeze, or sub-freezing temperatures as low as 25 expected. For the Freeze Watch, a hard freeze, or sub-freezing temperatures as low as 23 possible.  * WHERE...In Alabama, Coffee, Dale, and Henry Counties. In Georgia,..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.d6555da2ad9f36884264a31206631a902096c4ec.002.2",
@@ -1038,138 +1801,6 @@
       "summary": "* WHAT...For the Freeze Warning, sub-freezing temperatures as low as 28 expected. For the Freeze Watch, a hard freeze, or sub-freezing temperatures as low as 25 possible.  * WHERE...Portions of Big Bend and Panhandle Florida and south central and southwest Georgia.  * WHEN...For the Freeze Warning, from 1 AM EST /midnight CST/ to 8 AM..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.d6555da2ad9f36884264a31206631a902096c4ec.003.2",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "South Walton; Coastal Bay",
-      "states": [
-        "FL"
-      ],
-      "headline": "Freeze Warning issued December 24 at 12:11PM EST until December 25 at 8:00AM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-24T12:11:00-05:00",
-      "expires": "2026-12-25T09:00:00-05:00",
-      "summary": "* WHAT...For the Cold Weather Advisory, very cold wind chills as low as 24 expected. For the Freeze Warning, sub-freezing temperatures as low as 29 expected. For the Freeze Watch, sub-freezing temperatures as low as 27 possible.  * WHERE...Coastal Bay and South Walton Counties.  * WHEN...For the Cold Weather Advisory, from 11 PM this..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.d6555da2ad9f36884264a31206631a902096c4ec.005.1",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Coastal Gulf; Coastal Franklin; Coastal Jefferson; Coastal Wakulla; Coastal Taylor; Coastal Dixie",
-      "states": [
-        "FL"
-      ],
-      "headline": "Freeze Warning issued December 24 at 12:11PM EST until December 25 at 8:00AM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-24T12:11:00-05:00",
-      "expires": "2026-12-25T09:00:00-05:00",
-      "summary": "* WHAT...For the Freeze Warning, sub-freezing temperatures as low as 30 expected. For the Freeze Watch, sub-freezing temperatures as low as 27 possible.  * WHERE...Coastal Dixie, Coastal Franklin, Coastal Jefferson, Coastal Taylor, Coastal Wakulla, and Coastal Gulf Counties.  * WHEN...For the Freeze Warning, from 1 AM EST /midnight CST/..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.d6555da2ad9f36884264a31206631a902096c4ec.004.2",
-      "event": "Freeze Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Inland Gulf; Inland Franklin; Inland Wakulla; Inland Taylor; Lafayette; Inland Dixie; Southern Liberty; Turner; Tift; Ben Hill; Irwin; Miller; Mitchell; Colquit...",
-      "states": [
-        "FL",
-        "GA"
-      ],
-      "headline": "Freeze Watch issued December 24 at 12:11PM EST until December 26 at 9:00AM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-24T12:11:00-05:00",
-      "expires": "2026-12-25T09:00:00-05:00",
-      "summary": "* WHAT...For the Freeze Warning, sub-freezing temperatures as low as 28 expected. For the Freeze Watch, a hard freeze, or sub-freezing temperatures as low as 25 possible.  * WHERE...Portions of Big Bend and Panhandle Florida and south central and southwest Georgia.  * WHEN...For the Freeze Warning, from 1 AM EST /midnight CST/ to 8 AM..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.d6555da2ad9f36884264a31206631a902096c4ec.002.3",
-      "event": "Freeze Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Geneva; Houston; North Walton; Central Walton; Holmes; Washington; Jackson; Inland Bay; Calhoun; Gadsden; Leon; Inland Jefferson; Madison; Northern Liberty; Dou...",
-      "states": [
-        "AL",
-        "FL",
-        "GA"
-      ],
-      "headline": "Freeze Watch issued December 24 at 12:11PM EST until December 26 at 9:00AM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-24T12:11:00-05:00",
-      "expires": "2026-12-25T09:00:00-05:00",
-      "summary": "* WHAT...For the Cold Weather Advisory, very cold wind chills as low as 20 expected. For the Freeze Warning, sub-freezing temperatures as low as 26 expected. For the Freeze Watch, a hard freeze, or sub-freezing temperatures as low as 24 possible.  * WHERE...Portions of southeast Alabama, Big Bend and Panhandle Florida, and south central..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.d6555da2ad9f36884264a31206631a902096c4ec.005.2",
-      "event": "Freeze Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Coastal Gulf; Coastal Franklin; Coastal Jefferson; Coastal Wakulla; Coastal Taylor; Coastal Dixie",
-      "states": [
-        "FL"
-      ],
-      "headline": "Freeze Watch issued December 24 at 12:11PM EST until December 26 at 9:00AM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-24T12:11:00-05:00",
-      "expires": "2026-12-25T09:00:00-05:00",
-      "summary": "* WHAT...For the Freeze Warning, sub-freezing temperatures as low as 30 expected. For the Freeze Watch, sub-freezing temperatures as low as 27 possible.  * WHERE...Coastal Dixie, Coastal Franklin, Coastal Jefferson, Coastal Taylor, Coastal Wakulla, and Coastal Gulf Counties.  * WHEN...For the Freeze Warning, from 1 AM EST /midnight CST/..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.d6555da2ad9f36884264a31206631a902096c4ec.001.3",
-      "event": "Freeze Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Coffee; Dale; Henry; Quitman; Clay; Randolph; Calhoun; Terrell; Early",
-      "states": [
-        "AL",
-        "GA"
-      ],
-      "headline": "Freeze Watch issued December 24 at 12:11PM EST until December 26 at 9:00AM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-24T12:11:00-05:00",
-      "expires": "2026-12-25T09:00:00-05:00",
-      "summary": "* WHAT...For the Cold Weather Advisory, very cold wind chills as low as 18 expected. For the Freeze Warning, a hard freeze, or sub-freezing temperatures as low as 25 expected. For the Freeze Watch, a hard freeze, or sub-freezing temperatures as low as 23 possible.  * WHERE...In Alabama, Coffee, Dale, and Henry Counties. In Georgia,..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.d6555da2ad9f36884264a31206631a902096c4ec.003.3",
-      "event": "Freeze Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "South Walton; Coastal Bay",
-      "states": [
-        "FL"
-      ],
-      "headline": "Freeze Watch issued December 24 at 12:11PM EST until December 26 at 9:00AM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-24T12:11:00-05:00",
-      "expires": "2026-12-25T09:00:00-05:00",
-      "summary": "* WHAT...For the Cold Weather Advisory, very cold wind chills as low as 24 expected. For the Freeze Warning, sub-freezing temperatures as low as 29 expected. For the Freeze Watch, sub-freezing temperatures as low as 27 possible.  * WHERE...Coastal Bay and South Walton Counties.  * WHEN...For the Cold Weather Advisory, from 11 PM this..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.4155336285cd81f6a6d9a17e05b97ca379390230.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Isle of Wight, VA; Southampton, VA; York, VA; City of Chesapeake, VA; City of Franklin, VA; City of Hampton, VA; City of Newport News, VA; City of Norfolk, VA; ...",
-      "states": [
-        "VA"
-      ],
-      "headline": "Flood Warning issued December 24 at 12:02PM EST until December 24 at 2:15PM EST by NWS Wakefield VA",
-      "sender": "NWS Wakefield VA",
-      "effective": "2026-12-24T12:02:00-05:00",
-      "expires": "2026-12-24T14:15:00-05:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall continues.  * WHERE...Isle of Wight County in southeastern Virginia... Southeastern Southampton County in southeastern Virginia... Southwestern York County in southeastern Virginia... The Northwestern City of Chesapeake in southeastern Virginia... The City of Franklin in southeastern..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.40ddc75cbe5321509a3ba6875ff1e83a0d810186.002.1",
       "event": "High Wind Warning",
       "severity": "Severe",
@@ -1202,22 +1833,6 @@
       "summary": "* WHAT...Southwest wind gusts of 60 to 80 mph.  * WHERE...Beartooth Foothills and Livingston Area.  * WHEN...Until 8 AM MST Friday.  * IMPACTS...Strong crosswinds will make travel difficult along Interstate 90 from Livingston to Big Timber and roads along the Beartooth Foothills. Damaging winds could blow down trees and power lines...."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.d3d0cd0784439cb8ef82e5df220ff7f05730a6ee.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Litchfield, CT",
-      "states": [
-        "CT"
-      ],
-      "headline": "Flood Warning issued December 24 at 11:59AM EST by NWS Albany NY",
-      "sender": "NWS Albany NY",
-      "effective": "2026-12-24T11:59:00-05:00",
-      "expires": "2026-12-25T00:00:00-05:00",
-      "summary": "* WHAT...Minor flooding is forecast.  * WHERE...Housatonic River at Gaylordsville.  * WHEN...From Friday afternoon until further notice.  * IMPACTS...At 8.0 feet, Flood stage. Water reaches New Milford Foundry and Young's Field Road.  * ADDITIONAL DETAILS... - At 11:00 AM EST Thursday the stage was 4.0 feet. - Bankfull stage is 7.0 feet...."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.d3d0cd0784439cb8ef82e5df220ff7f05730a6ee.002.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -1234,20 +1849,20 @@
       "summary": "* WHAT...Minor flooding is forecast.  * WHERE...Housatonic River at Falls Village.  * WHEN...From Friday afternoon until further notice.  * IMPACTS...At 7.0 feet, Flood stage. The park above Falls Village Dam begins to flood, and water reaches the fields of White Hollow Farms near Limerock Road, and is at the edge of the Housatonic..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.322e26a49ac73dac37103e18a2db6820c78304d1.001.1",
-      "event": "Flash Flood Warning",
+      "id": "urn:oid:2.49.0.1.840.0.d3d0cd0784439cb8ef82e5df220ff7f05730a6ee.001.1",
+      "event": "Flood Warning",
       "severity": "Severe",
-      "urgency": "Immediate",
+      "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Carteret, NC; Craven, NC; Jones, NC",
+      "area": "Litchfield, CT",
       "states": [
-        "NC"
+        "CT"
       ],
-      "headline": "Flash Flood Warning issued December 24 at 11:58AM EST until December 24 at 2:15PM EST by NWS Newport/Morehead City NC",
-      "sender": "NWS Newport/Morehead City NC",
-      "effective": "2026-12-24T11:58:00-05:00",
-      "expires": "2026-12-24T14:15:00-05:00",
-      "summary": "FFWMHX  The National Weather Service in Newport/Morehead City has extended the  * Flash Flood Warning for... West Central Carteret County in eastern North Carolina... Southeastern Craven County in eastern North Carolina... Southeastern Jones County in eastern North Carolina...  * Until 215 PM EST.  * At 1158 AM EST, the public reported..."
+      "headline": "Flood Warning issued December 24 at 11:59AM EST by NWS Albany NY",
+      "sender": "NWS Albany NY",
+      "effective": "2026-12-24T11:59:00-05:00",
+      "expires": "2026-12-25T00:00:00-05:00",
+      "summary": "* WHAT...Minor flooding is forecast.  * WHERE...Housatonic River at Gaylordsville.  * WHEN...From Friday afternoon until further notice.  * IMPACTS...At 8.0 feet, Flood stage. Water reaches New Milford Foundry and Young's Field Road.  * ADDITIONAL DETAILS... - At 11:00 AM EST Thursday the stage was 4.0 feet. - Bankfull stage is 7.0 feet...."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.24d4501898c56ea65ddf3a84f8c3fbc2946184ab.001.1",
@@ -1266,22 +1881,6 @@
       "summary": "* WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Hudson River near Poughkeepsie.  * WHEN...Until this evening.  * IMPACTS...At 4.5 feet, Water inundates sections of the Wayras Park Promenade in Poughkeepsie. At 5.5 feet, In Kingston, flooding in vulnerable areas near the river. Shallow flooding on some..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.d3409fdcc1a241aba03c4a79ad75b08777c18e4d.001.1",
-      "event": "Flash Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Likely",
-      "area": "Carteret, NC; Onslow, NC",
-      "states": [
-        "NC"
-      ],
-      "headline": "Flash Flood Warning issued December 24 at 11:54AM EST until December 24 at 2:00PM EST by NWS Newport/Morehead City NC",
-      "sender": "NWS Newport/Morehead City NC",
-      "effective": "2026-12-24T11:54:00-05:00",
-      "expires": "2026-12-24T14:00:00-05:00",
-      "summary": "FFWMHX  The National Weather Service in Newport/Morehead City has extended the  * Flash Flood Warning for... Southwestern Carteret County in eastern North Carolina... Southeastern Onslow County in eastern North Carolina...  * Until 200 PM EST.  * At 1154 AM EST, the public reported flooding in Sneads Ferry. Between 5 and 8 inches of rain..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.7de1d9d0323fd68537fda61be8e66b34f655b8c7.001.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -1296,39 +1895,6 @@
       "effective": "2026-12-24T11:51:00-05:00",
       "expires": "2026-12-25T00:00:00-05:00",
       "summary": "* WHAT...Minor flooding is forecast.  * WHERE...Sacandaga River at Hope.  * WHEN...Until Friday morning.  * IMPACTS...At 7.0 feet, Minor flood stage. Water overflows onto lowlands and approaches Route 30. At 8.0 feet, Water floods NY Route 30 near the Hope town garage.  * ADDITIONAL DETAILS... - At 11:30 AM EST Thursday the stage was 6.0..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.48def8f33708c2afa751e146bd874182df139c55.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Bertie, NC; Chowan, NC; Gates, NC; Hertford, NC; Northampton, NC; Southampton, VA; City of Suffolk, VA",
-      "states": [
-        "NC",
-        "VA"
-      ],
-      "headline": "Flood Warning issued December 24 at 11:49AM EST until December 24 at 2:00PM EST by NWS Wakefield VA",
-      "sender": "NWS Wakefield VA",
-      "effective": "2026-12-24T11:49:00-05:00",
-      "expires": "2026-12-24T14:00:00-05:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall continues.  * WHERE...Northwestern Bertie County in northeastern North Carolina... Northwestern Chowan County in northeastern North Carolina... Gates County in northeastern North Carolina... Hertford County in northeastern North Carolina... Eastern Northampton County in northeastern North..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.3227900c9844baebea98ca47166d5c0bd70c9d20.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Franklin, MA",
-      "states": [
-        "MA"
-      ],
-      "headline": "Flood Warning issued December 24 at 11:48AM EST until December 25 at 4:25PM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-24T11:48:00-05:00",
-      "expires": "2026-12-25T07:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Connecticut...Massachusetts...Rhode Island...  Farmington River At Simsbury affecting Hartford County.  Taunton River Near Bridgewater affecting Plymouth and Bristol Counties.  Wood River At Hope Valley affecting Washington County.  ...The Flood Warning continues for the..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.3227900c9844baebea98ca47166d5c0bd70c9d20.004.1",
@@ -1379,6 +1945,22 @@
       "summary": "...The Flood Warning is extended for the following rivers in Connecticut...Massachusetts...Rhode Island...  Farmington River At Simsbury affecting Hartford County.  Taunton River Near Bridgewater affecting Plymouth and Bristol Counties.  Wood River At Hope Valley affecting Washington County.  ...The Flood Warning continues for the..."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.3227900c9844baebea98ca47166d5c0bd70c9d20.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Franklin, MA",
+      "states": [
+        "MA"
+      ],
+      "headline": "Flood Warning issued December 24 at 11:48AM EST until December 25 at 4:25PM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-24T11:48:00-05:00",
+      "expires": "2026-12-25T07:00:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Connecticut...Massachusetts...Rhode Island...  Farmington River At Simsbury affecting Hartford County.  Taunton River Near Bridgewater affecting Plymouth and Bristol Counties.  Wood River At Hope Valley affecting Washington County.  ...The Flood Warning continues for the..."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.cb4b58c7fc83331fcadb16791c2b257beed0babd.004.1",
       "event": "Storm Warning",
       "severity": "Severe",
@@ -1395,16 +1977,16 @@
       "summary": "* WHAT...South winds 30 to 40 kt with gusts up to 50 kt and seas 19 to 21 feet.  * WHERE...Waters from Pt. St. George to Cape Mendocino CA from 10 to 60 nm.  * WHEN...Until 4 PM PST this afternoon.  * IMPACTS...Very strong winds will cause hazardous seas which could capsize or damage vessels and reduce visibility."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.fe5f11a29ceb58b946c9866237ec14b1c08ffc28.003.1",
+      "id": "urn:oid:2.49.0.1.840.0.fe5f11a29ceb58b946c9866237ec14b1c08ffc28.002.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Hartford, CT; Middlesex, CT",
+      "area": "Hampden, MA; Hampshire, MA",
       "states": [
-        "CT"
+        "MA"
       ],
-      "headline": "Flood Warning issued December 24 at 11:47AM EST by NWS Boston/Norton MA",
+      "headline": "Flood Warning issued December 24 at 11:47AM EST until December 27 at 7:00AM EST by NWS Boston/Norton MA",
       "sender": "NWS Boston/Norton MA",
       "effective": "2026-12-24T11:47:00-05:00",
       "expires": "2026-12-25T00:00:00-05:00",
@@ -1428,22 +2010,6 @@
       "summary": "...The Flood Warning continues for the following rivers in Massachusetts...  Connecticut River At Montague affecting Franklin and Hampshire Counties.  Connecticut River At Northampton affecting Hampden and Hampshire Counties.  ...The Flood Warning is extended for the following rivers in Connecticut...Massachusetts...  Connecticut River..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.fe5f11a29ceb58b946c9866237ec14b1c08ffc28.002.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Hampden, MA; Hampshire, MA",
-      "states": [
-        "MA"
-      ],
-      "headline": "Flood Warning issued December 24 at 11:47AM EST until December 27 at 7:00AM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-24T11:47:00-05:00",
-      "expires": "2026-12-25T00:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Massachusetts...  Connecticut River At Montague affecting Franklin and Hampshire Counties.  Connecticut River At Northampton affecting Hampden and Hampshire Counties.  ...The Flood Warning is extended for the following rivers in Connecticut...Massachusetts...  Connecticut River..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.fe5f11a29ceb58b946c9866237ec14b1c08ffc28.001.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -1460,20 +2026,20 @@
       "summary": "...The Flood Warning continues for the following rivers in Massachusetts...  Connecticut River At Montague affecting Franklin and Hampshire Counties.  Connecticut River At Northampton affecting Hampden and Hampshire Counties.  ...The Flood Warning is extended for the following rivers in Connecticut...Massachusetts...  Connecticut River..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.77b45967004ae4b0218f77741c34a903841def57.001.1",
-      "event": "Coastal Flood Warning",
+      "id": "urn:oid:2.49.0.1.840.0.fe5f11a29ceb58b946c9866237ec14b1c08ffc28.003.1",
+      "event": "Flood Warning",
       "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Grays Harbor County Coast",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Hartford, CT; Middlesex, CT",
       "states": [
-        "WA"
+        "CT"
       ],
-      "headline": "Coastal Flood Warning issued December 24 at 8:46AM PST until December 25 at 3:00PM PST by NWS Seattle WA",
-      "sender": "NWS Seattle WA",
-      "effective": "2026-12-24T08:46:00-08:00",
-      "expires": "2026-12-24T17:00:00-08:00",
-      "summary": "* WHAT...For the High Surf Warning, dangerously large breaking waves along the coast. For the first Coastal Flood Warning, significant coastal flooding expected. Inundation of 3 to 3.5 feet above ground level is possible along shorelines and low- lying coastal areas. For the second Coastal Flood Warning, significant coastal flooding..."
+      "headline": "Flood Warning issued December 24 at 11:47AM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-24T11:47:00-05:00",
+      "expires": "2026-12-25T00:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Massachusetts...  Connecticut River At Montague affecting Franklin and Hampshire Counties.  Connecticut River At Northampton affecting Hampden and Hampshire Counties.  ...The Flood Warning is extended for the following rivers in Connecticut...Massachusetts...  Connecticut River..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.77b45967004ae4b0218f77741c34a903841def57.001.3",
@@ -1492,585 +2058,20 @@
       "summary": "* WHAT...For the High Surf Warning, dangerously large breaking waves along the coast. For the first Coastal Flood Warning, significant coastal flooding expected. Inundation of 3 to 3.5 feet above ground level is possible along shorelines and low- lying coastal areas. For the second Coastal Flood Warning, significant coastal flooding..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.3d44fe33de37fe73845e6f812af988e96c2d76d7.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Lake, FL; Volusia, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 24 at 11:46AM EST by NWS Melbourne FL",
-      "sender": "NWS Melbourne FL",
-      "effective": "2026-12-24T11:46:00-05:00",
-      "expires": "2026-12-25T00:15:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Deland affecting Lake and Volusia Counties.  .Water levels on the St Johns River near DeLand remain in Major Flood Stage, and will continue a slow decline as past upstream heavy rainfall drains through the basin. It will be weeks to months before..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.e7980cd7b928b30aca0c14710b6ca5123726783d.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "New London, CT; Washington, RI",
-      "states": [
-        "CT",
-        "RI"
-      ],
-      "headline": "Flood Warning issued December 24 at 11:46AM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-24T11:46:00-05:00",
-      "expires": "2026-12-25T07:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Connecticut...Rhode Island...  Pawcatuck River At Westerly affecting New London and Washington Counties.  Pawcatuck River At Wood River Junction affecting Washington County.  For the Pawcatuck River...including Wood River Junction, Westerly... Moderate flooding is forecast.  *..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.e7980cd7b928b30aca0c14710b6ca5123726783d.002.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Washington, RI",
-      "states": [
-        "RI"
-      ],
-      "headline": "Flood Warning issued December 24 at 11:46AM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-24T11:46:00-05:00",
-      "expires": "2026-12-25T07:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Connecticut...Rhode Island...  Pawcatuck River At Westerly affecting New London and Washington Counties.  Pawcatuck River At Wood River Junction affecting Washington County.  For the Pawcatuck River...including Wood River Junction, Westerly... Moderate flooding is forecast.  *..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.4c7edc98a38a2c0fdcda5a3eadc1ee7317518b2d.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Seminole, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 24 at 11:45AM EST by NWS Melbourne FL",
-      "sender": "NWS Melbourne FL",
-      "effective": "2026-12-24T11:45:00-05:00",
-      "expires": "2026-12-25T00:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Sanford affecting Seminole County.  .Water levels on the St Johns River near Sanford are in Major Flood Stage, and will continue a gradual decline as past upstream heavy rainfall drains through the basin. It is forecast to drop into Moderate Flood..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.92ec7e6d9e3579812509c30a38841adc8063b6db.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Kent, RI; Providence, RI",
-      "states": [
-        "RI"
-      ],
-      "headline": "Flood Warning issued December 24 at 11:45AM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-24T11:45:00-05:00",
-      "expires": "2026-12-25T07:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Rhode Island...  Pawtuxet River At Cranston affecting Kent and Providence Counties.  For the Pawtuxet River...including Cranston, Scituate Reservoir... Major flooding is forecast.  * WHAT...Major flooding is forecast.  * WHERE...Pawtuxet River at Cranston.  * WHEN...From this..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.1778bae2bc5648d9878aa2e20e9023db543a52ad.007.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Waters from Oregon Inlet to Cape Hatteras NC from 20 to 60 NM; Waters from Cape Hatteras to Ocracoke Inlet NC from 20 to 60 NM; Waters from Ocracoke Inlet to Ca...",
-      "states": [
-        "AM"
-      ],
-      "headline": "Storm Warning issued December 24 at 11:44AM EST until December 25 at 1:00AM EST by NWS Newport/Morehead City NC",
-      "sender": "NWS Newport/Morehead City NC",
-      "effective": "2026-12-24T11:44:00-05:00",
-      "expires": "2026-12-24T23:45:00-05:00",
-      "summary": "* WHAT...South winds 30 to 40 kt with gusts up to 50 kt and seas 13 to 18 ft.  * WHERE...The offshore waters from Oregon Inlet to Cape Lookout.  * WHEN...Until 1 AM EST Friday.  * IMPACTS...Storm force winds and hazardous seas will capsize or damage vessels and reduce visibility."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.c2c5f7b3578d74e6b999cfa3295de1abeecd9926.001.1",
-      "event": "Flood Warning",
+      "id": "urn:oid:2.49.0.1.840.0.77b45967004ae4b0218f77741c34a903841def57.001.1",
+      "event": "Coastal Flood Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Fairfield, CT; New Haven, CT",
+      "area": "Grays Harbor County Coast",
       "states": [
-        "CT"
+        "WA"
       ],
-      "headline": "Flood Warning issued December 24 at 11:44AM EST by NWS Albany NY",
-      "sender": "NWS Albany NY",
-      "effective": "2026-12-24T11:44:00-05:00",
-      "expires": "2026-12-24T23:45:00-05:00",
-      "summary": "* WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Housatonic River at Stevenson Dam.  * WHEN...From this morning until further notice.  * IMPACTS...At 9.5 feet, Water reaches low lying areas in the Riverside neighborhood of Oxford. At 11.5 feet, Water reaches the Maples area of Shelton.  * ADDITIONAL..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.3b7ff0a3dd681788eac3e9e4f5976da2da9136f0.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Seminole, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 24 at 11:41AM EST by NWS Melbourne FL",
-      "sender": "NWS Melbourne FL",
-      "effective": "2026-12-24T11:41:00-05:00",
-      "expires": "2026-12-25T00:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Above Lake Harney affecting Seminole County.  .Water levels on the St Johns River near Geneva above Lake Harney remain in Major Flood Stage, and will continue a very slow decline as past heavy rainfall drains through the basin. It will be weeks to..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.3c2082077d8b1deb6463d9f5e937ce15eaa048f3.001.1",
-      "event": "Flash Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Likely",
-      "area": "Fairfield, CT; New Haven, CT; Bergen, NJ; Essex, NJ; Hudson, NJ; Passaic, NJ; Union, NJ; Orange, NY; Putnam, NY; Rockland, NY; Westchester, NY",
-      "states": [
-        "CT",
-        "NJ",
-        "NY"
-      ],
-      "headline": "Flash Flood Warning issued December 24 at 11:41AM EST until December 24 at 1:45PM EST by NWS Upton NY",
-      "sender": "NWS Upton NY",
-      "effective": "2026-12-24T11:41:00-05:00",
-      "expires": "2026-12-24T13:45:00-05:00",
-      "summary": "FFWOKX  The National Weather Service in Upton has extended the  * Flash Flood Warning for... Fairfield County in southern Connecticut... Southwestern New Haven County in southern Connecticut... Bergen County in northeastern New Jersey... Essex County in northeastern New Jersey... Hudson County in northeastern New Jersey... Passaic County..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.b66ddb0c533fcad7aa89bacc4ca9d09394c59723.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Dauphin, PA; Northumberland, PA",
-      "states": [
-        "PA"
-      ],
-      "headline": "Flood Warning issued December 24 at 11:40AM EST until December 24 at 1:45PM EST by NWS State College PA",
-      "sender": "NWS State College PA",
-      "effective": "2026-12-24T11:40:00-05:00",
-      "expires": "2026-12-24T13:45:00-05:00",
-      "summary": "* WHAT...Urban areas and small streams flooding caused by excessive rainfall is expected.  * WHERE...Southwestern Northumberland County in central Pennsylvania... Northern Dauphin County in south central Pennsylvania...  * WHEN...Until 145 PM EST.  * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.1d339bb9c0aae39888d1c57f5ffa63335d1b6869.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Brantley, GA",
-      "states": [
-        "GA"
-      ],
-      "headline": "Flood Warning issued December 24 at 11:40AM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-24T11:40:00-05:00",
-      "expires": "2026-12-25T11:45:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in southeast Georgia...  Satilla River At Atkinson affecting Brantley County.  Additional information is available at https://water.weather.gov/wfo/JAX  The next statement will be issued Friday morning at 1145 AM EST.  * WHAT...Minor flooding is occurring and minor flooding is..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.0735045a9c134d5748346552573a8f57b83e6cad.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Brevard, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 24 at 11:40AM EST by NWS Melbourne FL",
-      "sender": "NWS Melbourne FL",
-      "effective": "2026-12-24T11:40:00-05:00",
-      "expires": "2026-12-25T00:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Cocoa 9w affecting Brevard County.  .Water levels on the St Johns River near Cocoa will continue a gradual decline as past heavy rainfall near and upstream of the point drains through the basin. It will be a couple more weeks before levels drop..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.96db4f39e42db76a639c9ae5b5d73a0421aa038d.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Pierce, GA; Ware, GA",
-      "states": [
-        "GA"
-      ],
-      "headline": "Flood Warning issued December 24 at 11:39AM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-24T11:39:00-05:00",
-      "expires": "2026-12-25T11:45:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in southeast Georgia...  Satilla River At Waycross affecting Ware and Pierce Counties.  Additional information is available at https://water.weather.gov/wfo/JAX  The next statement will be issued Friday morning at 1145 AM EST.  * WHAT...Moderate flooding is forecast.  *..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.70567f8c0ba5b011d457bd5e208b4c134780dd2e.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Lake, FL; Volusia, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 24 at 11:37AM EST by NWS Melbourne FL",
-      "sender": "NWS Melbourne FL",
-      "effective": "2026-12-24T11:37:00-05:00",
-      "expires": "2026-12-25T00:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Astor affecting Lake and Volusia Counties.  .Water levels on the St Johns River at Astor are forecast to remain near Major Flood Stage into next week. Then the river may begin a very slow decline later next week. It will be weeks to months before..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.b1c97e751424cab2e8d782318879abcd38539314.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Greene, NY; Schoharie, NY",
-      "states": [
-        "NY"
-      ],
-      "headline": "Flood Warning issued December 24 at 11:31AM EST until December 24 at 8:00PM EST by NWS Albany NY",
-      "sender": "NWS Albany NY",
-      "effective": "2026-12-24T11:31:00-05:00",
-      "expires": "2026-12-24T20:00:00-05:00",
-      "summary": "* WHAT...Minor flooding is forecast.  * WHERE...Schoharie Creek at Prattsville.  * WHEN...Until this evening.  * IMPACTS...At 12.0 feet, Minor flood stage. The river overflows into lowlands.  * ADDITIONAL DETAILS... - At 11:15 AM EST Thursday the stage was 10.9 feet. - Bankfull stage is 12.0 feet. - Forecast...The river will rise above..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.f1edf575afa2dadb9df43f0c766a24fd69ef38c4.001.2",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "West Cameron; East Cameron; Southern Calcasieu; Southern Jefferson Davis; Lower Jefferson; Southern Orange",
-      "states": [
-        "LA",
-        "TX"
-      ],
-      "headline": "Freeze Warning issued December 24 at 10:30AM CST until December 25 at 9:00AM CST by NWS Lake Charles LA",
-      "sender": "NWS Lake Charles LA",
-      "effective": "2026-12-24T10:30:00-06:00",
-      "expires": "2026-12-25T09:00:00-06:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 31 expected.  * WHERE...In Louisiana, East Cameron, Southern Calcasieu, Southern Jefferson Davis, and West Cameron Parishes. In Texas, Lower Jefferson and Southern Orange Counties.  * WHEN...From 11 PM this evening to 9 AM CST Friday.  * IMPACTS...Frost and freeze conditions could kill crops,..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.03e68e3c77bf2b00d5ac7e90c14a075579c8bcb6.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Nelson, VA",
-      "states": [
-        "VA"
-      ],
-      "headline": "Flood Warning issued December 24 at 11:29AM EST until December 24 at 5:30PM EST by NWS Baltimore MD/Washington DC",
-      "sender": "NWS Baltimore MD/Washington DC",
-      "effective": "2026-12-24T11:29:00-05:00",
-      "expires": "2026-12-24T17:30:00-05:00",
-      "summary": "* WHAT...Minor flooding is being reported from heavy rain.  * WHERE...North Central Nelson County in central Virginia...  * WHEN...Until 530 PM EST Thursday.  * IMPACTS...Flooding of some rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. Nellysford was reporting a road closure with water..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.cafac39da53a1f49ebe15e42596d0b6a3c82cc16.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Greene, NY; Ulster, NY",
-      "states": [
-        "NY"
-      ],
-      "headline": "Flood Warning issued December 24 at 11:27AM EST until December 24 at 6:15PM EST by NWS Albany NY",
-      "sender": "NWS Albany NY",
-      "effective": "2026-12-24T11:27:00-05:00",
-      "expires": "2026-12-24T18:15:00-05:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall continues.  * WHERE...Greene County in east central New York... Northern Ulster County in east central New York...  * WHEN...Until 615 PM EST Thursday.  * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring.  * ADDITIONAL..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.45e309a188f8ef6af334cfafb11d603fa1b7cbd5.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Perry, PA",
-      "states": [
-        "PA"
-      ],
-      "headline": "Flood Warning issued December 24 at 11:17AM EST until December 24 at 1:45PM EST by NWS State College PA",
-      "sender": "NWS State College PA",
-      "effective": "2026-12-24T11:17:00-05:00",
-      "expires": "2026-12-24T13:45:00-05:00",
-      "summary": "* WHAT...Urban areas and small streams flooding caused by excessive rainfall is expected.  * WHERE...East Central Perry County in south central Pennsylvania...  * WHEN...Until 145 PM EST.  * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring.  * ADDITIONAL DETAILS... - At..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.1461e9af8f34b1bf4f8a48f6d2776f4bfc3e1245.001.1",
-      "event": "Flash Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Likely",
-      "area": "Isle of Wight, VA; James City, VA; Southampton, VA; Surry, VA; Sussex, VA; York, VA; City of Williamsburg, VA",
-      "states": [
-        "VA"
-      ],
-      "headline": "Flash Flood Warning issued December 24 at 11:16AM EST until December 24 at 2:15PM EST by NWS Wakefield VA",
-      "sender": "NWS Wakefield VA",
-      "effective": "2026-12-24T11:16:00-05:00",
-      "expires": "2026-12-24T14:15:00-05:00",
-      "summary": "FFWAKQ  The National Weather Service in Wakefield has issued a  * Flash Flood Warning for... Northwestern Isle of Wight County in southeastern Virginia... James City County in southeastern Virginia... Central Southampton County in southeastern Virginia... Surry County in southeastern Virginia... Sussex County in southeastern Virginia......"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.4cbe141771c6391bfb33ef2f48b7c544f344bb0e.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Culpeper, VA; Fauquier, VA",
-      "states": [
-        "VA"
-      ],
-      "headline": "Flood Warning issued December 24 at 11:14AM EST until December 24 at 5:15PM EST by NWS Baltimore MD/Washington DC",
-      "sender": "NWS Baltimore MD/Washington DC",
-      "effective": "2026-12-24T11:14:00-05:00",
-      "expires": "2026-12-24T17:15:00-05:00",
-      "summary": "* WHAT...Minor flooding caused by excessive rainfall is ongoing or imminent.  * WHERE...Central Culpeper County in northern Virginia... South Central Fauquier County in northern Virginia...  * WHEN...Until 515 PM EST Thursday.  * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.46de0f1e77c4d079c7ed92ffdd4a61561a461b15.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Pendleton, WV",
-      "states": [
-        "WV"
-      ],
-      "headline": "Flood Warning issued December 24 at 11:09AM EST until December 24 at 5:15PM EST by NWS Baltimore MD/Washington DC",
-      "sender": "NWS Baltimore MD/Washington DC",
-      "effective": "2026-12-24T11:09:00-05:00",
-      "expires": "2026-12-24T17:15:00-05:00",
-      "summary": "* WHAT...Ongoing minor flooding, including the South Branch of the Potomac around Franklin.  * WHERE...Central Pendleton County in eastern West Virginia...  * WHEN...Until 515 PM EST Thursday.  * IMPACTS...Minor flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring.  * ADDITIONAL..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.68a4e175d89abca6cba41f0e6f89806540347157.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Ulster, NY",
-      "states": [
-        "NY"
-      ],
-      "headline": "Flood Warning issued December 24 at 11:08AM EST until December 25 at 11:48AM EST by NWS Albany NY",
-      "sender": "NWS Albany NY",
-      "effective": "2026-12-24T11:08:00-05:00",
-      "expires": "2026-12-24T23:15:00-05:00",
-      "summary": "* WHAT...Minor flooding is occurring and moderate flooding is forecast.  * WHERE...Esopus Creek at Cold Brook.  * WHEN...From this morning to Friday morning.  * IMPACTS...At 11.0 feet, Flood stage. Water begins to overflow banks above Ashokan Reservoir with little damage.  * ADDITIONAL DETAILS... - At 10:00 AM EST Thursday the stage was..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.a8be57560870df85abfac1592bda088c7b8c0061.001.1",
-      "event": "Flash Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Likely",
-      "area": "Middlesex, CT; New Haven, CT",
-      "states": [
-        "CT"
-      ],
-      "headline": "Flash Flood Warning issued December 24 at 11:04AM EST until December 24 at 2:00PM EST by NWS Upton NY",
-      "sender": "NWS Upton NY",
-      "effective": "2026-12-24T11:04:00-05:00",
-      "expires": "2026-12-24T14:00:00-05:00",
-      "summary": "FFWOKX  The National Weather Service in Upton has issued a  * Flash Flood Warning for... Middlesex County in southern Connecticut... New Haven County in southern Connecticut...  * Until 200 PM EST.  * At 1104 AM EST, Doppler radar and automated rain gauges indicated thunderstorms producing heavy rain across the warned area. Between 1 and..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.4e1fb625766de8aed2ee5fd24c65fa6cd3c8514b.002.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Grady, GA; Thomas, GA",
-      "states": [
-        "GA"
-      ],
-      "headline": "Flood Warning issued December 24 at 10:59AM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-24T10:59:00-05:00",
-      "expires": "2026-12-24T23:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Ochlockonee River near Concord (CR 12) affecting Gadsden and Leon Counties.  ...The Flood Warning continues for the following rivers in Georgia...  Ochlockonee River near Thomasville (US 84) affecting Grady and Thomas Counties.  * WHAT...Minor flooding is occurring..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.4e1fb625766de8aed2ee5fd24c65fa6cd3c8514b.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Gadsden, FL; Leon, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 24 at 10:59AM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-24T10:59:00-05:00",
-      "expires": "2026-12-24T23:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Ochlockonee River near Concord (CR 12) affecting Gadsden and Leon Counties.  ...The Flood Warning continues for the following rivers in Georgia...  Ochlockonee River near Thomasville (US 84) affecting Grady and Thomas Counties.  * WHAT...Moderate flooding is..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.e831e91ca28f293608f276bbc98a00b603215637.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Leon, FL; Liberty, FL; Wakulla, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 24 at 10:59AM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-24T10:59:00-05:00",
-      "expires": "2026-12-24T23:00:00-05:00",
-      "summary": "...The National Weather Service in Tallahassee has issued a Flood Warning for the following rivers in Florida...  Ochlockonee River near Bloxham (SR 20) affecting Liberty, Leon and Wakulla Counties.  Ochlockonee River near Havana (US 27) affecting Gadsden and Leon Counties.  * WHAT...Minor flooding is forecast.  * WHERE...Ochlockonee..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.e831e91ca28f293608f276bbc98a00b603215637.002.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Gadsden, FL; Leon, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 24 at 10:59AM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-24T10:59:00-05:00",
-      "expires": "2026-12-24T23:00:00-05:00",
-      "summary": "...The National Weather Service in Tallahassee has issued a Flood Warning for the following rivers in Florida...  Ochlockonee River near Bloxham (SR 20) affecting Liberty, Leon and Wakulla Counties.  Ochlockonee River near Havana (US 27) affecting Gadsden and Leon Counties.  * WHAT...Minor flooding is forecast.  * WHERE...Ochlockonee..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.8fd7ed38edfe3869f1348b0a02d68b2f2ee87769.009.1",
-      "event": "High Wind Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Ferris/Seminoe/Shirley Mountains; Central Carbon County",
-      "states": [
-        "WY"
-      ],
-      "headline": "High Wind Watch issued December 24 at 8:58AM MST until December 25 at 5:00AM MST by NWS Cheyenne WY",
-      "sender": "NWS Cheyenne WY",
-      "effective": "2026-12-24T08:58:00-07:00",
-      "expires": "2026-12-24T21:00:00-07:00",
-      "summary": "* WHAT...Southwest winds 25 to 35 mph with gusts up to 60 mph possible.  * WHERE...Central Carbon County and Ferris/Seminoe/Shirley Mountains.  * WHEN...Through late tonight.  * IMPACTS...Mainly to transportation. Strong cross winds will be hazardous to light weight or high profile vehicles, including campers and tractor trailers."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.bab9958026c434ec78af7010fa7773273b7825ee.002.2",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Central La Paz; Southeast Yuma County; Gila River Valley; Tonopah Desert; Gila Bend; Northwest Pinal County; West Pinal County; Sonoran Desert Natl Monument",
-      "states": [
-        "AZ"
-      ],
-      "headline": "Freeze Warning issued December 24 at 8:58AM MST until December 25 at 9:00AM MST by NWS Phoenix AZ",
-      "sender": "NWS Phoenix AZ",
-      "effective": "2026-12-24T08:58:00-07:00",
-      "expires": "2026-12-24T21:00:00-07:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 25 expected.  * WHERE...Gila Bend, Northwest Pinal County, Sonoran Desert Natl Monument, Tonopah Desert, West Pinal County, Central La Paz, Gila River Valley, and Southeast Yuma County.  * WHEN...From midnight tonight to 9 AM MST Friday.  * IMPACTS...Frost and freeze conditions could kill..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.8fd7ed38edfe3869f1348b0a02d68b2f2ee87769.004.1",
-      "event": "High Wind Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Central Laramie Range and Southwest Platte County",
-      "states": [
-        "WY"
-      ],
-      "headline": "High Wind Warning issued December 24 at 8:58AM MST until December 25 at 2:00PM MST by NWS Cheyenne WY",
-      "sender": "NWS Cheyenne WY",
-      "effective": "2026-12-24T08:58:00-07:00",
-      "expires": "2026-12-24T21:00:00-07:00",
-      "summary": "* WHAT...West winds 30 to 50 mph with gusts up to 80 mph expected.  * WHERE...Bordeaux area along Interstate 25 between Chugwater and Wheatland.  * WHEN...Until 2 PM MST Friday.  * IMPACTS...Mainly to transportation. Strong cross winds will be hazardous to light weight or high profile vehicles, including campers and tractor trailers.  *..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.bab9958026c434ec78af7010fa7773273b7825ee.006.1",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Yuma",
-      "states": [
-        "AZ"
-      ],
-      "headline": "Freeze Warning issued December 24 at 8:58AM MST until December 25 at 9:00AM MST by NWS Phoenix AZ",
-      "sender": "NWS Phoenix AZ",
-      "effective": "2026-12-24T08:58:00-07:00",
-      "expires": "2026-12-24T21:00:00-07:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 30 expected.  * WHERE...Yuma.  * WHEN...From midnight tonight to 9 AM MST Friday.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.bab9958026c434ec78af7010fa7773273b7825ee.004.2",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Imperial Valley",
-      "states": [
-        "CA"
-      ],
-      "headline": "Freeze Warning issued December 24 at 8:58AM MST until December 25 at 9:00AM MST by NWS Phoenix AZ",
-      "sender": "NWS Phoenix AZ",
-      "effective": "2026-12-24T08:58:00-07:00",
-      "expires": "2026-12-24T21:00:00-07:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 28 expected.  * WHERE...Imperial Valley.  * WHEN...From 11 PM this evening to 8 AM PST Friday.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.bab9958026c434ec78af7010fa7773273b7825ee.001.2",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Parker Valley; Palo Verde Valley",
-      "states": [
-        "AZ",
-        "CA"
-      ],
-      "headline": "Freeze Warning issued December 24 at 8:58AM MST until December 25 at 9:00AM MST by NWS Phoenix AZ",
-      "sender": "NWS Phoenix AZ",
-      "effective": "2026-12-24T08:58:00-07:00",
-      "expires": "2026-12-24T21:00:00-07:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 24 expected.  * WHERE...In Arizona, Parker Valley. In California, Palo Verde Valley.  * WHEN...From midnight MST /11 PM PST/ tonight to 9 AM MST /8 AM PST/ Friday.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.bab9958026c434ec78af7010fa7773273b7825ee.003.2",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Northwest Valley; Buckeye/Avondale; Deer Valley; Central Phoenix; North Phoenix/Glendale; Scottsdale/Paradise Valley; East Valley; South Mountain/Ahwatukee; Sou...",
-      "states": [
-        "AZ"
-      ],
-      "headline": "Freeze Warning issued December 24 at 8:58AM MST until December 25 at 9:00AM MST by NWS Phoenix AZ",
-      "sender": "NWS Phoenix AZ",
-      "effective": "2026-12-24T08:58:00-07:00",
-      "expires": "2026-12-24T21:00:00-07:00",
-      "summary": "* WHAT...Sub-freezing temperatures as low as 29 expected.  * WHERE...Buckeye/Avondale, Central Phoenix, Deer Valley, East Valley, North Phoenix/Glendale, Northwest Valley, Scottsdale/Paradise Valley, South Mountain/Ahwatukee, and Southeast Valley/Queen Creek.  * WHEN...From midnight tonight to 9 AM MST Friday.  * IMPACTS...Frost and..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.8fd7ed38edfe3869f1348b0a02d68b2f2ee87769.011.1",
-      "event": "High Wind Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "East Platte County",
-      "states": [
-        "WY"
-      ],
-      "headline": "High Wind Watch issued December 24 at 8:58AM MST until December 25 at 8:00AM MST by NWS Cheyenne WY",
-      "sender": "NWS Cheyenne WY",
-      "effective": "2026-12-24T08:58:00-07:00",
-      "expires": "2026-12-24T21:00:00-07:00",
-      "summary": "* WHAT...West winds 30 to 40 mph with gusts up to 65 mph possible.  * WHERE...East Platte County.  * WHEN...From 6 PM MST this evening through Friday morning.  * IMPACTS...Mainly to transportation. Strong cross winds will be hazardous to light weight or high profile vehicles, including campers and tractor trailers."
+      "headline": "Coastal Flood Warning issued December 24 at 8:46AM PST until December 25 at 3:00PM PST by NWS Seattle WA",
+      "sender": "NWS Seattle WA",
+      "effective": "2026-12-24T08:46:00-08:00",
+      "expires": "2026-12-24T17:00:00-08:00",
+      "summary": "* WHAT...For the High Surf Warning, dangerously large breaking waves along the coast. For the first Coastal Flood Warning, significant coastal flooding expected. Inundation of 3 to 3.5 feet above ground level is possible along shorelines and low- lying coastal areas. For the second Coastal Flood Warning, significant coastal flooding..."
     }
   ]
 }
