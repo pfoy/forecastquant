@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-24T08:37:29Z",
+  "fetchedAt": "2026-12-24T09:07:25Z",
   "source": "NOAA National Weather Service API (api.weather.gov)",
-  "totalActive": 618,
+  "totalActive": 611,
   "severityCounts": {
     "Extreme": 8,
     "Severe": 288,
-    "Moderate": 322
+    "Moderate": 315
   },
   "topEvents": [
     {
@@ -14,19 +14,19 @@
     },
     {
       "event": "Flood Warning",
-      "count": 75
+      "count": 79
     },
     {
       "event": "Winter Weather Advisory",
-      "count": 64
+      "count": 58
     },
     {
       "event": "Wind Advisory",
-      "count": 45
+      "count": 46
     },
     {
       "event": "Winter Storm Warning",
-      "count": 36
+      "count": 35
     },
     {
       "event": "Freeze Warning",
@@ -34,14 +34,14 @@
     },
     {
       "event": "Storm Warning",
-      "count": 32
-    },
-    {
-      "event": "Flood Watch",
-      "count": 23
+      "count": 31
     },
     {
       "event": "High Wind Warning",
+      "count": 23
+    },
+    {
+      "event": "Flood Watch",
       "count": 23
     },
     {
@@ -88,38 +88,54 @@
     },
     {
       "state": "PZ",
-      "count": 24
+      "count": 22
     },
     {
       "state": "MN",
       "count": 22
     },
     {
+      "state": "WA",
+      "count": 20
+    },
+    {
       "state": "MI",
       "count": 18
     },
     {
-      "state": "WA",
-      "count": 18
+      "state": "PA",
+      "count": 16
     },
     {
-      "state": "AK",
-      "count": 16
+      "state": "AZ",
+      "count": 15
     },
     {
       "state": "LS",
       "count": 15
     },
     {
-      "state": "AL",
-      "count": 15
-    },
-    {
-      "state": "OR",
+      "state": "ME",
       "count": 15
     }
   ],
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.9882b02f7bdcb532d7b5eee3399c83712d5b06a5.001.1",
+      "event": "Blizzard Warning",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Shishmaref; Bering Strait Coast",
+      "states": [
+        "AK"
+      ],
+      "headline": "Blizzard Warning issued December 23 at 11:38PM AKST until December 25 at 3:00AM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2026-12-23T23:38:00-09:00",
+      "expires": "2026-12-24T16:00:00-09:00",
+      "summary": "* WHAT...Blizzard conditions. Additional snow accumulations up to one inch. Northeast winds gusting as high as 60 mph.  * WHERE...Bering Strait Coast, Diomede, and Shishmaref.  * WHEN...Until 3 AM AKST Friday.  * IMPACTS...Travel could be very difficult. Areas of blowing snow could significantly reduce visibility to 1/4 mile or less at..."
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.5f9ce8e272906797570c765c637eb41cf74aca8d.002.1",
       "event": "Blizzard Warning",
@@ -137,22 +153,6 @@
       "summary": "* WHAT...Blizzard conditions. Additional snow accumulations up to two inches. Northeast winds gusting as high as 60 mph.  * WHERE...Western Arctic Coast.  * WHEN...Until 3 AM AKST Friday.  * IMPACTS...Travel could be very difficult. Areas of blowing snow could significantly reduce visibility to 1/4 mile or less at times."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.83753ec5556a81e0c497e2e548f079f45ad00fd9.001.1",
-      "event": "Lake Effect Snow Warning",
-      "severity": "Extreme",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Northern Erie; Genesee; Wyoming; Southern Erie",
-      "states": [
-        "NY"
-      ],
-      "headline": "Lake Effect Snow Warning issued December 24 at 2:16AM EST until December 26 at 7:00AM EST by NWS Buffalo NY",
-      "sender": "NWS Buffalo NY",
-      "effective": "2026-12-24T02:16:00-05:00",
-      "expires": "2026-12-24T16:00:00-05:00",
-      "summary": "* WHAT...Heavy lake effect snow expected. Total snow accumulations 8 to 14 inches in the most persistent lake snows, with very localized amounts of 15 to 20 inches. Winds gusting as high as 50 mph will produce blowing and drifting snow and very poor visibility, especially in open areas.  * WHERE...Erie, Genesee, and Wyoming Counties.  *..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.83753ec5556a81e0c497e2e548f079f45ad00fd9.002.1",
       "event": "Lake Effect Snow Warning",
       "severity": "Extreme",
@@ -167,6 +167,22 @@
       "effective": "2026-12-24T02:16:00-05:00",
       "expires": "2026-12-24T16:00:00-05:00",
       "summary": "* WHAT...Heavy lake effect snow expected. Total snow accumulations 6 to 12 inches in the most persistent lake snows across the Tug Hill Plateau. Lesser total accumulations expected elsewhere, including 3 to 6 inches of snow expected along the Watertown to Fort Drum corridor. Winds gusting as high as 40 mph will produce some blowing and..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.83753ec5556a81e0c497e2e548f079f45ad00fd9.001.1",
+      "event": "Lake Effect Snow Warning",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Northern Erie; Genesee; Wyoming; Southern Erie",
+      "states": [
+        "NY"
+      ],
+      "headline": "Lake Effect Snow Warning issued December 24 at 2:16AM EST until December 26 at 7:00AM EST by NWS Buffalo NY",
+      "sender": "NWS Buffalo NY",
+      "effective": "2026-12-24T02:16:00-05:00",
+      "expires": "2026-12-24T16:00:00-05:00",
+      "summary": "* WHAT...Heavy lake effect snow expected. Total snow accumulations 8 to 14 inches in the most persistent lake snows, with very localized amounts of 15 to 20 inches. Winds gusting as high as 50 mph will produce blowing and drifting snow and very poor visibility, especially in open areas.  * WHERE...Erie, Genesee, and Wyoming Counties.  *..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.38827c0b119b8b43b1cc6aa39a4cec06862c9705.002.1",
@@ -217,22 +233,6 @@
       "summary": "* WHAT...Ground blizzard conditions expected. Winds gusting as high as 90 mph.  * WHERE...East Glacier Park Region Zone, and Northern High Plains.  * WHEN...Until 3 AM MST Friday.  * IMPACTS...Visibilities will drop below 1/4 mile due to falling and blowing snow. Full lane blockages are possible and some roads may become impassable. The..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.5c0db5a0b11c8fedc405cc8a573b1a1924a70e9f.001.1",
-      "event": "Blizzard Warning",
-      "severity": "Extreme",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Shishmaref; Bering Strait Coast",
-      "states": [
-        "AK"
-      ],
-      "headline": "Blizzard Warning issued December 23 at 12:17PM AKST until December 25 at 3:00AM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2026-12-23T12:17:00-09:00",
-      "expires": "2026-12-24T07:00:00-09:00",
-      "summary": "* WHAT...Blizzard conditions. Additional snow accumulations up to two inches. Northeast winds gusting as high as 60 mph.  * WHERE...Bering Strait Coast, Diomede, and Shishmaref.  * WHEN...Until 3 AM AKST Friday.  * IMPACTS...Travel could be very difficult. Areas of blowing snow could significantly reduce visibility to 1/4 mile or less at..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.c756c74e0de225773119ed8126a949c566c7a882.002.1",
       "event": "Blizzard Warning",
       "severity": "Extreme",
@@ -247,6 +247,296 @@
       "effective": "2026-12-23T12:04:00-09:00",
       "expires": "2026-12-24T00:30:00-09:00",
       "summary": "* WHAT...Blizzard conditions expected. Total snow accumulations between 13 and 17 inches. Wind gusts as high as 60 mph. Visibility as low as one quarter mile.  * WHERE...Thompson Pass.  * WHEN...Until 3 AM AKST Thursday.  * IMPACTS...Travel could be very difficult. Areas of blowing snow could significantly reduce visibility. Strong winds..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.7720c1d84c21bed6a9f4d3f3a9cd3b1039ec1a18.002.1",
+      "event": "Freeze Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Upper Santa Cruz River and Altar Valleys including Nogales; Upper San Pedro River Valley including Sierra Vista/Benson; Eastern Cochise County Below 5000 Feet i...",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Freeze Warning issued December 24 at 2:04AM MST until December 25 at 9:00AM MST by NWS Tucson AZ",
+      "sender": "NWS Tucson AZ",
+      "effective": "2026-12-24T02:04:00-07:00",
+      "expires": "2026-12-24T17:00:00-07:00",
+      "summary": "* WHAT...Hard freeze conditions with morning low temperatures as low as 12 to 20 degrees.  * WHERE...Eastern Cochise County below 5000 feet, Upper Gila River Valley, Upper San Pedro River Valley, and Upper Santa Cruz River Valley/Altar Valley.  * WHEN...Until 9 AM MST Friday.  * IMPACTS...Frost and freeze conditions could kill crops,..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.7720c1d84c21bed6a9f4d3f3a9cd3b1039ec1a18.001.1",
+      "event": "Freeze Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Western Pima County Including Ajo/Organ Pipe Cactus National Monument; Tohono O'odham Nation including Sells; Tucson Metro Area including Tucson/Green Valley/Ma...",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Freeze Warning issued December 24 at 2:04AM MST until December 25 at 9:00AM MST by NWS Tucson AZ",
+      "sender": "NWS Tucson AZ",
+      "effective": "2026-12-24T02:04:00-07:00",
+      "expires": "2026-12-24T17:00:00-07:00",
+      "summary": "* WHAT...Hard freeze conditions with morning low temperatures as low as 20 to 28 degrees. Upper teens possible along washes and usual cold spots.  * WHERE...South Central Pinal County, Southeast Pinal County, Tohono O'odham Nation, Tucson Metro Area, and Western Pima County.  * WHEN...Until 9 AM MST Friday.  * IMPACTS...Frost and freeze..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.7c257361e990886e12fec6cda681e371de463365.001.1",
+      "event": "Severe Thunderstorm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Columbiana, OH; Jefferson, OH; Allegheny, PA; Beaver, PA; Washington, PA; Brooke, WV; Hancock, WV; Ohio, WV",
+      "states": [
+        "OH",
+        "PA",
+        "WV"
+      ],
+      "headline": "Severe Thunderstorm Warning issued December 24 at 4:04AM EST until December 24 at 4:45AM EST by NWS Pittsburgh PA",
+      "sender": "NWS Pittsburgh PA",
+      "effective": "2026-12-24T04:04:00-05:00",
+      "expires": "2026-12-24T04:45:00-05:00",
+      "summary": "SVRPBZ  The National Weather Service in Pittsburgh has issued a  * Severe Thunderstorm Warning for... Southeastern Columbiana County in east central Ohio... Eastern Jefferson OH County in east central Ohio... Northwestern Allegheny County in southwestern Pennsylvania... Northwestern Washington County in southwestern Pennsylvania......"
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.338fa31c4f696ba82950de2ec5423cd7397f4851.001.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Mason; Lake; Oceana; Newaygo; Muskegon; Ottawa; Kent; Allegan; Barry; Van Buren",
+      "states": [
+        "MI"
+      ],
+      "headline": "Winter Storm Warning issued December 24 at 4:00AM EST until December 25 at 10:00AM EST by NWS Grand Rapids MI",
+      "sender": "NWS Grand Rapids MI",
+      "effective": "2026-12-24T04:00:00-05:00",
+      "expires": "2026-12-24T12:00:00-05:00",
+      "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 3 and 5 inches. Winds gusting as high as 45 mph will produce blowing snow and rapidly changing visibilities.  * WHERE...Portions of southwest and west central Michigan.  * WHEN...Until 10 AM EST Friday.  * IMPACTS...Plan on slippery roads. Frequent whiteout conditions are..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.2c2aea129231e45dc853a778272829c2da2bf08f.001.1",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Coastal Hancock; Coastal Washington",
+      "states": [
+        "ME"
+      ],
+      "headline": "High Wind Warning issued December 24 at 3:59AM EST until December 25 at 7:00AM EST by NWS Caribou ME",
+      "sender": "NWS Caribou ME",
+      "effective": "2026-12-24T03:59:00-05:00",
+      "expires": "2026-12-24T15:00:00-05:00",
+      "summary": "* WHAT...South winds 25 to 35 mph with gusts up to 60 mph expected. Isolated higher gusts to 65 mph possible on the islands and exposed coastlines.  * WHERE...Coastal Hancock and Coastal Washington Counties.  * WHEN...From 1 PM this afternoon to 7 AM EST Friday.  * IMPACTS...Damaging winds will blow down trees and power lines. Scattered..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.2c2aea129231e45dc853a778272829c2da2bf08f.002.1",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Southern Penobscot; Interior Hancock; Central Washington",
+      "states": [
+        "ME"
+      ],
+      "headline": "High Wind Warning issued December 24 at 3:59AM EST until December 25 at 7:00AM EST by NWS Caribou ME",
+      "sender": "NWS Caribou ME",
+      "effective": "2026-12-24T03:59:00-05:00",
+      "expires": "2026-12-24T15:00:00-05:00",
+      "summary": "* WHAT...South winds 25 to 35 mph with gusts 55 to 60 mph expected.  * WHERE...Central Washington, Interior Hancock, and Southern Penobscot Counties.  * WHEN...From 3 PM this afternoon to 7 AM EST Friday.  * IMPACTS...Damaging winds will blow down trees and power lines. Scattered to numerous power outages are expected. Travel will be..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.4b480ce450a50371a3a62092028198ae83f5dc2e.001.3",
+      "event": "Coastal Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Grays Harbor County Coast",
+      "states": [
+        "WA"
+      ],
+      "headline": "Coastal Flood Warning issued December 24 at 12:58AM PST until December 24 at 3:00PM PST by NWS Seattle WA",
+      "sender": "NWS Seattle WA",
+      "effective": "2026-12-24T00:58:00-08:00",
+      "expires": "2026-12-24T09:00:00-08:00",
+      "summary": "* WHAT...For the High Surf Warning, dangerously large breaking waves along the coast. For the Coastal Flood Warning, significant coastal flooding expected. Inundation of 3 to 3.5 feet above ground level is possible along shorelines and low- lying coastal areas.  * WHERE...Grays Harbor County Coast zone.  * WHEN...For the High Surf..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.36df8fbf16f6a218989192f04839b649719c8b94.001.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Nelson; Albemarle; Greene; Madison; Rappahannock; Northern Virginia Blue Ridge; Central Virginia Blue Ridge",
+      "states": [
+        "VA"
+      ],
+      "headline": "Flood Watch issued December 24 at 3:56AM EST until December 24 at 1:00PM EST by NWS Baltimore MD/Washington DC",
+      "sender": "NWS Baltimore MD/Washington DC",
+      "effective": "2026-12-24T03:56:00-05:00",
+      "expires": "2026-12-24T13:00:00-05:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...Portions of central and northwest Virginia, including Albemarle, Central Virginia Blue Ridge, Greene, Nelson, Madison, Northern Virginia Blue Ridge, and Rappahannock.  * WHEN...Until 1 PM EST this afternoon.  * IMPACTS...Excessive runoff may result in..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.e9d5e66f76d5650ce302865024543f9c4d172429.001.1",
+      "event": "Special Marine Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Likely",
+      "area": "Avon Point to Willowick OH; Willowick to Geneva-on-the Lake OH; Geneva-on-the-Lake to Conneaut OH; Avon Point to Willowick OH beyond 5 nm off shoreline to US-Ca...",
+      "states": [
+        "LE"
+      ],
+      "headline": "Special Marine Warning issued December 24 at 3:51AM EST until December 24 at 5:45AM EST by NWS Cleveland OH",
+      "sender": "NWS Cleveland OH",
+      "effective": "2026-12-24T03:51:00-05:00",
+      "expires": "2026-12-24T05:45:00-05:00",
+      "summary": "SMWCLE  The National Weather Service in Cleveland has issued a  * Special Marine Warning for... Avon Point to Willowick OH... Willowick to Geneva-on-the Lake OH... Geneva-on-the-Lake to Conneaut OH... Avon Point to Willowick OH beyond 5 nm off shoreline to US-Canadian border... Willowick to Geneva-on-the-Lake OH beyond 5NM off shoreline..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.57772fb766c26fde3acd0e247ded4efc548b4299.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Coffee, GA; Jeff Davis, GA",
+      "states": [
+        "GA"
+      ],
+      "headline": "Flood Warning issued December 24 at 3:48AM EST until December 24 at 12:45PM EST by NWS Jacksonville FL",
+      "sender": "NWS Jacksonville FL",
+      "effective": "2026-12-24T03:48:00-05:00",
+      "expires": "2026-12-24T12:45:00-05:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall is expected.  * WHERE...Northeastern Coffee County in southeastern Georgia... Jeff Davis County in southeastern Georgia...  * WHEN...Until 1245 PM EST Thursday.  * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. Numerous..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.75a1456e677c146a0090e1ea43ee0ec99214490d.001.1",
+      "event": "Coastal Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "San Diego County Coastal Areas; Orange County Coastal",
+      "states": [
+        "CA"
+      ],
+      "headline": "Coastal Flood Warning issued December 24 at 12:47AM PST until December 25 at 3:00PM PST by NWS San Diego CA",
+      "sender": "NWS San Diego CA",
+      "effective": "2026-12-24T00:47:00-08:00",
+      "expires": "2026-12-24T09:00:00-08:00",
+      "summary": "* WHAT...Moderate to locally significant coastal flooding.  * WHERE...San Diego County Coastal Areas and Orange County Coastal Areas.  * WHEN...Until 3 PM PST Friday.  * IMPACTS...Numerous roads may be closed. Low lying property including homes, businesses, and some critical infrastructure will be inundated. Some shoreline erosion will..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.c52790f02e666f38808c9badf81400fee54ff360.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Appling, GA; Bacon, GA; Coffee, GA; Jeff Davis, GA",
+      "states": [
+        "GA"
+      ],
+      "headline": "Flood Warning issued December 24 at 3:46AM EST until December 24 at 12:45PM EST by NWS Jacksonville FL",
+      "sender": "NWS Jacksonville FL",
+      "effective": "2026-12-24T03:46:00-05:00",
+      "expires": "2026-12-24T12:45:00-05:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall is expected.  * WHERE...Appling County in southeastern Georgia... Northwestern Bacon County in southeastern Georgia... East Central Coffee County in southeastern Georgia... Southeastern Jeff Davis County in southeastern Georgia...  * WHEN...Until 1245 PM EST Thursday.  * IMPACTS...Flooding..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.3d64aee3e753c1e4d99e412eb68b0e589b102978.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Atkinson, GA; Coffee, GA; Jeff Davis, GA",
+      "states": [
+        "GA"
+      ],
+      "headline": "Flood Warning issued December 24 at 3:45AM EST until December 24 at 12:45PM EST by NWS Jacksonville FL",
+      "sender": "NWS Jacksonville FL",
+      "effective": "2026-12-24T03:45:00-05:00",
+      "expires": "2026-12-24T12:45:00-05:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall is expected.  * WHERE...Northwestern Atkinson County in southeastern Georgia... Central Coffee County in southeastern Georgia... Southwestern Jeff Davis County in southeastern Georgia...  * WHEN...Until 1245 PM EST Thursday.  * IMPACTS...Flooding of rivers, creeks, streams, and other..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.6fad850cae2f9bc723f5bcb09fec9f5ec30c9e55.002.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Coastal waters from Cape Foulweather to Florence OR out 10 nm",
+      "states": [
+        "PZ"
+      ],
+      "headline": "Storm Warning issued December 24 at 12:41AM PST until December 24 at 10:00AM PST by NWS Portland OR",
+      "sender": "NWS Portland OR",
+      "effective": "2026-12-24T00:41:00-08:00",
+      "expires": "2026-12-24T16:00:00-08:00",
+      "summary": "* WHAT...For the Storm Warning, seas 24 to 29 ft at 16 seconds and south winds 30 to 40 kt with gusts up to 50 kt. For the Hazardous Seas Warning, very steep and hazardous seas 15 to 20 ft at 16 seconds and south winds 10 to 20 kt with gusts up to 30 kt expected.  * WHERE...Coastal waters from Cape Falcon to Cape Foulweather OR out 10 NM..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.6fad850cae2f9bc723f5bcb09fec9f5ec30c9e55.003.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm; Waters from Cape Foulweather to Florence OR from 10 to 60 nm",
+      "states": [
+        "PZ"
+      ],
+      "headline": "Storm Warning issued December 24 at 12:41AM PST until December 24 at 10:00AM PST by NWS Portland OR",
+      "sender": "NWS Portland OR",
+      "effective": "2026-12-24T00:41:00-08:00",
+      "expires": "2026-12-24T16:00:00-08:00",
+      "summary": "* WHAT...For the Storm Warning, seas 23 to 28 ft at 16 seconds and southwest winds 30 to 40 kt with gusts up to 50 kt. For the Hazardous Seas Warning, very steep and hazardous seas 14 to 19 ft at 16 seconds and southwest winds 10 to 20 kt with gusts up to 30 kt expected.  * WHERE...Waters from Cape Falcon to Cape Foulweather OR from 10..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.6fad850cae2f9bc723f5bcb09fec9f5ec30c9e55.001.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Columbia River Bar",
+      "states": [
+        "PZ"
+      ],
+      "headline": "Storm Warning issued December 24 at 12:41AM PST until December 24 at 6:00AM PST by NWS Portland OR",
+      "sender": "NWS Portland OR",
+      "effective": "2026-12-24T00:41:00-08:00",
+      "expires": "2026-12-24T16:00:00-08:00",
+      "summary": "* WHAT...For the Storm Warning, seas 23 to 28 ft at 16 seconds and south winds 30 to 40 kt with gusts up to 45 kt. For the Hazardous Seas Warning, very steep and hazardous seas 16 to 18 ft at 15 seconds and southwest winds 15 to 25 kt with gusts up to 30 kt expected.  * WHERE...In the Main Channel of the Columbia River Bar.  *..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.6fad850cae2f9bc723f5bcb09fec9f5ec30c9e55.004.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
+      "states": [
+        "PZ"
+      ],
+      "headline": "Storm Warning issued December 24 at 12:41AM PST until December 24 at 6:00AM PST by NWS Portland OR",
+      "sender": "NWS Portland OR",
+      "effective": "2026-12-24T00:41:00-08:00",
+      "expires": "2026-12-24T16:00:00-08:00",
+      "summary": "* WHAT...For the Storm Warning, seas 23 to 28 ft at 17 seconds and southwest winds 30 to 40 kt with gusts up to 50 kt. For the Hazardous Seas Warning, very steep and hazardous seas 16 to 21 ft at 17 seconds and southwest winds 15 to 25 kt with gusts up to 30 kt expected.  * WHERE...Coastal waters from Cape Shoalwater WA to Cape Falcon OR..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.8621502ed97c37413787ceaf6d9c43d62b121ecd.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Perry, PA",
+      "states": [
+        "PA"
+      ],
+      "headline": "Flood Warning issued December 24 at 3:40AM EST until December 24 at 10:00PM EST by NWS State College PA",
+      "sender": "NWS State College PA",
+      "effective": "2026-12-24T03:40:00-05:00",
+      "expires": "2026-12-24T15:45:00-05:00",
+      "summary": "...The National Weather Service in State College has issued a Flood Warning for the following rivers in Pennsylvania...  Sherman Creek at Shermans Dale affecting Perry County.  * WHAT...Minor flooding is forecast.  * WHERE...Sherman Creek at Shermans Dale.  * WHEN...Until this evening.  * IMPACTS...At 9.0 feet, Several homes along Creek..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.c4bd0f19836e05e07f44ebc1026a6b5068008ca5.001.1",
@@ -329,20 +619,20 @@
       "summary": "* WHAT...For the first Freeze Warning, sub-freezing temperatures as low as 27 expected. For the second Freeze Warning, sub-freezing temperatures as low as 29 expected.  * WHERE...The San Joaquin Valley.  * WHEN...Until 9 AM PST this morning.  * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.95a7333adddd4d4fac3597a4160fc6f1f18a5d4f.005.1",
+      "id": "urn:oid:2.49.0.1.840.0.95a7333adddd4d4fac3597a4160fc6f1f18a5d4f.003.1",
       "event": "Storm Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Grand Marais to Taconite Harbor MN; Taconite Harbor to Silver Bay Harbor MN",
+      "area": "Grand Portage to Grand Marais MN",
       "states": [
         "LS"
       ],
-      "headline": "Storm Warning issued December 24 at 2:13AM CST until December 24 at 12:00PM CST by NWS Duluth MN",
+      "headline": "Storm Warning issued December 24 at 2:13AM CST until December 24 at 10:00AM CST by NWS Duluth MN",
       "sender": "NWS Duluth MN",
       "effective": "2026-12-24T02:13:00-06:00",
-      "expires": "2026-12-24T12:00:00-06:00",
-      "summary": "* WHAT...Northwest winds 20 to 30 kt with gusts up to 50 kt and waves 2 to 5 ft.  * WHERE...Grand Marais to Taconite Harbor MN and Taconite Harbor to Silver Bay Harbor MN.  * WHEN...Until noon CST today.  * IMPACTS...Storm force winds and hazardous waves will capsize or damage vessels and reduce visibility."
+      "expires": "2026-12-24T10:00:00-06:00",
+      "summary": "* WHAT...Northwest winds 20 to 30 kt with gusts up to 50 kt and waves 2 to 5 ft.  * WHERE...Grand Portage to Grand Marais MN.  * WHEN...Until 10 AM CST this morning.  * IMPACTS...Storm force winds and hazardous waves will capsize or damage vessels and reduce visibility."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.95a7333adddd4d4fac3597a4160fc6f1f18a5d4f.004.1",
@@ -361,52 +651,20 @@
       "summary": "* WHAT...Northwest winds 20 to 30 kt with gusts up to 50 kt and waves 2 to 5 ft.  * WHERE...Silver Bay Harbor to Two Harbors MN.  * WHEN...Until 10 AM CST this morning.  * IMPACTS...Storm force winds and hazardous waves will capsize or damage vessels and reduce visibility."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.95a7333adddd4d4fac3597a4160fc6f1f18a5d4f.003.1",
+      "id": "urn:oid:2.49.0.1.840.0.95a7333adddd4d4fac3597a4160fc6f1f18a5d4f.005.1",
       "event": "Storm Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Grand Portage to Grand Marais MN",
+      "area": "Grand Marais to Taconite Harbor MN; Taconite Harbor to Silver Bay Harbor MN",
       "states": [
         "LS"
       ],
-      "headline": "Storm Warning issued December 24 at 2:13AM CST until December 24 at 10:00AM CST by NWS Duluth MN",
+      "headline": "Storm Warning issued December 24 at 2:13AM CST until December 24 at 12:00PM CST by NWS Duluth MN",
       "sender": "NWS Duluth MN",
       "effective": "2026-12-24T02:13:00-06:00",
-      "expires": "2026-12-24T10:00:00-06:00",
-      "summary": "* WHAT...Northwest winds 20 to 30 kt with gusts up to 50 kt and waves 2 to 5 ft.  * WHERE...Grand Portage to Grand Marais MN.  * WHEN...Until 10 AM CST this morning.  * IMPACTS...Storm force winds and hazardous waves will capsize or damage vessels and reduce visibility."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.3a9a441d370fe02763c4b427c5e20ace01c17133.002.1",
-      "event": "Special Marine Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Likely",
-      "area": "Vermilion to Avon Point OH; Avon Point to Willowick OH; Vermilion to Avon Point OH beyond 5 nm off shoreline to US-Canadian border; Avon Point to Willowick OH b...",
-      "states": [
-        "LE"
-      ],
-      "headline": "Special Marine Warning issued December 24 at 3:09AM EST until December 24 at 3:45AM EST by NWS Cleveland OH",
-      "sender": "NWS Cleveland OH",
-      "effective": "2026-12-24T03:09:00-05:00",
-      "expires": "2026-12-24T03:45:00-05:00",
-      "summary": "For the following areas... Vermilion to Avon Point OH... Avon Point to Willowick OH... Vermilion to Avon Point OH beyond 5 nm off shoreline to US-Canadian border... Avon Point to Willowick OH beyond 5 nm off shoreline to US-Canadian border...  At 309 AM EST, showers were located along a line from 15 NM north of Lorain Harbor to 26 NM..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.22a5230a612bd1dee8415db8d1eabbde0a2241a1.002.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Emmet; Cheboygan; Central Chippewa; Southeast Chippewa; Eastern Mackinac; Mackinac Island/Bois Blanc Island",
-      "states": [
-        "MI"
-      ],
-      "headline": "Winter Storm Warning issued December 24 at 3:07AM EST until December 25 at 10:00AM EST by NWS Gaylord MI",
-      "sender": "NWS Gaylord MI",
-      "effective": "2026-12-24T03:07:00-05:00",
-      "expires": "2026-12-24T15:15:00-05:00",
-      "summary": "* WHAT...Lake effect snow showers and blowing snow. Total snow accumulations of 3 to 6 inches expected...with locally higher amounts possible. Winds gusts as high as 45 mph will produce widespread blowing snow and periods of whiteout conditions.  * WHERE...Portions of Eastern Upper and Northern Lower Michigan.  * WHEN...From 7 AM this..."
+      "expires": "2026-12-24T12:00:00-06:00",
+      "summary": "* WHAT...Northwest winds 20 to 30 kt with gusts up to 50 kt and waves 2 to 5 ft.  * WHERE...Grand Marais to Taconite Harbor MN and Taconite Harbor to Silver Bay Harbor MN.  * WHEN...Until noon CST today.  * IMPACTS...Storm force winds and hazardous waves will capsize or damage vessels and reduce visibility."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.22a5230a612bd1dee8415db8d1eabbde0a2241a1.001.1",
@@ -423,6 +681,22 @@
       "effective": "2026-12-24T03:07:00-05:00",
       "expires": "2026-12-24T15:15:00-05:00",
       "summary": "* WHAT...Lake effect snow showers and blowing snow. Total snow accumulations of 3 to 6 inches expected...with locally higher amounts possible. Winds gusts as high as 45 mph, producing widespread blowing snow and periods of whiteout conditions.  * WHERE...Benzie, Grand Traverse, Leelanau, Manistee, and Wexford Counties.  * WHEN...Until 10..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.22a5230a612bd1dee8415db8d1eabbde0a2241a1.002.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Emmet; Cheboygan; Central Chippewa; Southeast Chippewa; Eastern Mackinac; Mackinac Island/Bois Blanc Island",
+      "states": [
+        "MI"
+      ],
+      "headline": "Winter Storm Warning issued December 24 at 3:07AM EST until December 25 at 10:00AM EST by NWS Gaylord MI",
+      "sender": "NWS Gaylord MI",
+      "effective": "2026-12-24T03:07:00-05:00",
+      "expires": "2026-12-24T15:15:00-05:00",
+      "summary": "* WHAT...Lake effect snow showers and blowing snow. Total snow accumulations of 3 to 6 inches expected...with locally higher amounts possible. Winds gusts as high as 45 mph will produce widespread blowing snow and periods of whiteout conditions.  * WHERE...Portions of Eastern Upper and Northern Lower Michigan.  * WHEN...From 7 AM this..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.22a5230a612bd1dee8415db8d1eabbde0a2241a1.003.1",
@@ -572,6 +846,23 @@
       "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...Portions of southern Connecticut, including the following areas, Northern Fairfield, Northern Middlesex, Northern New Haven, Northern New London, Southern Fairfield, Southern Middlesex, Southern New Haven and Southern New London, northeast New Jersey,..."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.91a2f2dbe8b1c9262f8abe0c3db7365da917a4b5.002.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Wabasha; Buffalo",
+      "states": [
+        "MN",
+        "WI"
+      ],
+      "headline": "Winter Storm Warning issued December 24 at 1:25AM CST until December 24 at 12:00PM CST by NWS La Crosse WI",
+      "sender": "NWS La Crosse WI",
+      "effective": "2026-12-24T01:25:00-06:00",
+      "expires": "2026-12-24T09:30:00-06:00",
+      "summary": "...ONGOING STRONG WINDS AND SNOWFALL THIS MORNING...  .Light snow continues through the morning hours as strong wind gusts of 35 to 40 mph cause areas of blowing and drifting snow. Highest additional snowfall totals of 2\" to 3\" possible in parts of southeast Minnesota and central Wisconsin. Although conditions are gradually improving,..."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.91a2f2dbe8b1c9262f8abe0c3db7365da917a4b5.004.1",
       "event": "Winter Storm Warning",
       "severity": "Severe",
@@ -602,39 +893,6 @@
       "effective": "2026-12-24T01:25:00-06:00",
       "expires": "2026-12-24T09:30:00-06:00",
       "summary": "...ONGOING STRONG WINDS AND SNOWFALL THIS MORNING...  .Light snow continues through the morning hours as strong wind gusts of 35 to 40 mph cause areas of blowing and drifting snow. Highest additional snowfall totals of 2\" to 3\" possible in parts of southeast Minnesota and central Wisconsin. Although conditions are gradually improving,..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.91a2f2dbe8b1c9262f8abe0c3db7365da917a4b5.002.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Wabasha; Buffalo",
-      "states": [
-        "MN",
-        "WI"
-      ],
-      "headline": "Winter Storm Warning issued December 24 at 1:25AM CST until December 24 at 12:00PM CST by NWS La Crosse WI",
-      "sender": "NWS La Crosse WI",
-      "effective": "2026-12-24T01:25:00-06:00",
-      "expires": "2026-12-24T09:30:00-06:00",
-      "summary": "...ONGOING STRONG WINDS AND SNOWFALL THIS MORNING...  .Light snow continues through the morning hours as strong wind gusts of 35 to 40 mph cause areas of blowing and drifting snow. Highest additional snowfall totals of 2\" to 3\" possible in parts of southeast Minnesota and central Wisconsin. Although conditions are gradually improving,..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.89b7720d82c2e55f37df4389c7a94a6ff095d02e.003.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Morrison; Mille Lacs; Kanabec; Stearns; Benton; Sherburne; Isanti; Kandiyohi; Meeker; Wright; McLeod; Carver",
-      "states": [
-        "MN"
-      ],
-      "headline": "Winter Storm Warning issued December 24 at 1:22AM CST until December 24 at 6:00AM CST by NWS Twin Cities/Chanhassen MN",
-      "sender": "NWS Twin Cities/Chanhassen MN",
-      "effective": "2026-12-24T01:22:00-06:00",
-      "expires": "2026-12-24T06:00:00-06:00",
-      "summary": "* WHAT...Snow and blowing snow. Additional snow accumulations up to 2 inches. Winds gusting as high as 40 mph.  * WHERE...Benton, Kandiyohi, McLeod, Meeker, Morrison, Sherburne, Stearns, Wright, Carver, Isanti, Kanabec, and Mille Lacs Counties.  * WHEN...Until 6 AM CST early this morning.  * IMPACTS...Plan on slippery road conditions...."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.89b7720d82c2e55f37df4389c7a94a6ff095d02e.005.1",
@@ -670,6 +928,22 @@
       "summary": "* WHAT...Snow and blowing snow. Additional snow accumulations 1 to 3 inches. Winds gusting as high as 35 mph.  * WHERE...In Minnesota, Anoka, Chisago, Dakota, Hennepin, Ramsey, Scott, Washington, and Goodhue Counties. In Wisconsin, Barron, Polk, Dunn, Pepin, Pierce, and St. Croix Counties.  * WHEN...Until 9 AM CST this morning.  *..."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.89b7720d82c2e55f37df4389c7a94a6ff095d02e.003.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Morrison; Mille Lacs; Kanabec; Stearns; Benton; Sherburne; Isanti; Kandiyohi; Meeker; Wright; McLeod; Carver",
+      "states": [
+        "MN"
+      ],
+      "headline": "Winter Storm Warning issued December 24 at 1:22AM CST until December 24 at 6:00AM CST by NWS Twin Cities/Chanhassen MN",
+      "sender": "NWS Twin Cities/Chanhassen MN",
+      "effective": "2026-12-24T01:22:00-06:00",
+      "expires": "2026-12-24T06:00:00-06:00",
+      "summary": "* WHAT...Snow and blowing snow. Additional snow accumulations up to 2 inches. Winds gusting as high as 40 mph.  * WHERE...Benton, Kandiyohi, McLeod, Meeker, Morrison, Sherburne, Stearns, Wright, Carver, Isanti, Kanabec, and Mille Lacs Counties.  * WHEN...Until 6 AM CST early this morning.  * IMPACTS...Plan on slippery road conditions...."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.22cedf116b8c2749a3fe35d92f993f4688a07f77.001.1",
       "event": "High Wind Warning",
       "severity": "Severe",
@@ -703,68 +977,20 @@
       "summary": "* WHAT...Flooding caused by excessive rainfall is possible.  * WHERE...Portions of northeast North Carolina, including the following areas, Camden, Chowan, Eastern Currituck, Gates, Pasquotank, Perquimans and Western Currituck and southeast Virginia, including the following areas, Chesapeake, Hampton/Poquoson, Isle of Wight, James City,..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.44404ced2facdfa9c2ae6307b2874b0944fbaf9b.004.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Long Island Sound East of New Haven CT/Port Jefferson NY to the Mouth of the Connecticut River",
-      "states": [
-        "AN"
-      ],
-      "headline": "Storm Warning issued December 24 at 2:14AM EST until December 24 at 10:00PM EST by NWS Upton NY",
-      "sender": "NWS Upton NY",
-      "effective": "2026-12-24T02:14:00-05:00",
-      "expires": "2026-12-24T17:00:00-05:00",
-      "summary": "* WHAT...South winds 20 to 30 kt with gusts up to 50 kt and seas 4 to 7 feet expected.  * WHERE...Long Island Sound east of Port Jefferson and New Haven to the Mouth of the Connecticut River.  * WHEN...Until 10 PM EST this evening.  * IMPACTS...Storm force winds and hazardous seas will capsize or damage vessels and reduce visibility."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.44404ced2facdfa9c2ae6307b2874b0944fbaf9b.003.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Sandy Hook NJ to Fire Island Inlet NY out 20 NM; Waters from Sandy Hook NJ to Fire Island Inlet NY out 20 to 60 NM",
-      "states": [
-        "AN"
-      ],
-      "headline": "Storm Warning issued December 24 at 2:14AM EST until December 24 at 10:00PM EST by NWS Upton NY",
-      "sender": "NWS Upton NY",
-      "effective": "2026-12-24T02:14:00-05:00",
-      "expires": "2026-12-24T17:00:00-05:00",
-      "summary": "* WHAT...South winds 25 to 35 kt with gusts up to 50 kt and seas 16 to 21 feet expected.  * WHERE...Ocean waters from Sandy Hook NJ to Fire Island Inlet NY out 60 nm.  * WHEN...Until 10 PM EST this evening.  * IMPACTS...Storm force winds and hazardous seas will capsize or damage vessels and reduce visibility."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.6a474c77d77fccd8fe22a98a4192a444e59260fc.001.1",
+      "id": "urn:oid:2.49.0.1.840.0.6a474c77d77fccd8fe22a98a4192a444e59260fc.002.1",
       "event": "Winter Storm Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Ontonagon",
+      "area": "Houghton",
       "states": [
         "MI"
       ],
-      "headline": "Winter Storm Warning issued December 24 at 2:14AM EST until December 25 at 1:00AM EST by NWS Marquette MI",
+      "headline": "Winter Storm Warning issued December 24 at 2:14AM EST until December 25 at 7:00AM EST by NWS Marquette MI",
       "sender": "NWS Marquette MI",
       "effective": "2026-12-24T02:14:00-05:00",
       "expires": "2026-12-24T15:00:00-05:00",
-      "summary": "* WHAT...Heavy snow. Additional snow accumulations between 6 and 12 inches in the north half and 2 to 6 inches in the south half. Winds gusting as high as 45 mph.  * WHERE...Ontonagon County.  * WHEN...Until 1 AM EST Friday.  * IMPACTS...Travel could be very difficult to impossible. Periods of whiteout conditions are likely in the north..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.6a474c77d77fccd8fe22a98a4192a444e59260fc.003.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Gogebic",
-      "states": [
-        "MI"
-      ],
-      "headline": "Winter Storm Warning issued December 24 at 2:14AM EST until December 25 at 1:00AM EST by NWS Marquette MI",
-      "sender": "NWS Marquette MI",
-      "effective": "2026-12-24T02:14:00-05:00",
-      "expires": "2026-12-24T15:00:00-05:00",
-      "summary": "* WHAT...Heavy snow. Additional snow accumulations 6 to 11 inches along and north of US-2 and M-28 and between 2 and 6 inches elsewhere. Winds gusting as high as 40 mph.  * WHERE...Gogebic County.  * WHEN...Until midnight CST tonight.  * IMPACTS...Travel could be very difficult to impossible. Periods of whiteout conditions are likely in..."
+      "summary": "* WHAT...Heavy snow expected. Additional snow accumulations between 4 and 7 inches near and north of the Portage Canal and between 7 and 12 inches south and west of Painesdale. Winds gusting as high as 45 mph.  * WHERE...Northern Houghton County.  * WHEN...Until 7 AM EST Friday.  * IMPACTS...Travel could be very difficult to impossible...."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.44404ced2facdfa9c2ae6307b2874b0944fbaf9b.005.1",
@@ -783,20 +1009,68 @@
       "summary": "* WHAT...South winds 20 to 30 kt with gusts up to 50 kt. Seas 4 to 7 feet expected on the eastern Long Island Sound and Gardiners Bay. Seas 16 to 25 feet expected on the ocean.  * WHERE...Long Island Sound east of the Mouth of the Connecticut River, Peconic and Gardiners Bays, Long Island South Shore Bays and the ocean waters from Fire..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.6a474c77d77fccd8fe22a98a4192a444e59260fc.002.1",
+      "id": "urn:oid:2.49.0.1.840.0.44404ced2facdfa9c2ae6307b2874b0944fbaf9b.003.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Sandy Hook NJ to Fire Island Inlet NY out 20 NM; Waters from Sandy Hook NJ to Fire Island Inlet NY out 20 to 60 NM",
+      "states": [
+        "AN"
+      ],
+      "headline": "Storm Warning issued December 24 at 2:14AM EST until December 24 at 10:00PM EST by NWS Upton NY",
+      "sender": "NWS Upton NY",
+      "effective": "2026-12-24T02:14:00-05:00",
+      "expires": "2026-12-24T17:00:00-05:00",
+      "summary": "* WHAT...South winds 25 to 35 kt with gusts up to 50 kt and seas 16 to 21 feet expected.  * WHERE...Ocean waters from Sandy Hook NJ to Fire Island Inlet NY out 60 nm.  * WHEN...Until 10 PM EST this evening.  * IMPACTS...Storm force winds and hazardous seas will capsize or damage vessels and reduce visibility."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.6a474c77d77fccd8fe22a98a4192a444e59260fc.003.1",
       "event": "Winter Storm Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Houghton",
+      "area": "Gogebic",
       "states": [
         "MI"
       ],
-      "headline": "Winter Storm Warning issued December 24 at 2:14AM EST until December 25 at 7:00AM EST by NWS Marquette MI",
+      "headline": "Winter Storm Warning issued December 24 at 2:14AM EST until December 25 at 1:00AM EST by NWS Marquette MI",
       "sender": "NWS Marquette MI",
       "effective": "2026-12-24T02:14:00-05:00",
       "expires": "2026-12-24T15:00:00-05:00",
-      "summary": "* WHAT...Heavy snow expected. Additional snow accumulations between 4 and 7 inches near and north of the Portage Canal and between 7 and 12 inches south and west of Painesdale. Winds gusting as high as 45 mph.  * WHERE...Northern Houghton County.  * WHEN...Until 7 AM EST Friday.  * IMPACTS...Travel could be very difficult to impossible...."
+      "summary": "* WHAT...Heavy snow. Additional snow accumulations 6 to 11 inches along and north of US-2 and M-28 and between 2 and 6 inches elsewhere. Winds gusting as high as 40 mph.  * WHERE...Gogebic County.  * WHEN...Until midnight CST tonight.  * IMPACTS...Travel could be very difficult to impossible. Periods of whiteout conditions are likely in..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.6a474c77d77fccd8fe22a98a4192a444e59260fc.001.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Ontonagon",
+      "states": [
+        "MI"
+      ],
+      "headline": "Winter Storm Warning issued December 24 at 2:14AM EST until December 25 at 1:00AM EST by NWS Marquette MI",
+      "sender": "NWS Marquette MI",
+      "effective": "2026-12-24T02:14:00-05:00",
+      "expires": "2026-12-24T15:00:00-05:00",
+      "summary": "* WHAT...Heavy snow. Additional snow accumulations between 6 and 12 inches in the north half and 2 to 6 inches in the south half. Winds gusting as high as 45 mph.  * WHERE...Ontonagon County.  * WHEN...Until 1 AM EST Friday.  * IMPACTS...Travel could be very difficult to impossible. Periods of whiteout conditions are likely in the north..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.44404ced2facdfa9c2ae6307b2874b0944fbaf9b.004.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Long Island Sound East of New Haven CT/Port Jefferson NY to the Mouth of the Connecticut River",
+      "states": [
+        "AN"
+      ],
+      "headline": "Storm Warning issued December 24 at 2:14AM EST until December 24 at 10:00PM EST by NWS Upton NY",
+      "sender": "NWS Upton NY",
+      "effective": "2026-12-24T02:14:00-05:00",
+      "expires": "2026-12-24T17:00:00-05:00",
+      "summary": "* WHAT...South winds 20 to 30 kt with gusts up to 50 kt and seas 4 to 7 feet expected.  * WHERE...Long Island Sound east of Port Jefferson and New Haven to the Mouth of the Connecticut River.  * WHEN...Until 10 PM EST this evening.  * IMPACTS...Storm force winds and hazardous seas will capsize or damage vessels and reduce visibility."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.fbb437e1d2d3b34a84e0661da92485d7785e39eb.001.1",
@@ -831,20 +1105,20 @@
       "summary": "...The National Weather Service in Northern Indiana has issued a Flood Warning for the following rivers in Indiana...  Salamonie River at Portland affecting Jay County.  For the Salamonie River...including Portland...Minor flooding is forecast.  * WHAT...Minor flooding is forecast.  * WHERE...Salamonie River at Portland.  *..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.38827c0b119b8b43b1cc6aa39a4cec06862c9705.005.1",
+      "id": "urn:oid:2.49.0.1.840.0.38827c0b119b8b43b1cc6aa39a4cec06862c9705.008.1",
       "event": "Winter Storm Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "North Cass; Crow Wing",
+      "area": "Carlton/South St. Louis; Pine",
       "states": [
         "MN"
       ],
-      "headline": "Winter Storm Warning issued December 24 at 1:04AM CST until December 24 at 6:00AM CST by NWS Duluth MN",
+      "headline": "Winter Storm Warning issued December 24 at 1:04AM CST until December 24 at 12:00PM CST by NWS Duluth MN",
       "sender": "NWS Duluth MN",
       "effective": "2026-12-24T01:04:00-06:00",
-      "expires": "2026-12-24T06:00:00-06:00",
-      "summary": "* WHAT...Heavy snow. Additional snow accumulations up to two inches. Winds gusting as high as 45 mph.  * WHERE...Crow Wing and North Cass Counties.  * WHEN...Until 6 AM CST early this morning.  * IMPACTS...Plan on slippery road conditions. Gusty winds could bring down tree branches."
+      "expires": "2026-12-24T12:00:00-06:00",
+      "summary": "* WHAT...Heavy snow. Additional snow accumulations between 2 and 4 inches. Winds gusting as high as 45 mph.  * WHERE...Pine and Carlton and South St. Louis Counties.  * WHEN...Until noon CST today.  * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute. Gusty winds could bring..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.38827c0b119b8b43b1cc6aa39a4cec06862c9705.004.1",
@@ -911,28 +1185,12 @@
       "summary": "* WHAT...Heavy snow. Additional snow accumulations up to three inches. Winds gusting as high as 45 mph.  * WHERE...Northern Aitkin and South Aitkin Counties.  * WHEN...Until noon CST today.  * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute. Gusty winds could bring down tree..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.38827c0b119b8b43b1cc6aa39a4cec06862c9705.009.1",
+      "id": "urn:oid:2.49.0.1.840.0.38827c0b119b8b43b1cc6aa39a4cec06862c9705.006.1",
       "event": "Winter Storm Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Douglas; Burnett; Washburn; Sawyer",
-      "states": [
-        "WI"
-      ],
-      "headline": "Winter Storm Warning issued December 24 at 1:04AM CST until December 24 at 12:00PM CST by NWS Duluth MN",
-      "sender": "NWS Duluth MN",
-      "effective": "2026-12-24T01:04:00-06:00",
-      "expires": "2026-12-24T12:00:00-06:00",
-      "summary": "* WHAT...Heavy snow. Additional snow accumulations between 2 and 5 inches. Winds gusting as high as 35 mph.  * WHERE...Burnett, Douglas, Sawyer, and Washburn Counties.  * WHEN...Until noon CST today.  * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute. Visibilities may drop..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.38827c0b119b8b43b1cc6aa39a4cec06862c9705.003.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Koochiching; North Itasca",
+      "area": "South Itasca",
       "states": [
         "MN"
       ],
@@ -940,7 +1198,7 @@
       "sender": "NWS Duluth MN",
       "effective": "2026-12-24T01:04:00-06:00",
       "expires": "2026-12-24T12:00:00-06:00",
-      "summary": "* WHAT...Heavy snow. Additional snow accumulations between 3 and 6 inches. Winds gusting as high as 40 mph.  * WHERE...Koochiching and North Itasca Counties.  * WHEN...Until noon CST today.  * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.  * ADDITIONAL DETAILS...Expect a..."
+      "summary": "* WHAT...Heavy snow. Additional snow accumulations between 2 and 5 inches. Winds gusting as high as 40 mph.  * WHERE...South Itasca County.  * WHEN...Until noon CST today.  * IMPACTS...Plan on slippery road conditions. Areas of blowing snow could significantly reduce visibility. The hazardous conditions will impact the Thursday morning..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.38827c0b119b8b43b1cc6aa39a4cec06862c9705.011.1",
@@ -959,12 +1217,12 @@
       "summary": "* WHAT...Heavy snow. Additional snow accumulations between 2 and 4 inches.  * WHERE...Price County.  * WHEN...Until noon CST today.  * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.38827c0b119b8b43b1cc6aa39a4cec06862c9705.006.1",
+      "id": "urn:oid:2.49.0.1.840.0.38827c0b119b8b43b1cc6aa39a4cec06862c9705.003.1",
       "event": "Winter Storm Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "South Itasca",
+      "area": "Koochiching; North Itasca",
       "states": [
         "MN"
       ],
@@ -972,23 +1230,39 @@
       "sender": "NWS Duluth MN",
       "effective": "2026-12-24T01:04:00-06:00",
       "expires": "2026-12-24T12:00:00-06:00",
-      "summary": "* WHAT...Heavy snow. Additional snow accumulations between 2 and 5 inches. Winds gusting as high as 40 mph.  * WHERE...South Itasca County.  * WHEN...Until noon CST today.  * IMPACTS...Plan on slippery road conditions. Areas of blowing snow could significantly reduce visibility. The hazardous conditions will impact the Thursday morning..."
+      "summary": "* WHAT...Heavy snow. Additional snow accumulations between 3 and 6 inches. Winds gusting as high as 40 mph.  * WHERE...Koochiching and North Itasca Counties.  * WHEN...Until noon CST today.  * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.  * ADDITIONAL DETAILS...Expect a..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.38827c0b119b8b43b1cc6aa39a4cec06862c9705.008.1",
+      "id": "urn:oid:2.49.0.1.840.0.38827c0b119b8b43b1cc6aa39a4cec06862c9705.009.1",
       "event": "Winter Storm Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Carlton/South St. Louis; Pine",
+      "area": "Douglas; Burnett; Washburn; Sawyer",
       "states": [
-        "MN"
+        "WI"
       ],
       "headline": "Winter Storm Warning issued December 24 at 1:04AM CST until December 24 at 12:00PM CST by NWS Duluth MN",
       "sender": "NWS Duluth MN",
       "effective": "2026-12-24T01:04:00-06:00",
       "expires": "2026-12-24T12:00:00-06:00",
-      "summary": "* WHAT...Heavy snow. Additional snow accumulations between 2 and 4 inches. Winds gusting as high as 45 mph.  * WHERE...Pine and Carlton and South St. Louis Counties.  * WHEN...Until noon CST today.  * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute. Gusty winds could bring..."
+      "summary": "* WHAT...Heavy snow. Additional snow accumulations between 2 and 5 inches. Winds gusting as high as 35 mph.  * WHERE...Burnett, Douglas, Sawyer, and Washburn Counties.  * WHEN...Until noon CST today.  * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute. Visibilities may drop..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.38827c0b119b8b43b1cc6aa39a4cec06862c9705.005.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "North Cass; Crow Wing",
+      "states": [
+        "MN"
+      ],
+      "headline": "Winter Storm Warning issued December 24 at 1:04AM CST until December 24 at 6:00AM CST by NWS Duluth MN",
+      "sender": "NWS Duluth MN",
+      "effective": "2026-12-24T01:04:00-06:00",
+      "expires": "2026-12-24T06:00:00-06:00",
+      "summary": "* WHAT...Heavy snow. Additional snow accumulations up to two inches. Winds gusting as high as 45 mph.  * WHERE...Crow Wing and North Cass Counties.  * WHEN...Until 6 AM CST early this morning.  * IMPACTS...Plan on slippery road conditions. Gusty winds could bring down tree branches."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.601796bd0eeb8f40c7ba94d8f654e34f008b6fae.007.1",
@@ -1057,22 +1331,6 @@
       "summary": "* WHAT...Small stream flooding caused by excessive rainfall is expected.  * WHERE...North Central Frederick County in north central Maryland...  * WHEN...Until 600 AM EST.  * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring.  * ADDITIONAL DETAILS... - At 146 AM EST,..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.fb461fda98db71f98a16cd1d112ba40d966f7f14.001.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Avery; Alexander; Catawba; Caldwell Mountains; Greater Caldwell; Burke Mountains; Greater Burke; McDowell Mountains; Eastern McDowell",
-      "states": [
-        "NC"
-      ],
-      "headline": "Flood Watch issued December 24 at 1:47AM EST until December 24 at 1:00PM EST by NWS Greenville-Spartanburg SC",
-      "sender": "NWS Greenville-Spartanburg SC",
-      "effective": "2026-12-24T01:47:00-05:00",
-      "expires": "2026-12-24T13:00:00-05:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...Portions of Piedmont and western North Carolina, including the following areas, in Piedmont North Carolina, Alexander and Catawba. In western North Carolina, Avery, Burke Mountains, Caldwell Mountains, Eastern McDowell, Greater Burke, Greater Caldwell and..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.fb461fda98db71f98a16cd1d112ba40d966f7f14.002.1",
       "event": "Flood Watch",
       "severity": "Severe",
@@ -1088,6 +1346,22 @@
       "effective": "2026-12-24T01:47:00-05:00",
       "expires": "2026-12-24T13:00:00-05:00",
       "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...Portions of western North Carolina, including the following areas, Eastern Polk, Greater Rutherford, Henderson, Polk Mountains, Rutherford Mountains, Southern Jackson and Transylvania and Upstate South Carolina, including the following areas, Central..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.fb461fda98db71f98a16cd1d112ba40d966f7f14.001.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Avery; Alexander; Catawba; Caldwell Mountains; Greater Caldwell; Burke Mountains; Greater Burke; McDowell Mountains; Eastern McDowell",
+      "states": [
+        "NC"
+      ],
+      "headline": "Flood Watch issued December 24 at 1:47AM EST until December 24 at 1:00PM EST by NWS Greenville-Spartanburg SC",
+      "sender": "NWS Greenville-Spartanburg SC",
+      "effective": "2026-12-24T01:47:00-05:00",
+      "expires": "2026-12-24T13:00:00-05:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...Portions of Piedmont and western North Carolina, including the following areas, in Piedmont North Carolina, Alexander and Catawba. In western North Carolina, Avery, Burke Mountains, Caldwell Mountains, Eastern McDowell, Greater Burke, Greater Caldwell and..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.be836a2203c0f15470b094abaecf4054cfa37375.001.1",
@@ -1138,55 +1412,6 @@
       "summary": "* WHAT...Heavy snow possible above 3500 ft. Total snow accumulations between 8 and 14 inches possible. Winds could gust as high as 50 mph with low visibility possible in blowing snow.  * WHERE...Areas above 3500 feet in western Siskiyou County. In addition to area peaks and ridgelines, this includes Interstate 5 south of Weed, Highway..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.070658055334bea784055302e9bb6bc235f54c31.003.2",
-      "event": "Freeze Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "South Walton; Coastal Bay; Coastal Gulf; Coastal Franklin; Coastal Jefferson; Coastal Wakulla; Coastal Taylor; Coastal Dixie",
-      "states": [
-        "FL"
-      ],
-      "headline": "Freeze Watch issued December 24 at 1:39AM EST until December 26 at 9:00AM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-24T01:39:00-05:00",
-      "expires": "2026-12-25T03:00:00-05:00",
-      "summary": "* WHAT...For the Freeze Warning, sub-freezing temperatures as low as 30 expected. For the Freeze Watch, sub-freezing temperatures as low as 27 possible.  * WHERE...Coastal Bay, Coastal Dixie, Coastal Franklin, Coastal Jefferson, Coastal Taylor, Coastal Wakulla, Coastal Gulf, and South Walton Counties.  * WHEN...For the Freeze Warning,..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.070658055334bea784055302e9bb6bc235f54c31.003.1",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "South Walton; Coastal Bay; Coastal Gulf; Coastal Franklin; Coastal Jefferson; Coastal Wakulla; Coastal Taylor; Coastal Dixie",
-      "states": [
-        "FL"
-      ],
-      "headline": "Freeze Warning issued December 24 at 1:39AM EST until December 25 at 8:00AM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-24T01:39:00-05:00",
-      "expires": "2026-12-25T03:00:00-05:00",
-      "summary": "* WHAT...For the Freeze Warning, sub-freezing temperatures as low as 30 expected. For the Freeze Watch, sub-freezing temperatures as low as 27 possible.  * WHERE...Coastal Bay, Coastal Dixie, Coastal Franklin, Coastal Jefferson, Coastal Taylor, Coastal Wakulla, Coastal Gulf, and South Walton Counties.  * WHEN...For the Freeze Warning,..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.070658055334bea784055302e9bb6bc235f54c31.001.2",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Coffee; Dale; Henry; Quitman; Clay; Randolph; Calhoun; Terrell; Early",
-      "states": [
-        "AL",
-        "GA"
-      ],
-      "headline": "Freeze Warning issued December 24 at 1:39AM EST until December 25 at 8:00AM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-24T01:39:00-05:00",
-      "expires": "2026-12-25T03:00:00-05:00",
-      "summary": "* WHAT...For the Freeze Warning, a hard freeze, or sub-freezing temperatures as low as 25 expected. For the Freeze Watch, a hard freeze, or sub-freezing temperatures as low as 23 possible.  * WHERE...In Alabama, Coffee, Dale, and Henry Counties. In Georgia, Calhoun, Clay, Early, Quitman, Randolph, and Terrell Counties.  * WHEN...For the..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.070658055334bea784055302e9bb6bc235f54c31.002.1",
       "event": "Freeze Warning",
       "severity": "Severe",
@@ -1203,6 +1428,39 @@
       "effective": "2026-12-24T01:39:00-05:00",
       "expires": "2026-12-25T03:00:00-05:00",
       "summary": "* WHAT...For the Freeze Warning, sub-freezing temperatures as low as 27 expected. For the Freeze Watch, a hard freeze, or sub-freezing temperatures as low as 24 possible.  * WHERE...Portions of southeast Alabama, Big Bend and Panhandle Florida, and south central and southwest Georgia.  * WHEN...For the Freeze Warning, from 1 AM EST..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.070658055334bea784055302e9bb6bc235f54c31.003.2",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "South Walton; Coastal Bay; Coastal Gulf; Coastal Franklin; Coastal Jefferson; Coastal Wakulla; Coastal Taylor; Coastal Dixie",
+      "states": [
+        "FL"
+      ],
+      "headline": "Freeze Watch issued December 24 at 1:39AM EST until December 26 at 9:00AM EST by NWS Tallahassee FL",
+      "sender": "NWS Tallahassee FL",
+      "effective": "2026-12-24T01:39:00-05:00",
+      "expires": "2026-12-25T03:00:00-05:00",
+      "summary": "* WHAT...For the Freeze Warning, sub-freezing temperatures as low as 30 expected. For the Freeze Watch, sub-freezing temperatures as low as 27 possible.  * WHERE...Coastal Bay, Coastal Dixie, Coastal Franklin, Coastal Jefferson, Coastal Taylor, Coastal Wakulla, Coastal Gulf, and South Walton Counties.  * WHEN...For the Freeze Warning,..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.070658055334bea784055302e9bb6bc235f54c31.001.3",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Coffee; Dale; Henry; Quitman; Clay; Randolph; Calhoun; Terrell; Early",
+      "states": [
+        "AL",
+        "GA"
+      ],
+      "headline": "Freeze Watch issued December 24 at 1:39AM EST until December 26 at 9:00AM EST by NWS Tallahassee FL",
+      "sender": "NWS Tallahassee FL",
+      "effective": "2026-12-24T01:39:00-05:00",
+      "expires": "2026-12-25T03:00:00-05:00",
+      "summary": "* WHAT...For the Freeze Warning, a hard freeze, or sub-freezing temperatures as low as 25 expected. For the Freeze Watch, a hard freeze, or sub-freezing temperatures as low as 23 possible.  * WHERE...In Alabama, Coffee, Dale, and Henry Counties. In Georgia, Calhoun, Clay, Early, Quitman, Randolph, and Terrell Counties.  * WHEN...For the..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.070658055334bea784055302e9bb6bc235f54c31.001.1",
@@ -1240,21 +1498,37 @@
       "summary": "* WHAT...For the Freeze Warning, sub-freezing temperatures as low as 27 expected. For the Freeze Watch, a hard freeze, or sub-freezing temperatures as low as 24 possible.  * WHERE...Portions of southeast Alabama, Big Bend and Panhandle Florida, and south central and southwest Georgia.  * WHEN...For the Freeze Warning, from 1 AM EST..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.070658055334bea784055302e9bb6bc235f54c31.001.3",
-      "event": "Freeze Watch",
+      "id": "urn:oid:2.49.0.1.840.0.070658055334bea784055302e9bb6bc235f54c31.001.2",
+      "event": "Freeze Warning",
       "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
+      "urgency": "Expected",
+      "certainty": "Likely",
       "area": "Coffee; Dale; Henry; Quitman; Clay; Randolph; Calhoun; Terrell; Early",
       "states": [
         "AL",
         "GA"
       ],
-      "headline": "Freeze Watch issued December 24 at 1:39AM EST until December 26 at 9:00AM EST by NWS Tallahassee FL",
+      "headline": "Freeze Warning issued December 24 at 1:39AM EST until December 25 at 8:00AM EST by NWS Tallahassee FL",
       "sender": "NWS Tallahassee FL",
       "effective": "2026-12-24T01:39:00-05:00",
       "expires": "2026-12-25T03:00:00-05:00",
       "summary": "* WHAT...For the Freeze Warning, a hard freeze, or sub-freezing temperatures as low as 25 expected. For the Freeze Watch, a hard freeze, or sub-freezing temperatures as low as 23 possible.  * WHERE...In Alabama, Coffee, Dale, and Henry Counties. In Georgia, Calhoun, Clay, Early, Quitman, Randolph, and Terrell Counties.  * WHEN...For the..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.070658055334bea784055302e9bb6bc235f54c31.003.1",
+      "event": "Freeze Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "South Walton; Coastal Bay; Coastal Gulf; Coastal Franklin; Coastal Jefferson; Coastal Wakulla; Coastal Taylor; Coastal Dixie",
+      "states": [
+        "FL"
+      ],
+      "headline": "Freeze Warning issued December 24 at 1:39AM EST until December 25 at 8:00AM EST by NWS Tallahassee FL",
+      "sender": "NWS Tallahassee FL",
+      "effective": "2026-12-24T01:39:00-05:00",
+      "expires": "2026-12-25T03:00:00-05:00",
+      "summary": "* WHAT...For the Freeze Warning, sub-freezing temperatures as low as 30 expected. For the Freeze Watch, sub-freezing temperatures as low as 27 possible.  * WHERE...Coastal Bay, Coastal Dixie, Coastal Franklin, Coastal Jefferson, Coastal Taylor, Coastal Wakulla, Coastal Gulf, and South Walton Counties.  * WHEN...For the Freeze Warning,..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.e787956ffc6fa2e42b48297fcfff123162f9fb05.001.1",
@@ -1309,22 +1583,6 @@
       "summary": "* WHAT...Small stream flooding caused by excessive rainfall is expected.  * WHERE...Greene County in central Virginia... Madison County in northwestern Virginia... Southern Rappahannock County in northwestern Virginia...  * WHEN...Until 600 AM EST.  * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.aefe25c48a30bcc87cb0b875b1f099a62cb72355.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Tattnall, GA; Toombs, GA",
-      "states": [
-        "GA"
-      ],
-      "headline": "Flood Warning issued December 24 at 1:20AM EST by NWS Charleston SC",
-      "sender": "NWS Charleston SC",
-      "effective": "2026-12-24T01:20:00-05:00",
-      "expires": "2026-12-25T01:30:00-05:00",
-      "summary": "* WHAT...Moderate flooding is forecast.  * WHERE...Ohoopee River near Reidsville.  * WHEN...From this morning until further notice.  * IMPACTS...At 17.5 feet, water enters the ground level of homes in the Joy Bluff community. The access road becomes covered with water.  * ADDITIONAL DETAILS... - At 100 AM EST Thursday, the stage was 8.6..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.03a5958fce6fb276280f5306ea013157f4a9556c.001.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -1341,36 +1599,20 @@
       "summary": "* WHAT...Minor flooding is forecast.  * WHERE...Canoochee River near Claxton.  * WHEN...From this afternoon until further notice.  * IMPACTS...At 13.5 feet, Hillside Drive, the main access road into Canoochee Properties, will be flooded.  * ADDITIONAL DETAILS... - At 1215 AM EST Thursday, the stage was 6.9 feet. - Forecast...The river is..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.a7692e9c85df64e2b267a59282e105df227acd38.002.1",
-      "event": "High Wind Warning",
+      "id": "urn:oid:2.49.0.1.840.0.aefe25c48a30bcc87cb0b875b1f099a62cb72355.001.1",
+      "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Southern Penobscot; Interior Hancock; Central Washington",
+      "area": "Tattnall, GA; Toombs, GA",
       "states": [
-        "ME"
+        "GA"
       ],
-      "headline": "High Wind Warning issued December 24 at 1:20AM EST until December 25 at 7:00AM EST by NWS Caribou ME",
-      "sender": "NWS Caribou ME",
+      "headline": "Flood Warning issued December 24 at 1:20AM EST by NWS Charleston SC",
+      "sender": "NWS Charleston SC",
       "effective": "2026-12-24T01:20:00-05:00",
-      "expires": "2026-12-24T15:00:00-05:00",
-      "summary": "* WHAT...South winds 25 to 35 mph with gusts 55 to 60 mph expected.  * WHERE...Central Washington, Interior Hancock, and Southern Penobscot Counties.  * WHEN...From 3 PM this afternoon to 7 AM EST Friday.  * IMPACTS...Damaging winds will blow down trees and power lines. Scattered to numerous power outages are expected. Travel will be..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.a7692e9c85df64e2b267a59282e105df227acd38.001.1",
-      "event": "High Wind Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Coastal Hancock; Coastal Washington",
-      "states": [
-        "ME"
-      ],
-      "headline": "High Wind Warning issued December 24 at 1:20AM EST until December 25 at 7:00AM EST by NWS Caribou ME",
-      "sender": "NWS Caribou ME",
-      "effective": "2026-12-24T01:20:00-05:00",
-      "expires": "2026-12-24T15:00:00-05:00",
-      "summary": "* WHAT...South winds 25 to 35 mph with gusts up to 60 mph expected. Isolated higher gusts to 65 mph possible on the islands and exposed coastlines.  * WHERE...Coastal Hancock and Coastal Washington Counties.  * WHEN...From 1 PM this afternoon to 7 AM EST Friday.  * IMPACTS...Damaging winds will blow down trees and power lines. Scattered..."
+      "expires": "2026-12-25T01:30:00-05:00",
+      "summary": "* WHAT...Moderate flooding is forecast.  * WHERE...Ohoopee River near Reidsville.  * WHEN...From this morning until further notice.  * IMPACTS...At 17.5 feet, water enters the ground level of homes in the Joy Bluff community. The access road becomes covered with water.  * ADDITIONAL DETAILS... - At 100 AM EST Thursday, the stage was 8.6..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.c5a3c2c8e53c37e98ce8b6c31c85b2ee7fdcf4dc.001.1",
@@ -1390,22 +1632,6 @@
       "summary": "* WHAT...South winds 20 to 30 mph with gusts up to 60 mph.  * WHERE...In Connecticut, Northern New London and Southern New London Counties. In New York, Northeast Suffolk, Northwest Suffolk, Southeast Suffolk, and Southwest Suffolk Counties.  * WHEN...Until midnight EST tonight.  * IMPACTS...Damaging winds will blow down trees and power..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.84b2fbd188e1e1e91e8ab72ccac8c0cfc2ea472e.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Cumberland, PA; Perry, PA",
-      "states": [
-        "PA"
-      ],
-      "headline": "Flood Warning issued December 24 at 1:17AM EST until December 24 at 5:15AM EST by NWS State College PA",
-      "sender": "NWS State College PA",
-      "effective": "2026-12-24T01:17:00-05:00",
-      "expires": "2026-12-24T05:15:00-05:00",
-      "summary": "* WHAT...Small stream flooding caused by excessive rainfall is expected.  * WHERE...Northwestern Cumberland County in south central Pennsylvania... Southwestern Perry County in south central Pennsylvania...  * WHEN...Until 515 AM EST.  * IMPACTS...Streams continue to rise due to excess runoff from earlier rainfall. Low-water crossings..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.eaf9a8c81f08f9ce37ae48723cce71e77430e5eb.001.1",
       "event": "Storm Warning",
       "severity": "Severe",
@@ -1420,6 +1646,22 @@
       "effective": "2026-12-24T01:17:00-05:00",
       "expires": "2026-12-24T15:30:00-05:00",
       "summary": "* WHAT...South winds 35 to 45 kt with gusts up to 55 kt and seas 20 to 25 ft expected.  * WHERE...Portions of Atlantic coastal waters.  * WHEN...From 1 PM this afternoon to 7 AM EST Friday.  * IMPACTS...Storm force winds and hazardous seas will capsize or damage vessels and reduce visibility."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.84b2fbd188e1e1e91e8ab72ccac8c0cfc2ea472e.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Cumberland, PA; Perry, PA",
+      "states": [
+        "PA"
+      ],
+      "headline": "Flood Warning issued December 24 at 1:17AM EST until December 24 at 5:15AM EST by NWS State College PA",
+      "sender": "NWS State College PA",
+      "effective": "2026-12-24T01:17:00-05:00",
+      "expires": "2026-12-24T05:15:00-05:00",
+      "summary": "* WHAT...Small stream flooding caused by excessive rainfall is expected.  * WHERE...Northwestern Cumberland County in south central Pennsylvania... Southwestern Perry County in south central Pennsylvania...  * WHEN...Until 515 AM EST.  * IMPACTS...Streams continue to rise due to excess runoff from earlier rainfall. Low-water crossings..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.2c4dba3940b08c91b1459ecf85ed13dc923b06f3.001.1",
@@ -1551,22 +1793,6 @@
       "summary": "...The Flood Warning continues for the following rivers in Mississippi...  Wolf River Above Gulfport affecting Harrison County.  For the Wolf River...including Landon, Gulfport...Minor flooding is forecast.  * WHAT...Minor flooding is forecast.  * WHERE...Wolf River above Gulfport.  * WHEN...From late tonight to Friday morning.  *..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.955f8f341c2a0235349f5a776950d2d8f07833ac.004.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "East Entrance U.S. Waters Strait Of Juan De Fuca",
-      "states": [
-        "PZ"
-      ],
-      "headline": "Storm Warning issued December 23 at 10:04PM PST until December 24 at 7:00AM PST by NWS Seattle WA",
-      "sender": "NWS Seattle WA",
-      "effective": "2026-12-23T22:04:00-08:00",
-      "expires": "2026-12-24T06:15:00-08:00",
-      "summary": "* WHAT...Southeast winds 30 to 40 kt.  * WHERE...East Entrance U. S. Waters Strait Of Juan De Fuca.  * WHEN...Until 7 AM PST Thursday.  * IMPACTS...Very strong winds will cause hazardous seas which could capsize or damage vessels and reduce visibility."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.955f8f341c2a0235349f5a776950d2d8f07833ac.005.1",
       "event": "Storm Warning",
       "severity": "Severe",
@@ -1597,6 +1823,22 @@
       "effective": "2026-12-23T22:04:00-08:00",
       "expires": "2026-12-24T06:15:00-08:00",
       "summary": "* WHAT...For the Storm Warning, southwest winds 30 to 40 kt and seas 23 to 28 ft. For the Small Craft Advisory, southwest winds 20 to 30 kt and seas 18 to 23 ft.  * WHERE...Coastal Waters From Cape Flattery To James Island Out 10 Nm, Coastal Waters From James Island To Point Grenville Out 10 Nm, Coastal Waters From Point Grenville To..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.955f8f341c2a0235349f5a776950d2d8f07833ac.004.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "East Entrance U.S. Waters Strait Of Juan De Fuca",
+      "states": [
+        "PZ"
+      ],
+      "headline": "Storm Warning issued December 23 at 10:04PM PST until December 24 at 7:00AM PST by NWS Seattle WA",
+      "sender": "NWS Seattle WA",
+      "effective": "2026-12-23T22:04:00-08:00",
+      "expires": "2026-12-24T06:15:00-08:00",
+      "summary": "* WHAT...Southeast winds 30 to 40 kt.  * WHERE...East Entrance U. S. Waters Strait Of Juan De Fuca.  * WHEN...Until 7 AM PST Thursday.  * IMPACTS...Very strong winds will cause hazardous seas which could capsize or damage vessels and reduce visibility."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.2b6619c107bac9cf3672e6b6ed7eb1b2b362d828.001.1",
@@ -1647,22 +1889,6 @@
       "summary": "FFWTAE  The National Weather Service in Tallahassee has extended the  * Flash Flood Warning for... Southeastern Berrien County in south central Georgia... Brooks County in south central Georgia... Southeastern Colquitt County in south central Georgia... Cook County in south central Georgia... Northwestern Lanier County in south central..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.fc24ad045290a0322d6fc7df323ff519b128a56a.003.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Central Panhandle Mountains",
-      "states": [
-        "ID"
-      ],
-      "headline": "Winter Storm Warning issued December 23 at 10:00PM PST until December 25 at 4:00PM PST by NWS Spokane WA",
-      "sender": "NWS Spokane WA",
-      "effective": "2026-12-23T22:00:00-08:00",
-      "expires": "2026-12-24T14:00:00-08:00",
-      "summary": "* WHAT...Heavy snow expected in the mountains and snow in the valleys. Total snow accumulations 1 to 4 inches in the valleys. 6 to 12 inches in the mountains.  * WHERE...Pinehurst, St. Maries, Wallace, Fernwood, Mullan, Dobson Pass, Kellogg, Lookout Pass, Osburn, and Fourth Of July Pass.  * WHEN...From 4 AM Thursday to 4 PM PST Friday. ..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.fc24ad045290a0322d6fc7df323ff519b128a56a.001.1",
       "event": "Winter Storm Warning",
       "severity": "Severe",
@@ -1696,6 +1922,22 @@
       "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 5 and 9 inches valleys and 8 to 15 inches in the mountains.  * WHERE...Priest River, Metaline, Eastport, Fruitland, Athol, Deer Park, Sandpoint, Kettle Falls, Schweitzer Mountain Road, Flowery Trail Road, Bonners Ferry, Northport, Orin-Rice Road, Newport, Ione, Chewelah,..."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.fc24ad045290a0322d6fc7df323ff519b128a56a.003.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Central Panhandle Mountains",
+      "states": [
+        "ID"
+      ],
+      "headline": "Winter Storm Warning issued December 23 at 10:00PM PST until December 25 at 4:00PM PST by NWS Spokane WA",
+      "sender": "NWS Spokane WA",
+      "effective": "2026-12-23T22:00:00-08:00",
+      "expires": "2026-12-24T14:00:00-08:00",
+      "summary": "* WHAT...Heavy snow expected in the mountains and snow in the valleys. Total snow accumulations 1 to 4 inches in the valleys. 6 to 12 inches in the mountains.  * WHERE...Pinehurst, St. Maries, Wallace, Fernwood, Mullan, Dobson Pass, Kellogg, Lookout Pass, Osburn, and Fourth Of July Pass.  * WHEN...From 4 AM Thursday to 4 PM PST Friday. ..."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.a977531072cfce3d56f0d0b3600327e6a1f99fc1.001.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -1712,14 +1954,80 @@
       "summary": "* WHAT...Flooding caused by excessive rainfall is expected.  * WHERE...Ben Hill County in south central Georgia... Berrien County in south central Georgia... Colquitt County in south central Georgia... Cook County in south central Georgia... Irwin County in south central Georgia... Tift County in south central Georgia... Turner County in..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.26abd0a4b536c6e0df396b6170e20b7792a413a9.007.1",
+      "id": "urn:oid:2.49.0.1.840.0.5e9dc7d17721b19128ab3bcd2ee87d2a380f3feb.001.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Western Norfolk; Southeast Middlesex; Suffolk; Eastern Norfolk; Northern Bristol; Western Plymouth; Eastern Plymouth; Southern Bristol; Southern Plymouth; Barns...",
+      "states": [
+        "MA",
+        "RI"
+      ],
+      "headline": "Flood Watch issued December 24 at 12:53AM EST until December 25 at 10:00AM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-24T00:53:00-05:00",
+      "expires": "2026-12-24T15:00:00-05:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...Portions of Massachusetts, including the following areas, Barnstable MA, Dukes MA, Eastern Norfolk MA, Eastern Plymouth MA, Nantucket MA, Northern Bristol MA, Southeast Middlesex MA, Southern Bristol MA, Southern Plymouth MA, Suffolk MA, Western Norfolk..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.55656c968200d6190353cfcc3b950e0b29bdafc6.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Likely",
+      "area": "Providence, RI",
+      "states": [
+        "RI"
+      ],
+      "headline": "Flood Warning issued December 24 at 12:53AM EST until December 26 at 1:00AM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-24T00:53:00-05:00",
+      "expires": "2026-12-26T01:00:00-05:00",
+      "summary": "* WHAT...Urban areas and small streams flooding caused by excessive rainfall continues.  * WHERE...East Central Providence County in Rhode Island...  * WHEN...Until 100 AM EST Saturday.  * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring.  * ADDITIONAL DETAILS... - At..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.26abd0a4b536c6e0df396b6170e20b7792a413a9.002.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Hampden, MA; Hampshire, MA",
+      "area": "Washington, RI",
       "states": [
-        "MA"
+        "RI"
+      ],
+      "headline": "Flood Warning issued December 24 at 12:53AM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-24T00:53:00-05:00",
+      "expires": "2026-12-24T15:00:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Massachusetts...Connecticut...Rhode Island...  Connecticut River At Montague affecting Hampshire and Franklin Counties.  Connecticut River At Northampton affecting Hampshire and Hampden Counties.  Connecticut River At Thompsonville affecting Hartford and Hampden Counties. ..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.26abd0a4b536c6e0df396b6170e20b7792a413a9.003.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "New London, CT; Washington, RI",
+      "states": [
+        "CT",
+        "RI"
+      ],
+      "headline": "Flood Warning issued December 24 at 12:53AM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-24T00:53:00-05:00",
+      "expires": "2026-12-24T15:00:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Massachusetts...Connecticut...Rhode Island...  Connecticut River At Montague affecting Hampshire and Franklin Counties.  Connecticut River At Northampton affecting Hampshire and Hampden Counties.  Connecticut River At Thompsonville affecting Hartford and Hampden Counties. ..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.26abd0a4b536c6e0df396b6170e20b7792a413a9.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Kent, RI; Providence, RI",
+      "states": [
+        "RI"
       ],
       "headline": "Flood Warning issued December 24 at 12:53AM EST by NWS Boston/Norton MA",
       "sender": "NWS Boston/Norton MA",
@@ -1759,315 +2067,6 @@
       "effective": "2026-12-24T00:53:00-05:00",
       "expires": "2026-12-24T15:00:00-05:00",
       "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...Portions of northern Connecticut, including the following areas, Hartford CT, Tolland CT and Windham CT and Massachusetts, including the following areas, Central Middlesex MA, Eastern Essex MA, Eastern Franklin MA, Eastern Hampden MA, Eastern Hampshire..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.5e9dc7d17721b19128ab3bcd2ee87d2a380f3feb.001.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Western Norfolk; Southeast Middlesex; Suffolk; Eastern Norfolk; Northern Bristol; Western Plymouth; Eastern Plymouth; Southern Bristol; Southern Plymouth; Barns...",
-      "states": [
-        "MA",
-        "RI"
-      ],
-      "headline": "Flood Watch issued December 24 at 12:53AM EST until December 25 at 10:00AM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-24T00:53:00-05:00",
-      "expires": "2026-12-24T15:00:00-05:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...Portions of Massachusetts, including the following areas, Barnstable MA, Dukes MA, Eastern Norfolk MA, Eastern Plymouth MA, Nantucket MA, Northern Bristol MA, Southeast Middlesex MA, Southern Bristol MA, Southern Plymouth MA, Suffolk MA, Western Norfolk..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.ebbedc71d0aef46d1c1aad2f0ebafea80f09b68c.002.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Plymouth, MA",
-      "states": [
-        "MA"
-      ],
-      "headline": "Flood Warning issued December 24 at 12:53AM EST until December 24 at 5:00PM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-24T00:53:00-05:00",
-      "expires": "2026-12-24T15:00:00-05:00",
-      "summary": "...The National Weather Service in Norton has issued a Flood Warning for the following rivers in Massachusetts...  East Coastal Massachusetts near Edgartown Harbor affecting Dukes County.  East Coastal Massachusetts near Green Harbor affecting Plymouth County.  West Deerfield River AT West Deerfield affecting Franklin County.  For the..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.ebbedc71d0aef46d1c1aad2f0ebafea80f09b68c.003.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Franklin, MA",
-      "states": [
-        "MA"
-      ],
-      "headline": "Flood Warning issued December 24 at 12:53AM EST until December 25 at 7:00PM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-24T00:53:00-05:00",
-      "expires": "2026-12-24T15:00:00-05:00",
-      "summary": "...The National Weather Service in Norton has issued a Flood Warning for the following rivers in Massachusetts...  East Coastal Massachusetts near Edgartown Harbor affecting Dukes County.  East Coastal Massachusetts near Green Harbor affecting Plymouth County.  West Deerfield River AT West Deerfield affecting Franklin County.  For the..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.26abd0a4b536c6e0df396b6170e20b7792a413a9.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Kent, RI; Providence, RI",
-      "states": [
-        "RI"
-      ],
-      "headline": "Flood Warning issued December 24 at 12:53AM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-24T00:53:00-05:00",
-      "expires": "2026-12-24T15:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Massachusetts...Connecticut...Rhode Island...  Connecticut River At Montague affecting Hampshire and Franklin Counties.  Connecticut River At Northampton affecting Hampshire and Hampden Counties.  Connecticut River At Thompsonville affecting Hartford and Hampden Counties. ..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.26abd0a4b536c6e0df396b6170e20b7792a413a9.003.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "New London, CT; Washington, RI",
-      "states": [
-        "CT",
-        "RI"
-      ],
-      "headline": "Flood Warning issued December 24 at 12:53AM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-24T00:53:00-05:00",
-      "expires": "2026-12-24T15:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Massachusetts...Connecticut...Rhode Island...  Connecticut River At Montague affecting Hampshire and Franklin Counties.  Connecticut River At Northampton affecting Hampshire and Hampden Counties.  Connecticut River At Thompsonville affecting Hartford and Hampden Counties. ..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.26abd0a4b536c6e0df396b6170e20b7792a413a9.002.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Washington, RI",
-      "states": [
-        "RI"
-      ],
-      "headline": "Flood Warning issued December 24 at 12:53AM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-24T00:53:00-05:00",
-      "expires": "2026-12-24T15:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Massachusetts...Connecticut...Rhode Island...  Connecticut River At Montague affecting Hampshire and Franklin Counties.  Connecticut River At Northampton affecting Hampshire and Hampden Counties.  Connecticut River At Thompsonville affecting Hartford and Hampden Counties. ..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.26abd0a4b536c6e0df396b6170e20b7792a413a9.004.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Washington, RI",
-      "states": [
-        "RI"
-      ],
-      "headline": "Flood Warning issued December 24 at 12:53AM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-24T00:53:00-05:00",
-      "expires": "2026-12-24T15:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Massachusetts...Connecticut...Rhode Island...  Connecticut River At Montague affecting Hampshire and Franklin Counties.  Connecticut River At Northampton affecting Hampshire and Hampden Counties.  Connecticut River At Thompsonville affecting Hartford and Hampden Counties. ..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.26abd0a4b536c6e0df396b6170e20b7792a413a9.009.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Hartford, CT; Middlesex, CT",
-      "states": [
-        "CT"
-      ],
-      "headline": "Flood Warning issued December 24 at 12:53AM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-24T00:53:00-05:00",
-      "expires": "2026-12-24T15:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Massachusetts...Connecticut...Rhode Island...  Connecticut River At Montague affecting Hampshire and Franklin Counties.  Connecticut River At Northampton affecting Hampshire and Hampden Counties.  Connecticut River At Thompsonville affecting Hartford and Hampden Counties. ..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.55656c968200d6190353cfcc3b950e0b29bdafc6.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Likely",
-      "area": "Providence, RI",
-      "states": [
-        "RI"
-      ],
-      "headline": "Flood Warning issued December 24 at 12:53AM EST until December 26 at 1:00AM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-24T00:53:00-05:00",
-      "expires": "2026-12-26T01:00:00-05:00",
-      "summary": "* WHAT...Urban areas and small streams flooding caused by excessive rainfall continues.  * WHERE...East Central Providence County in Rhode Island...  * WHEN...Until 100 AM EST Saturday.  * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring.  * ADDITIONAL DETAILS... - At..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.26abd0a4b536c6e0df396b6170e20b7792a413a9.008.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Hartford, CT; Hampden, MA",
-      "states": [
-        "CT",
-        "MA"
-      ],
-      "headline": "Flood Warning issued December 24 at 12:53AM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-24T00:53:00-05:00",
-      "expires": "2026-12-24T15:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Massachusetts...Connecticut...Rhode Island...  Connecticut River At Montague affecting Hampshire and Franklin Counties.  Connecticut River At Northampton affecting Hampshire and Hampden Counties.  Connecticut River At Thompsonville affecting Hartford and Hampden Counties. ..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.ebbedc71d0aef46d1c1aad2f0ebafea80f09b68c.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Dukes, MA",
-      "states": [
-        "MA"
-      ],
-      "headline": "Flood Warning issued December 24 at 12:53AM EST until December 26 at 8:00PM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-24T00:53:00-05:00",
-      "expires": "2026-12-24T15:00:00-05:00",
-      "summary": "...The National Weather Service in Norton has issued a Flood Warning for the following rivers in Massachusetts...  East Coastal Massachusetts near Edgartown Harbor affecting Dukes County.  East Coastal Massachusetts near Green Harbor affecting Plymouth County.  West Deerfield River AT West Deerfield affecting Franklin County.  For the..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.26abd0a4b536c6e0df396b6170e20b7792a413a9.006.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Franklin, MA; Hampshire, MA",
-      "states": [
-        "MA"
-      ],
-      "headline": "Flood Warning issued December 24 at 12:53AM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-24T00:53:00-05:00",
-      "expires": "2026-12-24T15:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Massachusetts...Connecticut...Rhode Island...  Connecticut River At Montague affecting Hampshire and Franklin Counties.  Connecticut River At Northampton affecting Hampshire and Hampden Counties.  Connecticut River At Thompsonville affecting Hartford and Hampden Counties. ..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.c6c2947d3864bf7b4295c7aefff6ab31f3af453d.002.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Johnson; Emanuel; Bleckley; Laurens; Treutlen; Sumter; Dooly; Crisp; Pulaski; Wilcox; Dodge; Telfair; Wheeler; Montgomery; Toombs",
-      "states": [
-        "GA"
-      ],
-      "headline": "Flood Watch issued December 24 at 12:49AM EST until December 24 at 7:00PM EST by NWS Peachtree City GA",
-      "sender": "NWS Peachtree City GA",
-      "effective": "2026-12-24T00:49:00-05:00",
-      "expires": "2026-12-24T19:00:00-05:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...Portions of central, east central, southeast, and west central Georgia, including the following counties, in central Georgia, Bleckley, Crisp, Dodge, Dooly, Laurens, Montgomery, Pulaski, Telfair, Wheeler and Wilcox. In east central Georgia, Emanuel,..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.8cd7888bae3ac7cc5821ca25412bb8fdc2d9fd7a.001.1",
-      "event": "High Wind Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Western Norfolk; Eastern Norfolk; Northern Bristol; Western Plymouth; Eastern Plymouth; Southern Bristol; Southern Plymouth; Barnstable; Dukes; Nantucket; North...",
-      "states": [
-        "MA",
-        "RI"
-      ],
-      "headline": "High Wind Warning issued December 24 at 12:49AM EST until December 25 at 1:00AM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-24T00:49:00-05:00",
-      "expires": "2026-12-24T15:00:00-05:00",
-      "summary": "* WHAT...South winds 20 to 30 mph with gusts up to 60 mph expected.  * WHERE...Portions of eastern and southeastern Massachusetts and northern and southern Rhode Island.  * WHEN...From 7 AM this morning to 1 AM EST Friday.  * IMPACTS...Damaging winds will blow down trees and power lines. Power outages are expected. Travel will be..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.f90ada08f4289db6e0d1febd387b93a29a657b84.001.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Boston Harbor; Narragansett Bay",
-      "states": [
-        "AN"
-      ],
-      "headline": "Storm Warning issued December 24 at 12:46AM EST until December 25 at 4:00AM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-24T00:46:00-05:00",
-      "expires": "2026-12-24T15:00:00-05:00",
-      "summary": "* WHAT...South winds 20 to 30 kt with gusts up to 50 kt and waves 2 to 4 feet expected.  * WHERE...In Massachusetts coastal waters, Boston Harbor. In Rhode Island coastal waters, Narragansett Bay.  * WHEN...From 7 AM this morning to 4 AM EST Friday.  * IMPACTS...Storm force winds and hazardous waves will capsize or damage vessels and..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.f90ada08f4289db6e0d1febd387b93a29a657b84.002.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Cape Cod Bay; Nantucket Sound; Vineyard Sound; Buzzards Bay; Rhode Island Sound; Block Island Sound; Massachusetts Bay and Ipswich Bay",
-      "states": [
-        "AN"
-      ],
-      "headline": "Storm Warning issued December 24 at 12:46AM EST until December 25 at 4:00AM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-24T00:46:00-05:00",
-      "expires": "2026-12-24T15:00:00-05:00",
-      "summary": "* WHAT...South winds 30 to 40 kt with gusts up to 60 kt and seas 12 to 17 feet expected.  * WHERE...Portions of Massachusetts coastal waters and Rhode Island coastal waters.  * WHEN...From 7 AM this morning to 4 AM EST Friday.  * IMPACTS...Storm force winds and hazardous seas will capsize or damage vessels and reduce visibility."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.f90ada08f4289db6e0d1febd387b93a29a657b84.003.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Coastal waters east of Ipswich Bay and the Stellwagen Bank National Marine Sanctuary; Coastal waters from Provincetown MA to Chatham MA to Nantucket MA out 20 N...",
-      "states": [
-        "AN"
-      ],
-      "headline": "Storm Warning issued December 24 at 12:46AM EST until December 25 at 4:00AM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-24T00:46:00-05:00",
-      "expires": "2026-12-24T15:00:00-05:00",
-      "summary": "* WHAT...Southeast winds 35 to 45 kt with gusts up to 60 kt and seas 22 to 27 feet expected.  * WHERE...Portions of Atlantic coastal waters, Massachusetts coastal waters and Rhode Island coastal waters.  * WHEN...From 7 AM this morning to 4 AM EST Friday.  * IMPACTS...Storm force winds and hazardous seas will capsize or damage vessels..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.87e1388b36eb3d187d4142487d31ca3ff5d9451e.001.1",
-      "event": "Flash Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Likely",
-      "area": "Atkinson, GA; Coffee, GA; Jeff Davis, GA",
-      "states": [
-        "GA"
-      ],
-      "headline": "Flash Flood Warning issued December 24 at 12:43AM EST until December 24 at 5:45AM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-24T00:43:00-05:00",
-      "expires": "2026-12-24T05:45:00-05:00",
-      "summary": "FFWJAX  The National Weather Service in Jacksonville has issued a  * Flash Flood Warning for... Northwestern Atkinson County in southeastern Georgia... Central Coffee County in southeastern Georgia... Southwestern Jeff Davis County in southeastern Georgia...  * Until 545 AM EST.  * At 1243 AM EST, Doppler radar indicated thunderstorms..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.0b7488b0c89af93eafe4d98efdb998058ee5943c.001.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Western Essex; Eastern Essex; Western Addison; Orange; Western Rutland; Eastern Addison; Eastern Rutland; Western Windsor; Eastern Windsor",
-      "states": [
-        "NY",
-        "VT"
-      ],
-      "headline": "Flood Watch issued December 24 at 12:42AM EST until December 26 at 4:00AM EST by NWS Burlington VT",
-      "sender": "NWS Burlington VT",
-      "effective": "2026-12-24T00:42:00-05:00",
-      "expires": "2026-12-24T15:00:00-05:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...Essex County in northern New York and Addison, Orange, Windsor and Rutland Counties in Vermont.  * WHEN...From 7 AM EST this morning through late Friday night.  * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other..."
     }
   ]
 }
