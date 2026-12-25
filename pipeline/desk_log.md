@@ -530,3 +530,4 @@
 - 2026-12-25 19:42 CET space+quakes: 1 new (Dec 23 CME glancing blow Dec 27, Kp 3.67, M-flare 10%). Quakes: all M4.3+ covered (Chiapas by other publisher). Deployed 200.
 - 2026-12-25 20:23 CET HITS: 2 new (SoCal AR 3-6 in Dec 30-Jan 2; Rio Calor 5 41C / INMET red alert 16 states), 1 updated (San Ramon swarm: Alamo M3.5 Christmas). Pinnacles M3.6/Rowland Hts too small. Deployed 200x3.
 - 2026-12-25 22:35 CET US Afternoon (fired late 22:23) + HITS 22:12: 3 new (S New England storm-total rain 7.15 in Salem CT; Big Island 16-ft surf advisory; Vrancea 7 quakes M4.3 felt Moldova), 3 updated (Buffalo Akron 12 in; Sierra up to 2 ft more Sat; Pawtuxet crest cut to 13.2 ft). Granada skipped (no new). Deployed 200x6.
+- 2026-12-25 23:12 CET severe+impacts: 1 new (Seattle-area foothills high wind warning 65 mph Sat), 2 updated (South Park coastal flood warning; Versant 40,668 multi-day). Deployed 200x3.
