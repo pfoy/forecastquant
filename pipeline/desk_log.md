@@ -526,3 +526,4 @@
   - `blue-mountains-foothills-75-mph-gusts-king-county-montana-high-wind-watches` [Severe Weather] (exhibits: 3-office Weekend High Wind Watches table, peak gust hbar chart; cover: NASA PIA04966)
   - `shallow-m4-9-earthquake-off-puerto-madero-chiapas-mexico-christmas-day` [Earthquakes & Volcanoes] (exhibits: all-5 Dec. 25 UTC global USGS table, magnitudes hbar chart; cover: NASA as07-05-1652)
 - QA: `news_qa.py --strict-times` 4/4 passed; `npm run build` 516 pages, 0 em dashes, valid `news-sitemap.xml`.
+- 2026-12-25 18:47 CET HITS: 2 new (Paraguay River ties 1983 record 9.01 m Asuncion; Black Mountain NH 7.45 in rain flooding), 1 updated (Passaic Little Falls 9.2 ft crest Sat). Skipped RI Wood River (other publisher). Deployed 200x3.
