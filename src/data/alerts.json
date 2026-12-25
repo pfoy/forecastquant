@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-25T17:07:43Z",
+  "fetchedAt": "2026-12-25T17:37:08Z",
   "source": "NOAA National Weather Service API (api.weather.gov)",
-  "totalActive": 344,
+  "totalActive": 342,
   "severityCounts": {
     "Extreme": 2,
-    "Severe": 196,
-    "Moderate": 146
+    "Severe": 195,
+    "Moderate": 145
   },
   "topEvents": [
     {
       "event": "Flood Warning",
-      "count": 136
+      "count": 135
     },
     {
       "event": "Gale Warning",
@@ -18,7 +18,7 @@
     },
     {
       "event": "Winter Weather Advisory",
-      "count": 25
+      "count": 26
     },
     {
       "event": "Wind Advisory",
@@ -41,6 +41,10 @@
       "count": 8
     },
     {
+      "event": "High Wind Watch",
+      "count": 7
+    },
+    {
       "event": "Coastal Flood Warning",
       "count": 7
     },
@@ -49,11 +53,7 @@
       "count": 7
     },
     {
-      "event": "High Wind Watch",
-      "count": 6
-    },
-    {
-      "event": "High Wind Warning",
+      "event": "Storm Warning",
       "count": 6
     }
   ],
@@ -67,24 +67,24 @@
       "count": 32
     },
     {
-      "state": "PZ",
-      "count": 30
-    },
-    {
       "state": "PK",
       "count": 28
+    },
+    {
+      "state": "PZ",
+      "count": 27
     },
     {
       "state": "GA",
       "count": 21
     },
     {
-      "state": "ME",
+      "state": "NJ",
       "count": 19
     },
     {
-      "state": "NJ",
-      "count": 19
+      "state": "ME",
+      "count": 18
     },
     {
       "state": "WA",
@@ -107,35 +107,19 @@
       "count": 10
     },
     {
+      "state": "MT",
+      "count": 7
+    },
+    {
       "state": "WV",
       "count": 7
     },
     {
       "state": "PA",
       "count": 7
-    },
-    {
-      "state": "NC",
-      "count": 7
     }
   ],
   "alerts": [
-    {
-      "id": "urn:oid:2.49.0.1.840.0.f705a5f2c91b7c5a9edfd9330700fc762c149815.002.1",
-      "event": "Lake Effect Snow Warning",
-      "severity": "Extreme",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Northern Erie; Genesee; Wyoming; Southern Erie",
-      "states": [
-        "NY"
-      ],
-      "headline": "Lake Effect Snow Warning issued December 25 at 4:32AM EST until December 26 at 7:00AM EST by NWS Buffalo NY",
-      "sender": "NWS Buffalo NY",
-      "effective": "2026-12-25T04:32:00-05:00",
-      "expires": "2026-12-25T15:00:00-05:00",
-      "summary": "* WHAT...Heavy lake effect snow expected. Total snow accumulations 8 to 14 inches in the most persistent lake snows, with very localized amounts of 15 to 20 inches. Winds gusting as high as 50 mph will produce blowing and drifting snow and very poor visibility, especially in open areas.  * WHERE...Erie, Genesee, and Wyoming Counties. The..."
-    },
     {
       "id": "urn:oid:2.49.0.1.840.0.f705a5f2c91b7c5a9edfd9330700fc762c149815.001.1",
       "event": "Lake Effect Snow Warning",
@@ -153,20 +137,132 @@
       "summary": "* WHAT...Heavy lake effect snow expected. Total snow accumulations 6 to 12 inches in the most persistent lake snows across the Tug Hill Plateau. Lesser total accumulations expected elsewhere, including 3 to 6 inches of snow expected along the Watertown to Fort Drum corridor. Winds gusting as high as 40 mph will produce some blowing and..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.75b94c6f44985a57d09cea80b7578df4fc31239a.001.1",
+      "id": "urn:oid:2.49.0.1.840.0.f705a5f2c91b7c5a9edfd9330700fc762c149815.002.1",
+      "event": "Lake Effect Snow Warning",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Northern Erie; Genesee; Wyoming; Southern Erie",
+      "states": [
+        "NY"
+      ],
+      "headline": "Lake Effect Snow Warning issued December 25 at 4:32AM EST until December 26 at 7:00AM EST by NWS Buffalo NY",
+      "sender": "NWS Buffalo NY",
+      "effective": "2026-12-25T04:32:00-05:00",
+      "expires": "2026-12-25T15:00:00-05:00",
+      "summary": "* WHAT...Heavy lake effect snow expected. Total snow accumulations 8 to 14 inches in the most persistent lake snows, with very localized amounts of 15 to 20 inches. Winds gusting as high as 50 mph will produce blowing and drifting snow and very poor visibility, especially in open areas.  * WHERE...Erie, Genesee, and Wyoming Counties. The..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.8f64d2f227b49665382e089f03e15778f39fa82f.004.3",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Waters from Cape Mendocino to Pt. Arena CA from 10 to 60 nm",
+      "states": [
+        "PZ"
+      ],
+      "headline": "Storm Warning issued December 25 at 9:35AM PST until December 26 at 7:00AM PST by NWS Eureka CA",
+      "sender": "NWS Eureka CA",
+      "effective": "2026-12-25T09:35:00-08:00",
+      "expires": "2026-12-25T17:45:00-08:00",
+      "summary": "* WHAT...For the Storm Warning, south winds 30 to 40 kt with gusts up to 55 kt and seas 13 to 18 feet expected. For the Small Craft Advisory, southeast winds 20 to 30 kt with gusts up to 40 kt and seas 12 to 14 feet.  * WHERE...Waters from Cape Mendocino to Pt. Arena CA from 10 to 60 nm.  * WHEN...For the Storm Warning, from 7 PM this..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.8f64d2f227b49665382e089f03e15778f39fa82f.003.3",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Waters from Pt. St. George to Cape Mendocino CA from 10 to 60 nm",
+      "states": [
+        "PZ"
+      ],
+      "headline": "Storm Warning issued December 25 at 9:35AM PST until December 26 at 7:00AM PST by NWS Eureka CA",
+      "sender": "NWS Eureka CA",
+      "effective": "2026-12-25T09:35:00-08:00",
+      "expires": "2026-12-25T17:45:00-08:00",
+      "summary": "* WHAT...For the Storm Warning, south winds 35 to 45 kt with gusts up to 60 kt and seas 15 to 20 feet expected. For the Small Craft Advisory, south winds 20 to 30 kt with gusts up to 40 kt and seas 13 to 15 feet.  * WHERE...Waters from Pt. St. George to Cape Mendocino CA from 10 to 60 nm.  * WHEN...For the Storm Warning, from 7 PM this..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.91067f40a49c5c001f4888ef8f00b4f99ab72bf1.004.2",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Coastal Waters From Cape Flattery To James Island Out 10 Nm; Coastal Waters From James Island To Point Grenville Out 10 Nm; Coastal Waters From Point Grenville ...",
+      "states": [
+        "PZ"
+      ],
+      "headline": "Storm Warning issued December 25 at 9:29AM PST until December 26 at 2:00PM PST by NWS Seattle WA",
+      "sender": "NWS Seattle WA",
+      "effective": "2026-12-25T09:29:00-08:00",
+      "expires": "2026-12-25T17:30:00-08:00",
+      "summary": "* WHAT...For the Small Craft Advisory, seas 10 to 15 ft. For the Storm Warning, southeast winds 30 to 40 kt with frequent gusts to 50 kt.  * WHERE...Coastal Waters From Cape Flattery To James Island Out 10 Nm, Coastal Waters From James Island To Point Grenville Out 10 Nm and Coastal Waters From Point Grenville To Cape Shoalwater Out 10..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.a40913bcdaaef231c82dc65bab414f990155d7ab.003.1",
+      "event": "High Wind Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Eastern Glacier, Western Toole, and Central Pondera",
+      "states": [
+        "MT"
+      ],
+      "headline": "High Wind Watch issued December 25 at 10:24AM MST until December 27 at 3:00PM MST by NWS Great Falls MT",
+      "sender": "NWS Great Falls MT",
+      "effective": "2026-12-25T10:24:00-07:00",
+      "expires": "2026-12-26T05:00:00-07:00",
+      "summary": "* WHAT...West winds 35 to 45 mph, with gusts up to 60 mph possible.  * WHERE...Eastern Glacier, Western Toole, and Central Pondera.  * WHEN...From Saturday evening through Sunday afternoon.  * IMPACTS...Travel could be difficult, especially for high profile vehicles.  * ADDITIONAL DETAILS...Blowing snow could reduce visibility at times."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.a40913bcdaaef231c82dc65bab414f990155d7ab.002.1",
+      "event": "High Wind Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Northern High Plains; Southern High Plains",
+      "states": [
+        "MT"
+      ],
+      "headline": "High Wind Watch issued December 25 at 10:24AM MST until December 27 at 3:00PM MST by NWS Great Falls MT",
+      "sender": "NWS Great Falls MT",
+      "effective": "2026-12-25T10:24:00-07:00",
+      "expires": "2026-12-26T05:00:00-07:00",
+      "summary": "* WHAT...Southwest winds 35 to 50 mph, with gusts up to 80 mph possible.  * WHERE...Northern High Plains and Southern High Plains.  * WHEN...From Saturday evening through Sunday afternoon.  * IMPACTS...Travel could be difficult, especially for high profile vehicles.  * ADDITIONAL DETAILS...Blowing snow could reduce visibility at times."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.a40913bcdaaef231c82dc65bab414f990155d7ab.001.1",
+      "event": "High Wind Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Madison River Valley",
+      "states": [
+        "MT"
+      ],
+      "headline": "High Wind Watch issued December 25 at 10:24AM MST until December 27 at 2:00AM MST by NWS Great Falls MT",
+      "sender": "NWS Great Falls MT",
+      "effective": "2026-12-25T10:24:00-07:00",
+      "expires": "2026-12-26T05:00:00-07:00",
+      "summary": "* WHAT...South winds 30 to 40 mph with gusts up to 60 mph possible.  * WHERE...Madison River Valley.  * WHEN...From Saturday morning through late Saturday night.  * IMPACTS...Travel could be difficult, especially for high profile vehicles."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.40940d472e6869f72dc89eccd9ebcb4c3429d1a3.001.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Worcester, MD",
+      "area": "Lincoln, ME",
       "states": [
-        "MD"
+        "ME"
       ],
-      "headline": "Flood Warning issued December 25 at 12:01PM EST by NWS Wakefield VA",
-      "sender": "NWS Wakefield VA",
-      "effective": "2026-12-25T12:01:00-05:00",
+      "headline": "Flood Warning issued December 25 at 12:12PM EST until December 26 at 7:00AM EST by NWS Gray ME",
+      "sender": "NWS Gray ME",
+      "effective": "2026-12-25T12:12:00-05:00",
       "expires": "2026-12-26T00:15:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Maryland...  Nassawango Creek At Nassawango Creek affecting Worcester County.  * WHAT...Minor to near Moderate flooding is occurring.  * WHERE...Nassawango Creek at Nassawango Creek.  * WHEN...Until further notice.  * IMPACTS...At 7.5 feet, Numerous road closures due to flooding,..."
+      "summary": "...The Flood Warning is extended for the following rivers in Maine...  Sheepscot River near North Whitefield affecting Lincoln County.  * WHAT...Minor flooding is occurring.  * WHERE...Sheepscot River near North Whitefield .  * WHEN...Until Saturday morning.  * IMPACTS...At 8.5 feet, Water enters properties off Head Tide Road in the..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.17e533de6a14363bb0c08079d5d7ced071aeb387.001.1",
@@ -183,6 +279,22 @@
       "effective": "2026-12-25T12:01:00-05:00",
       "expires": "2026-12-26T00:15:00-05:00",
       "summary": "...The Flood Warning continues for the following rivers in Florida...  Shoal River near Mossy Head (CR 1087) affecting Walton County.  * WHAT...Moderate flooding is forecast.  * WHERE...Shoal River near Mossy Head (CR 1087).  * WHEN...Until late tonight.  * IMPACTS...At 18.0 feet, Flood waters cross Plantation Lane in several places..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.75b94c6f44985a57d09cea80b7578df4fc31239a.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Worcester, MD",
+      "states": [
+        "MD"
+      ],
+      "headline": "Flood Warning issued December 25 at 12:01PM EST by NWS Wakefield VA",
+      "sender": "NWS Wakefield VA",
+      "effective": "2026-12-25T12:01:00-05:00",
+      "expires": "2026-12-26T00:15:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Maryland...  Nassawango Creek At Nassawango Creek affecting Worcester County.  * WHAT...Minor to near Moderate flooding is occurring.  * WHERE...Nassawango Creek at Nassawango Creek.  * WHEN...Until further notice.  * IMPACTS...At 7.5 feet, Numerous road closures due to flooding,..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.e6a1125ee9691e1d3c1ef143880b9a98845103ce.001.1",
@@ -330,39 +442,6 @@
       "summary": "...The Flood Warning is extended for the following rivers in Massachusetts...  Assabet River At Maynard affecting Middlesex and Worcester Counties.  For the Assabet River...including Maynard...Minor flooding is forecast.  * WHAT...Minor flooding is forecast.  * WHERE...Assabet River at Maynard.  * WHEN...From Saturday evening to late..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.fc3c7b66667174d408c12577386324ea9c3194d2.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Hartford, CT; Middlesex, CT",
-      "states": [
-        "CT"
-      ],
-      "headline": "Flood Warning issued December 25 at 11:31AM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-25T11:31:00-05:00",
-      "expires": "2026-12-25T23:45:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Connecticut...Massachusetts...  Connecticut River At Hartford affecting Middlesex and Hartford Counties.  Connecticut River At Northampton affecting Hampshire and Hampden Counties.  Connecticut River At Middle Haddam affecting Middlesex County.  ...The Flood Warning continues..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.fc3c7b66667174d408c12577386324ea9c3194d2.004.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Hartford, CT; Hampden, MA",
-      "states": [
-        "CT",
-        "MA"
-      ],
-      "headline": "Flood Warning issued December 25 at 11:31AM EST until December 27 at 2:30PM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-25T11:31:00-05:00",
-      "expires": "2026-12-25T23:45:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Connecticut...Massachusetts...  Connecticut River At Hartford affecting Middlesex and Hartford Counties.  Connecticut River At Northampton affecting Hampshire and Hampden Counties.  Connecticut River At Middle Haddam affecting Middlesex County.  ...The Flood Warning continues..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.fc3c7b66667174d408c12577386324ea9c3194d2.002.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -395,12 +474,45 @@
       "summary": "...The Flood Warning is extended for the following rivers in Connecticut...Massachusetts...  Connecticut River At Hartford affecting Middlesex and Hartford Counties.  Connecticut River At Northampton affecting Hampshire and Hampden Counties.  Connecticut River At Middle Haddam affecting Middlesex County.  ...The Flood Warning continues..."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.fc3c7b66667174d408c12577386324ea9c3194d2.004.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Hartford, CT; Hampden, MA",
+      "states": [
+        "CT",
+        "MA"
+      ],
+      "headline": "Flood Warning issued December 25 at 11:31AM EST until December 27 at 2:30PM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-25T11:31:00-05:00",
+      "expires": "2026-12-25T23:45:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Connecticut...Massachusetts...  Connecticut River At Hartford affecting Middlesex and Hartford Counties.  Connecticut River At Northampton affecting Hampshire and Hampden Counties.  Connecticut River At Middle Haddam affecting Middlesex County.  ...The Flood Warning continues..."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.fc3c7b66667174d408c12577386324ea9c3194d2.005.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
       "area": "Middlesex, CT",
+      "states": [
+        "CT"
+      ],
+      "headline": "Flood Warning issued December 25 at 11:31AM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-25T11:31:00-05:00",
+      "expires": "2026-12-25T23:45:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Connecticut...Massachusetts...  Connecticut River At Hartford affecting Middlesex and Hartford Counties.  Connecticut River At Northampton affecting Hampshire and Hampden Counties.  Connecticut River At Middle Haddam affecting Middlesex County.  ...The Flood Warning continues..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.fc3c7b66667174d408c12577386324ea9c3194d2.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Hartford, CT; Middlesex, CT",
       "states": [
         "CT"
       ],
@@ -427,22 +539,6 @@
       "summary": "* WHAT...Minor flooding is occurring.  * WHERE...Sacandaga River at Hope.  * WHEN...Until this afternoon.  * IMPACTS...At 7.0 feet, Minor flood stage. Water overflows onto lowlands and approaches Route 30.  * ADDITIONAL DETAILS... - At 10:46 AM EST Friday the stage was 7.3 feet and receding. - Recent Activity...The maximum river stage in..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.bb1792feba64ce8d89a7673cefec59991eaef121.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Brevard, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 25 at 11:27AM EST by NWS Melbourne FL",
-      "sender": "NWS Melbourne FL",
-      "effective": "2026-12-25T11:27:00-05:00",
-      "expires": "2026-12-25T23:30:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Cocoa 9w affecting Brevard County.  .Water levels on the St Johns River near Cocoa will continue a gradual decline as past heavy rainfall near and upstream of the point drains through the basin. It will be a couple more weeks before levels drop..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.a4b734d088549ad5071eed828abd5b66350111a9.001.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -457,6 +553,22 @@
       "effective": "2026-12-25T11:27:00-05:00",
       "expires": "2026-12-26T02:00:00-05:00",
       "summary": "...The Flood Warning continues for the following rivers in Connecticut...  Farmington River At Simsbury affecting Hartford County.  For the Farmington River...including Unionville, Simsbury, Tariffville...Minor flooding is forecast.  * WHAT...Minor flooding is forecast.  * WHERE...Farmington River at Simsbury.  * WHEN...Until Saturday..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.bb1792feba64ce8d89a7673cefec59991eaef121.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Brevard, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued December 25 at 11:27AM EST by NWS Melbourne FL",
+      "sender": "NWS Melbourne FL",
+      "effective": "2026-12-25T11:27:00-05:00",
+      "expires": "2026-12-25T23:30:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Cocoa 9w affecting Brevard County.  .Water levels on the St Johns River near Cocoa will continue a gradual decline as past heavy rainfall near and upstream of the point drains through the basin. It will be a couple more weeks before levels drop..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.d7b97a1d5512f6a17fb3b71f2859409a1ada7848.001.1",
@@ -507,13 +619,14 @@
       "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Sanford affecting Seminole County.  .Water levels on the St Johns River near Sanford are in Major Flood Stage, and will continue a gradual decline as past upstream heavy rainfall drains through the basin. It is forecast to drop into Moderate Flood..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.4a5030148c346b49c1dce642ff44e4193db214a2.001.1",
+      "id": "urn:oid:2.49.0.1.840.0.4a5030148c346b49c1dce642ff44e4193db214a2.002.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Washington, RI",
+      "area": "New London, CT; Washington, RI",
       "states": [
+        "CT",
         "RI"
       ],
       "headline": "Flood Warning issued December 25 at 11:24AM EST by NWS Boston/Norton MA",
@@ -523,14 +636,13 @@
       "summary": "...The Flood Warning continues for the following rivers in Rhode Island...Connecticut...  Pawcatuck River At Wood River Junction affecting Washington County.  Pawcatuck River At Westerly affecting Washington and New London Counties.  For the Pawcatuck River...including Wood River Junction, Westerly... Moderate flooding is forecast.  *..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.4a5030148c346b49c1dce642ff44e4193db214a2.002.1",
+      "id": "urn:oid:2.49.0.1.840.0.4a5030148c346b49c1dce642ff44e4193db214a2.001.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "New London, CT; Washington, RI",
+      "area": "Washington, RI",
       "states": [
-        "CT",
         "RI"
       ],
       "headline": "Flood Warning issued December 25 at 11:24AM EST by NWS Boston/Norton MA",
@@ -652,6 +764,22 @@
       "summary": "...The Flood Warning continues for the following rivers in Maine...  Piscataquis River Above Dover-Foxcroft affecting Piscataquis County.  For the Piscataquis River...including Dover-Foxcroft, Medford... Moderate flooding is forecast.  * WHAT...Moderate flooding is occurring and moderate flooding is forecast.  * WHERE...Piscataquis River..."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.225c98c0a22eda0982fe8b3d27b7657fc897eb7e.005.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Culpeper, VA; Fauquier, VA",
+      "states": [
+        "VA"
+      ],
+      "headline": "Flood Warning issued December 25 at 11:09AM EST until December 25 at 7:00PM EST by NWS Baltimore MD/Washington DC",
+      "sender": "NWS Baltimore MD/Washington DC",
+      "effective": "2026-12-25T11:09:00-05:00",
+      "expires": "2026-12-25T19:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Virginia...West Virginia...Maryland...  Shenandoah River at Millville affecting Jefferson, Clarke and Warren Counties.  Conococheague Creek at Fairview affecting Washington County.  Rappahannock River at Remington affecting Culpeper and Fauquier Counties.  ...The Flood Warning is..."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.225c98c0a22eda0982fe8b3d27b7657fc897eb7e.003.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -701,22 +829,6 @@
       "summary": "...The Flood Warning continues for the following rivers in Virginia...West Virginia...Maryland...  Shenandoah River at Millville affecting Jefferson, Clarke and Warren Counties.  Conococheague Creek at Fairview affecting Washington County.  Rappahannock River at Remington affecting Culpeper and Fauquier Counties.  ...The Flood Warning is..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.225c98c0a22eda0982fe8b3d27b7657fc897eb7e.005.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Culpeper, VA; Fauquier, VA",
-      "states": [
-        "VA"
-      ],
-      "headline": "Flood Warning issued December 25 at 11:09AM EST until December 25 at 7:00PM EST by NWS Baltimore MD/Washington DC",
-      "sender": "NWS Baltimore MD/Washington DC",
-      "effective": "2026-12-25T11:09:00-05:00",
-      "expires": "2026-12-25T19:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Virginia...West Virginia...Maryland...  Shenandoah River at Millville affecting Jefferson, Clarke and Warren Counties.  Conococheague Creek at Fairview affecting Washington County.  Rappahannock River at Remington affecting Culpeper and Fauquier Counties.  ...The Flood Warning is..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.225c98c0a22eda0982fe8b3d27b7657fc897eb7e.002.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -731,22 +843,6 @@
       "effective": "2026-12-25T11:09:00-05:00",
       "expires": "2026-12-25T17:30:00-05:00",
       "summary": "...The Flood Warning continues for the following rivers in Virginia...West Virginia...Maryland...  Shenandoah River at Millville affecting Jefferson, Clarke and Warren Counties.  Conococheague Creek at Fairview affecting Washington County.  Rappahannock River at Remington affecting Culpeper and Fauquier Counties.  ...The Flood Warning is..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.4bd0dc9bfb87bab11fabe3b154c0e438320ea043.002.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Burke, GA; Emanuel, GA; Jenkins, GA",
-      "states": [
-        "GA"
-      ],
-      "headline": "Flood Warning issued December 25 at 11:07AM EST until December 29 at 7:00PM EST by NWS Charleston SC",
-      "sender": "NWS Charleston SC",
-      "effective": "2026-12-25T11:07:00-05:00",
-      "expires": "2026-12-26T11:15:00-05:00",
-      "summary": "* WHAT...Minor flooding is forecast.  * WHERE...Ogeechee River at Midville.  * WHEN...From late tonight to Tuesday evening.  * IMPACTS...At 6.0 feet, the access road into the River Bluff community in Midville floods. The lower portion of Johnson Road near Herndon is also flooded.  * ADDITIONAL DETAILS... - At 1000 AM EST Friday, the..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.4bd0dc9bfb87bab11fabe3b154c0e438320ea043.001.1",
@@ -765,20 +861,20 @@
       "summary": "* WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Canoochee River near Claxton.  * WHEN...Until Monday evening.  * IMPACTS...At 13.5 feet, Hillside Drive, the main access road into Canoochee Properties, will be flooded.  * ADDITIONAL DETAILS... - At 1015 AM EST Friday, the stage was 12.1 feet. -..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.4bd0dc9bfb87bab11fabe3b154c0e438320ea043.003.1",
+      "id": "urn:oid:2.49.0.1.840.0.4bd0dc9bfb87bab11fabe3b154c0e438320ea043.002.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Tattnall, GA; Toombs, GA",
+      "area": "Burke, GA; Emanuel, GA; Jenkins, GA",
       "states": [
         "GA"
       ],
-      "headline": "Flood Warning issued December 25 at 11:07AM EST by NWS Charleston SC",
+      "headline": "Flood Warning issued December 25 at 11:07AM EST until December 29 at 7:00PM EST by NWS Charleston SC",
       "sender": "NWS Charleston SC",
       "effective": "2026-12-25T11:07:00-05:00",
       "expires": "2026-12-26T11:15:00-05:00",
-      "summary": "* WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Ohoopee River near Reidsville.  * WHEN...Until further notice.  * IMPACTS...At 14.0 feet, flooding of several riverside unimproved roads and some agricultural land occurs.  * ADDITIONAL DETAILS... - At 1000 AM EST Friday, the stage was 11.6 feet. -..."
+      "summary": "* WHAT...Minor flooding is forecast.  * WHERE...Ogeechee River at Midville.  * WHEN...From late tonight to Tuesday evening.  * IMPACTS...At 6.0 feet, the access road into the River Bluff community in Midville floods. The lower portion of Johnson Road near Herndon is also flooded.  * ADDITIONAL DETAILS... - At 1000 AM EST Friday, the..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.4bd0dc9bfb87bab11fabe3b154c0e438320ea043.004.1",
@@ -795,6 +891,22 @@
       "effective": "2026-12-25T11:07:00-05:00",
       "expires": "2026-12-26T11:15:00-05:00",
       "summary": "* WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Santee River near Jamestown.  * WHEN...Until further notice.  * IMPACTS...At 12.0 feet, several dirt logging roads are impassable.  * ADDITIONAL DETAILS... - At 1030 AM EST Friday, the stage was 13.2 feet. - Forecast...The river is expected to remain nearly..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.4bd0dc9bfb87bab11fabe3b154c0e438320ea043.003.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Tattnall, GA; Toombs, GA",
+      "states": [
+        "GA"
+      ],
+      "headline": "Flood Warning issued December 25 at 11:07AM EST by NWS Charleston SC",
+      "sender": "NWS Charleston SC",
+      "effective": "2026-12-25T11:07:00-05:00",
+      "expires": "2026-12-26T11:15:00-05:00",
+      "summary": "* WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Ohoopee River near Reidsville.  * WHEN...Until further notice.  * IMPACTS...At 14.0 feet, flooding of several riverside unimproved roads and some agricultural land occurs.  * ADDITIONAL DETAILS... - At 1000 AM EST Friday, the stage was 11.6 feet. -..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.0d46e8bbb288bd1d0d40b0f245f22ce083f96699.002.1",
@@ -829,22 +941,6 @@
       "summary": "...The Flood Warning is extended for the following rivers in Georgia...  Altamaha River At Baxley affecting Wayne, Toombs, Tattnall and Appling Counties.  Altamaha River At Charlotteville affecting Toombs, Jeff Davis and Montgomery Counties.  Additional information is available at https://water.weather.gov/wfo/JAX  The next statement..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.85900000514c8856d84d129f5f2636abcd45fde5.002.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Brantley, GA",
-      "states": [
-        "GA"
-      ],
-      "headline": "Flood Warning issued December 25 at 10:58AM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-25T10:58:00-05:00",
-      "expires": "2026-12-26T11:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Georgia...  Satilla River At Waycross affecting Ware and Pierce Counties.  ...The Flood Warning continues for the following rivers in Georgia...  Satilla River At Atkinson affecting Brantley County.  Additional information is available at https://water.weather.gov/wfo/JAX  The..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.85900000514c8856d84d129f5f2636abcd45fde5.001.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -861,16 +957,32 @@
       "summary": "...The Flood Warning is extended for the following rivers in Georgia...  Satilla River At Waycross affecting Ware and Pierce Counties.  ...The Flood Warning continues for the following rivers in Georgia...  Satilla River At Atkinson affecting Brantley County.  Additional information is available at https://water.weather.gov/wfo/JAX  The..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.f9e76f616cba01ef34b3130d001e8c772f537976.002.1",
+      "id": "urn:oid:2.49.0.1.840.0.85900000514c8856d84d129f5f2636abcd45fde5.002.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Dauphin, PA",
+      "area": "Brantley, GA",
+      "states": [
+        "GA"
+      ],
+      "headline": "Flood Warning issued December 25 at 10:58AM EST by NWS Jacksonville FL",
+      "sender": "NWS Jacksonville FL",
+      "effective": "2026-12-25T10:58:00-05:00",
+      "expires": "2026-12-26T11:00:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Georgia...  Satilla River At Waycross affecting Ware and Pierce Counties.  ...The Flood Warning continues for the following rivers in Georgia...  Satilla River At Atkinson affecting Brantley County.  Additional information is available at https://water.weather.gov/wfo/JAX  The..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.f9e76f616cba01ef34b3130d001e8c772f537976.003.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Cumberland, PA",
       "states": [
         "PA"
       ],
-      "headline": "Flood Warning issued December 25 at 10:52AM EST until December 26 at 3:00PM EST by NWS State College PA",
+      "headline": "Flood Warning issued December 25 at 10:52AM EST until December 26 at 9:43PM EST by NWS State College PA",
       "sender": "NWS State College PA",
       "effective": "2026-12-25T10:52:00-05:00",
       "expires": "2026-12-26T00:00:00-05:00",
@@ -893,16 +1005,16 @@
       "summary": "...The Flood Warning is extended for the following rivers in Pennsylvania...  Conodoguinet Creek near Hogestown affecting Cumberland County.  Yellow Breeches Creek near Camp Hill affecting Cumberland and York Counties.  ...The Flood Warning continues for the following rivers in Pennsylvania...  Swatara Creek above Middletown affecting..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.f9e76f616cba01ef34b3130d001e8c772f537976.003.1",
+      "id": "urn:oid:2.49.0.1.840.0.f9e76f616cba01ef34b3130d001e8c772f537976.002.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Cumberland, PA",
+      "area": "Dauphin, PA",
       "states": [
         "PA"
       ],
-      "headline": "Flood Warning issued December 25 at 10:52AM EST until December 26 at 9:43PM EST by NWS State College PA",
+      "headline": "Flood Warning issued December 25 at 10:52AM EST until December 26 at 3:00PM EST by NWS State College PA",
       "sender": "NWS State College PA",
       "effective": "2026-12-25T10:52:00-05:00",
       "expires": "2026-12-26T00:00:00-05:00",
@@ -1070,6 +1182,22 @@
       "summary": "* WHAT...Flooding caused by excessive rainfall continues.  * WHERE...Southwestern Penobscot County in east central Maine... Southeastern Piscataquis County in north central Maine...  * WHEN...Until 100 PM EST.  * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring...."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.3ab3b80ca61c5e5f2619ef7030dfe4b5d1badf57.002.1",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Central Laramie Range and Southwest Platte County",
+      "states": [
+        "WY"
+      ],
+      "headline": "High Wind Warning issued December 25 at 8:40AM MST until December 25 at 2:00PM MST by NWS Cheyenne WY",
+      "sender": "NWS Cheyenne WY",
+      "effective": "2026-12-25T08:40:00-07:00",
+      "expires": "2026-12-25T14:00:00-07:00",
+      "summary": "* WHAT...West winds 25 to 35 mph with gusts up to 65 mph.  * WHERE...Bordeaux area along Interstate 25 between Chugwater and Wheatland.  * WHEN...Until 2 PM MST this afternoon.  * IMPACTS...Mainly to transportation. Strong cross winds will be hazardous to light weight or high profile vehicles, including campers and tractor trailers.  *..."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.3ab3b80ca61c5e5f2619ef7030dfe4b5d1badf57.003.1",
       "event": "High Wind Warning",
       "severity": "Severe",
@@ -1100,22 +1228,6 @@
       "effective": "2026-12-25T08:40:00-07:00",
       "expires": "2026-12-25T14:00:00-07:00",
       "summary": "* WHAT...West winds 25 to 35 mph with gusts up to 65 mph.  * WHERE...South Laramie Range Foothills.  * WHEN...Until 2 PM MST this afternoon.  * IMPACTS...Mainly to transportation. Strong cross winds will be hazardous to light weight or high profile vehicles, including campers and tractor trailers.  * ADDITIONAL DETAILS...Fire danger will..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.3ab3b80ca61c5e5f2619ef7030dfe4b5d1badf57.002.1",
-      "event": "High Wind Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Central Laramie Range and Southwest Platte County",
-      "states": [
-        "WY"
-      ],
-      "headline": "High Wind Warning issued December 25 at 8:40AM MST until December 25 at 2:00PM MST by NWS Cheyenne WY",
-      "sender": "NWS Cheyenne WY",
-      "effective": "2026-12-25T08:40:00-07:00",
-      "expires": "2026-12-25T14:00:00-07:00",
-      "summary": "* WHAT...West winds 25 to 35 mph with gusts up to 65 mph.  * WHERE...Bordeaux area along Interstate 25 between Chugwater and Wheatland.  * WHEN...Until 2 PM MST this afternoon.  * IMPACTS...Mainly to transportation. Strong cross winds will be hazardous to light weight or high profile vehicles, including campers and tractor trailers.  *..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.d9a9dfb045d22289d7312ed5e98141223923a2fe.001.1",
@@ -1150,22 +1262,6 @@
       "summary": "* WHAT...Heavy snow expected above 3500 feet. Total snow accumulations between 8 and 14 inches along high passes such as Scott Mountain. 1 to 3 inches of wet snow possible as low as Trinity Center. Winds gusting as high as 60 mph on high ridges.  * WHERE...Northeastern Trinity.  * WHEN...From 10 PM this evening to 4 PM PST Saturday.  *..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.e5c11c71cf157e4537efa8b387b76828be4e7a65.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Defiance, OH; Fulton, OH; Williams, OH",
-      "states": [
-        "OH"
-      ],
-      "headline": "Flood Warning issued December 25 at 10:34AM EST until December 29 at 7:00PM EST by NWS Northern Indiana",
-      "sender": "NWS Northern Indiana",
-      "effective": "2026-12-25T10:34:00-05:00",
-      "expires": "2026-12-26T04:45:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Indiana... Ohio...  Wabash River near Linn Grove affecting Wells and Adams Counties.  Tiffin River at Stryker affecting Williams, Defiance and Fulton OH Counties.  For the Wabash River...including Linn Grove, Bluffton IN, Wabash, Logansport...Minor flooding is forecast. For the..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.e9f9c6db7e5081784c8f8a5434f2af519597359b.001.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -1198,6 +1294,22 @@
       "summary": "...The Flood Warning continues for the following rivers in Indiana... Ohio...  Wabash River near Linn Grove affecting Wells and Adams Counties.  Tiffin River at Stryker affecting Williams, Defiance and Fulton OH Counties.  For the Wabash River...including Linn Grove, Bluffton IN, Wabash, Logansport...Minor flooding is forecast. For the..."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.e5c11c71cf157e4537efa8b387b76828be4e7a65.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Defiance, OH; Fulton, OH; Williams, OH",
+      "states": [
+        "OH"
+      ],
+      "headline": "Flood Warning issued December 25 at 10:34AM EST until December 29 at 7:00PM EST by NWS Northern Indiana",
+      "sender": "NWS Northern Indiana",
+      "effective": "2026-12-25T10:34:00-05:00",
+      "expires": "2026-12-26T04:45:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Indiana... Ohio...  Wabash River near Linn Grove affecting Wells and Adams Counties.  Tiffin River at Stryker affecting Williams, Defiance and Fulton OH Counties.  For the Wabash River...including Linn Grove, Bluffton IN, Wabash, Logansport...Minor flooding is forecast. For the..."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.60e80845b32926888713df83aad40e157cb20097.001.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -1212,22 +1324,6 @@
       "effective": "2026-12-25T10:29:00-05:00",
       "expires": "2026-12-25T16:45:00-05:00",
       "summary": "* WHAT...Flooding caused by excessive rainfall continues.  * WHERE...North Central Cumberland County in southern New Jersey... East Central Salem County in southern New Jersey...  * WHEN...Until 445 PM EST Friday.  * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.c31a1a61476f8c295e18af46fcf6c6b0eb1cb4a3.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Calhoun, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 25 at 10:22AM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-25T10:22:00-05:00",
-      "expires": "2026-12-25T22:30:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  Chipola River near Altha (CR 274) affecting Calhoun County.  * WHAT...Moderate flooding is forecast.  * WHERE...Chipola River near Altha (CR 274).  * WHEN...Until further notice.  * IMPACTS...At 28.5 feet, Water will reach the highway 274 bridge and approach the road...."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.4963468ebfd028b99cb8051ac6c39c9ef9f4d91b.001.1",
@@ -1260,6 +1356,22 @@
       "effective": "2026-12-25T10:22:00-05:00",
       "expires": "2026-12-25T22:30:00-05:00",
       "summary": "...The Flood Warning is extended for the following rivers in North Carolina...  Northeast Cape Fear River Near Burgaw affecting Pender County.  ...The Flood Warning continues for the following rivers in North Carolina...  Lumber River Near Lumberton affecting Robeson County.  ...The Flood Warning is cancelled for the following rivers in..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.c31a1a61476f8c295e18af46fcf6c6b0eb1cb4a3.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Calhoun, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued December 25 at 10:22AM EST by NWS Tallahassee FL",
+      "sender": "NWS Tallahassee FL",
+      "effective": "2026-12-25T10:22:00-05:00",
+      "expires": "2026-12-25T22:30:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Florida...  Chipola River near Altha (CR 274) affecting Calhoun County.  * WHAT...Moderate flooding is forecast.  * WHERE...Chipola River near Altha (CR 274).  * WHEN...Until further notice.  * IMPACTS...At 28.5 feet, Water will reach the highway 274 bridge and approach the road...."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.6c9b535cf2d2238d3b6fdde72095da3f7303d7a3.002.1",
@@ -1358,16 +1470,48 @@
       "summary": "...Forecast flooding changed from Minor to Moderate severity and increased in duration for the following rivers in Vermont...  Otter Creek At Center Rutland affecting Rutland County.  For the Otter Creek...including Center Rutland...Moderate flooding is forecast.  * WHAT...Minor flooding is occurring and moderate flooding is forecast.  *..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.d90e458d2d49176ee650029ee54c31c89b5d1710.002.1",
+      "id": "urn:oid:2.49.0.1.840.0.d90e458d2d49176ee650029ee54c31c89b5d1710.008.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Belknap, NH; Grafton, NH",
+      "area": "Androscoggin, ME; Franklin, ME; Oxford, ME",
+      "states": [
+        "ME"
+      ],
+      "headline": "Flood Warning issued December 25 at 10:06AM EST until December 26 at 12:15AM EST by NWS Gray ME",
+      "sender": "NWS Gray ME",
+      "effective": "2026-12-25T10:06:00-05:00",
+      "expires": "2026-12-25T22:15:00-05:00",
+      "summary": "...Observed flooding changed from Minor to Moderate severity and increased in duration for the following rivers in New Hampshire...  Pemigewasset River At Plymouth affecting Belknap and Grafton Counties.  Pemigewasset River At Woodstock affecting Grafton County.  Suncook River At North Chichester affecting Belknap and Merrimack Counties...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d90e458d2d49176ee650029ee54c31c89b5d1710.003.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Grafton, NH",
       "states": [
         "NH"
       ],
-      "headline": "Flood Warning issued December 25 at 10:06AM EST until December 26 at 6:00AM EST by NWS Gray ME",
+      "headline": "Flood Warning issued December 25 at 10:06AM EST until December 25 at 6:45PM EST by NWS Gray ME",
+      "sender": "NWS Gray ME",
+      "effective": "2026-12-25T10:06:00-05:00",
+      "expires": "2026-12-25T18:45:00-05:00",
+      "summary": "...Observed flooding changed from Minor to Moderate severity and increased in duration for the following rivers in New Hampshire...  Pemigewasset River At Plymouth affecting Belknap and Grafton Counties.  Pemigewasset River At Woodstock affecting Grafton County.  Suncook River At North Chichester affecting Belknap and Merrimack Counties...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d90e458d2d49176ee650029ee54c31c89b5d1710.007.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Franklin, ME; Somerset, ME",
+      "states": [
+        "ME"
+      ],
+      "headline": "Flood Warning issued December 25 at 10:06AM EST until December 26 at 1:51AM EST by NWS Gray ME",
       "sender": "NWS Gray ME",
       "effective": "2026-12-25T10:06:00-05:00",
       "expires": "2026-12-25T22:15:00-05:00",
@@ -1390,38 +1534,6 @@
       "summary": "...Observed flooding changed from Minor to Moderate severity and increased in duration for the following rivers in New Hampshire...  Pemigewasset River At Plymouth affecting Belknap and Grafton Counties.  Pemigewasset River At Woodstock affecting Grafton County.  Suncook River At North Chichester affecting Belknap and Merrimack Counties...."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.d90e458d2d49176ee650029ee54c31c89b5d1710.007.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Franklin, ME; Somerset, ME",
-      "states": [
-        "ME"
-      ],
-      "headline": "Flood Warning issued December 25 at 10:06AM EST until December 26 at 1:51AM EST by NWS Gray ME",
-      "sender": "NWS Gray ME",
-      "effective": "2026-12-25T10:06:00-05:00",
-      "expires": "2026-12-25T22:15:00-05:00",
-      "summary": "...Observed flooding changed from Minor to Moderate severity and increased in duration for the following rivers in New Hampshire...  Pemigewasset River At Plymouth affecting Belknap and Grafton Counties.  Pemigewasset River At Woodstock affecting Grafton County.  Suncook River At North Chichester affecting Belknap and Merrimack Counties...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.d90e458d2d49176ee650029ee54c31c89b5d1710.008.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Androscoggin, ME; Franklin, ME; Oxford, ME",
-      "states": [
-        "ME"
-      ],
-      "headline": "Flood Warning issued December 25 at 10:06AM EST until December 26 at 12:15AM EST by NWS Gray ME",
-      "sender": "NWS Gray ME",
-      "effective": "2026-12-25T10:06:00-05:00",
-      "expires": "2026-12-25T22:15:00-05:00",
-      "summary": "...Observed flooding changed from Minor to Moderate severity and increased in duration for the following rivers in New Hampshire...  Pemigewasset River At Plymouth affecting Belknap and Grafton Counties.  Pemigewasset River At Woodstock affecting Grafton County.  Suncook River At North Chichester affecting Belknap and Merrimack Counties...."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.d90e458d2d49176ee650029ee54c31c89b5d1710.004.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -1430,22 +1542,6 @@
       "area": "Kennebec, ME",
       "states": [
         "ME"
-      ],
-      "headline": "Flood Warning issued December 25 at 10:06AM EST until December 26 at 7:00PM EST by NWS Gray ME",
-      "sender": "NWS Gray ME",
-      "effective": "2026-12-25T10:06:00-05:00",
-      "expires": "2026-12-25T22:15:00-05:00",
-      "summary": "...Observed flooding changed from Minor to Moderate severity and increased in duration for the following rivers in New Hampshire...  Pemigewasset River At Plymouth affecting Belknap and Grafton Counties.  Pemigewasset River At Woodstock affecting Grafton County.  Suncook River At North Chichester affecting Belknap and Merrimack Counties...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.d90e458d2d49176ee650029ee54c31c89b5d1710.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Belknap, NH; Merrimack, NH",
-      "states": [
-        "NH"
       ],
       "headline": "Flood Warning issued December 25 at 10:06AM EST until December 26 at 7:00PM EST by NWS Gray ME",
       "sender": "NWS Gray ME",
@@ -1470,19 +1566,35 @@
       "summary": "...Observed flooding changed from Minor to Moderate severity and increased in duration for the following rivers in New Hampshire...  Pemigewasset River At Plymouth affecting Belknap and Grafton Counties.  Pemigewasset River At Woodstock affecting Grafton County.  Suncook River At North Chichester affecting Belknap and Merrimack Counties...."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.d90e458d2d49176ee650029ee54c31c89b5d1710.003.1",
+      "id": "urn:oid:2.49.0.1.840.0.d90e458d2d49176ee650029ee54c31c89b5d1710.002.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Grafton, NH",
+      "area": "Belknap, NH; Grafton, NH",
       "states": [
         "NH"
       ],
-      "headline": "Flood Warning issued December 25 at 10:06AM EST until December 25 at 6:45PM EST by NWS Gray ME",
+      "headline": "Flood Warning issued December 25 at 10:06AM EST until December 26 at 6:00AM EST by NWS Gray ME",
       "sender": "NWS Gray ME",
       "effective": "2026-12-25T10:06:00-05:00",
-      "expires": "2026-12-25T18:45:00-05:00",
+      "expires": "2026-12-25T22:15:00-05:00",
+      "summary": "...Observed flooding changed from Minor to Moderate severity and increased in duration for the following rivers in New Hampshire...  Pemigewasset River At Plymouth affecting Belknap and Grafton Counties.  Pemigewasset River At Woodstock affecting Grafton County.  Suncook River At North Chichester affecting Belknap and Merrimack Counties...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d90e458d2d49176ee650029ee54c31c89b5d1710.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Belknap, NH; Merrimack, NH",
+      "states": [
+        "NH"
+      ],
+      "headline": "Flood Warning issued December 25 at 10:06AM EST until December 26 at 7:00PM EST by NWS Gray ME",
+      "sender": "NWS Gray ME",
+      "effective": "2026-12-25T10:06:00-05:00",
+      "expires": "2026-12-25T22:15:00-05:00",
       "summary": "...Observed flooding changed from Minor to Moderate severity and increased in duration for the following rivers in New Hampshire...  Pemigewasset River At Plymouth affecting Belknap and Grafton Counties.  Pemigewasset River At Woodstock affecting Grafton County.  Suncook River At North Chichester affecting Belknap and Merrimack Counties...."
     },
     {
@@ -1551,6 +1663,22 @@
       "summary": "...The Flood Warning continues for the following rivers in Alabama...  Choctawhatchee River at Geneva (SR 52) affecting Geneva County.  Choctawhatchee River near Newton (SR 134) affecting Dale County.  ...The Flood Warning is extended for the following rivers in Florida...  Choctawhatchee River near Caryville (US 90) affecting Washington..."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.2b922d0a4eb66d167cba4baed55d514890ae9f56.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Geneva, AL",
+      "states": [
+        "AL"
+      ],
+      "headline": "Flood Warning issued December 25 at 9:17AM EST until December 28 at 2:05AM EST by NWS Tallahassee FL",
+      "sender": "NWS Tallahassee FL",
+      "effective": "2026-12-25T09:17:00-05:00",
+      "expires": "2026-12-25T21:30:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Alabama...  Choctawhatchee River at Geneva (SR 52) affecting Geneva County.  Choctawhatchee River near Newton (SR 134) affecting Dale County.  ...The Flood Warning is extended for the following rivers in Florida...  Choctawhatchee River near Caryville (US 90) affecting Washington..."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.2b922d0a4eb66d167cba4baed55d514890ae9f56.003.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -1583,22 +1711,6 @@
       "summary": "...The Flood Warning continues for the following rivers in Alabama...  Choctawhatchee River at Geneva (SR 52) affecting Geneva County.  Choctawhatchee River near Newton (SR 134) affecting Dale County.  ...The Flood Warning is extended for the following rivers in Florida...  Choctawhatchee River near Caryville (US 90) affecting Washington..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.2b922d0a4eb66d167cba4baed55d514890ae9f56.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Geneva, AL",
-      "states": [
-        "AL"
-      ],
-      "headline": "Flood Warning issued December 25 at 9:17AM EST until December 28 at 2:05AM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-25T09:17:00-05:00",
-      "expires": "2026-12-25T21:30:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Alabama...  Choctawhatchee River at Geneva (SR 52) affecting Geneva County.  Choctawhatchee River near Newton (SR 134) affecting Dale County.  ...The Flood Warning is extended for the following rivers in Florida...  Choctawhatchee River near Caryville (US 90) affecting Washington..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.f801c557acfa2721ad5a9803194b4dcb4e49805d.001.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -1613,22 +1725,6 @@
       "effective": "2026-12-25T08:03:00-06:00",
       "expires": "2026-12-25T20:15:00-06:00",
       "summary": "...The Flood Warning continues for the following rivers in Florida...  Shoal River Near Crestview affecting Okaloosa County.  For the Shoal River...including Crestview...Moderate flooding is forecast.  * WHAT...Moderate flooding is occurring and moderate flooding is forecast.  * WHERE...Shoal River near Crestview.  * WHEN...Until Monday..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.cafda810c34a00a4a656baa3d654269d82a0eb69.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Okaloosa, FL; Santa Rosa, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 25 at 8:01AM CST until December 25 at 6:32PM CST by NWS Mobile AL",
-      "sender": "NWS Mobile AL",
-      "effective": "2026-12-25T08:01:00-06:00",
-      "expires": "2026-12-25T18:45:00-06:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  Big Coldwater Creek Near Milton affecting Okaloosa and Santa Rosa Counties.  For the Big Coldwater Creek...including Milton...Minor flooding is forecast.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Big Coldwater Creek near Milton. ..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.6b2052921dd2b49409d5c897396eef96aa4ed0da.001.1",
@@ -1646,6 +1742,22 @@
       "effective": "2026-12-25T08:01:00-06:00",
       "expires": "2026-12-25T20:15:00-06:00",
       "summary": "...The Flood Warning is extended for the following rivers in Florida...Alabama...  Blackwater River Near Baker affecting Okaloosa, Covington, Escambia and Santa Rosa Counties.  For the Blackwater River...including Baker...Minor flooding is forecast.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  *..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.cafda810c34a00a4a656baa3d654269d82a0eb69.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Okaloosa, FL; Santa Rosa, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued December 25 at 8:01AM CST until December 25 at 6:32PM CST by NWS Mobile AL",
+      "sender": "NWS Mobile AL",
+      "effective": "2026-12-25T08:01:00-06:00",
+      "expires": "2026-12-25T18:45:00-06:00",
+      "summary": "...The Flood Warning continues for the following rivers in Florida...  Big Coldwater Creek Near Milton affecting Okaloosa and Santa Rosa Counties.  For the Big Coldwater Creek...including Milton...Minor flooding is forecast.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Big Coldwater Creek near Milton. ..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.f8fe3e3b0c15b6b9342ac5627ca00e940a5121c9.001.1",
@@ -1697,12 +1809,12 @@
       "summary": "...Forecast flooding changed from Minor to Moderate severity for the following rivers in Georgia...Florida...  St Mary's River At Macclenny affecting Charlton, Baker and Nassau Counties.  Additional information is available at https://water.weather.gov/wfo/JAX  The next statement will be issued Saturday morning at 900 AM EST.  *..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.0725ef6aea5f7f2683cd301288f30784bcd35a8c.001.1",
+      "id": "urn:oid:2.49.0.1.840.0.0725ef6aea5f7f2683cd301288f30784bcd35a8c.002.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Alachua, FL; Union, FL",
+      "area": "Alachua, FL; Columbia, FL",
       "states": [
         "FL"
       ],
@@ -1713,12 +1825,12 @@
       "summary": "...The Flood Warning is extended for the following rivers in Florida...  Santa Fe River Near Worthington Springs affecting Union and Alachua Counties.  ...The Flood Warning continues for the following rivers in Florida...  Santa Fe River Near O'Leno State Park affecting Alachua and Columbia Counties.  Additional information is available..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.0725ef6aea5f7f2683cd301288f30784bcd35a8c.002.1",
+      "id": "urn:oid:2.49.0.1.840.0.0725ef6aea5f7f2683cd301288f30784bcd35a8c.001.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Alachua, FL; Columbia, FL",
+      "area": "Alachua, FL; Union, FL",
       "states": [
         "FL"
       ],
@@ -1745,12 +1857,12 @@
       "summary": "* WHAT....Overtopping of exposed coastal roads is possible. Up to 2 feet of inundation is possible along the immediate shoreline. Major beach erosion with overtopping of dune structures is expected.  * WHERE...Coastal Hancock and Coastal Washington Counties.  * WHEN...Until 1 PM EST this afternoon.  * IMPACTS...Large breaking waves may..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.b68e2a5759899c6c90a6dc26d5045cae44b465f7.002.1",
+      "id": "urn:oid:2.49.0.1.840.0.b68e2a5759899c6c90a6dc26d5045cae44b465f7.003.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Gadsden, FL; Leon, FL",
+      "area": "Leon, FL; Liberty, FL; Wakulla, FL",
       "states": [
         "FL"
       ],
@@ -1777,7 +1889,7 @@
       "summary": "...Observed flooding changed from Minor to Moderate severity and increased in duration for the following rivers in Georgia...  Ochlockonee River near Thomasville (US 84) affecting Grady and Thomas Counties.  ...The Flood Warning is extended for the following rivers in Florida...  Ochlockonee River near Havana (US 27) affecting Gadsden..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.b68e2a5759899c6c90a6dc26d5045cae44b465f7.004.1",
+      "id": "urn:oid:2.49.0.1.840.0.b68e2a5759899c6c90a6dc26d5045cae44b465f7.002.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
@@ -1793,12 +1905,12 @@
       "summary": "...Observed flooding changed from Minor to Moderate severity and increased in duration for the following rivers in Georgia...  Ochlockonee River near Thomasville (US 84) affecting Grady and Thomas Counties.  ...The Flood Warning is extended for the following rivers in Florida...  Ochlockonee River near Havana (US 27) affecting Gadsden..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.b68e2a5759899c6c90a6dc26d5045cae44b465f7.003.1",
+      "id": "urn:oid:2.49.0.1.840.0.b68e2a5759899c6c90a6dc26d5045cae44b465f7.004.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Leon, FL; Liberty, FL; Wakulla, FL",
+      "area": "Gadsden, FL; Leon, FL",
       "states": [
         "FL"
       ],
@@ -1825,6 +1937,22 @@
       "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...Portions of Central Highlands, Coastal DownEast, Far Eastern, Interior DownEast, Penobscot Valley, and north central Maine, including the following areas, in Central Highlands Maine, Central Piscataquis, Northern Penobscot and Southern Piscataquis. In..."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.7e693a224e0afe62506bb9e1c13b997ebdc2d03e.002.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Brooks, GA; Lowndes, GA",
+      "states": [
+        "GA"
+      ],
+      "headline": "Flood Warning issued December 25 at 8:22AM EST by NWS Tallahassee FL",
+      "sender": "NWS Tallahassee FL",
+      "effective": "2026-12-25T08:22:00-05:00",
+      "expires": "2026-12-26T01:00:00-05:00",
+      "summary": "...The National Weather Service in Tallahassee has issued a Flood Warning for the following rivers in Florida...  Withlacoochee River near Pinetta (CR 150) affecting Madison and Hamilton Counties.  ...Forecast flooding changed from Moderate to Major severity and increased in duration for the following rivers in Georgia...  Withlacoochee..."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.7e693a224e0afe62506bb9e1c13b997ebdc2d03e.003.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -1849,22 +1977,6 @@
       "area": "Hamilton, FL; Madison, FL",
       "states": [
         "FL"
-      ],
-      "headline": "Flood Warning issued December 25 at 8:22AM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-25T08:22:00-05:00",
-      "expires": "2026-12-26T01:00:00-05:00",
-      "summary": "...The National Weather Service in Tallahassee has issued a Flood Warning for the following rivers in Florida...  Withlacoochee River near Pinetta (CR 150) affecting Madison and Hamilton Counties.  ...Forecast flooding changed from Moderate to Major severity and increased in duration for the following rivers in Georgia...  Withlacoochee..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.7e693a224e0afe62506bb9e1c13b997ebdc2d03e.002.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Brooks, GA; Lowndes, GA",
-      "states": [
-        "GA"
       ],
       "headline": "Flood Warning issued December 25 at 8:22AM EST by NWS Tallahassee FL",
       "sender": "NWS Tallahassee FL",
@@ -1905,12 +2017,12 @@
       "summary": "...The National Weather Service in Gray has issued a Flood Warning for the following rivers in Maine...  Androscoggin River Near Auburn affecting Sagadahoc, Cumberland and Androscoggin Counties.  * WHAT...Minor flooding is forecast.  * WHERE...Androscoggin River near Auburn.  * WHEN...From this afternoon to Saturday morning.  *..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.303638f01cf43ba64f1bfa191c5ec616cefd0e4c.002.1",
+      "id": "urn:oid:2.49.0.1.840.0.303638f01cf43ba64f1bfa191c5ec616cefd0e4c.001.1",
       "event": "Coastal Flood Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Southern Monterey Bay and Big Sur Coast",
+      "area": "San Francisco",
       "states": [
         "CA"
       ],
@@ -1935,118 +2047,6 @@
       "effective": "2026-12-25T05:06:00-08:00",
       "expires": "2026-12-25T15:00:00-08:00",
       "summary": "* WHAT...Significant coastal flooding with up to 2.2 feet of inundation above ground level is possible in low-lying areas near shorelines and tidal waterways.  * WHERE...Bayshore locations along the San Francisco Bay and San Pablo Bay.  * WHEN...Until 3 PM PST Saturday.  * IMPACTS...High tides will result in flooding of low-lying..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.303638f01cf43ba64f1bfa191c5ec616cefd0e4c.001.1",
-      "event": "Coastal Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "San Francisco",
-      "states": [
-        "CA"
-      ],
-      "headline": "Coastal Flood Warning issued December 25 at 5:06AM PST until December 26 at 3:00PM PST by NWS San Francisco CA",
-      "sender": "NWS San Francisco CA",
-      "effective": "2026-12-25T05:06:00-08:00",
-      "expires": "2026-12-25T15:00:00-08:00",
-      "summary": "* WHAT...For the Coastal Flood Warning, significant coastal flooding with up to 2.2 feet of inundation above ground level is possible in low-lying areas near shorelines and tidal waterways. For the Beach Hazards Statement, an increased risk for sneaker waves and strong rip currents with breaking waves of 13 to 20 ft. For the High Surf..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.5328a3b1c4158113fd800c479dab6803e0e4526a.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Chittenden, VT",
-      "states": [
-        "VT"
-      ],
-      "headline": "Flood Warning issued December 25 at 8:06AM EST until December 26 at 12:00AM EST by NWS Burlington VT",
-      "sender": "NWS Burlington VT",
-      "effective": "2026-12-25T08:06:00-05:00",
-      "expires": "2026-12-25T20:15:00-05:00",
-      "summary": "...The National Weather Service in Burlington has issued a Flood Warning for the following rivers in Vermont...  Winooski River At Essex Junction affecting Chittenden County.  For the Winooski River...including Essex Junction...Minor flooding is forecast.  * WHAT...Minor flooding is forecast.  * WHERE...Winooski River at Essex Junction. ..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.bd8473fb0c62dbc1a33dd06e6e418130e69ffbb2.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Calhoun, SC; Richland, SC",
-      "states": [
-        "SC"
-      ],
-      "headline": "Flood Warning issued December 25 at 7:53AM EST until December 29 at 7:00PM EST by NWS Columbia SC",
-      "sender": "NWS Columbia SC",
-      "effective": "2026-12-25T07:53:00-05:00",
-      "expires": "2026-12-25T22:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in South Carolina...  Congaree River At Congaree NP Near Gadsden affecting Richland and Calhoun Counties.  Congaree River At Carolina Eastman affecting Lexington, Richland and Calhoun Counties.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Congaree..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.bd8473fb0c62dbc1a33dd06e6e418130e69ffbb2.002.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Calhoun, SC; Lexington, SC; Richland, SC",
-      "states": [
-        "SC"
-      ],
-      "headline": "Flood Warning issued December 25 at 7:53AM EST until December 29 at 1:45AM EST by NWS Columbia SC",
-      "sender": "NWS Columbia SC",
-      "effective": "2026-12-25T07:53:00-05:00",
-      "expires": "2026-12-25T22:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in South Carolina...  Congaree River At Congaree NP Near Gadsden affecting Richland and Calhoun Counties.  Congaree River At Carolina Eastman affecting Lexington, Richland and Calhoun Counties.  * WHAT...Minor flooding is occurring and moderate flooding is forecast.  *..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.9a1610502e9087f310c0e3bd5604b1435c94f4da.034.1",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Kuskokwim Delta and Etolin Strait out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 25 at 3:48AM AKST until December 26 at 5:00PM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-25T03:48:00-09:00",
-      "expires": "2026-12-25T16:30:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...N wind 15 kt. Seas in ice..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.9a1610502e9087f310c0e3bd5604b1435c94f4da.036.1",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "North and West of Nunivak Island",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 25 at 3:48AM AKST until December 26 at 5:00PM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-25T03:48:00-09:00",
-      "expires": "2026-12-25T16:30:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...N wind 20 kt. Seas in ice..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.9a1610502e9087f310c0e3bd5604b1435c94f4da.037.1",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Saint Matthew Island Waters",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 25 at 3:48AM AKST until December 26 at 5:00PM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-25T03:48:00-09:00",
-      "expires": "2026-12-25T16:30:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...N wind 25 kt. Seas 9 ft...."
     }
   ]
 }
