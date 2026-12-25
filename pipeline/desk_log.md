@@ -528,3 +528,4 @@
 - QA: `news_qa.py --strict-times` 4/4 passed; `npm run build` 516 pages, 0 em dashes, valid `news-sitemap.xml`.
 - 2026-12-25 18:47 CET HITS: 2 new (Paraguay River ties 1983 record 9.01 m Asuncion; Black Mountain NH 7.45 in rain flooding), 1 updated (Passaic Little Falls 9.2 ft crest Sat). Skipped RI Wood River (other publisher). Deployed 200x3.
 - 2026-12-25 19:42 CET space+quakes: 1 new (Dec 23 CME glancing blow Dec 27, Kp 3.67, M-flare 10%). Quakes: all M4.3+ covered (Chiapas by other publisher). Deployed 200.
+- 2026-12-25 20:23 CET HITS: 2 new (SoCal AR 3-6 in Dec 30-Jan 2; Rio Calor 5 41C / INMET red alert 16 states), 1 updated (San Ramon swarm: Alamo M3.5 Christmas). Pinnacles M3.6/Rowland Hts too small. Deployed 200x3.
