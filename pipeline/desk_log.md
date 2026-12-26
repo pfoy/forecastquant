@@ -557,3 +557,4 @@
   - `tiffin-river-ohio-flood-warning-through-monday-88-us-warnings-hold` [Weather Impacts] (exhibits: 4-river Midwest/East Flood Warning table, flood threshold hbar chart; cover: NASA sl4-139-3989)
   - `earth-geomagnetic-field-calms-kp-0-67-solar-flux-climbs-96-sfu` [Space Weather & Skywatch] (exhibits: Dec. 25-26 3-hour Kp decline line chart, storm peak vs. quiet baseline table; cover: NASA s74-15697)
 - QA: `news_qa.py --strict-times` 4/4 passed; `npm run build` 553 pages, 0 em dashes, valid `news-sitemap.xml`.
+- 2026-12-26 18:46 CET HITS: 2 new (next supermoons Jan 22/Feb 20 2027, Dec = closest since Jan 2018 verified; Andalucía 7 M4+ quakes 2026, 3x avg, ties 2021, Alhendín swarm). No-go: Augusta/Tallahassee flooding (Augusta = Maine/Kennebec, covered; TLH rescue was Okaloosa). Blocks (not retried): centralmaine.com 403, theolivepress 403, es.euronews 406, ara.cat paywall. Other publisher committed 17:55 (off-schedule).
