@@ -581,3 +581,4 @@
   - `quadrantid-meteor-shower-2027-peak-jan-4-18-percent-moon-viewing` [Space Weather & Skywatch] (exhibits: 6-shower AMS 2027 table, peak moon illumination bar chart, viewing schedule agenda; cover: NASA NHQ202508030001)
   - `us-natural-gas-storage-3655-bcf-20-city-hdd-21-3-dec-2026` [Weather Impacts] (exhibits: EIA weekly storage figure, 5-region EIA table, 8-city NOAA GFS HDD hbar chart; cover: NASA iss074e0300243)
 - QA & Enrichment: `enrich_check.py` 0/4 flagged; `news_qa.py --strict-times` 4/4 passed; `npm run build` 571 pages, 0 em dashes, valid `dist/news-sitemap.xml`.
+- 2026-12-27 00:22 CET HITS: 1 new (Sierra '10 feet' check: crest could top 100 in by Jan 2 per NWS HNX 50-75%; point sums 6-8 ft). No-go: south Georgia flood death (Gray TV only, family-sourced, sheriff unconfirmed). Other publisher committed 00:20 incl. their 21:10 stories and our PENDING Sierra story; stamped + redeployed 00:21. No blocks.
