@@ -533,3 +533,4 @@
 - 2026-12-25 23:12 CET severe+impacts: 1 new (Seattle-area foothills high wind warning 65 mph Sat), 2 updated (South Park coastal flood warning; Versant 40,668 multi-day). Deployed 200x3.
 - 2026-12-26 00:22 CET HITS: 0 new, 2 updated (Sao Paulo 36.6C Christmas record / Rio Calor 5; Passaic Pine Brook major 21.28 ft + NJ emergency ended EO 37). Seocheon M3.6 = Dec 22 (covered); 43C Rio unconfirmed (heat index). Deployed 200x2.
 - 2026-12-26 01:13 CET US Evening: 1 new (Toli-Toli Sulawesi M5.5 USGS / M5.9 BMKG, no tsunami), 3 updated (nor'easter WPC 'major coastal storm', Lake Placid 9-13 in; Rose Parade rain likely; SF Bay 8.1-ft king tide Sat flood warning). Deployed 200x4.
+- 2026-12-26 02:14 CET HITS: 1 new (Florida freeze Gainesville 28F / Miami 59F iguanas). Feeds thin (25 sources 503/empty). Deployed 200.
