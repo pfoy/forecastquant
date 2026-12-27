@@ -641,3 +641,9 @@
 - UPD `sierra-nevada-...` retitled "Sierra storm shut I-80 at Truckee and Colfax as Mammoth gusts hit 60 mph" (Caltrans, ASOS gusts, CHP LSRs). DESK REMOVED a San Francisco Chronicle-via-Yahoo sentence + source: sfchronicle is TollBit-gated, syndicated copies barred. KTVN 429, KCRA 451, ABC10 403, Record-Courier 403 — nothing used. Kingsbury Grade dropped (single outlet).
 - UPD `new-york-1651-...` retitled "United joins JetBlue with nor'easter waiver as New York readies 1,651 plows" (United Jetstream, dates blank; FAA ATCSCC advisory 034). aa.com 403 — nothing from American.
 - Checks: figures 0; QA 4/4; strict-times 525/525; facts 0; deploy 200 x4.
+
+## 2026-12-27 10:07 CET climate+severe (1 new, 2 updated)
+- NEW `15-of-35-us-cities-on-pace-for-warmest-year-on-record-2026-acis` [Climate & Outlooks] "15 of 35 big US cities are on pace for their warmest year on record in 2026" (ForecastQuant calc from RCC-ACIS ThreadEx Jan 1-Dec 25; 7 effectively clinched; Houston/Austin tossups; flip-threshold table; Gemini cover). Note: ACIS base is data.rcc-acis.org (desk brief had wrong host; writer found the documented one via the docs page).
+- UPD `wilmington-outer-banks-...` SPC Day 1 keeps Marginal 5% wind/2% tor, tor area reaches inland; Day 2 no severe. Title kept.
+- UPD `browning-choteau-...` retitled "Livingston gust hits 72 mph as Browning, Choteau warning runs to 3 p.m." (BYZ LSRs; WYDOT I-80 Rawlins-Laramie light high-profile closure). Needs post-3 p.m. MST PNS update.
+- Checks: figures 0; QA 3/3; strict-times 526/526; facts 0; deploy 200 x3.
