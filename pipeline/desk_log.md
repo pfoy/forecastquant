@@ -624,3 +624,12 @@
 - UPD `noaa-swpc-extends-2-mev-...` ALTEF3 3794; flux dipped to 435 pfu then back above 1,000.
 - NO-GO: Ahyi (USGS weekly: no change, clouded). volcano.si.edu 403 to writer — nothing used.
 - Checks: figures 0; QA 4/4; strict-times 521/521; facts 0; deploy 200 x4.
+
+## 2026-12-27 08:19Z | FULL Newsroom Slot (MLQ Rotation + Hits + Enrichment)
+- Telemetry: 331 active NWS alerts (Extreme 0, Severe 158, Moderate 173), 84 USGS M4.5+ quakes (max M5.5, M6+: 0), SWPC Kp 1.33 (24h max Kp 2.33, solar wind 398 km/s, Bt 6.0 nT, Bz 2.0 nT, F10.7 92 sfu), 20-city avg HDD 21.2.
+- Published (4 NEW across 4 rotating desks, zero overlap with Dec. 26-27 slots):
+  - `tropical-low-04u-cyclone-warning-cooktown-120-kmh-gusts-monday-landfall` [Hurricanes & Tropics] (exhibits: BoM Advice #11 table, Jonathan How quote, Dec. 27-28 coastal crossing agenda; cover: NASA iss050e060444; figure: none - BoM direct site blocks automated fetch, JTWC 403)
+  - `hawaii-red-flag-warning-50-mph-gusts-26-foot-north-shore-surf-dec-27` [Severe Weather] (exhibits: NWS Honolulu & NDBC buoys 51201/51101 table, wave height bar chart, Dec. 27-28 HST agenda; cover: NASA PIA02672; figure: none - NWS Honolulu has no active WeatherStory graphic today)
+  - `us-snow-cover-23-4-percent-nohrsc-rockies-98-5-northeast-53-8-dec-2026` [Climate & Outlooks] (exhibits: NOAA NOHRSC national snow depth figure, 7-row regional snow cover/SWE table, Dec. 26 vs month-ago hbar chart; cover: NASA EC98-44444-004)
+  - `nasa-geminid-meteors-mangyu-waterfall-3200-phaethon-2026` [Space Weather & Skywatch] (exhibits: NASA/MSFC Geminids composite figure, 3200 Phaethon orbital/meteor table, perihelion/aphelion bar chart, winter skywatch agenda; cover: NASA iss073e0880390)
+- Skipped/blocks: GN weather (503), Sarangani M5.1/5.2 (Inquirer/MB/ABS-CBN/SunStar 403, Philstar timeout, 1 DYFI); enrich_check 2/4 advisory (none explained); news_qa --strict-times 4/4 passed; npm run build 590 pages, 0 em dashes, valid dist/news-sitemap.xml.
