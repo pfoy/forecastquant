@@ -633,3 +633,11 @@
   - `us-snow-cover-23-4-percent-nohrsc-rockies-98-5-northeast-53-8-dec-2026` [Climate & Outlooks] (exhibits: NOAA NOHRSC national snow depth figure, 7-row regional snow cover/SWE table, Dec. 26 vs month-ago hbar chart; cover: NASA EC98-44444-004)
   - `nasa-geminid-meteors-mangyu-waterfall-3200-phaethon-2026` [Space Weather & Skywatch] (exhibits: NASA/MSFC Geminids composite figure, 3200 Phaethon orbital/meteor table, perihelion/aphelion bar chart, winter skywatch agenda; cover: NASA iss073e0880390)
 - Skipped/blocks: GN weather (503), Sarangani M5.1/5.2 (Inquirer/MB/ABS-CBN/SunStar 403, Philstar timeout, 1 DYFI); enrich_check 2/4 advisory (none explained); news_qa --strict-times 4/4 passed; npm run build 590 pages, 0 em dashes, valid dist/news-sitemap.xml.
+
+## 2026-12-27 09:37 CET tropics+impacts (0 new, 4 updated)
+- Tropics: other publisher covered 04U (09:20); JTWC no active warnings elsewhere — no tropics item.
+- UPD `staunton-harrisonburg-...` desk-retitled "Winter storm warning hits Staunton as Blue Ridge faces up to 15 inches" (writer's was 80 chars). LWX/RNK warnings + advisories; valley point totals cut.
+- UPD `upstate-new-york-...` retitled "Upstate New York gets winter storm warnings for up to 16 inches of snow" (ALY/BTV warnings; BGM/BUF/CTP still watches).
+- UPD `sierra-nevada-...` retitled "Sierra storm shut I-80 at Truckee and Colfax as Mammoth gusts hit 60 mph" (Caltrans, ASOS gusts, CHP LSRs). DESK REMOVED a San Francisco Chronicle-via-Yahoo sentence + source: sfchronicle is TollBit-gated, syndicated copies barred. KTVN 429, KCRA 451, ABC10 403, Record-Courier 403 — nothing used. Kingsbury Grade dropped (single outlet).
+- UPD `new-york-1651-...` retitled "United joins JetBlue with nor'easter waiver as New York readies 1,651 plows" (United Jetstream, dates blank; FAA ATCSCC advisory 034). aa.com 403 — nothing from American.
+- Checks: figures 0; QA 4/4; strict-times 525/525; facts 0; deploy 200 x4.
