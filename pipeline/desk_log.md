@@ -593,3 +593,11 @@
   - `m5-5-deep-earthquake-baubau-indonesia-banda-sea-639-km` [Earthquakes & Volcanoes] (exhibits: USGS ShakeMap intensity figure, 6-quake 7-day M5+ table, focal-depth hbar chart; cover: NASA PIA26007)
   - `earth-2027-perihelion-jan-3-swpc-solar-flux-forecast-125-sfu` [Space Weather & Skywatch] (exhibits: NOAA GOES SUVI 195A figure, SWPC 27-day F10.7/Kp table, F10.7 line chart, orbital/solar agenda; cover: NASA iss071e581260_alt)
 - Skipped/blocks: First Coast News (403), WOKV (geo-blocked), JTWC (403); Queensland 04U/Owen deferred to existing cape-york story; enrich_check 0/4 flagged; news_qa --strict-times 4/4 passed; npm run build 578 pages, 0 em dashes, valid dist/news-sitemap.xml.
+
+## 2026-12-27 03:37 CET severe+space (1 new, 4 updated) — commit 259f2d4
+- NEW `woodburn-highway-214-closed-38-mph-gusts-willamette-valley-dec-26` [Weather Impacts] (ASOS gust table + bar chart from api.weather.gov obs, PQR AFDs; KPTV + KATU citing Woodburn PD; Gemini cover). Roof damage dropped: KPTV only (Hyperlocal Loop is a KPTV rewrite). KOIN 403 — nothing used.
+- UPD `maine-second-storm-...` retitled "Maine risks 2 to 3 more inches of rain and 55 mph gusts in Monday storm" (GYX cut watch gusts 60->55; CMP 185k+ restored per BDN/NECN; ~34k still out). WGME "200,000" not verified, not used. WMTW 451, Press Herald 403 — nothing used.
+- UPD `king-county-foothills-...` PSE ~9,000 still out 6 p.m. Sat (KOMO citing PSE, single outlet), new foothills Wind Advisory, Sun coastal flood advisories, Skokomish warning.
+- UPD `dec-23-cme-...` retitled "Solar wind holds near 400 km/s with no sign yet of the Dec. 23 CME" (RTSW chart; M odds cut to 5%). Writer hit 404s on plasma-1-day/mag-1-day (likely hand-built paths) — logged.
+- UPD `noaa-swpc-extends-2-mev-...` retitled "GOES-19 electron flux peaks at 7,434 pfu, over 7 times NOAA alert level" (ALTEF3 3793, 6-h max chart). Desk reverted writer's unrequested author change.
+- Checks: news_figures 0 fetched; QA 5/5; strict-times 514/514; build 579 pages; facts 0 errors; deploy 200 x5.
