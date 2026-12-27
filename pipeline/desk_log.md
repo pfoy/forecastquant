@@ -584,3 +584,12 @@
 - 2026-12-27 00:22 CET HITS: 1 new (Sierra '10 feet' check: crest could top 100 in by Jan 2 per NWS HNX 50-75%; point sums 6-8 ft). No-go: south Georgia flood death (Gray TV only, family-sourced, sheriff unconfirmed). Other publisher committed 00:20 incl. their 21:10 stories and our PENDING Sierra story; stamped + redeployed 00:21. No blocks.
 - 2026-12-27 01:12 CET US Evening: 2 new (NY 1,651 plow trucks per Hochul release + JetBlue Northeast waiver 11 airports Dec 28-29; Alamosa warmest+wettest fall on record per NWS Pueblo review). No blocks.
 - 2026-12-27 02:15 CET HITS: 1 new (Venezuela 3,355 homes for June quake displaced; govt claims attributed, AFP/EFE context), 1 updated (PCH Sycamore Canyon slide stays shut, Caltrans no reopening ETA, 2-5 in rain coming; retitled). Blocks: noticiassin 403, KTLA 403 (not retried).
+
+## 2026-12-27 02:20Z | FULL Newsroom Slot (MLQ Rotation + Hits + Enrichment)
+- Telemetry: 340 active NWS alerts (Extreme 0, Severe 161, Moderate 179), 84 USGS M4.5+ quakes (max M5.5, M6+: 0), SWPC Kp 1.67 (24h max Kp 2.33, 72h max Kp 5.67, solar wind 425 km/s, Bt 5.0 nT, Bz -3.0 nT, F10.7 92), 20-city avg HDD 21.3.
+- Published (4 NEW, zero overlap with Dec. 26-27 slots):
+  - `brantley-county-emergency-satilla-river-23-2-foot-flood-crest` [Weather Impacts] (exhibits: NOAA NWPS ATKG1 hydrograph figure, 8-row stage/crest table, NWPS stageflow line chart, flood progression agenda; cover: NASA iss040e027042)
+  - `paducah-warmest-fall-on-record-2026-nws-climate-summary` [Climate & Outlooks] (exhibits: NWS Paducah Fall 2026 anomaly map figure, 5-site CLS climate table, temperature departure hbar chart; cover: NASA sts058-102-018)
+  - `m5-5-deep-earthquake-baubau-indonesia-banda-sea-639-km` [Earthquakes & Volcanoes] (exhibits: USGS ShakeMap intensity figure, 6-quake 7-day M5+ table, focal-depth hbar chart; cover: NASA PIA26007)
+  - `earth-2027-perihelion-jan-3-swpc-solar-flux-forecast-125-sfu` [Space Weather & Skywatch] (exhibits: NOAA GOES SUVI 195A figure, SWPC 27-day F10.7/Kp table, F10.7 line chart, orbital/solar agenda; cover: NASA iss071e581260_alt)
+- Skipped/blocks: First Coast News (403), WOKV (geo-blocked), JTWC (403); Queensland 04U/Owen deferred to existing cape-york story; enrich_check 0/4 flagged; news_qa --strict-times 4/4 passed; npm run build 578 pages, 0 em dashes, valid dist/news-sitemap.xml.
