@@ -616,3 +616,11 @@
 - UPD `staunton-harrisonburg-...` retitled "Staunton and Harrisonburg eye 5 to 9 inches as winter storm watch expands" (LWX expansion, Blue Ridge ice 0.2 in/60 mph, RNK adds Amherst). Removed 4 unrecheckable claims.
 - NO-GO: Kilauea ep. 59 not started (HVO Dec 26 09:09 HST); Sarangani M5.1 (1 DYFI, no PHIVOLCS). volcanoes.usgs.gov (HANS) returned 403 to the writer — treat as blocked for writers.
 - Checks: figures 0; QA 4/4; strict-times 519/519; facts 0; deploy 200 x4.
+
+## 2026-12-27 08:37 CET quakes+space (2 new, 2 updated)
+- NEW `world-87-m45-earthquakes-dec-20-26-fewest-week-2026-usgs` [Earthquakes & Volcanoes] desk-retitled "World logs 87 M4.5+ quakes Dec. 20-26, a 2026 low in preliminary USGS data" (writer had "the fewest of any week in 2026"; recent weeks fill in later). Premise fix: no M6.0 that week; top was M5.8 South Sandwich. 4 charts/table; Gemini cover.
+- NEW `january-2027-night-sky-full-moon-jan-22-venus-jupiter-mars-saturn` [Space Weather & Skywatch] "Venus peaks in the dawn Jan. 3 as January's full moon arrives Jan. 22" (USNO API, Planetary Society 2027 calendar, JPL Horizons calcs labelled ours; NASA Jan What's Up not out yet). Gemini cover.
+- UPD `dec-23-cme-...` retitled "Dec. 23 CME a no-show so far as Kp holds at 1.33 vs. NOAA's 3.67 forecast".
+- UPD `noaa-swpc-extends-2-mev-...` ALTEF3 3794; flux dipped to 435 pfu then back above 1,000.
+- NO-GO: Ahyi (USGS weekly: no change, clouded). volcano.si.edu 403 to writer — nothing used.
+- Checks: figures 0; QA 4/4; strict-times 521/521; facts 0; deploy 200 x4.
