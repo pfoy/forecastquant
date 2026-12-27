@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-27T20:07:08Z",
+  "fetchedAt": "2026-12-27T21:16:30Z",
   "source": "NOAA National Weather Service API (api.weather.gov)",
-  "totalActive": 387,
+  "totalActive": 395,
   "severityCounts": {
     "Extreme": 0,
-    "Severe": 190,
-    "Moderate": 197
+    "Severe": 195,
+    "Moderate": 200
   },
   "topEvents": [
     {
@@ -14,7 +14,7 @@
     },
     {
       "event": "Flood Warning",
-      "count": 66
+      "count": 65
     },
     {
       "event": "Storm Warning",
@@ -26,15 +26,15 @@
     },
     {
       "event": "Wind Advisory",
-      "count": 33
+      "count": 34
+    },
+    {
+      "event": "Winter Storm Watch",
+      "count": 23
     },
     {
       "event": "Flood Watch",
       "count": 21
-    },
-    {
-      "event": "Winter Storm Watch",
-      "count": 17
     },
     {
       "event": "High Wind Warning",
@@ -49,11 +49,11 @@
       "count": 11
     },
     {
-      "event": "High Wind Watch",
+      "event": "Rip Current Statement",
       "count": 7
     },
     {
-      "event": "Rip Current Statement",
+      "event": "High Wind Watch",
       "count": 7
     }
   ],
@@ -64,7 +64,7 @@
     },
     {
       "state": "CA",
-      "count": 41
+      "count": 48
     },
     {
       "state": "AN",
@@ -76,7 +76,7 @@
     },
     {
       "state": "FL",
-      "count": 23
+      "count": 24
     },
     {
       "state": "NJ",
@@ -92,15 +92,15 @@
     },
     {
       "state": "AM",
-      "count": 15
-    },
-    {
-      "state": "PZ",
-      "count": 15
+      "count": 16
     },
     {
       "state": "GA",
-      "count": 15
+      "count": 16
+    },
+    {
+      "state": "PZ",
+      "count": 16
     },
     {
       "state": "CT",
@@ -121,36 +121,180 @@
   ],
   "alerts": [
     {
-      "id": "urn:oid:2.49.0.1.840.0.e6c633aaa71bff8daaba05254fc723a4c1c8eeda.001.2",
-      "event": "Coastal Flood Warning",
+      "id": "urn:oid:2.49.0.1.840.0.60ede8dfa7311fbb38f12374f608838f008c45d4.001.1",
+      "event": "Special Marine Warning",
       "severity": "Severe",
-      "urgency": "Expected",
+      "urgency": "Immediate",
       "certainty": "Likely",
-      "area": "Middlesex; Western Monmouth; Eastern Monmouth",
+      "area": "Coastal waters from Little River Inlet to Murrells Inlet SC out 20 NM; Coastal waters from Murrells Inlet to South Santee River SC out 20 NM; Waters from Little...",
       "states": [
-        "NJ"
+        "AM"
       ],
-      "headline": "Coastal Flood Warning issued December 27 at 2:57PM EST until December 28 at 5:00PM EST by NWS Mount Holly NJ",
-      "sender": "NWS Mount Holly NJ",
-      "effective": "2026-12-27T14:57:00-05:00",
-      "expires": "2026-12-28T06:00:00-05:00",
-      "summary": "* WHAT...One to two feet of inundation above ground level expected in low-lying areas near shorelines and tidal waterways.  * WHERE...Middlesex, Western Monmouth and Eastern Monmouth.  * WHEN...From 9 AM to 5 PM EST Monday.  * IMPACTS...At this level, widespread roadway flooding occurs in coastal and bayside communities and along inland..."
+      "headline": "Special Marine Warning issued December 27 at 4:15PM EST until December 27 at 5:45PM EST by NWS Wilmington NC",
+      "sender": "NWS Wilmington NC",
+      "effective": "2026-12-27T16:15:00-05:00",
+      "expires": "2026-12-27T17:45:00-05:00",
+      "summary": "SMWILM  The National Weather Service in Wilmington has issued a  * Special Marine Warning for... Coastal waters from Little River Inlet to Murrells Inlet SC out 20 NM... Coastal waters from Murrells Inlet to South Santee River SC out 20 NM... Waters from Little River Inlet SC to South Santee River SC from 20 to 60 NM...  * Until 545 PM..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.e6c633aaa71bff8daaba05254fc723a4c1c8eeda.002.2",
-      "event": "Coastal Flood Warning",
+      "id": "urn:oid:2.49.0.1.840.0.d5313877e01b8e348a08a68b0c993c840e8ce6d4.001.1",
+      "event": "Special Marine Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Likely",
+      "area": "Coastal waters from Altamaha Sound to Fernandina Beach FL out 20 NM; Coastal waters from Fernandina Beach to St. Augustine FL out 20 NM; Waters from Altamaha So...",
+      "states": [
+        "AM"
+      ],
+      "headline": "Special Marine Warning issued December 27 at 4:08PM EST until December 27 at 5:00PM EST by NWS Jacksonville FL",
+      "sender": "NWS Jacksonville FL",
+      "effective": "2026-12-27T16:08:00-05:00",
+      "expires": "2026-12-27T17:00:00-05:00",
+      "summary": "SMWJAX  The National Weather Service in Jacksonville has issued a  * Special Marine Warning for... All Southeast Georgia coastal waters from Altamaha Sound GA to Fernandina Beach FL out to 60 NM and Coastal waters from Fernandina Beach FL to St Augustine FL out to 60 NM...  * Until 500 PM EST.  * At 408 PM EST, a shower was located near..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.4663611dce43e587868ea1166771dbecf5bab586.001.1",
+      "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Ocean; Coastal Ocean",
+      "area": "Somerset, NJ",
       "states": [
         "NJ"
       ],
-      "headline": "Coastal Flood Warning issued December 27 at 2:57PM EST until December 28 at 5:00PM EST by NWS Mount Holly NJ",
+      "headline": "Flood Warning issued December 27 at 4:06PM EST until December 27 at 11:00PM EST by NWS Mount Holly NJ",
       "sender": "NWS Mount Holly NJ",
-      "effective": "2026-12-27T14:57:00-05:00",
-      "expires": "2026-12-28T06:00:00-05:00",
-      "summary": "* WHAT...One to two feet of inundation above ground level expected in low-lying areas near shorelines and tidal waterways.  * WHERE...Ocean and Coastal Ocean.  * WHEN...From 9 AM to 5 PM EST Monday.  * IMPACTS...At this level, widespread roadway flooding occurs in coastal and bayside communities and along inland tidal waterways. Many..."
+      "effective": "2026-12-27T16:06:00-05:00",
+      "expires": "2026-12-27T23:00:00-05:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall continues along the Millstone River at Griggstown.  * WHERE...South Central Somerset County in northern New Jersey...  * WHEN...Until 1100 PM EST Sunday.  * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. Low-water..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.75e67d2c50fcb9c0ee62c92edcbc4e6b7eb58e43.001.1",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Central Laramie Range and Southwest Platte County; North Snowy Range Foothills; South Laramie Range; South Laramie Range Foothills",
+      "states": [
+        "WY"
+      ],
+      "headline": "High Wind Warning issued December 27 at 1:57PM MST until December 27 at 8:00PM MST by NWS Cheyenne WY",
+      "sender": "NWS Cheyenne WY",
+      "effective": "2026-12-27T13:57:00-07:00",
+      "expires": "2026-12-27T20:00:00-07:00",
+      "summary": "* WHAT...West winds 30 to 40 mph with gusts up to 65 mph.  * WHERE...Southeast Wyoming wind-prone areas including Interstate 80 near Arlington and the Summit and Interstate 25 near Bordeaux, and South Laramie Range Foothills.  * WHEN...Until 8 PM MST this evening.  * IMPACTS...Mainly to transportation. Strong cross winds will be..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.4ef213ecde0fbfbdc9f5955e9ab417f5ba3f63b7.001.3",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Clarence Strait",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 27 at 11:54AM AKST until December 28 at 3:00AM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-27T11:54:00-09:00",
+      "expires": "2026-12-27T20:00:00-09:00",
+      "summary": "* WHAT...For the Gale Warning, east winds 40 to 50 kt with gusts up to 60 kt and seas 14 to 19 ft expected. For the Storm Warning, southeast winds 30 to 50 kt with gusts up to 60 kt and seas 14 to 19 ft expected.  * WHERE...Clarence Strait.  * WHEN...For the Small Craft Advisory, until noon AKST today. For the Gale Warning, from noon..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.085eba0a277a72627dd4102592d540dba7314ef6.002.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Southern Trinity",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Watch issued December 27 at 12:29PM PST until January 1 at 4:00AM PST by NWS Eureka CA",
+      "sender": "NWS Eureka CA",
+      "effective": "2026-12-27T12:29:00-08:00",
+      "expires": "2026-12-27T20:30:00-08:00",
+      "summary": "* WHAT...Heavy snow possible above 4000 ft. Total snow accumulations between 1 and 3 feet possible. Winds could gust as high as 45 mph.  * WHERE...Southern Trinity, including higher elevations of Highway 36.  * WHEN...From late Monday night through late Thursday night.  * IMPACTS...Travel could be very difficult to impossible. Tire..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.085eba0a277a72627dd4102592d540dba7314ef6.001.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Northeastern Trinity",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Watch issued December 27 at 12:29PM PST until January 1 at 4:00AM PST by NWS Eureka CA",
+      "sender": "NWS Eureka CA",
+      "effective": "2026-12-27T12:29:00-08:00",
+      "expires": "2026-12-27T20:30:00-08:00",
+      "summary": "* WHAT...For the Winter Weather Advisory above 3,500 feet, snow expected. Total snow accumulations between 4 and 10 inches. Winds gusting as high as 45 mph. For the Winter Storm Watch above 4000 ft, heavy snow possible. Total snow accumulations between 1 and 3 feet possible. Winds could gust as high as 45 mph.  * WHERE...Northeastern..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.085eba0a277a72627dd4102592d540dba7314ef6.003.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Northeastern Interior Mendocino",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Watch issued December 27 at 12:29PM PST until January 1 at 4:00AM PST by NWS Eureka CA",
+      "sender": "NWS Eureka CA",
+      "effective": "2026-12-27T12:29:00-08:00",
+      "expires": "2026-12-27T20:30:00-08:00",
+      "summary": "* WHAT...Heavy snow possible above 4000 ft. Total snow accumulations between 1 and 3 feet possible.  * WHERE...Northeastern Interior Mendocino.  * WHEN...From late Monday night through late Thursday night.  * IMPACTS...Travel could be very difficult to impossible. Tire chains may be necessary if travelling through mountain passes."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.085eba0a277a72627dd4102592d540dba7314ef6.004.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Northwestern and Central Trinity",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Watch issued December 27 at 12:29PM PST until January 1 at 4:00AM PST by NWS Eureka CA",
+      "sender": "NWS Eureka CA",
+      "effective": "2026-12-27T12:29:00-08:00",
+      "expires": "2026-12-27T20:30:00-08:00",
+      "summary": "* WHAT...Heavy snow possible above 4000 ft. Total snow accumulations between 7 and 18 inches possible. Winds could gust as high as 35 mph.  * WHERE...Northwestern and Central Trinity.  * WHEN...From late Monday night through late Thursday night.  * IMPACTS...Travel could be very difficult to impossible. Tire chains may be necessary if..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.82941aa16088fee269291c2f157e8bf2dca3dcc4.001.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Eastern Sierra Slopes of Inyo County",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Watch issued December 27 at 12:24PM PST until January 2 at 4:00AM PST by NWS Las Vegas NV",
+      "sender": "NWS Las Vegas NV",
+      "effective": "2026-12-27T12:24:00-08:00",
+      "expires": "2026-12-28T00:30:00-08:00",
+      "summary": "* WHAT...Heavy snow possible. Total snow accumulations of 12 to 24 inches between 5,000 and 8,000 feet. Snow accumulations of 3 to 5 feet between 8,000 and 9,500 feet and locally higher totals over 6 feet along the crest. Winds could gust as high as 60 mph.  * WHERE...Eastern Sierra Slopes.  * WHEN...From Tuesday evening through late..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.82941aa16088fee269291c2f157e8bf2dca3dcc4.002.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "White Mountains of Inyo County",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Watch issued December 27 at 12:24PM PST until January 2 at 4:00AM PST by NWS Las Vegas NV",
+      "sender": "NWS Las Vegas NV",
+      "effective": "2026-12-27T12:24:00-08:00",
+      "expires": "2026-12-28T00:30:00-08:00",
+      "summary": "* WHAT...Heavy snow possible. Total snow accumulations of 18 to 24 inches between 6,000 and 8,000 feet, and 2 to 4 feet above 8,000 feet. Winds could gust as high as 55 mph.  * WHERE...White Mountains of Inyo County.  * WHEN...From Tuesday evening through late Friday night.  * IMPACTS...Travel could be very difficult to impossible...."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.e6c633aaa71bff8daaba05254fc723a4c1c8eeda.003.2",
@@ -185,53 +329,36 @@
       "summary": "* WHAT...One to two feet of inundation above ground level expected in low-lying areas near shorelines and tidal waterways.  * WHERE...Kent, Inland Sussex and Delaware Beaches.  * WHEN...From 9 AM to 5 PM EST Monday.  * IMPACTS...At this level, widespread roadway flooding occurs in coastal and bayside communities and along inland tidal..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.b8022292b1e7df18ede9d121950503ccebe526c2.002.1",
-      "event": "Winter Storm Watch",
+      "id": "urn:oid:2.49.0.1.840.0.e6c633aaa71bff8daaba05254fc723a4c1c8eeda.002.2",
+      "event": "Coastal Flood Warning",
       "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Lassen-Eastern Plumas-Eastern Sierra Counties",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Ocean; Coastal Ocean",
       "states": [
-        "CA"
+        "NJ"
       ],
-      "headline": "Winter Storm Watch issued December 27 at 11:55AM PST until January 2 at 4:00AM PST by NWS Reno NV",
-      "sender": "NWS Reno NV",
-      "effective": "2026-12-27T11:55:00-08:00",
-      "expires": "2026-12-28T22:00:00-08:00",
-      "summary": "...A VERY IMPACTFUL SERIES OF ATMOSPHERIC RIVERS WILL BRING WIDESPREAD IMPACTS DUE TO HEAVY, WET SNOW AND STRONG WINDS...  * WHAT...Heavy, wet snow. Snow accumulations of 6 to 18 inches below 5500 feet, with 2 to 5 feet above 5500 feet. Winds gusting 40 to 50 mph with ridgetop gusts over 70 mph. Wind prone locations along US-395 may gust..."
+      "headline": "Coastal Flood Warning issued December 27 at 2:57PM EST until December 28 at 5:00PM EST by NWS Mount Holly NJ",
+      "sender": "NWS Mount Holly NJ",
+      "effective": "2026-12-27T14:57:00-05:00",
+      "expires": "2026-12-28T06:00:00-05:00",
+      "summary": "* WHAT...One to two feet of inundation above ground level expected in low-lying areas near shorelines and tidal waterways.  * WHERE...Ocean and Coastal Ocean.  * WHEN...From 9 AM to 5 PM EST Monday.  * IMPACTS...At this level, widespread roadway flooding occurs in coastal and bayside communities and along inland tidal waterways. Many..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.b8022292b1e7df18ede9d121950503ccebe526c2.003.1",
-      "event": "Winter Storm Watch",
+      "id": "urn:oid:2.49.0.1.840.0.e6c633aaa71bff8daaba05254fc723a4c1c8eeda.001.2",
+      "event": "Coastal Flood Warning",
       "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Mono",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Middlesex; Western Monmouth; Eastern Monmouth",
       "states": [
-        "CA"
+        "NJ"
       ],
-      "headline": "Winter Storm Watch issued December 27 at 11:55AM PST until January 2 at 4:00AM PST by NWS Reno NV",
-      "sender": "NWS Reno NV",
-      "effective": "2026-12-27T11:55:00-08:00",
-      "expires": "2026-12-28T22:00:00-08:00",
-      "summary": "...A VERY IMPACTFUL SERIES OF ATMOSPHERIC RIVERS WILL BRING WIDESPREAD IMPACTS DUE TO HEAVY, WET SNOW AND STRONG WINDS...  * WHAT...Heavy, wet snow. Snow accumulations of 2 to 4 feet along US-395, locally up to 6 feet between June Lake and Mammoth Lakes. Snow accumulations of 6 to 9 feet above 8000 ft, locally up to 11 feet along the..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.b8022292b1e7df18ede9d121950503ccebe526c2.001.2",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Greater Lake Tahoe Area; Greater Lake Tahoe Area",
-      "states": [
-        "CA",
-        "NV"
-      ],
-      "headline": "Winter Storm Watch issued December 27 at 11:55AM PST until January 2 at 4:00AM PST by NWS Reno NV",
-      "sender": "NWS Reno NV",
-      "effective": "2026-12-27T11:55:00-08:00",
-      "expires": "2026-12-28T22:00:00-08:00",
-      "summary": "...A VERY IMPACTFUL SERIES OF ATMOSPHERIC RIVERS WILL BRING WIDESPREAD IMPACTS DUE TO HEAVY, WET SNOW AND STRONG WINDS...  * WHAT...For the Winter Weather Advisory, snow. Snow accumulations of 1 to 4 inches below 7000 ft, with 4 to 7 inches above 7000 ft. Southwest winds gusting 30 to 40 mph with ridgetop gusts over 70 mph. Wave heights..."
+      "headline": "Coastal Flood Warning issued December 27 at 2:57PM EST until December 28 at 5:00PM EST by NWS Mount Holly NJ",
+      "sender": "NWS Mount Holly NJ",
+      "effective": "2026-12-27T14:57:00-05:00",
+      "expires": "2026-12-28T06:00:00-05:00",
+      "summary": "* WHAT...One to two feet of inundation above ground level expected in low-lying areas near shorelines and tidal waterways.  * WHERE...Middlesex, Western Monmouth and Eastern Monmouth.  * WHEN...From 9 AM to 5 PM EST Monday.  * IMPACTS...At this level, widespread roadway flooding occurs in coastal and bayside communities and along inland..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.d062c4c281fa2b29fced6553c5965c7a3ed76e3c.001.3",
@@ -248,6 +375,38 @@
       "effective": "2026-12-27T11:55:00-08:00",
       "expires": "2026-12-27T20:00:00-08:00",
       "summary": "* WHAT...For the Dense Fog Advisory, visibility one quarter mile or less in dense fog. For the High Wind Watch, southeast winds 15 to 25 mph with gusts up to 45 mph possible.  * WHERE...Los Banos - Dos Palos, Merced - Madera - Mendota, Planada - Le Grand - Snelling, and West Side of Fresno and Kings Counties.  * WHEN...For the Dense Fog..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d062c4c281fa2b29fced6553c5965c7a3ed76e3c.003.1",
+      "event": "High Wind Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "West Side Mountains north of 198; Coalinga - Avenal; West Side Mountains South of 198; Mariposa Madera Foothills",
+      "states": [
+        "CA"
+      ],
+      "headline": "High Wind Watch issued December 27 at 11:55AM PST until December 30 at 7:00PM PST by NWS Hanford CA",
+      "sender": "NWS Hanford CA",
+      "effective": "2026-12-27T11:55:00-08:00",
+      "expires": "2026-12-27T20:00:00-08:00",
+      "summary": "* WHAT...South winds 20 to 35 mph with gusts up to 60 mph possible.  * WHERE...Coalinga - Avenal, Mariposa Madera Foothills, West Side Mountains South of 198, and West Side Mountains north of 198.  * WHEN...From Tuesday afternoon through Wednesday evening.  * IMPACTS...Damaging winds could blow down trees and power lines. Widespread..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.b8022292b1e7df18ede9d121950503ccebe526c2.005.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Greater Reno-Carson City-Minden Area",
+      "states": [
+        "NV"
+      ],
+      "headline": "Winter Storm Watch issued December 27 at 11:55AM PST until January 1 at 4:00AM PST by NWS Reno NV",
+      "sender": "NWS Reno NV",
+      "effective": "2026-12-27T11:55:00-08:00",
+      "expires": "2026-12-28T22:00:00-08:00",
+      "summary": "...A VERY IMPACTFUL SERIES OF ATMOSPHERIC RIVERS WILL BRING WIDESPREAD IMPACTS DUE TO HEAVY, WET SNOW AND STRONG WINDS...  * WHAT...Heavy, wet snow. Snow accumulations of 2 to 12 inches below 5500 feet with 18 to 36 inches above 5500 feet, locally up to 50 inches. Winds gusting 40 to 50 mph. Wind prone locations along US-395 may gust up..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.b8022292b1e7df18ede9d121950503ccebe526c2.004.1",
@@ -267,52 +426,53 @@
       "summary": "...A VERY IMPACTFUL SERIES OF ATMOSPHERIC RIVERS WILL BRING WIDESPREAD IMPACTS DUE TO HEAVY, WET SNOW AND STRONG WINDS...  * WHAT...Heavy, wet snow. Snow accumulations of 6 to 18 inches. locally up to 2 feet along the highest peaks. Winds gusting 35 to 45 mph.  * WHERE...In California, Surprise Valley California. In Nevada, Northern..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.b8022292b1e7df18ede9d121950503ccebe526c2.005.1",
+      "id": "urn:oid:2.49.0.1.840.0.b8022292b1e7df18ede9d121950503ccebe526c2.001.2",
       "event": "Winter Storm Watch",
       "severity": "Severe",
       "urgency": "Future",
       "certainty": "Possible",
-      "area": "Greater Reno-Carson City-Minden Area",
+      "area": "Greater Lake Tahoe Area; Greater Lake Tahoe Area",
       "states": [
+        "CA",
         "NV"
       ],
-      "headline": "Winter Storm Watch issued December 27 at 11:55AM PST until January 1 at 4:00AM PST by NWS Reno NV",
+      "headline": "Winter Storm Watch issued December 27 at 11:55AM PST until January 2 at 4:00AM PST by NWS Reno NV",
       "sender": "NWS Reno NV",
       "effective": "2026-12-27T11:55:00-08:00",
       "expires": "2026-12-28T22:00:00-08:00",
-      "summary": "...A VERY IMPACTFUL SERIES OF ATMOSPHERIC RIVERS WILL BRING WIDESPREAD IMPACTS DUE TO HEAVY, WET SNOW AND STRONG WINDS...  * WHAT...Heavy, wet snow. Snow accumulations of 2 to 12 inches below 5500 feet with 18 to 36 inches above 5500 feet, locally up to 50 inches. Winds gusting 40 to 50 mph. Wind prone locations along US-395 may gust up..."
+      "summary": "...A VERY IMPACTFUL SERIES OF ATMOSPHERIC RIVERS WILL BRING WIDESPREAD IMPACTS DUE TO HEAVY, WET SNOW AND STRONG WINDS...  * WHAT...For the Winter Weather Advisory, snow. Snow accumulations of 1 to 4 inches below 7000 ft, with 4 to 7 inches above 7000 ft. Southwest winds gusting 30 to 40 mph with ridgetop gusts over 70 mph. Wave heights..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.d062c4c281fa2b29fced6553c5965c7a3ed76e3c.003.1",
-      "event": "High Wind Watch",
+      "id": "urn:oid:2.49.0.1.840.0.b8022292b1e7df18ede9d121950503ccebe526c2.003.1",
+      "event": "Winter Storm Watch",
       "severity": "Severe",
       "urgency": "Future",
       "certainty": "Possible",
-      "area": "West Side Mountains north of 198; Coalinga - Avenal; West Side Mountains South of 198; Mariposa Madera Foothills",
+      "area": "Mono",
       "states": [
         "CA"
       ],
-      "headline": "High Wind Watch issued December 27 at 11:55AM PST until December 30 at 7:00PM PST by NWS Hanford CA",
-      "sender": "NWS Hanford CA",
+      "headline": "Winter Storm Watch issued December 27 at 11:55AM PST until January 2 at 4:00AM PST by NWS Reno NV",
+      "sender": "NWS Reno NV",
       "effective": "2026-12-27T11:55:00-08:00",
-      "expires": "2026-12-27T20:00:00-08:00",
-      "summary": "* WHAT...South winds 20 to 35 mph with gusts up to 60 mph possible.  * WHERE...Coalinga - Avenal, Mariposa Madera Foothills, West Side Mountains South of 198, and West Side Mountains north of 198.  * WHEN...From Tuesday afternoon through Wednesday evening.  * IMPACTS...Damaging winds could blow down trees and power lines. Widespread..."
+      "expires": "2026-12-28T22:00:00-08:00",
+      "summary": "...A VERY IMPACTFUL SERIES OF ATMOSPHERIC RIVERS WILL BRING WIDESPREAD IMPACTS DUE TO HEAVY, WET SNOW AND STRONG WINDS...  * WHAT...Heavy, wet snow. Snow accumulations of 2 to 4 feet along US-395, locally up to 6 feet between June Lake and Mammoth Lakes. Snow accumulations of 6 to 9 feet above 8000 ft, locally up to 11 feet along the..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.4fcd21f20d41655db60ad76eebf345d330bb32a2.001.1",
-      "event": "Special Marine Warning",
+      "id": "urn:oid:2.49.0.1.840.0.b8022292b1e7df18ede9d121950503ccebe526c2.002.1",
+      "event": "Winter Storm Watch",
       "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Likely",
-      "area": "Straits of Florida from west end of Seven Mile Bridge to south of Halfmoon Shoal 20 to 60 NM out",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Lassen-Eastern Plumas-Eastern Sierra Counties",
       "states": [
-        "GM"
+        "CA"
       ],
-      "headline": "Special Marine Warning issued December 27 at 2:51PM EST until December 27 at 3:15PM EST by NWS Key West FL",
-      "sender": "NWS Key West FL",
-      "effective": "2026-12-27T14:51:00-05:00",
-      "expires": "2026-12-27T15:15:00-05:00",
-      "summary": "SMWKEY  The National Weather Service in Key West has issued a  * Special Marine Warning for... Straits of Florida from west end of Seven Mile Bridge to south of Halfmoon Shoal 20 to 60 nm out...  * Until 315 PM EST.  * At 250 PM EST, a strong thunderstorm was located 39 nm southwest of Wood's Wall West Crack, moving east at 15 knots. ..."
+      "headline": "Winter Storm Watch issued December 27 at 11:55AM PST until January 2 at 4:00AM PST by NWS Reno NV",
+      "sender": "NWS Reno NV",
+      "effective": "2026-12-27T11:55:00-08:00",
+      "expires": "2026-12-28T22:00:00-08:00",
+      "summary": "...A VERY IMPACTFUL SERIES OF ATMOSPHERIC RIVERS WILL BRING WIDESPREAD IMPACTS DUE TO HEAVY, WET SNOW AND STRONG WINDS...  * WHAT...Heavy, wet snow. Snow accumulations of 6 to 18 inches below 5500 feet, with 2 to 5 feet above 5500 feet. Winds gusting 40 to 50 mph with ridgetop gusts over 70 mph. Wind prone locations along US-395 may gust..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.74486aae96860a80c46aa72cb8c18430e478f718.002.1",
@@ -411,6 +571,22 @@
       "summary": "* WHAT...North to northwest winds 25 to 35 mph with gusts up to 55 mph expected.  * WHERE...Northampton and Accomack Counties, and Virginia Beach.  * WHEN...From 4 AM to 7 PM EST Monday.  * IMPACTS...Damaging winds will blow down trees and power lines. Widespread power outages are expected. Travel will be difficult, especially for high..."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.7b217c5e5587fa3e1f208b4ac71b0e35d52f661c.006.2",
+      "event": "Coastal Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Richmond (Staten Is.)",
+      "states": [
+        "NY"
+      ],
+      "headline": "Coastal Flood Warning issued December 27 at 2:19PM EST until December 28 at 2:00PM EST by NWS Upton NY",
+      "sender": "NWS Upton NY",
+      "effective": "2026-12-27T14:19:00-05:00",
+      "expires": "2026-12-28T14:00:00-05:00",
+      "summary": "* WHAT...1 to 2 ft of inundation above ground level expected in vulnerable areas near the waterfront and shoreline.  * WHERE...Richmond (Staten Island) County.  * WHEN...From 10 AM to 2 PM EST Monday.  * COASTAL FLOOD IMPACTS...Widespread minor to moderate flooding of vulnerable areas near the waterfront and shoreline. Greatest impacts..."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.7b217c5e5587fa3e1f208b4ac71b0e35d52f661c.002.2",
       "event": "Coastal Flood Warning",
       "severity": "Severe",
@@ -441,22 +617,6 @@
       "effective": "2026-12-27T14:19:00-05:00",
       "expires": "2026-12-29T02:00:00-05:00",
       "summary": "* WHAT...For the Coastal Flood Warning, 1 to 2 ft of inundation above ground level expected in vulnerable areas near the waterfront and shoreline. For the Coastal Flood Statement, up to 1 ft of inundation above ground level expected in vulnerable areas near the waterfront and shoreline.  * WHERE...Hudson, Eastern Bergen, Eastern Essex..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.7b217c5e5587fa3e1f208b4ac71b0e35d52f661c.006.2",
-      "event": "Coastal Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Richmond (Staten Is.)",
-      "states": [
-        "NY"
-      ],
-      "headline": "Coastal Flood Warning issued December 27 at 2:19PM EST until December 28 at 2:00PM EST by NWS Upton NY",
-      "sender": "NWS Upton NY",
-      "effective": "2026-12-27T14:19:00-05:00",
-      "expires": "2026-12-28T14:00:00-05:00",
-      "summary": "* WHAT...1 to 2 ft of inundation above ground level expected in vulnerable areas near the waterfront and shoreline.  * WHERE...Richmond (Staten Island) County.  * WHEN...From 10 AM to 2 PM EST Monday.  * COASTAL FLOOD IMPACTS...Widespread minor to moderate flooding of vulnerable areas near the waterfront and shoreline. Greatest impacts..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.7b217c5e5587fa3e1f208b4ac71b0e35d52f661c.005.2",
@@ -571,12 +731,12 @@
       "summary": "* WHAT...For the Winter Weather Advisory, snow expected. Total snow accumulations up to 12 inches. Winds gusting as high as 45 mph. For the Winter Storm Watch, heavy snow possible. Total snow accumulations up to 8 feet possible for elevations above 5000 feet, up to 11 feet over the higher peaks. Minor accumulations up to 8 inches..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.8550788df3e09e41ae0d4d366ae69c9548af0be1.001.2",
+      "id": "urn:oid:2.49.0.1.840.0.8550788df3e09e41ae0d4d366ae69c9548af0be1.003.1",
       "event": "Winter Storm Watch",
       "severity": "Severe",
       "urgency": "Future",
       "certainty": "Possible",
-      "area": "Western Shasta County Mountains Above 3000 ft; Eastern Shasta County Mountains and Southern Cascades Above 3000 ft",
+      "area": "Burney Basin; Tehama County Coast Range Above 3000 ft; Glenn and Colusa County Coast Range Above 3000 ft",
       "states": [
         "CA"
       ],
@@ -584,7 +744,7 @@
       "sender": "NWS Sacramento CA",
       "effective": "2026-12-27T11:06:00-08:00",
       "expires": "2026-12-28T12:00:00-08:00",
-      "summary": "* WHAT...For the Winter Weather Advisory, snow expected. Total snow accumulations up to 8 inches above 4000 feet, up to 12 inches for the higher peaks. For the Winter Storm Watch, heavy snow possible. Total snow accumulations up to 4 feet possible above 4000 feet, up to 6 feet over the higher peaks. Winds could gust as high as 55 mph.  *..."
+      "summary": "* WHAT...Heavy snow possible. Total snow accumulations up to 4 feet possible above 4000 feet, up to 6 feet over the higher peaks. Winds could gust as high as 55 mph.  * WHERE...Portions of Shasta County and Coast Range  * WHEN...From late Monday night through late Friday night.  * IMPACTS...Travel could be very difficult to impossible...."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.8550788df3e09e41ae0d4d366ae69c9548af0be1.004.1",
@@ -603,12 +763,12 @@
       "summary": "* WHAT...Heavy snow possible. Total snow accumulations up to 8 feet possible for elevations above 5000 feet, up to 11 feet over the higher peaks. Minor accumulations up to 8 inches possible down to 4000 feet. Winds could gust as high as 75 mph.  * WHERE...Northern Sierra above 5000 feet  * WHEN...From late Monday night through late..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.8550788df3e09e41ae0d4d366ae69c9548af0be1.003.1",
+      "id": "urn:oid:2.49.0.1.840.0.8550788df3e09e41ae0d4d366ae69c9548af0be1.001.2",
       "event": "Winter Storm Watch",
       "severity": "Severe",
       "urgency": "Future",
       "certainty": "Possible",
-      "area": "Burney Basin; Tehama County Coast Range Above 3000 ft; Glenn and Colusa County Coast Range Above 3000 ft",
+      "area": "Western Shasta County Mountains Above 3000 ft; Eastern Shasta County Mountains and Southern Cascades Above 3000 ft",
       "states": [
         "CA"
       ],
@@ -616,39 +776,7 @@
       "sender": "NWS Sacramento CA",
       "effective": "2026-12-27T11:06:00-08:00",
       "expires": "2026-12-28T12:00:00-08:00",
-      "summary": "* WHAT...Heavy snow possible. Total snow accumulations up to 4 feet possible above 4000 feet, up to 6 feet over the higher peaks. Winds could gust as high as 55 mph.  * WHERE...Portions of Shasta County and Coast Range  * WHEN...From late Monday night through late Friday night.  * IMPACTS...Travel could be very difficult to impossible...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.c6abe4c64ee792fcb469f779ed04c6aade7d8cf7.001.1",
-      "event": "Special Marine Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Likely",
-      "area": "Coastal waters from South Santee River to Edisto Beach SC out 20 NM; Waters from South Santee River SC to Edisto Beach SC extending from 20 to 60 NM; Waters fro...",
-      "states": [
-        "AM"
-      ],
-      "headline": "Special Marine Warning issued December 27 at 2:06PM EST until December 27 at 4:00PM EST by NWS Charleston SC",
-      "sender": "NWS Charleston SC",
-      "effective": "2026-12-27T14:06:00-05:00",
-      "expires": "2026-12-27T16:00:00-05:00",
-      "summary": "SMWCHS  The National Weather Service in Charleston has issued a  * Special Marine Warning for... Waters from South Santee River to Edisto Beach out 60 NM... Waters from Edisto Beach SC to Savannah GA extending from 20 to 60 NM...  * Until 400 PM EST.  * At 206 PM EST, strong thunderstorms were located along a line from near Comanche Reef..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.1159bf83facb144ad5d75d85067b1adf06b1b1ce.001.2",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Sullivan",
-      "states": [
-        "PA"
-      ],
-      "headline": "Winter Storm Warning issued December 27 at 2:05PM EST until December 29 at 7:00AM EST by NWS State College PA",
-      "sender": "NWS State College PA",
-      "effective": "2026-12-27T14:05:00-05:00",
-      "expires": "2026-12-28T06:15:00-05:00",
-      "summary": "* WHAT...Heavy snow expected. Total snow accumulations 6 to 10 inches expected, especially above 2000 feet. Winds gusting as high as 50 mph.  * WHERE...Sullivan County.  * WHEN...From 4 AM Monday to 7 AM EST Tuesday.  * IMPACTS...Travel could be very difficult. The hazardous conditions will impact the Monday morning and evening commutes...."
+      "summary": "* WHAT...For the Winter Weather Advisory, snow expected. Total snow accumulations up to 8 inches above 4000 feet, up to 12 inches for the higher peaks. For the Winter Storm Watch, heavy snow possible. Total snow accumulations up to 4 feet possible above 4000 feet, up to 6 feet over the higher peaks. Winds could gust as high as 55 mph.  *..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.6e2e8b2a8c9e2dd9abf49646247966f538107b55.001.1",
@@ -665,6 +793,22 @@
       "effective": "2026-12-27T14:05:00-05:00",
       "expires": "2026-12-28T06:15:00-05:00",
       "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...Adams, Cumberland, Dauphin, Lancaster, Lebanon, Perry, Schuylkill and York Counties.  * WHEN...From 1 AM EST Monday through late Monday night.  * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.1159bf83facb144ad5d75d85067b1adf06b1b1ce.001.2",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Sullivan",
+      "states": [
+        "PA"
+      ],
+      "headline": "Winter Storm Warning issued December 27 at 2:05PM EST until December 29 at 7:00AM EST by NWS State College PA",
+      "sender": "NWS State College PA",
+      "effective": "2026-12-27T14:05:00-05:00",
+      "expires": "2026-12-28T06:15:00-05:00",
+      "summary": "* WHAT...Heavy snow expected. Total snow accumulations 6 to 10 inches expected, especially above 2000 feet. Winds gusting as high as 50 mph.  * WHERE...Sullivan County.  * WHEN...From 4 AM Monday to 7 AM EST Tuesday.  * IMPACTS...Travel could be very difficult. The hazardous conditions will impact the Monday morning and evening commutes...."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.dfba6bdadcd0cf8745633224a05dea52d96b89bd.001.1",
@@ -747,68 +891,36 @@
       "summary": "* WHAT...For the Gale Warning, south winds 30 to 40 kt with gusts up to 50 kt and seas 17 to 21 feet expected. For the Storm Warning, south winds 35 to 40 kt with gusts up to 55 kt and seas 17 to 21 feet expected.  * WHERE...Waters from Pt. St. George to Cape Mendocino CA from 10 to 60 nm.  * WHEN...For the Gale Warning, until 1 AM PST..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.af7b886d516d03ffbb853f8b35195de0473241e8.002.1",
+      "id": "urn:oid:2.49.0.1.840.0.af7b886d516d03ffbb853f8b35195de0473241e8.001.1",
       "event": "Storm Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Coastal Waters from Montauk NY to Marthas Vineyard extending out to 20 NM South of Block Island; Ocean Waters from Montauk NY to Marthas Vineyard from 25 to 60 ...",
+      "area": "Coastal waters east of Ipswich Bay and the Stellwagen Bank National Marine Sanctuary; Massachusetts Bay and Ipswich Bay; Ocean Waters from the Merrimack River t...",
       "states": [
         "AN"
       ],
-      "headline": "Storm Warning issued December 27 at 1:59PM EST until December 28 at 4:00PM EST by NWS Boston/Norton MA",
+      "headline": "Storm Warning issued December 27 at 1:59PM EST until December 28 at 10:00PM EST by NWS Boston/Norton MA",
       "sender": "NWS Boston/Norton MA",
       "effective": "2026-12-27T13:59:00-05:00",
       "expires": "2026-12-28T05:30:00-05:00",
-      "summary": "* WHAT...East winds 35 to 45 kt with gusts up to 55 kt and seas 12 to 17 feet expected.  * WHERE...In Rhode Island coastal waters, Coastal Waters from Montauk NY to Marthas Vineyard extending out to 20 NM South of Block Island. In Atlantic coastal waters, Ocean Waters from Montauk NY to Marthas Vineyard from 25 to 60 NM.  * WHEN...From 8..."
+      "summary": "* WHAT...East winds 35 to 45 kt with gusts up to 60 kt and seas 15 to 20 feet expected.  * WHERE...In Massachusetts coastal waters, Coastal waters east of Ipswich Bay and the Stellwagen Bank National Marine Sanctuary and Massachusetts Bay and Ipswich Bay. In Atlantic coastal waters, Ocean Waters from the Merrimack River to Plymouth from..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.af7b886d516d03ffbb853f8b35195de0473241e8.006.1",
+      "id": "urn:oid:2.49.0.1.840.0.af7b886d516d03ffbb853f8b35195de0473241e8.007.1",
       "event": "Storm Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Cape Cod Bay; Nantucket Sound; Vineyard Sound; Buzzards Bay",
+      "area": "Boston Harbor",
       "states": [
         "AN"
       ],
-      "headline": "Storm Warning issued December 27 at 1:59PM EST until December 28 at 7:00PM EST by NWS Boston/Norton MA",
+      "headline": "Storm Warning issued December 27 at 1:59PM EST until December 28 at 10:00PM EST by NWS Boston/Norton MA",
       "sender": "NWS Boston/Norton MA",
       "effective": "2026-12-27T13:59:00-05:00",
       "expires": "2026-12-28T05:30:00-05:00",
-      "summary": "* WHAT...East winds 30 to 40 kt with gusts up to 55 kt and seas 7 to 10 feet expected.  * WHERE...Cape Cod Bay, Nantucket Sound, Vineyard Sound and Buzzards Bay.  * WHEN...From 11 AM to 7 PM EST Monday.  * IMPACTS...Storm force winds and hazardous seas will capsize or damage vessels and reduce visibility."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.af7b886d516d03ffbb853f8b35195de0473241e8.005.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Coastal Waters extending out to 25 NM South of Marthas Vineyard and Nantucket; Ocean Waters from Marthas Vineyard to Nantucket from 25 to 60 NM",
-      "states": [
-        "AN"
-      ],
-      "headline": "Storm Warning issued December 27 at 1:59PM EST until December 28 at 4:00PM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-27T13:59:00-05:00",
-      "expires": "2026-12-28T05:30:00-05:00",
-      "summary": "* WHAT...East winds 30 to 40 kt with gusts up to 50 kt and seas 13 to 18 feet expected.  * WHERE...In Massachusetts coastal waters, Coastal Waters extending out to 25 NM South of Marthas Vineyard and Nantucket. In Atlantic coastal waters, Ocean Waters from Marthas Vineyard to Nantucket from 25 to 60 NM.  * WHEN...From 10 AM to 4 PM EST..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.af7b886d516d03ffbb853f8b35195de0473241e8.008.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Narragansett Bay",
-      "states": [
-        "AN"
-      ],
-      "headline": "Storm Warning issued December 27 at 1:59PM EST until December 28 at 4:00PM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-27T13:59:00-05:00",
-      "expires": "2026-12-28T05:30:00-05:00",
-      "summary": "* WHAT...Northeast winds 25 to 30 kt with gusts up to 50 kt and waves around 3 feet expected.  * WHERE...Narragansett Bay.  * WHEN...From 11 AM to 4 PM EST Monday.  * IMPACTS...Storm force winds and hazardous waves will capsize or damage vessels and reduce visibility."
+      "summary": "* WHAT...Northeast winds 35 to 45 kt with gusts up to 55 kt and waves 2 to 4 feet expected.  * WHERE...Boston Harbor.  * WHEN...From 11 AM to 10 PM EST Monday.  * IMPACTS...Storm force winds and hazardous waves will capsize or damage vessels and reduce visibility."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.af7b886d516d03ffbb853f8b35195de0473241e8.004.1",
@@ -843,36 +955,68 @@
       "summary": "* WHAT...Northeast winds 30 to 40 kt with gusts up to 55 kt and seas 6 to 11 feet expected.  * WHERE...Rhode Island Sound and Block Island Sound.  * WHEN...From 10 AM to 4 PM EST Monday.  * IMPACTS...Storm force winds and hazardous seas will capsize or damage vessels and reduce visibility."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.af7b886d516d03ffbb853f8b35195de0473241e8.007.1",
+      "id": "urn:oid:2.49.0.1.840.0.af7b886d516d03ffbb853f8b35195de0473241e8.006.1",
       "event": "Storm Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Boston Harbor",
+      "area": "Cape Cod Bay; Nantucket Sound; Vineyard Sound; Buzzards Bay",
       "states": [
         "AN"
       ],
-      "headline": "Storm Warning issued December 27 at 1:59PM EST until December 28 at 10:00PM EST by NWS Boston/Norton MA",
+      "headline": "Storm Warning issued December 27 at 1:59PM EST until December 28 at 7:00PM EST by NWS Boston/Norton MA",
       "sender": "NWS Boston/Norton MA",
       "effective": "2026-12-27T13:59:00-05:00",
       "expires": "2026-12-28T05:30:00-05:00",
-      "summary": "* WHAT...Northeast winds 35 to 45 kt with gusts up to 55 kt and waves 2 to 4 feet expected.  * WHERE...Boston Harbor.  * WHEN...From 11 AM to 10 PM EST Monday.  * IMPACTS...Storm force winds and hazardous waves will capsize or damage vessels and reduce visibility."
+      "summary": "* WHAT...East winds 30 to 40 kt with gusts up to 55 kt and seas 7 to 10 feet expected.  * WHERE...Cape Cod Bay, Nantucket Sound, Vineyard Sound and Buzzards Bay.  * WHEN...From 11 AM to 7 PM EST Monday.  * IMPACTS...Storm force winds and hazardous seas will capsize or damage vessels and reduce visibility."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.af7b886d516d03ffbb853f8b35195de0473241e8.001.1",
+      "id": "urn:oid:2.49.0.1.840.0.af7b886d516d03ffbb853f8b35195de0473241e8.008.1",
       "event": "Storm Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Coastal waters east of Ipswich Bay and the Stellwagen Bank National Marine Sanctuary; Massachusetts Bay and Ipswich Bay; Ocean Waters from the Merrimack River t...",
+      "area": "Narragansett Bay",
       "states": [
         "AN"
       ],
-      "headline": "Storm Warning issued December 27 at 1:59PM EST until December 28 at 10:00PM EST by NWS Boston/Norton MA",
+      "headline": "Storm Warning issued December 27 at 1:59PM EST until December 28 at 4:00PM EST by NWS Boston/Norton MA",
       "sender": "NWS Boston/Norton MA",
       "effective": "2026-12-27T13:59:00-05:00",
       "expires": "2026-12-28T05:30:00-05:00",
-      "summary": "* WHAT...East winds 35 to 45 kt with gusts up to 60 kt and seas 15 to 20 feet expected.  * WHERE...In Massachusetts coastal waters, Coastal waters east of Ipswich Bay and the Stellwagen Bank National Marine Sanctuary and Massachusetts Bay and Ipswich Bay. In Atlantic coastal waters, Ocean Waters from the Merrimack River to Plymouth from..."
+      "summary": "* WHAT...Northeast winds 25 to 30 kt with gusts up to 50 kt and waves around 3 feet expected.  * WHERE...Narragansett Bay.  * WHEN...From 11 AM to 4 PM EST Monday.  * IMPACTS...Storm force winds and hazardous waves will capsize or damage vessels and reduce visibility."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.af7b886d516d03ffbb853f8b35195de0473241e8.005.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Coastal Waters extending out to 25 NM South of Marthas Vineyard and Nantucket; Ocean Waters from Marthas Vineyard to Nantucket from 25 to 60 NM",
+      "states": [
+        "AN"
+      ],
+      "headline": "Storm Warning issued December 27 at 1:59PM EST until December 28 at 4:00PM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-27T13:59:00-05:00",
+      "expires": "2026-12-28T05:30:00-05:00",
+      "summary": "* WHAT...East winds 30 to 40 kt with gusts up to 50 kt and seas 13 to 18 feet expected.  * WHERE...In Massachusetts coastal waters, Coastal Waters extending out to 25 NM South of Marthas Vineyard and Nantucket. In Atlantic coastal waters, Ocean Waters from Marthas Vineyard to Nantucket from 25 to 60 NM.  * WHEN...From 10 AM to 4 PM EST..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.af7b886d516d03ffbb853f8b35195de0473241e8.002.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Coastal Waters from Montauk NY to Marthas Vineyard extending out to 20 NM South of Block Island; Ocean Waters from Montauk NY to Marthas Vineyard from 25 to 60 ...",
+      "states": [
+        "AN"
+      ],
+      "headline": "Storm Warning issued December 27 at 1:59PM EST until December 28 at 4:00PM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-27T13:59:00-05:00",
+      "expires": "2026-12-28T05:30:00-05:00",
+      "summary": "* WHAT...East winds 35 to 45 kt with gusts up to 55 kt and seas 12 to 17 feet expected.  * WHERE...In Rhode Island coastal waters, Coastal Waters from Montauk NY to Marthas Vineyard extending out to 20 NM South of Block Island. In Atlantic coastal waters, Ocean Waters from Montauk NY to Marthas Vineyard from 25 to 60 NM.  * WHEN...From 8..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.af7f52b9a9d23e532d64003978651eb7e38db534.003.1",
@@ -889,22 +1033,6 @@
       "effective": "2026-12-27T13:53:00-05:00",
       "expires": "2026-12-27T14:08:37-05:00",
       "summary": "The Winter Storm Watch has been replaced. Please see the latest information from NWS Binghamton NY on this developing situation."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.af7f52b9a9d23e532d64003978651eb7e38db534.001.2",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Delaware",
-      "states": [
-        "NY"
-      ],
-      "headline": "Winter Storm Warning issued December 27 at 1:53PM EST until December 29 at 1:00PM EST by NWS Binghamton NY",
-      "sender": "NWS Binghamton NY",
-      "effective": "2026-12-27T13:53:00-05:00",
-      "expires": "2026-12-28T02:00:00-05:00",
-      "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 6 and 12 inches, mainly for elevations greater than 2000 feet. Winds gusting as high as 40 mph.  * WHERE...Delaware County.  * WHEN...From 7 AM Monday to 1 PM EST Tuesday.  * IMPACTS...Travel could be very difficult. The hazardous conditions will impact the Monday morning and..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.af7f52b9a9d23e532d64003978651eb7e38db534.001.1",
@@ -937,6 +1065,22 @@
       "effective": "2026-12-27T13:53:00-05:00",
       "expires": "2026-12-27T14:08:37-05:00",
       "summary": "The Winter Storm Watch has been replaced. Please see the latest information from NWS Binghamton NY on this developing situation."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.af7f52b9a9d23e532d64003978651eb7e38db534.001.2",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Delaware",
+      "states": [
+        "NY"
+      ],
+      "headline": "Winter Storm Warning issued December 27 at 1:53PM EST until December 29 at 1:00PM EST by NWS Binghamton NY",
+      "sender": "NWS Binghamton NY",
+      "effective": "2026-12-27T13:53:00-05:00",
+      "expires": "2026-12-28T02:00:00-05:00",
+      "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 6 and 12 inches, mainly for elevations greater than 2000 feet. Winds gusting as high as 40 mph.  * WHERE...Delaware County.  * WHEN...From 7 AM Monday to 1 PM EST Tuesday.  * IMPACTS...Travel could be very difficult. The hazardous conditions will impact the Monday morning and..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.e600b9e9e86904b702aa5224f47960cde5db9139.002.1",
@@ -987,22 +1131,6 @@
       "summary": "* WHAT...West to northwest winds 35 to 40 kt with gusts up to 50 kt and seas 10 to 15 ft expected.  * WHERE...Waters from Fenwick Island DE to Chintoteague VA from 20 to 60 NM, Waters from Chincoteague VA to Parramore Island VA from 20 to 60 NM, Waters from Parramore Island VA to Cape Charles Light VA from 20 to 60 NM, Waters from Cape..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.88f32054f7ea860e964f12ecde805876140fd84a.002.3",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Chesapeake Bay from Smith Point to Windmill Point VA; Chesapeake Bay from Windmill Point to New Point Comfort VA; Chesapeake Bay from New Point Comfort to Littl...",
-      "states": [
-        "AN"
-      ],
-      "headline": "Storm Warning issued December 27 at 1:40PM EST until December 28 at 7:00PM EST by NWS Wakefield VA",
-      "sender": "NWS Wakefield VA",
-      "effective": "2026-12-27T13:40:00-05:00",
-      "expires": "2026-12-27T21:45:00-05:00",
-      "summary": "* WHAT...For the Small Craft Advisory, northeast winds 20 to 25 kt with gusts up to 30 kt and waves 3 to 6 ft expected. For the Storm Warning, north winds 35 to 40 kt with gusts up to 50 kt and waves 5 to 8 ft expected.  * WHERE...Chesapeake Bay from Smith Point to Windmill Point VA, Chesapeake Bay from Windmill Point to New Point..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.88f32054f7ea860e964f12ecde805876140fd84a.001.3",
       "event": "Storm Warning",
       "severity": "Severe",
@@ -1017,6 +1145,22 @@
       "effective": "2026-12-27T13:40:00-05:00",
       "expires": "2026-12-27T21:45:00-05:00",
       "summary": "* WHAT...For the Small Craft Advisory, east winds 20 to 25 kt with gusts up to 30 kt and seas 5 to 9 ft expected. For the Storm Warning, northwest winds 35 to 40 kt with gusts up to 50 kt and seas 8 to 12 ft expected.  * WHERE...Coastal waters from Fenwick Island DE to Chincoteague VA out 20 NM, Coastal waters from Chincoteague to..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.88f32054f7ea860e964f12ecde805876140fd84a.002.3",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Chesapeake Bay from Smith Point to Windmill Point VA; Chesapeake Bay from Windmill Point to New Point Comfort VA; Chesapeake Bay from New Point Comfort to Littl...",
+      "states": [
+        "AN"
+      ],
+      "headline": "Storm Warning issued December 27 at 1:40PM EST until December 28 at 7:00PM EST by NWS Wakefield VA",
+      "sender": "NWS Wakefield VA",
+      "effective": "2026-12-27T13:40:00-05:00",
+      "expires": "2026-12-27T21:45:00-05:00",
+      "summary": "* WHAT...For the Small Craft Advisory, northeast winds 20 to 25 kt with gusts up to 30 kt and waves 3 to 6 ft expected. For the Storm Warning, north winds 35 to 40 kt with gusts up to 50 kt and waves 5 to 8 ft expected.  * WHERE...Chesapeake Bay from Smith Point to Windmill Point VA, Chesapeake Bay from Windmill Point to New Point..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.6d34a94432b98e69a2c288e369e89098b06d6ffe.001.2",
@@ -1102,22 +1246,6 @@
       "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...The District of Columbia, and portions of Maryland, including the following areas, Anne Arundel, Calvert, Cecil, Central and Southeast Howard, Central and Southeast Montgomery, Charles, Northern Baltimore, Northwest Harford, Prince Georges, Southeast..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.5827875cdbdcfb2d3fa8191e9eb13fca171dc369.001.3",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Chesapeake Bay north of Pooles Island MD; Chesapeake Bay from Pooles Island to Sandy Point MD; Tidal Potomac from Key Bridge to Indian Head MD; Tidal Potomac fr...",
-      "states": [
-        "AN"
-      ],
-      "headline": "Storm Warning issued December 27 at 1:31PM EST until December 28 at 7:00PM EST by NWS Baltimore MD/Washington DC",
-      "sender": "NWS Baltimore MD/Washington DC",
-      "effective": "2026-12-27T13:31:00-05:00",
-      "expires": "2026-12-27T22:00:00-05:00",
-      "summary": "* WHAT...For the Gale Warning, north winds 15 to 25 kt with gusts up to 40 kt expected. For the Storm Warning, north winds 25 to 35 kt with gusts to near 50 kt and waves 2 to 4 ft expected.  * WHERE...Tidal Potomac River from Key Bridge to Cobb Island MD, Chesapeake Bay north of Sandy Point MD, Patapsco River including Baltimore Harbor,..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.5827875cdbdcfb2d3fa8191e9eb13fca171dc369.002.2",
       "event": "Storm Warning",
       "severity": "Severe",
@@ -1132,6 +1260,22 @@
       "effective": "2026-12-27T13:31:00-05:00",
       "expires": "2026-12-27T22:00:00-05:00",
       "summary": "* WHAT...For the Gale Warning, northeast winds 20 to 30 kt with gusts up to 40 kt and waves 2 to 4 ft expected. For the Storm Warning, north winds 30 to 40 kt with gusts up to 55 kt and waves 4 to 7 ft expected.  * WHERE...Chesapeake Bay from Sandy Point MD to Smith Point VA, Tidal Potomac from Cobb Island MD to Smith Point VA, Eastern..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.5827875cdbdcfb2d3fa8191e9eb13fca171dc369.001.3",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Chesapeake Bay north of Pooles Island MD; Chesapeake Bay from Pooles Island to Sandy Point MD; Tidal Potomac from Key Bridge to Indian Head MD; Tidal Potomac fr...",
+      "states": [
+        "AN"
+      ],
+      "headline": "Storm Warning issued December 27 at 1:31PM EST until December 28 at 7:00PM EST by NWS Baltimore MD/Washington DC",
+      "sender": "NWS Baltimore MD/Washington DC",
+      "effective": "2026-12-27T13:31:00-05:00",
+      "expires": "2026-12-27T22:00:00-05:00",
+      "summary": "* WHAT...For the Gale Warning, north winds 15 to 25 kt with gusts up to 40 kt expected. For the Storm Warning, north winds 25 to 35 kt with gusts to near 50 kt and waves 2 to 4 ft expected.  * WHERE...Tidal Potomac River from Key Bridge to Cobb Island MD, Chesapeake Bay north of Sandy Point MD, Patapsco River including Baltimore Harbor,..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.a70c25711a0128207033b9d81dc9facfd38c1806.001.1",
@@ -1219,22 +1363,6 @@
       "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...Portions of Maine, including the following areas, Androscoggin, Central Interior Cumberland, Coastal Cumberland, Coastal Waldo, Coastal York, Interior Cumberland Highlands, Interior Waldo, Interior York, Kennebec, Knox, Lincoln, Sagadahoc, Southern..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.e1d11196c89c6edf6ff029073fafcfe6f478db4a.001.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Northern Grafton",
-      "states": [
-        "NH"
-      ],
-      "headline": "Flood Watch issued December 27 at 1:25PM EST until December 29 at 1:00PM EST by NWS Gray ME",
-      "sender": "NWS Gray ME",
-      "effective": "2026-12-27T13:25:00-05:00",
-      "expires": "2026-12-28T01:30:00-05:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of northern New Hampshire, including the following area, Northern Grafton.  * WHEN...From Monday morning through Tuesday afternoon.  * IMPACTS...Flooding may occur in poor drainage and urban areas. Area creeks and streams are running high and..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.33336ac8fe8ff196f7eee89a05fc94785170ade2.001.2",
       "event": "High Wind Warning",
       "severity": "Severe",
@@ -1251,6 +1379,22 @@
       "effective": "2026-12-27T13:25:00-05:00",
       "expires": "2026-12-28T04:00:00-05:00",
       "summary": "* WHAT...Northeast winds 25 to 35 mph with gusts up to 60 mph expected.  * WHERE...Portions of southern Connecticut, northeast New Jersey, and southeast New York.  * WHEN...From 4 AM to 7 PM EST Monday.  * IMPACTS...Damaging winds will blow down trees and power lines. Widespread power outages are expected. Travel will be difficult,..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.e1d11196c89c6edf6ff029073fafcfe6f478db4a.001.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Northern Grafton",
+      "states": [
+        "NH"
+      ],
+      "headline": "Flood Watch issued December 27 at 1:25PM EST until December 29 at 1:00PM EST by NWS Gray ME",
+      "sender": "NWS Gray ME",
+      "effective": "2026-12-27T13:25:00-05:00",
+      "expires": "2026-12-28T01:30:00-05:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of northern New Hampshire, including the following area, Northern Grafton.  * WHEN...From Monday morning through Tuesday afternoon.  * IMPACTS...Flooding may occur in poor drainage and urban areas. Area creeks and streams are running high and..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.480593e263fa2d402bff83c45421e469f8fc91ca.001.2",
@@ -1270,22 +1414,6 @@
       "summary": "* WHAT...Northeast winds 20 to 30 mph with gusts up to 60 mph expected.  * WHERE...In Maine, Coastal Waldo, Knox, Lincoln, Sagadahoc, Coastal Cumberland, and Coastal York Counties. In New Hampshire, Strafford, Coastal Rockingham, and Interior Rockingham Counties.  * WHEN...From 1 PM Monday to 1 AM EST Tuesday.  * IMPACTS...Damaging winds..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.a921ea7890cb1dba6872ff90935a60cb90d55152.001.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Hamilton; Northern Warren",
-      "states": [
-        "NY"
-      ],
-      "headline": "Winter Storm Warning issued December 27 at 1:23PM EST until December 29 at 1:00PM EST by NWS Albany NY",
-      "sender": "NWS Albany NY",
-      "effective": "2026-12-27T13:23:00-05:00",
-      "expires": "2026-12-28T04:00:00-05:00",
-      "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 6 and 12 inches. Winds gusting as high as 45 mph.  * WHERE...Elevations above 1500 feet in Northern Warren and Hamilton Counties.  * WHEN...From 7 AM Monday to 1 PM EST Tuesday.  * IMPACTS...Travel could be very difficult. The hazardous conditions will impact the Monday..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.a921ea7890cb1dba6872ff90935a60cb90d55152.002.1",
       "event": "Winter Storm Warning",
       "severity": "Severe",
@@ -1302,36 +1430,20 @@
       "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 7 and 14 inches. Winds gusting as high as 45 mph.  * WHERE...For elevations above 1500 feet in Schoharie, western Albany, western Ulster and western Greene counties.  * WHEN...From 7 AM Monday to 1 PM EST Tuesday.  * IMPACTS...Travel could be very difficult. The hazardous..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.e47239c7feed5a6c3fcd4b69d97e2cefd5283c8f.001.2",
-      "event": "Storm Warning",
+      "id": "urn:oid:2.49.0.1.840.0.a921ea7890cb1dba6872ff90935a60cb90d55152.001.1",
+      "event": "Winter Storm Warning",
       "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Waters from Currituck Beach Light to Oregon Inlet NC from 20 to 60 NM",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Hamilton; Northern Warren",
       "states": [
-        "AM"
+        "NY"
       ],
-      "headline": "Storm Warning issued December 27 at 1:23PM EST until December 28 at 7:00PM EST by NWS Newport/Morehead City NC",
-      "sender": "NWS Newport/Morehead City NC",
+      "headline": "Winter Storm Warning issued December 27 at 1:23PM EST until December 29 at 1:00PM EST by NWS Albany NY",
+      "sender": "NWS Albany NY",
       "effective": "2026-12-27T13:23:00-05:00",
-      "expires": "2026-12-28T01:30:00-05:00",
-      "summary": "* WHAT...For the Gale Warning, south winds 25 to 35 kt with gusts up to 40 kt and seas 8 to 13 ft expected. For the Storm Warning, west winds 35 to 40 kt with gusts up to 55 kt and seas 11 to 14 ft expected.  * WHERE...The offshore waters from Duck to Oregon Inlet.  * WHEN...For the Gale Warning, from 7 PM this evening to 10 AM EST..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.e47239c7feed5a6c3fcd4b69d97e2cefd5283c8f.002.2",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Waters from Oregon Inlet to Cape Hatteras NC from 20 to 60 NM; Waters from Cape Hatteras to Ocracoke Inlet NC from 20 to 60 NM",
-      "states": [
-        "AM"
-      ],
-      "headline": "Storm Warning issued December 27 at 1:23PM EST until December 28 at 7:00PM EST by NWS Newport/Morehead City NC",
-      "sender": "NWS Newport/Morehead City NC",
-      "effective": "2026-12-27T13:23:00-05:00",
-      "expires": "2026-12-28T01:30:00-05:00",
-      "summary": "* WHAT...For the Gale Warning, south winds 30 to 40 kt with gusts up to 45 kt and seas 9 to 14 ft expected. For the Storm Warning, west winds 35 to 40 kt with gusts up to 50 kt and seas 12 to 15 ft expected.  * WHERE...The offshore waters from Oregon Inlet to Ocracoke Inlet.  * WHEN...For the Gale Warning, from 7 PM this evening to 10 AM..."
+      "expires": "2026-12-28T04:00:00-05:00",
+      "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 6 and 12 inches. Winds gusting as high as 45 mph.  * WHERE...Elevations above 1500 feet in Northern Warren and Hamilton Counties.  * WHEN...From 7 AM Monday to 1 PM EST Tuesday.  * IMPACTS...Travel could be very difficult. The hazardous conditions will impact the Monday..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.e47239c7feed5a6c3fcd4b69d97e2cefd5283c8f.003.2",
@@ -1350,6 +1462,38 @@
       "summary": "* WHAT...For the Gale Warning, southwest winds 25 to 35 kt with gusts up to 45 kt and seas 8 to 13 ft expected. For the Storm Warning, west winds 30 to 40 kt with gusts up to 50 kt and seas 9 to 13 ft expected.  * WHERE...The offshore waters from Ocracoke Inlet to Cape Lookout.  * WHEN...For the Gale Warning, from 7 PM this evening to 10..."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.e47239c7feed5a6c3fcd4b69d97e2cefd5283c8f.002.2",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Waters from Oregon Inlet to Cape Hatteras NC from 20 to 60 NM; Waters from Cape Hatteras to Ocracoke Inlet NC from 20 to 60 NM",
+      "states": [
+        "AM"
+      ],
+      "headline": "Storm Warning issued December 27 at 1:23PM EST until December 28 at 7:00PM EST by NWS Newport/Morehead City NC",
+      "sender": "NWS Newport/Morehead City NC",
+      "effective": "2026-12-27T13:23:00-05:00",
+      "expires": "2026-12-28T01:30:00-05:00",
+      "summary": "* WHAT...For the Gale Warning, south winds 30 to 40 kt with gusts up to 45 kt and seas 9 to 14 ft expected. For the Storm Warning, west winds 35 to 40 kt with gusts up to 50 kt and seas 12 to 15 ft expected.  * WHERE...The offshore waters from Oregon Inlet to Ocracoke Inlet.  * WHEN...For the Gale Warning, from 7 PM this evening to 10 AM..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.e47239c7feed5a6c3fcd4b69d97e2cefd5283c8f.001.2",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Waters from Currituck Beach Light to Oregon Inlet NC from 20 to 60 NM",
+      "states": [
+        "AM"
+      ],
+      "headline": "Storm Warning issued December 27 at 1:23PM EST until December 28 at 7:00PM EST by NWS Newport/Morehead City NC",
+      "sender": "NWS Newport/Morehead City NC",
+      "effective": "2026-12-27T13:23:00-05:00",
+      "expires": "2026-12-28T01:30:00-05:00",
+      "summary": "* WHAT...For the Gale Warning, south winds 25 to 35 kt with gusts up to 40 kt and seas 8 to 13 ft expected. For the Storm Warning, west winds 35 to 40 kt with gusts up to 55 kt and seas 11 to 14 ft expected.  * WHERE...The offshore waters from Duck to Oregon Inlet.  * WHEN...For the Gale Warning, from 7 PM this evening to 10 AM EST..."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.e630fcdcdeb4b7facb5c3337365425434ebf4941.001.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -1364,6 +1508,22 @@
       "effective": "2026-12-27T13:20:00-05:00",
       "expires": "2026-12-27T20:00:00-05:00",
       "summary": "* WHAT...Flooding caused by excessive rainfall continues along the Great Egg Harbor River at Folsom.  * WHERE...West Central Atlantic County in southern New Jersey... Southeastern Camden County in southern New Jersey... Southeastern Gloucester County in southern New Jersey...  * WHEN...Until 800 PM EST Sunday.  * IMPACTS...Flooding of..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.302eac9215ac0182687ce1e21807e5eae0404232.003.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Northern Virginia Blue Ridge; Central Virginia Blue Ridge",
+      "states": [
+        "VA"
+      ],
+      "headline": "Winter Storm Warning issued December 27 at 1:17PM EST until December 28 at 12:00PM EST by NWS Baltimore MD/Washington DC",
+      "sender": "NWS Baltimore MD/Washington DC",
+      "effective": "2026-12-27T13:17:00-05:00",
+      "expires": "2026-12-27T21:30:00-05:00",
+      "summary": "* WHAT...Heavy wet snow expected, along with areas of ice. Total snow accumulations of 2 to 5 inches at elevations between 1000 and 2000 feet, 4 to 8 inches between 2000 and 3000 feet, and 6 to 12 inches above 3000 feet. Isolated totals of one to two feet are possible above 3500 feet. Ice accumulations up to a quarter of an inch are also..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.302eac9215ac0182687ce1e21807e5eae0404232.001.2",
@@ -1397,22 +1557,6 @@
       "effective": "2026-12-27T13:17:00-05:00",
       "expires": "2026-12-27T21:30:00-05:00",
       "summary": "* WHAT...Heavy wet snow expected. Total snow accumulations of 2 to 4 inches on the valley floor with 3 to 6 inches above 2000 feet. A light glaze of ice is also possible along the ridges. Winds could gust as high as 30 mph in the valleys, and 50 mph on the ridgetops.  * WHERE...Page, Augusta, and Rockingham Counties.  * WHEN...From 6 PM..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.302eac9215ac0182687ce1e21807e5eae0404232.003.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Northern Virginia Blue Ridge; Central Virginia Blue Ridge",
-      "states": [
-        "VA"
-      ],
-      "headline": "Winter Storm Warning issued December 27 at 1:17PM EST until December 28 at 12:00PM EST by NWS Baltimore MD/Washington DC",
-      "sender": "NWS Baltimore MD/Washington DC",
-      "effective": "2026-12-27T13:17:00-05:00",
-      "expires": "2026-12-27T21:30:00-05:00",
-      "summary": "* WHAT...Heavy wet snow expected, along with areas of ice. Total snow accumulations of 2 to 5 inches at elevations between 1000 and 2000 feet, 4 to 8 inches between 2000 and 3000 feet, and 6 to 12 inches above 3000 feet. Isolated totals of one to two feet are possible above 3500 feet. Ice accumulations up to a quarter of an inch are also..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.f2c6881de37bb13ef8109a6362348c4a034dd5ac.002.1",
@@ -1483,22 +1627,6 @@
       "summary": "* WHAT...Northeast winds 25 to 35 mph with gusts up to 60 mph expected.  * WHERE...Eastern Monmouth, Atlantic Coastal Cape May, Coastal Atlantic, and Coastal Ocean Counties.  * WHEN...From 4 AM to 7 PM EST Monday.  * IMPACTS...Damaging winds will blow down trees and power lines. Widespread power outages are expected. Travel will be..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.6a87ab4d85997a204cde4c6bff63738e3c524a4f.002.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "West Side Mountains north of 198; Los Banos - Dos Palos; Merced - Madera - Mendota; Planada - Le Grand - Snelling; Coalinga - Avenal; West Side of Fresno and Ki...",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flood Watch issued December 27 at 10:08AM PST until January 2 at 4:00AM PST by NWS Hanford CA",
-      "sender": "NWS Hanford CA",
-      "effective": "2026-12-27T10:08:00-08:00",
-      "expires": "2026-12-27T18:00:00-08:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...San Joaquin Valley, higher terrain adjacent to the western San Joaquin Valley, Sierra Nevada Foothills, Tehachapi area, Lake Isabella and the Kern River Valley, Mojave Desert and adjacent slopes, Frazier Park and Grapevine areas.  * WHEN...From Tuesday..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.6a87ab4d85997a204cde4c6bff63738e3c524a4f.001.1",
       "event": "Flood Watch",
       "severity": "Severe",
@@ -1515,36 +1643,20 @@
       "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of central California, including the following area, San Joaquin River Canyon.  * WHEN...From Tuesday afternoon through late Friday night.  * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.27ef5ddb8f5f3b1bc641f9ae783ec6ca020490b0.002.1",
-      "event": "Storm Warning",
+      "id": "urn:oid:2.49.0.1.840.0.6a87ab4d85997a204cde4c6bff63738e3c524a4f.002.1",
+      "event": "Flood Watch",
       "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Coastal waters from Cape May NJ to Cape Henlopen DE out 20 NM; Coastal waters from Cape Henlopen to Fenwick Island DE out 20 NM",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "West Side Mountains north of 198; Los Banos - Dos Palos; Merced - Madera - Mendota; Planada - Le Grand - Snelling; Coalinga - Avenal; West Side of Fresno and Ki...",
       "states": [
-        "AN"
+        "CA"
       ],
-      "headline": "Storm Warning issued December 27 at 1:01PM EST until December 29 at 12:00AM EST by NWS Mount Holly NJ",
-      "sender": "NWS Mount Holly NJ",
-      "effective": "2026-12-27T13:01:00-05:00",
-      "expires": "2026-12-28T02:15:00-05:00",
-      "summary": "* WHAT...North winds 25 to 35 kt with gusts up to 50 kt and seas 8 to 13 ft expected.  * WHERE...Coastal waters from Cape May NJ to Cape Henlopen DE out 20 NM and Coastal waters from Cape Henlopen to Fenwick Island DE out 20 NM.  * WHEN...From 1 AM Monday to midnight EST Monday night.  * IMPACTS...Storm force winds and hazardous seas..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.27ef5ddb8f5f3b1bc641f9ae783ec6ca020490b0.003.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Delaware Bay waters north of East Point NJ to Slaughter Beach DE; Delaware Bay waters south of East Point NJ to Slaughter Beach DE",
-      "states": [
-        "AN"
-      ],
-      "headline": "Storm Warning issued December 27 at 1:01PM EST until December 29 at 12:00AM EST by NWS Mount Holly NJ",
-      "sender": "NWS Mount Holly NJ",
-      "effective": "2026-12-27T13:01:00-05:00",
-      "expires": "2026-12-28T02:15:00-05:00",
-      "summary": "* WHAT...North winds 25 to 35 kt with gusts up to 50 kt and extremely rough waters expected.  * WHERE...Delaware Bay waters north of East Point NJ to Slaughter Beach DE and Delaware Bay waters south of East Point NJ to Slaughter Beach DE.  * WHEN...From 1 AM Monday to midnight EST Monday night.  * IMPACTS...Storm force winds and..."
+      "headline": "Flood Watch issued December 27 at 10:08AM PST until January 2 at 4:00AM PST by NWS Hanford CA",
+      "sender": "NWS Hanford CA",
+      "effective": "2026-12-27T10:08:00-08:00",
+      "expires": "2026-12-27T18:00:00-08:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...San Joaquin Valley, higher terrain adjacent to the western San Joaquin Valley, Sierra Nevada Foothills, Tehachapi area, Lake Isabella and the Kern River Valley, Mojave Desert and adjacent slopes, Frazier Park and Grapevine areas.  * WHEN...From Tuesday..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.27ef5ddb8f5f3b1bc641f9ae783ec6ca020490b0.001.1",
@@ -1563,6 +1675,22 @@
       "summary": "* WHAT...North winds 30 to 40 kt with gusts up to 50 kt and seas 10 to 15 ft expected.  * WHERE...Coastal waters from Sandy Hook to Manasquan Inlet NJ out 20 NM, Coastal waters from Manasquan Inlet to Little Egg Inlet NJ out 20 NM, Coastal waters from Little Egg Inlet to Great Egg Inlet NJ out 20 NM and Coastal waters from Great Egg..."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.27ef5ddb8f5f3b1bc641f9ae783ec6ca020490b0.003.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Delaware Bay waters north of East Point NJ to Slaughter Beach DE; Delaware Bay waters south of East Point NJ to Slaughter Beach DE",
+      "states": [
+        "AN"
+      ],
+      "headline": "Storm Warning issued December 27 at 1:01PM EST until December 29 at 12:00AM EST by NWS Mount Holly NJ",
+      "sender": "NWS Mount Holly NJ",
+      "effective": "2026-12-27T13:01:00-05:00",
+      "expires": "2026-12-28T02:15:00-05:00",
+      "summary": "* WHAT...North winds 25 to 35 kt with gusts up to 50 kt and extremely rough waters expected.  * WHERE...Delaware Bay waters north of East Point NJ to Slaughter Beach DE and Delaware Bay waters south of East Point NJ to Slaughter Beach DE.  * WHEN...From 1 AM Monday to midnight EST Monday night.  * IMPACTS...Storm force winds and..."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.27ef5ddb8f5f3b1bc641f9ae783ec6ca020490b0.004.1",
       "event": "Storm Warning",
       "severity": "Severe",
@@ -1577,6 +1705,22 @@
       "effective": "2026-12-27T13:01:00-05:00",
       "expires": "2026-12-28T02:15:00-05:00",
       "summary": "* WHAT...Northeast winds 25 to 35 kt with gusts up to 50 kt and seas 11 to 16 ft expected.  * WHERE...Waters from Sandy Hook NJ to Manasquan Inlet NJ from 20 to 40 NM, Waters from Manasquan Inlet NJ to Little Egg Inlet NJ from 20 to 60 NM, Waters from Little Egg Inlet NJ to Great Egg Inlet NJ from 20 to 60 NM, Waters from Great Egg Inlet..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.27ef5ddb8f5f3b1bc641f9ae783ec6ca020490b0.002.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Coastal waters from Cape May NJ to Cape Henlopen DE out 20 NM; Coastal waters from Cape Henlopen to Fenwick Island DE out 20 NM",
+      "states": [
+        "AN"
+      ],
+      "headline": "Storm Warning issued December 27 at 1:01PM EST until December 29 at 12:00AM EST by NWS Mount Holly NJ",
+      "sender": "NWS Mount Holly NJ",
+      "effective": "2026-12-27T13:01:00-05:00",
+      "expires": "2026-12-28T02:15:00-05:00",
+      "summary": "* WHAT...North winds 25 to 35 kt with gusts up to 50 kt and seas 8 to 13 ft expected.  * WHERE...Coastal waters from Cape May NJ to Cape Henlopen DE out 20 NM and Coastal waters from Cape Henlopen to Fenwick Island DE out 20 NM.  * WHEN...From 1 AM Monday to midnight EST Monday night.  * IMPACTS...Storm force winds and hazardous seas..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.d1c08d2ee56e1eb18c1f7005955478fdc270c0ba.001.1",
@@ -1613,22 +1757,6 @@
       "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...Portions of northern Connecticut, including the following areas, Hartford, Tolland and Windham Counties, all of Massachusetts east of the Berkshires, and all of Rhode Island.  * WHEN...From Monday morning through Tuesday morning.  * IMPACTS...Excessive..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.5628eb06996da0d5bcf5ec0e9a92c45bcfc44306.002.3",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Clarence Strait",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 27 at 8:53AM AKST until December 28 at 3:00AM AKST by NWS Juneau AK",
-      "sender": "NWS Juneau AK",
-      "effective": "2026-12-27T08:53:00-09:00",
-      "expires": "2026-12-27T17:00:00-09:00",
-      "summary": "* WHAT...For the Small Craft Advisory, southeast winds 20 to 30 kt and seas 7 to 12 ft. For the Gale Warning, southeast winds 35 to 45 kt with gusts up to 55 kt and seas 14 to 19 ft expected. For the Storm Warning, southeast winds 40 to 50 kt with gusts up to 55 kt and seas 14 to 19 ft expected.  * WHERE...Clarence Strait.  * WHEN...For..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.bce5a8f90750a2e0378849510be5cfa74455b8ad.001.3",
       "event": "High Wind Watch",
       "severity": "Severe",
@@ -1645,22 +1773,6 @@
       "summary": "* WHAT...For the Dense Fog Advisory, visibility has improved but patchy dense fog may linger through the late morning. For the Cold Weather Advisory, temperatures have climbed above thresholds. For the High Wind Watch, south winds 30 to 40 mph with gusts up to 60 mph possible.  * WHERE...The Santa Clara Valley, North Bay Interior..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.bce5a8f90750a2e0378849510be5cfa74455b8ad.002.2",
-      "event": "High Wind Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "San Francisco; San Francisco Bay Shoreline; Southern Salinas Valley/Arroyo Seco and Lake San Antonio; Northern Salinas Valley/Hollister Valley and Carmel Valley...",
-      "states": [
-        "CA"
-      ],
-      "headline": "High Wind Watch issued December 27 at 9:52AM PST until December 30 at 4:00PM PST by NWS San Francisco CA",
-      "sender": "NWS San Francisco CA",
-      "effective": "2026-12-27T09:52:00-08:00",
-      "expires": "2026-12-28T04:00:00-08:00",
-      "summary": "* WHAT...Visibility has improved but patchy dense fog may linger through the late morning hours. For the High Wind Watch, south winds 30 to 40 mph with gusts up to 60 mph possible.  * WHERE...The Salinas and Carmel Valleys and Hollister Area, Southern Monterey Bay and the Big Sur Coast, San Francisco, and San Francisco Bay Shoreline.  *..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.bce5a8f90750a2e0378849510be5cfa74455b8ad.003.1",
       "event": "High Wind Watch",
       "severity": "Severe",
@@ -1675,6 +1787,22 @@
       "effective": "2026-12-27T09:52:00-08:00",
       "expires": "2026-12-28T04:00:00-08:00",
       "summary": "* WHAT...South winds 30 to 40 mph with gusts up to 60 mph possible.  * WHERE...The Marin Hills, Western Sonoma County Hills, Northern Monterey Bay, The Santa Cruz Mountains, Interior Monterey County and the Santa Lucia Range, Most of San Benito County and the Cholame Hills in Southeast Monterey County, North Bay Interior Mountains,..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.bce5a8f90750a2e0378849510be5cfa74455b8ad.002.2",
+      "event": "High Wind Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "San Francisco; San Francisco Bay Shoreline; Southern Salinas Valley/Arroyo Seco and Lake San Antonio; Northern Salinas Valley/Hollister Valley and Carmel Valley...",
+      "states": [
+        "CA"
+      ],
+      "headline": "High Wind Watch issued December 27 at 9:52AM PST until December 30 at 4:00PM PST by NWS San Francisco CA",
+      "sender": "NWS San Francisco CA",
+      "effective": "2026-12-27T09:52:00-08:00",
+      "expires": "2026-12-28T04:00:00-08:00",
+      "summary": "* WHAT...Visibility has improved but patchy dense fog may linger through the late morning hours. For the High Wind Watch, south winds 30 to 40 mph with gusts up to 60 mph possible.  * WHERE...The Salinas and Carmel Valleys and Hollister Area, Southern Monterey Bay and the Big Sur Coast, San Francisco, and San Francisco Bay Shoreline.  *..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.566087a04707c1962411d21232b61645bdb7b072.001.1",
@@ -1741,22 +1869,6 @@
       "summary": "* WHAT...Southeast winds 25 to 35 mph with gusts up to 60 mph possible.  * WHERE...Prince of Wales Island.  * WHEN...From 3 PM this afternoon to 9 AM AKST Monday.  * IMPACTS...High winds will blow around unsecured objects, damage property and cause power outages. Travel will be difficult.  * ADDITIONAL DETAILS...Strongest wind gusts are..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.c85ab7e648ec6bdb56e420377a1a0505a3fde151.002.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Northern Lake; Western Lake; Southwestern Lake; Eastern Lake",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flood Watch issued December 27 at 9:45AM PST until January 1 at 4:00AM PST by NWS Eureka CA",
-      "sender": "NWS Eureka CA",
-      "effective": "2026-12-27T09:45:00-08:00",
-      "expires": "2026-12-27T17:45:00-08:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall is possible.  * WHERE...A portion of central California, including the following areas, Lake County.  * WHEN...From Tuesday afternoon through late Thursday night.  * IMPACTS...There will be an increased risk of rock and land slides along roadways. Excessive runoff may result in flooding of..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.c85ab7e648ec6bdb56e420377a1a0505a3fde151.001.1",
       "event": "Flood Watch",
       "severity": "Severe",
@@ -1771,6 +1883,22 @@
       "effective": "2026-12-27T09:45:00-08:00",
       "expires": "2026-12-27T17:45:00-08:00",
       "summary": "* WHAT...Flooding caused by excessive rainfall is possible.  * WHERE...A portion of northwest California, including the following areas, Mendocino County.  * WHEN...From Tuesday afternoon through late Thursday night.  * IMPACTS...There will be an increased risk of rock and land slides along roadways. Creeks and streams may rise out of..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.c85ab7e648ec6bdb56e420377a1a0505a3fde151.002.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Northern Lake; Western Lake; Southwestern Lake; Eastern Lake",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flood Watch issued December 27 at 9:45AM PST until January 1 at 4:00AM PST by NWS Eureka CA",
+      "sender": "NWS Eureka CA",
+      "effective": "2026-12-27T09:45:00-08:00",
+      "expires": "2026-12-27T17:45:00-08:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall is possible.  * WHERE...A portion of central California, including the following areas, Lake County.  * WHEN...From Tuesday afternoon through late Thursday night.  * IMPACTS...There will be an increased risk of rock and land slides along roadways. Excessive runoff may result in flooding of..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.7d649692215cfa17429a3a9fad2b77286758b2ed.001.1",
@@ -1805,22 +1933,6 @@
       "summary": "* WHAT...Minor flooding is forecast.  * WHERE...Housatonic River at Stevenson Dam.  * WHEN...Until further notice.  * IMPACTS...At 11.5 feet, Water reaches the Maples area of Shelton.  * ADDITIONAL DETAILS... - At 11:30 AM EST Sunday the stage was 10.7 feet. - Bankfull stage is 10.0 feet. - Forecast...The river is expected to rise above..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.bd969e3f11bf5b5cb9fb9d33bd4e75817da05667.001.3",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Coastal Waters from Eastport, ME to Schoodic Point, ME out 25 NM; Coastal Waters from Schoodic Point, ME to Stonington, ME out 25 NM; Intra Coastal Waters from ...",
-      "states": [
-        "AN"
-      ],
-      "headline": "Storm Warning issued December 27 at 12:38PM EST until December 29 at 4:00AM EST by NWS Caribou ME",
-      "sender": "NWS Caribou ME",
-      "effective": "2026-12-27T12:38:00-05:00",
-      "expires": "2026-12-27T19:00:00-05:00",
-      "summary": "* WHAT...East winds 30 to 40 kt with gusts up to 55 kt and seas 13 to 18 ft expected.  * WHERE...Coastal Waters from Eastport, ME to Schoodic Point, ME out 25 NM, Coastal Waters from Schoodic Point, ME to Stonington, ME out 25 NM and Intra Coastal Waters from Schoodic Point, ME to Stonington, ME.  * WHEN...From 4 PM Monday to 4 AM EST..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.bd969e3f11bf5b5cb9fb9d33bd4e75817da05667.002.2",
       "event": "Storm Warning",
       "severity": "Severe",
@@ -1837,84 +1949,20 @@
       "summary": "* WHAT...East winds 30 to 40 kt with gusts up to 55 kt and seas 15 to 20 ft expected.  * WHERE...Waters from Eastport ME to Schoodic Point ME from 25 to 60 NM or the Hague Line and Waters from Schoodic Point ME to Stonington ME from 25 to 60 NM.  * WHEN...From 4 PM Monday to 4 AM EST Tuesday.  * IMPACTS...Storm force winds and hazardous..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.57f2bba78aad56d53fcc8786c443c31168b5cf3d.002.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Washington, RI",
-      "states": [
-        "RI"
-      ],
-      "headline": "Flood Warning issued December 27 at 12:36PM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-27T12:36:00-05:00",
-      "expires": "2026-12-28T00:45:00-05:00",
-      "summary": "...Forecast flooding changed from Moderate to Major severity for the following rivers in Rhode Island...Connecticut...Massachusetts...  Pawtuxet River At Cranston affecting Providence and Kent Counties.  Pawcatuck River At Wood River Junction affecting Washington County.  Pawcatuck River At Westerly affecting Washington and New London..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.57f2bba78aad56d53fcc8786c443c31168b5cf3d.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Bristol, MA; Plymouth, MA",
-      "states": [
-        "MA"
-      ],
-      "headline": "Flood Warning issued December 27 at 12:36PM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-27T12:36:00-05:00",
-      "expires": "2026-12-28T00:45:00-05:00",
-      "summary": "...Forecast flooding changed from Moderate to Major severity for the following rivers in Rhode Island...Connecticut...Massachusetts...  Pawtuxet River At Cranston affecting Providence and Kent Counties.  Pawcatuck River At Wood River Junction affecting Washington County.  Pawcatuck River At Westerly affecting Washington and New London..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.9400e56069ab9d9b3107e72de571165d4894aacd.003.1",
-      "event": "Flood Warning",
+      "id": "urn:oid:2.49.0.1.840.0.bd969e3f11bf5b5cb9fb9d33bd4e75817da05667.001.3",
+      "event": "Storm Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Washington, RI",
+      "area": "Coastal Waters from Eastport, ME to Schoodic Point, ME out 25 NM; Coastal Waters from Schoodic Point, ME to Stonington, ME out 25 NM; Intra Coastal Waters from ...",
       "states": [
-        "RI"
+        "AN"
       ],
-      "headline": "Flood Warning issued December 27 at 12:36PM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-27T12:36:00-05:00",
-      "expires": "2026-12-28T00:45:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Connecticut...Rhode Island...  Connecticut River At Middle Haddam affecting Middlesex County.  Connecticut River At Hartford affecting Middlesex and Hartford Counties.  Wood River At Hope Valley affecting Washington County.  ...The Flood Warning is cancelled for the following..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.9400e56069ab9d9b3107e72de571165d4894aacd.004.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Hartford, CT; Middlesex, CT",
-      "states": [
-        "CT"
-      ],
-      "headline": "Flood Warning issued December 27 at 12:36PM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-27T12:36:00-05:00",
-      "expires": "2026-12-28T00:45:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Connecticut...Rhode Island...  Connecticut River At Middle Haddam affecting Middlesex County.  Connecticut River At Hartford affecting Middlesex and Hartford Counties.  Wood River At Hope Valley affecting Washington County.  ...The Flood Warning is cancelled for the following..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.9400e56069ab9d9b3107e72de571165d4894aacd.002.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Middlesex, CT",
-      "states": [
-        "CT"
-      ],
-      "headline": "Flood Warning issued December 27 at 12:36PM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-27T12:36:00-05:00",
-      "expires": "2026-12-28T00:45:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Connecticut...Rhode Island...  Connecticut River At Middle Haddam affecting Middlesex County.  Connecticut River At Hartford affecting Middlesex and Hartford Counties.  Wood River At Hope Valley affecting Washington County.  ...The Flood Warning is cancelled for the following..."
+      "headline": "Storm Warning issued December 27 at 12:38PM EST until December 29 at 4:00AM EST by NWS Caribou ME",
+      "sender": "NWS Caribou ME",
+      "effective": "2026-12-27T12:38:00-05:00",
+      "expires": "2026-12-27T19:00:00-05:00",
+      "summary": "* WHAT...East winds 30 to 40 kt with gusts up to 55 kt and seas 13 to 18 ft expected.  * WHERE...Coastal Waters from Eastport, ME to Schoodic Point, ME out 25 NM, Coastal Waters from Schoodic Point, ME to Stonington, ME out 25 NM and Intra Coastal Waters from Schoodic Point, ME to Stonington, ME.  * WHEN...From 4 PM Monday to 4 AM EST..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.57f2bba78aad56d53fcc8786c443c31168b5cf3d.003.1",
@@ -1950,117 +1998,68 @@
       "summary": "...Forecast flooding changed from Moderate to Major severity for the following rivers in Rhode Island...Connecticut...Massachusetts...  Pawtuxet River At Cranston affecting Providence and Kent Counties.  Pawcatuck River At Wood River Junction affecting Washington County.  Pawcatuck River At Westerly affecting Washington and New London..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.ebf79eb276b6f2ba34595fd0f3a7778490fac607.002.1",
+      "id": "urn:oid:2.49.0.1.840.0.57f2bba78aad56d53fcc8786c443c31168b5cf3d.002.1",
       "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Calhoun, SC; Richland, SC",
-      "states": [
-        "SC"
-      ],
-      "headline": "Flood Warning issued December 27 at 12:11PM EST until January 1 at 10:00AM EST by NWS Columbia SC",
-      "sender": "NWS Columbia SC",
-      "effective": "2026-12-27T12:11:00-05:00",
-      "expires": "2026-12-28T12:15:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in South Carolina...  Congaree River At Congaree NP Near Gadsden affecting Calhoun and Richland Counties.  ...The Flood Warning is cancelled for the following rivers in South Carolina...  Congaree River At Carolina Eastman affecting Calhoun, Richland and Lexington Counties.  *..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.b8602ebacb503566cacd4f3210ce2ad382e818c2.001.1",
-      "event": "Winter Storm Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Rockbridge; Amherst",
+      "area": "Washington, RI",
       "states": [
-        "VA"
+        "RI"
       ],
-      "headline": "Winter Storm Warning issued December 27 at 12:05PM EST until December 28 at 9:00AM EST by NWS Blacksburg VA",
-      "sender": "NWS Blacksburg VA",
-      "effective": "2026-12-27T12:05:00-05:00",
-      "expires": "2026-12-28T06:15:00-05:00",
-      "summary": "* WHAT...Heavy wet snow expected. Total snow accumulations up to 5 inches in the mountains.  * WHERE...Along the higher elevations of Amherst and Rockbridge counties in Virginia.  * WHEN...From 6 PM this evening to 9 AM EST Monday.  * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday morning..."
+      "headline": "Flood Warning issued December 27 at 12:36PM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-27T12:36:00-05:00",
+      "expires": "2026-12-28T00:45:00-05:00",
+      "summary": "...Forecast flooding changed from Moderate to Major severity for the following rivers in Rhode Island...Connecticut...Massachusetts...  Pawtuxet River At Cranston affecting Providence and Kent Counties.  Pawcatuck River At Wood River Junction affecting Washington County.  Pawcatuck River At Westerly affecting Washington and New London..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.064eaa800e2e19e1a284784499efe5dc4f21a408.001.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Western Shasta County Foothills Between 1000-3000 ft; Shasta Lake Area and Interstate 5 Between 1000-3000 ft; South-Central Shasta County Including Redding Metr...",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flood Watch issued December 27 at 9:02AM PST until January 2 at 4:00AM PST by NWS Sacramento CA",
-      "sender": "NWS Sacramento CA",
-      "effective": "2026-12-27T09:02:00-08:00",
-      "expires": "2026-12-30T04:00:00-08:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall is possible.  * WHERE...Portions of the Delta, central Valley and foothills  * WHEN...From Tuesday afternoon through late Friday night.  * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations. Creeks and streams may rise..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.1bc364069609286329bc99cedbe986a6760f3022.001.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Caswell; Amherst; Pittsylvania; Campbell; Appomattox; Buckingham; Halifax; Charlotte",
-      "states": [
-        "NC",
-        "VA"
-      ],
-      "headline": "Flood Watch issued December 27 at 11:47AM EST until December 28 at 1:00PM EST by NWS Blacksburg VA",
-      "sender": "NWS Blacksburg VA",
-      "effective": "2026-12-27T11:47:00-05:00",
-      "expires": "2026-12-28T06:15:00-05:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...Caswell County in North Carolina and Amherst, Appomattox, Buckingham, Campbell, Charlotte, Halifax, and Pittsylvania counties in Virginia.  * WHEN...From 7 PM EST this evening through Monday afternoon.  * IMPACTS...Creeks and streams may rise out of their..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.a273f0852081c3a09c2745f1184d85e1d1c79930.002.1",
+      "id": "urn:oid:2.49.0.1.840.0.9400e56069ab9d9b3107e72de571165d4894aacd.004.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Florence, SC; Marion, SC",
+      "area": "Hartford, CT; Middlesex, CT",
       "states": [
-        "SC"
+        "CT"
       ],
-      "headline": "Flood Warning issued December 27 at 11:37AM EST by NWS Wilmington NC",
-      "sender": "NWS Wilmington NC",
-      "effective": "2026-12-27T11:37:00-05:00",
-      "expires": "2026-12-27T22:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in North Carolina...  Northeast Cape Fear River Near Burgaw affecting Pender County.  ...The Flood Warning continues for the following rivers in North Carolina...South Carolina...  Lumber River Near Lumberton affecting Robeson County.  Great Pee Dee River At Pee Dee affecting..."
+      "headline": "Flood Warning issued December 27 at 12:36PM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-27T12:36:00-05:00",
+      "expires": "2026-12-28T00:45:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Connecticut...Rhode Island...  Connecticut River At Middle Haddam affecting Middlesex County.  Connecticut River At Hartford affecting Middlesex and Hartford Counties.  Wood River At Hope Valley affecting Washington County.  ...The Flood Warning is cancelled for the following..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.a273f0852081c3a09c2745f1184d85e1d1c79930.003.1",
+      "id": "urn:oid:2.49.0.1.840.0.9400e56069ab9d9b3107e72de571165d4894aacd.003.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Robeson, NC",
+      "area": "Washington, RI",
       "states": [
-        "NC"
+        "RI"
       ],
-      "headline": "Flood Warning issued December 27 at 11:37AM EST by NWS Wilmington NC",
-      "sender": "NWS Wilmington NC",
-      "effective": "2026-12-27T11:37:00-05:00",
-      "expires": "2026-12-27T22:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in North Carolina...  Northeast Cape Fear River Near Burgaw affecting Pender County.  ...The Flood Warning continues for the following rivers in North Carolina...South Carolina...  Lumber River Near Lumberton affecting Robeson County.  Great Pee Dee River At Pee Dee affecting..."
+      "headline": "Flood Warning issued December 27 at 12:36PM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-27T12:36:00-05:00",
+      "expires": "2026-12-28T00:45:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Connecticut...Rhode Island...  Connecticut River At Middle Haddam affecting Middlesex County.  Connecticut River At Hartford affecting Middlesex and Hartford Counties.  Wood River At Hope Valley affecting Washington County.  ...The Flood Warning is cancelled for the following..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.a273f0852081c3a09c2745f1184d85e1d1c79930.001.1",
+      "id": "urn:oid:2.49.0.1.840.0.9400e56069ab9d9b3107e72de571165d4894aacd.002.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Pender, NC",
+      "area": "Middlesex, CT",
       "states": [
-        "NC"
+        "CT"
       ],
-      "headline": "Flood Warning issued December 27 at 11:37AM EST by NWS Wilmington NC",
-      "sender": "NWS Wilmington NC",
-      "effective": "2026-12-27T11:37:00-05:00",
-      "expires": "2026-12-27T22:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in North Carolina...  Northeast Cape Fear River Near Burgaw affecting Pender County.  ...The Flood Warning continues for the following rivers in North Carolina...South Carolina...  Lumber River Near Lumberton affecting Robeson County.  Great Pee Dee River At Pee Dee affecting..."
+      "headline": "Flood Warning issued December 27 at 12:36PM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-27T12:36:00-05:00",
+      "expires": "2026-12-28T00:45:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Connecticut...Rhode Island...  Connecticut River At Middle Haddam affecting Middlesex County.  Connecticut River At Hartford affecting Middlesex and Hartford Counties.  Wood River At Hope Valley affecting Washington County.  ...The Flood Warning is cancelled for the following..."
     }
   ]
 }
