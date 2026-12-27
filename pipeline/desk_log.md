@@ -601,3 +601,10 @@
 - UPD `dec-23-cme-...` retitled "Solar wind holds near 400 km/s with no sign yet of the Dec. 23 CME" (RTSW chart; M odds cut to 5%). Writer hit 404s on plasma-1-day/mag-1-day (likely hand-built paths) — logged.
 - UPD `noaa-swpc-extends-2-mev-...` retitled "GOES-19 electron flux peaks at 7,434 pfu, over 7 times NOAA alert level" (ALTEF3 3793, 6-h max chart). Desk reverted writer's unrequested author change.
 - Checks: news_figures 0 fetched; QA 5/5; strict-times 514/514; build 579 pages; facts 0 errors; deploy 200 x5.
+
+## 2026-12-27 06:20 CET FULL:overnight+hits (4 new)
+- NEW `boston-cape-cod-65-mph-high-wind-warning-coastal-flood-watch-monday` [Severe Weather] (exhibits: NWS BOX WeatherStory1 figure, @NWS video embed, NOAA Dec. 28 tide table + hbar chart, storm hazard agenda; cover: NASA iss074e0671775)
+- NEW `shallow-m5-4-earthquake-124-km-northwest-of-ambon-indonesia-dec-27` [Earthquakes & Volcanoes] (exhibits: USGS ShakeMap intensity figure, USGS LossPAGER exposure figure, Dec. 26-27 Pacific Ring M4.5+ table + focal-depth hbar chart; cover: NASA sts066-154-157)
+- NEW `wpc-60-percent-extreme-sierra-snow-california-floods-dec-29-jan-2` [Climate & Outlooks] (exhibits: WPC Days 3-7 Hazards figure, WPC 7-day QPF figure, NOAA New Year's week probabilities hbar chart, Dec. 29-Jan. 2 timeline agenda; cover: NASA PIA25597)
+- NEW `wyoming-i-80-i-25-corridors-70-mph-gusts-high-wind-warning-sunday` [Weather Impacts] (exhibits: NWS CYS WeatherStory Tab1 figure, @NWSCheyenne photo embed, Wyoming corridor forecast vs. 04:45Z obs table + hbar chart, wind/snow agenda; cover: NASA sts058-085-091)
+- Skipped/blocks: BoM cyclone (403), JTWC abpwweb/abshweb (403), S3 jtwc.html (403); hits: New Year's Eve Weather Map answered via WPC Days 3-7 + CPC FXUS06; enrich: 0/4 flagged; news_qa --strict-times: 4/4 passed; build: 583 pages, 0 em dashes, valid dist/news-sitemap.xml.
