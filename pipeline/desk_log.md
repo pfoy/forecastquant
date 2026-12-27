@@ -608,3 +608,11 @@
 - NEW `wpc-60-percent-extreme-sierra-snow-california-floods-dec-29-jan-2` [Climate & Outlooks] (exhibits: WPC Days 3-7 Hazards figure, WPC 7-day QPF figure, NOAA New Year's week probabilities hbar chart, Dec. 29-Jan. 2 timeline agenda; cover: NASA PIA25597)
 - NEW `wyoming-i-80-i-25-corridors-70-mph-gusts-high-wind-warning-sunday` [Weather Impacts] (exhibits: NWS CYS WeatherStory Tab1 figure, @NWSCheyenne photo embed, Wyoming corridor forecast vs. 04:45Z obs table + hbar chart, wind/snow agenda; cover: NASA sts058-085-091)
 - Skipped/blocks: BoM cyclone (403), JTWC abpwweb/abshweb (403), S3 jtwc.html (403); hits: New Year's Eve Weather Map answered via WPC Days 3-7 + CPC FXUS06; enrich: 0/4 flagged; news_qa --strict-times: 4/4 passed; build: 583 pages, 0 em dashes, valid dist/news-sitemap.xml.
+
+## 2026-12-27 07:07 CET Overnight (1 new, 3 updated) — commit 2cb65b9
+- NEW `new-years-eve-forecast-pasadena-97-percent-rain-times-square-dry` [Weather Impacts] (8-city NWS hourly gridpoint table, precip-chance hbar, agenda; WPC PMDEPD/PMDEP4, CPC, LOX/VEF/PSR/OKX AFDs; Gemini cover). Revisit Dec 29-30.
+- UPD `woodburn-...` retitled "Woodburn wind damages roofs, closes Highway 214 as valley gusts hit 39 mph" (roof now KPTV + Woodburn Independent; NWS PQR quote via Independent: rotation not organized enough to confirm tornado). Hwy 214 reopening unknown.
+- UPD `upstate-new-york-winter-storm-watches-...` (ALY holding watches for uncertainty; BGM cut totals on eastward track; new BUF Lewis County watch; point forecasts refreshed). Title kept.
+- UPD `staunton-harrisonburg-...` retitled "Staunton and Harrisonburg eye 5 to 9 inches as winter storm watch expands" (LWX expansion, Blue Ridge ice 0.2 in/60 mph, RNK adds Amherst). Removed 4 unrecheckable claims.
+- NO-GO: Kilauea ep. 59 not started (HVO Dec 26 09:09 HST); Sarangani M5.1 (1 DYFI, no PHIVOLCS). volcanoes.usgs.gov (HANS) returned 403 to the writer — treat as blocked for writers.
+- Checks: figures 0; QA 4/4; strict-times 519/519; facts 0; deploy 200 x4.
