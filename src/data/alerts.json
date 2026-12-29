@@ -1,24 +1,20 @@
 {
-  "fetchedAt": "2026-12-29T11:37:11Z",
+  "fetchedAt": "2026-12-29T12:16:32Z",
   "source": "NOAA National Weather Service API (api.weather.gov)",
-  "totalActive": 425,
+  "totalActive": 409,
   "severityCounts": {
     "Extreme": 7,
-    "Severe": 202,
-    "Moderate": 216
+    "Severe": 197,
+    "Moderate": 205
   },
   "topEvents": [
     {
       "event": "Gale Warning",
-      "count": 120
+      "count": 118
     },
     {
       "event": "Flood Warning",
-      "count": 97
-    },
-    {
-      "event": "Winter Weather Advisory",
-      "count": 22
+      "count": 94
     },
     {
       "event": "Dense Fog Advisory",
@@ -29,46 +25,50 @@
       "count": 20
     },
     {
-      "event": "Winter Storm Warning",
+      "event": "Winter Weather Advisory",
       "count": 19
     },
     {
-      "event": "Wind Advisory",
-      "count": 18
+      "event": "Winter Storm Warning",
+      "count": 19
     },
     {
       "event": "Flood Watch",
       "count": 18
     },
     {
-      "event": "Winter Storm Watch",
-      "count": 18
+      "event": "Wind Advisory",
+      "count": 17
     },
     {
       "event": "Storm Warning",
       "count": 15
     },
     {
-      "event": "Blizzard Warning",
-      "count": 7
+      "event": "Winter Storm Watch",
+      "count": 15
     },
     {
       "event": "Special Weather Statement",
+      "count": 8
+    },
+    {
+      "event": "Blizzard Warning",
       "count": 7
     }
   ],
   "topStates": [
     {
       "state": "PK",
-      "count": 118
+      "count": 117
     },
     {
       "state": "CA",
-      "count": 61
+      "count": 56
     },
     {
       "state": "PZ",
-      "count": 40
+      "count": 38
     },
     {
       "state": "FL",
@@ -76,19 +76,19 @@
     },
     {
       "state": "VA",
-      "count": 19
+      "count": 17
     },
     {
       "state": "OR",
-      "count": 12
+      "count": 11
     },
     {
       "state": "NJ",
       "count": 11
     },
     {
-      "state": "NY",
-      "count": 11
+      "state": "NV",
+      "count": 10
     },
     {
       "state": "GA",
@@ -99,11 +99,11 @@
       "count": 10
     },
     {
-      "state": "NV",
-      "count": 10
+      "state": "MA",
+      "count": 9
     },
     {
-      "state": "MA",
+      "state": "NY",
       "count": 9
     },
     {
@@ -112,7 +112,7 @@
     },
     {
       "state": "MD",
-      "count": 8
+      "count": 7
     },
     {
       "state": "WA",
@@ -120,6 +120,38 @@
     }
   ],
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.c0882492ee5dbe05245098bccc26baa35253050f.002.1",
+      "event": "Blizzard Warning",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Kings Canyon NP; Grant Grove Area; Sequoia NP; South End of the Upper Sierra",
+      "states": [
+        "CA"
+      ],
+      "headline": "Blizzard Warning issued December 29 at 3:54AM PST until January 2 at 4:00AM PST by NWS Hanford CA",
+      "sender": "NWS Hanford CA",
+      "effective": "2026-12-29T03:54:00-08:00",
+      "expires": "2026-12-29T12:00:00-08:00",
+      "summary": "* WHAT...Heavy snow and gusty winds expected above 6,000 feet. The worst conditions will be mainly above 8,000 feet due to the combination of heavy snow accumulations and the strongest expected winds. Total snow accumulations of 2 to 4 feet above 6,000 feet, 4 to 7 feet above 7,000 feet, and 7 to 10 feet above 8,000 feet. Winds gusting..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.c0882492ee5dbe05245098bccc26baa35253050f.001.2",
+      "event": "Blizzard Warning",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Yosemite NP outside of the valley; Upper San Joaquin River; Kaiser to Rodgers Ridge",
+      "states": [
+        "CA"
+      ],
+      "headline": "Blizzard Warning issued December 29 at 3:54AM PST until January 2 at 4:00AM PST by NWS Hanford CA",
+      "sender": "NWS Hanford CA",
+      "effective": "2026-12-29T03:54:00-08:00",
+      "expires": "2026-12-29T12:00:00-08:00",
+      "summary": "* WHAT...Blizzard conditions expected. Total snow accumulations between 10 and 130 inches. Winds gusting as high as 70 mph.  * WHERE...Sierra Nevada above 6,000 feet, with blizzard conditions mainly above 8,000 feet.  * WHEN...From 10 AM this morning to 4 AM PST Saturday.  * IMPACTS...Travel could be very difficult to impossible. Very..."
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.eff0d2bed3f4526675aa07d178d155fc051c74d5.001.2",
       "event": "Blizzard Warning",
@@ -186,38 +218,6 @@
       "summary": "...A SERIES OF MAJOR WINTER STORMS WILL BRING WIDESPREAD IMPACTS DUE TO HEAVY SNOW AND STRONG WINDS...  * CHANGES...Cancelled the remainder of this morning's Winter Weather Advisory.  * WHAT...For the Blizzard Warning, blizzard conditions with heavy, wet snow. Snow accumulations of 2 to 5 feet below 7000 ft, with 6 to 9 feet above 7000..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.3326817148402f576f20bd494b746521cb893948.001.1",
-      "event": "Blizzard Warning",
-      "severity": "Extreme",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Yosemite NP outside of the valley; Upper San Joaquin River; Kaiser to Rodgers Ridge",
-      "states": [
-        "CA"
-      ],
-      "headline": "Blizzard Warning issued December 29 at 12:32AM PST until January 2 at 4:00AM PST by NWS Hanford CA",
-      "sender": "NWS Hanford CA",
-      "effective": "2026-12-29T00:32:00-08:00",
-      "expires": "2026-12-29T11:00:00-08:00",
-      "summary": "* WHAT...For the Winter Weather Advisory, wet snow expected. Total snow accumulations of 3 to 8 inches. Winds gusting as high as 35 mph. For the Blizzard Warning, heavy snow and gusty winds expected above 6,000 feet. The worst conditions will be mainly above 8,000 feet due to the combination of heavy snow accumulations and the expected..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.3326817148402f576f20bd494b746521cb893948.002.1",
-      "event": "Blizzard Warning",
-      "severity": "Extreme",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Kings Canyon NP; Grant Grove Area; Sequoia NP; South End of the Upper Sierra",
-      "states": [
-        "CA"
-      ],
-      "headline": "Blizzard Warning issued December 29 at 12:32AM PST until January 2 at 4:00AM PST by NWS Hanford CA",
-      "sender": "NWS Hanford CA",
-      "effective": "2026-12-29T00:32:00-08:00",
-      "expires": "2026-12-29T11:00:00-08:00",
-      "summary": "* WHAT...Heavy snow and gusty winds expected above 6,000 feet. The worst conditions will be mainly above 8,000 feet due to the combination of heavy snow accumulations and the strongest expected winds. Total snow accumulations of 2 to 4 feet above 6,000 feet, 4 to 7 feet above 7,000 feet, and 7 to 10 feet above 8,000 feet. Winds gusting..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.b1b510519c7b07bf311aadd4dad4a542aef7dc0b.001.2",
       "event": "Blizzard Warning",
       "severity": "Extreme",
@@ -232,6 +232,86 @@
       "effective": "2026-12-28T22:17:00-09:00",
       "expires": "2026-12-29T16:00:00-09:00",
       "summary": "* WHAT...Blizzard conditions possible. Total snow accumulations between 3 and 5 inches possible. Winds could gust as high as 45 mph.  * WHERE...Thompson Pass.  * WHEN...From 11 AM Tuesday to 3 AM AKST Wednesday.  * IMPACTS...Travel could be very difficult. Widespread blowing snow could significantly reduce visibility. Visibilities..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.c00c316dc779a7704ba82e5286a017e48fea4fb4.001.3",
+      "event": "Coastal Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "San Francisco; Southern Monterey Bay and Big Sur Coast",
+      "states": [
+        "CA"
+      ],
+      "headline": "Coastal Flood Warning issued December 29 at 4:12AM PST until December 30 at 9:00AM PST by NWS San Francisco CA",
+      "sender": "NWS San Francisco CA",
+      "effective": "2026-12-29T04:12:00-08:00",
+      "expires": "2026-12-29T18:00:00-08:00",
+      "summary": "* WHAT...For the Coastal Flood Advisory, Up to 1.1 ft of inundation above ground level is possible in low-lying areas near shorelines and tidal waterways. For the High Surf Advisory, Large breaking waves of 20 to 25 ft. For the Coastal Flood Warning, significant coastal flooding with up to 2.2 feet of inundation above ground level is..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.c00c316dc779a7704ba82e5286a017e48fea4fb4.003.2",
+      "event": "Coastal Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "North Bay Interior Valleys; San Francisco Bay Shoreline",
+      "states": [
+        "CA"
+      ],
+      "headline": "Coastal Flood Warning issued December 29 at 4:12AM PST until December 30 at 9:00AM PST by NWS San Francisco CA",
+      "sender": "NWS San Francisco CA",
+      "effective": "2026-12-29T04:12:00-08:00",
+      "expires": "2026-12-29T18:00:00-08:00",
+      "summary": "* WHAT...For the Coastal Flood Advisory, Up to 1.1 ft of inundation above ground level is possible in low-lying areas near shorelines and tidal waterways. For the Coastal Flood Warning, Significant coastal flooding with up to 2.2 feet of inundation above ground level is possible in low-lying areas near shorelines and tidal waterways.  *..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.8f1c412e757912208e3edf229b4f59f8e6189d41.005.2",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Cape Decision to Cape Edgecumbe from 15 to 80 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 29 at 2:49AM AKST until December 30 at 6:00AM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-29T02:49:00-09:00",
+      "expires": "2026-12-29T11:00:00-09:00",
+      "summary": "* WHAT...For the Gale Warning, southeast winds 30 to 40 kt with gusts up to 55 kt and seas 15 to 20 ft. For the Storm Warning, southeast winds 40 to 50 kt with gusts up to 65 kt and seas 21 to 26 ft expected.  * WHERE...Cape Decision to Cape Edgecumbe from 15 to 80 NM.  * WHEN...For the Gale Warning, until midnight AKST tonight. For the..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.8f1c412e757912208e3edf229b4f59f8e6189d41.004.2",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Dixon Entrance to Cape Decision from 15 to 90 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 29 at 2:49AM AKST until December 30 at 6:00AM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-29T02:49:00-09:00",
+      "expires": "2026-12-29T11:00:00-09:00",
+      "summary": "* WHAT...For the Gale Warning, southeast winds 30 to 40 kt with gusts up to 55 kt and seas 16 to 21 ft. For the Storm Warning, southeast winds 35 to 55 kt with gusts up to 65 kt and seas 26 to 31 ft expected.  * WHERE...Dixon Entrance to Cape Decision from 15 to 90 NM.  * WHEN...For the Gale Warning, until 9 PM AKST this evening. For the..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.f4f21020c047c555874dbb11211ca2a1e0a07bb7.002.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Haines Borough and Klukwan",
+      "states": [
+        "AK"
+      ],
+      "headline": "Winter Storm Warning issued December 29 at 2:46AM AKST until December 29 at 3:00PM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-29T02:46:00-09:00",
+      "expires": "2026-12-29T11:00:00-09:00",
+      "summary": "...HEAVY SNOW INTO TUESDAY MORNING...  * WHAT...Heavy snow. Additional snow accumulations between 3 and 10 inches.  * WHERE...Haines Borough and Klukwan.  * WHEN...Until 3 PM AKST this afternoon.  * IMPACTS...Travel could be very difficult.  * ADDITIONAL DETAILS...The heaviest snow this morning appears to be falling along the Haines..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.e5c18c67b4af64c7a3885913b78992a14a7d1fc2.001.1",
@@ -571,22 +651,6 @@
       "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of central California, including the following area, Lake County  * WHEN...From 7 AM PST this morning through Wednesday afternoon.  * IMPACTS...There will be an increased risk of rock and land slides along roadways. Excessive runoff may result..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.0903205ada489be2881a802ccbc37bf85d79ed49.003.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Coastal Mendocino; Northwestern Interior Mendocino; Northeastern Interior Mendocino; Southwestern Interior Mendocino; Southeastern Interior Mendocino",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flood Watch issued December 29 at 2:37AM PST until January 1 at 4:00AM PST by NWS Eureka CA",
-      "sender": "NWS Eureka CA",
-      "effective": "2026-12-29T02:37:00-08:00",
-      "expires": "2026-12-29T10:45:00-08:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of northwest California, including the following areas, Mendocino County.  * WHEN...From 1 PM PST this afternoon through late Thursday night.  * IMPACTS...There will be an increased risk of rock and land slides along roadways. Excessive runoff..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.0903205ada489be2881a802ccbc37bf85d79ed49.004.1",
       "event": "Flood Watch",
       "severity": "Severe",
@@ -601,6 +665,22 @@
       "effective": "2026-12-29T02:37:00-08:00",
       "expires": "2026-12-29T10:45:00-08:00",
       "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of central California, including the following area, Lake County  * WHEN...From 1 PM PST this afternoon through late Thursday night.  * IMPACTS...There will be an increased risk of rock and land slides along roadways. Excessive runoff may result..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.0903205ada489be2881a802ccbc37bf85d79ed49.003.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Coastal Mendocino; Northwestern Interior Mendocino; Northeastern Interior Mendocino; Southwestern Interior Mendocino; Southeastern Interior Mendocino",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flood Watch issued December 29 at 2:37AM PST until January 1 at 4:00AM PST by NWS Eureka CA",
+      "sender": "NWS Eureka CA",
+      "effective": "2026-12-29T02:37:00-08:00",
+      "expires": "2026-12-29T10:45:00-08:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of northwest California, including the following areas, Mendocino County.  * WHEN...From 1 PM PST this afternoon through late Thursday night.  * IMPACTS...There will be an increased risk of rock and land slides along roadways. Excessive runoff..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.0903205ada489be2881a802ccbc37bf85d79ed49.002.1",
@@ -940,22 +1020,6 @@
       "summary": "...A SERIES OF MAJOR WINTER STORMS WILL BRING WIDESPREAD IMPACTS DUE TO HEAVY SNOW AND STRONG WINDS...  * CHANGES...None.  * WHAT...Heavy, wet snow. Snow accumulations of 6 to 18 inches. locally up to 2 feet along the highest peaks. Winds gusting 35 to 45 mph.  * WHERE...In California, Surprise Valley California. In Nevada, Northern..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.9842e4e79e4b0455f117e39c7dc450dcef7fd0d7.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Campbell, VA; Charlotte, VA; Halifax, VA",
-      "states": [
-        "VA"
-      ],
-      "headline": "Flood Warning issued December 29 at 4:17AM EST until December 29 at 8:14PM EST by NWS Blacksburg VA",
-      "sender": "NWS Blacksburg VA",
-      "effective": "2026-12-29T04:17:00-05:00",
-      "expires": "2026-12-29T16:30:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Virginia...  Roanoke (Staunton) River At Brookneal affecting Halifax, Charlotte and Campbell Counties.  ...The Flood Warning continues for the following rivers in Virginia...  Roanoke (Staunton) River at Randolph affecting Halifax and Charlotte Counties.  Dan River at South..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.9842e4e79e4b0455f117e39c7dc450dcef7fd0d7.002.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -1118,38 +1182,6 @@
       "summary": "* WHAT...South winds 30 to 45 mph with damaging gusts of 60 to 70 mph possible.  * WHERE...Eastern San Gabriel Mountains.  * WHEN...From late tonight through Thursday afternoon.  * IMPACTS...Damaging winds could blow down trees and power lines. Widespread power outages are possible. Travel could be difficult, especially for high profile..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.44dbb6a36c983e63bfa1693aeb393f14647c1f97.007.2",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Cape Decision to Cape Edgecumbe from 15 to 80 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 28 at 11:36PM AKST until December 30 at 6:00AM AKST by NWS Juneau AK",
-      "sender": "NWS Juneau AK",
-      "effective": "2026-12-28T23:36:00-09:00",
-      "expires": "2026-12-29T07:45:00-09:00",
-      "summary": "* WHAT...For the Gale Warning, southeast winds 30 to 40 kt with gusts up to 55 kt and seas 15 to 20 ft. For the Storm Warning, southeast winds 40 to 50 kt with gusts up to 65 kt and seas 21 to 26 ft expected.  * WHERE...Cape Decision to Cape Edgecumbe from 15 to 80 NM.  * WHEN...For the Gale Warning, until midnight AKST Tuesday night...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.44dbb6a36c983e63bfa1693aeb393f14647c1f97.006.2",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Dixon Entrance to Cape Decision from 15 to 90 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 28 at 11:36PM AKST until December 30 at 6:00AM AKST by NWS Juneau AK",
-      "sender": "NWS Juneau AK",
-      "effective": "2026-12-28T23:36:00-09:00",
-      "expires": "2026-12-29T07:45:00-09:00",
-      "summary": "* WHAT...For the Gale Warning, southeast winds 30 to 40 kt with gusts up to 55 kt and seas 16 to 21 ft. For the Storm Warning, southeast winds 35 to 55 kt with gusts up to 65 kt and seas 26 to 31 ft expected.  * WHERE...Dixon Entrance to Cape Decision from 15 to 90 NM.  * WHEN...For the Gale Warning, until 9 PM AKST Tuesday. For the..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.28e2ccd79893d35f06247fb7cec62ae030f27879.001.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -1164,22 +1196,6 @@
       "effective": "2026-12-29T03:23:00-05:00",
       "expires": "2026-12-29T15:30:00-05:00",
       "summary": "...Observed flooding changed to Minor severity and increased in duration for the following rivers in Maryland...  Nassawango Creek At Nassawango Creek affecting Worcester County.  * WHAT...Minor flooding is occurring.  * WHERE...Nassawango Creek at Nassawango Creek.  * WHEN...Until further notice.  * IMPACTS...At 6.5 feet, Water begins..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.7a147ec9d71b4571e85242033729f203548e9a98.004.1",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Wind River Mountains West; Wind River Mountains East",
-      "states": [
-        "WY"
-      ],
-      "headline": "Winter Storm Watch issued December 29 at 1:19AM MST until January 1 at 5:00AM MST by NWS Riverton WY",
-      "sender": "NWS Riverton WY",
-      "effective": "2026-12-29T01:19:00-07:00",
-      "expires": "2026-12-29T17:00:00-07:00",
-      "summary": "* WHAT...Heavy snow possible. Total snow accumulations between 6 and 12 inches with higher amounts of 1 to 2 feet across elevations above 9,000 feet. Winds could gust as high as 45 mph at times.  * WHERE...Wind River Mountains East and Wind River Mountains West.  * WHEN...From Wednesday morning through late Thursday night.  *..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.7a147ec9d71b4571e85242033729f203548e9a98.001.1",
@@ -1198,12 +1214,12 @@
       "summary": "* WHAT...Heavy snow possible. Total snow accumulations of 6 to 12 inches across most of the park, with higher amounts of 1 to 2 feet around Pitchstone Plateau. Snow accumulations of 1 to 4 inches nearby Mammoth and the lower elevations of northern YNP. Winds gusting as high as 40 mph at times.  * WHERE...Yellowstone National Park.  *..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.7a147ec9d71b4571e85242033729f203548e9a98.003.1",
+      "id": "urn:oid:2.49.0.1.840.0.7a147ec9d71b4571e85242033729f203548e9a98.004.1",
       "event": "Winter Storm Watch",
       "severity": "Severe",
       "urgency": "Future",
       "certainty": "Possible",
-      "area": "Jackson Hole",
+      "area": "Wind River Mountains West; Wind River Mountains East",
       "states": [
         "WY"
       ],
@@ -1211,7 +1227,7 @@
       "sender": "NWS Riverton WY",
       "effective": "2026-12-29T01:19:00-07:00",
       "expires": "2026-12-29T17:00:00-07:00",
-      "summary": "* WHAT...Heavy snow possible. Total snow accumulations between 6 and 12 inches with localized higher amounts of 14 to 16 inches possible.  * WHERE...Jackson Hole.  * WHEN...From Wednesday morning through late Thursday night.  * IMPACTS...Travel could be very difficult. Snow and gusty winds will create reduced visibilities and hazardous..."
+      "summary": "* WHAT...Heavy snow possible. Total snow accumulations between 6 and 12 inches with higher amounts of 1 to 2 feet across elevations above 9,000 feet. Winds could gust as high as 45 mph at times.  * WHERE...Wind River Mountains East and Wind River Mountains West.  * WHEN...From Wednesday morning through late Thursday night.  *..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.7a147ec9d71b4571e85242033729f203548e9a98.002.1",
@@ -1228,6 +1244,22 @@
       "effective": "2026-12-29T01:19:00-07:00",
       "expires": "2026-12-29T17:00:00-07:00",
       "summary": "* WHAT...Heavy snow possible. Total snow accumulations of 6 to 14 inches with higher amounts of 1 to 2 feet across the Tetons and Gros Ventre. Winds could gust as high as 45 mph at times.  * WHERE...Teton and Gros Ventre Mountains and Salt River and Wyoming Ranges.  * WHEN...From Wednesday morning through late Thursday night.  *..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.7a147ec9d71b4571e85242033729f203548e9a98.003.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Jackson Hole",
+      "states": [
+        "WY"
+      ],
+      "headline": "Winter Storm Watch issued December 29 at 1:19AM MST until January 1 at 5:00AM MST by NWS Riverton WY",
+      "sender": "NWS Riverton WY",
+      "effective": "2026-12-29T01:19:00-07:00",
+      "expires": "2026-12-29T17:00:00-07:00",
+      "summary": "* WHAT...Heavy snow possible. Total snow accumulations between 6 and 12 inches with localized higher amounts of 14 to 16 inches possible.  * WHERE...Jackson Hole.  * WHEN...From Wednesday morning through late Thursday night.  * IMPACTS...Travel could be very difficult. Snow and gusty winds will create reduced visibilities and hazardous..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.7a147ec9d71b4571e85242033729f203548e9a98.005.1",
@@ -1438,38 +1470,6 @@
       "effective": "2026-12-29T02:51:00-05:00",
       "expires": "2026-12-29T15:00:00-05:00",
       "summary": "...The Flood Warning is extended for the following rivers in West Virginia...  Opequon Creek near Martinsburg affecting Jefferson and Berkeley Counties.  For the Opequon Creek...including Martinsburg...Minor flooding is forecast.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Opequon Creek near..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.d06a5642763b77bf2b3fe64cc031bb610bb2bcc2.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Washington, MD",
-      "states": [
-        "MD"
-      ],
-      "headline": "Flood Warning issued December 29 at 2:49AM EST until December 29 at 1:00PM EST by NWS Baltimore MD/Washington DC",
-      "sender": "NWS Baltimore MD/Washington DC",
-      "effective": "2026-12-29T02:49:00-05:00",
-      "expires": "2026-12-29T13:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Maryland...  Conococheague Creek at Fairview affecting Washington County.  For the Conococheague Creek...including Fairview...Minor flooding is forecast.  * WHAT...Minor flooding is forecast.  * WHERE...Conococheague Creek at Fairview.  * WHEN...From this morning to this..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.a11f3fa7db04a401ebfd229e67f0f618ca6ed345.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Loudoun, VA",
-      "states": [
-        "VA"
-      ],
-      "headline": "Flood Warning issued December 29 at 2:48AM EST until December 29 at 10:58AM EST by NWS Baltimore MD/Washington DC",
-      "sender": "NWS Baltimore MD/Washington DC",
-      "effective": "2026-12-29T02:48:00-05:00",
-      "expires": "2026-12-29T11:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Virginia...  Goose Creek near Leesburg affecting Loudoun County.  * WHAT...Minor flooding is occurring.  * WHERE...Goose Creek near Leesburg.  * WHEN...Until this morning.  * IMPACTS...At 13.0 feet, Water reaches backyards near Highway 15 south of Leesburg. A low spot on State..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.2507c8fa13700c8e2a8d9f85c83620deef4e079f.001.1",
@@ -1694,38 +1694,6 @@
       "effective": "2026-12-28T22:19:00-08:00",
       "expires": "2026-12-29T15:00:00-08:00",
       "summary": "* WHAT...Flooding caused by excessive rainfall is possible.  * WHERE...A portion of southeast California, including the following areas, Owens Valley North and Owens Valley South.  * WHEN...From late Tuesday night through late Friday night.  * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.93e8a8fb675f1017602a4fad9bd2d43d5c58f208.001.2",
-      "event": "High Wind Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Foothills of the Northern Blue Mountains of Oregon",
-      "states": [
-        "OR"
-      ],
-      "headline": "High Wind Warning issued December 28 at 10:03PM PST until December 29 at 4:00AM PST by NWS Pendleton OR",
-      "sender": "NWS Pendleton OR",
-      "effective": "2026-12-28T22:03:00-08:00",
-      "expires": "2026-12-29T07:30:00-08:00",
-      "summary": "* WHAT...For the High Wind Warning, southeast winds 15 to 25 mph with gusts of 55 to 65 mph. For the Wind Advisory, southeast winds 20 to 30 mph with gusts up to 50 mph expected.  * WHERE...Foothills of the Northern Blue Mountains of Oregon.  * WHEN...For the High Wind Warning, until 4 AM PST Tuesday. For the Wind Advisory, from 4 AM..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.057402c95de5a41c9f3e5072e1d87524596f7fee.001.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Municipality of Skagway; Haines Borough and Klukwan",
-      "states": [
-        "AK"
-      ],
-      "headline": "Winter Storm Warning issued December 28 at 9:01PM AKST until December 29 at 3:00PM AKST by NWS Juneau AK",
-      "sender": "NWS Juneau AK",
-      "effective": "2026-12-28T21:01:00-09:00",
-      "expires": "2026-12-29T05:15:00-09:00",
-      "summary": "...ADDITIONAL HEAVY SNOW TUESDAY...  .Snow showers continue to move across the area Monday night before an additional wave of precipitation moves into the northern panhandle early Tuesday morning bringing another round of widespread heavy snowfall.  There is a chance for heavier snow to remain west of Skagway bringing much less snowfall..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.bad1d61557e0e03b9ece3129b72adca15f16113f.002.1",
@@ -2001,16 +1969,16 @@
       "summary": "* WHAT...Minor flooding is occurring and is forecast.  * WHERE...Housatonic River at Stevenson Dam.  * WHEN...Through Thursday evening  * IMPACTS...At 11.5 feet, water reaches the Maples area of Shelton.  * ADDITIONAL DETAILS... - At 10:30 PM EST Monday the stage was 11.1 feet. - Bankfull stage is 10.0 feet. - Recent Activity...The..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.0a51d7c1a072bdf3f1ff272e67e58f217cf2660a.005.1",
+      "id": "urn:oid:2.49.0.1.840.0.0a51d7c1a072bdf3f1ff272e67e58f217cf2660a.004.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Middlesex, MA; Norfolk, MA",
+      "area": "Norfolk, MA; Suffolk, MA",
       "states": [
         "MA"
       ],
-      "headline": "Flood Warning issued December 28 at 10:45PM EST by NWS Boston/Norton MA",
+      "headline": "Flood Warning issued December 28 at 10:45PM EST until December 31 at 1:00AM EST by NWS Boston/Norton MA",
       "sender": "NWS Boston/Norton MA",
       "effective": "2026-12-28T22:45:00-05:00",
       "expires": "2026-12-29T13:00:00-05:00",
@@ -2043,6 +2011,38 @@
         "MA"
       ],
       "headline": "Flood Warning issued December 28 at 10:45PM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-28T22:45:00-05:00",
+      "expires": "2026-12-29T13:00:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Massachusetts...  Assabet River At Maynard affecting Middlesex and Worcester Counties.  ...The Flood Warning continues for the following rivers in Massachusetts...New Hampshire...  North Nashua River At Fitchburg affecting Worcester County.  Sudbury River At Saxonville..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.0a51d7c1a072bdf3f1ff272e67e58f217cf2660a.005.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Middlesex, MA; Norfolk, MA",
+      "states": [
+        "MA"
+      ],
+      "headline": "Flood Warning issued December 28 at 10:45PM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-28T22:45:00-05:00",
+      "expires": "2026-12-29T13:00:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Massachusetts...  Assabet River At Maynard affecting Middlesex and Worcester Counties.  ...The Flood Warning continues for the following rivers in Massachusetts...New Hampshire...  North Nashua River At Fitchburg affecting Worcester County.  Sudbury River At Saxonville..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.0a51d7c1a072bdf3f1ff272e67e58f217cf2660a.002.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Worcester, MA",
+      "states": [
+        "MA"
+      ],
+      "headline": "Flood Warning issued December 28 at 10:45PM EST until December 29 at 10:00PM EST by NWS Boston/Norton MA",
       "sender": "NWS Boston/Norton MA",
       "effective": "2026-12-28T22:45:00-05:00",
       "expires": "2026-12-29T13:00:00-05:00",
