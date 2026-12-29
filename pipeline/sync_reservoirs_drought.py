@@ -137,12 +137,19 @@ def fetch_json(url: str, retries: int = 3, timeout: int = 25):
 
 
 def fetch_usbr_reservoirs(today: dt.date) -> list[dict]:
+    import subprocess
     out = []
     target_yoy = (today - dt.timedelta(days=365)).isoformat()
     def get_usbr(url: str):
-        req = urllib.request.Request(url, headers={"User-Agent": "ForecastQuant-WaterSync/1.0"})
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            return json.loads(resp.read().decode("utf-8"))
+        for attempt in range(3):
+            try:
+                raw = subprocess.check_output(["curl", "-sSL", "--max-time", "25", url], text=True)
+                if raw.strip().startswith("{"):
+                    return json.loads(raw)
+            except Exception:
+                pass
+            time.sleep(2 * (attempt + 1))
+        raise RuntimeError(f"USBR fetch failed for {url}")
     for meta in USBR_RESERVOIRS:
         rid = meta["id"]
         elev_json = get_usbr(f"https://www.usbr.gov/uc/water/hydrodata/reservoir_data/{rid}/json/49.json")
