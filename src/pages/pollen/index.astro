@@ -1,0 +1,103 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_URL } from '../../config';
+import citiesData from '../../data/us_cities.json';
+
+const ranked = [...citiesData.cities].sort((a, b) => b.pollen.overall - a.pollen.overall || b.tempF - a.tempF);
+const topPollen = ranked[0];
+const modPlus = ranked.filter((c) => c.pollen.overall >= 10).length;
+
+const datasetSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'U.S. Top 500 Cities Pollen & Allergy Index Rankings',
+  description: 'Grass, birch/tree, and ragweed pollen risk indices across the Top 500 U.S. cities.',
+  url: `${SITE_URL}/pollen/`,
+  dateModified: citiesData.fetchedAt,
+};
+---
+
+<BaseLayout
+  title="US Pollen & Allergy Index Rankings: Top 500 Cities"
+  description="Live grass, birch/tree, and ragweed pollen index rankings across the Top 500 U.S. cities with wind, humidity, and seasonal allergy risk guidance."
+  jsonLd={datasetSchema}
+>
+  <div class="page-header">
+    <p class="eyebrow">Live Aeroallergen &amp; Pollen Terminal</p>
+    <h1>U.S. Pollen &amp; Allergy Index Rankings (Top 500 Cities)</h1>
+    <p class="lead">
+      Grass, birch/tree, and ragweed pollen activity indices across {citiesData.totalCities} U.S. cities, paired with local temperature, wind speed, and relative humidity that control airborne pollen dispersion. Updated {citiesData.fetchedAt.replace('T', ' ').replace('Z', ' UTC')}.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Highest Pollen City</div>
+      <div class="kpi-value" style="color:var(--moderate);">{topPollen.pollen.overall}</div>
+      <div class="kpi-sub"><a href={`/cities/${topPollen.slug}/`}>{topPollen.city}, {topPollen.state}</a> ({topPollen.pollen.category})</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Elevated (Moderate+) Cities</div>
+      <div class="kpi-value">{modPlus}</div>
+      <div class="kpi-sub">Out of {citiesData.totalCities} U.S. metros</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Key Dispersion Drivers</div>
+      <div class="kpi-value" style="font-size:1.1rem;">Temp + Wind</div>
+      <div class="kpi-sub">Warm dry breezes amplify counts</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Open JSON Feed</div>
+      <div class="kpi-value" style="font-size:1.1rem;color:var(--cyan);">/api/v1/</div>
+      <div class="kpi-sub"><a href="/api/v1/pollen.json">Download pollen.json &rarr;</a></div>
+    </div>
+  </div>
+
+  <div class="filter-bar">
+    <input id="pollen-search" type="search" placeholder="Filter 500 cities by name, state (TX, FL, CA, GA), or risk tier..." />
+  </div>
+
+  <div class="table-wrap">
+    <table id="pollen-table">
+      <thead>
+        <tr>
+          <th>Rank</th>
+          <th>City</th>
+          <th class="num">Overall</th>
+          <th>Risk Tier</th>
+          <th class="num">Grass</th>
+          <th class="num">Birch / Tree</th>
+          <th class="num">Ragweed</th>
+          <th class="num">Temp / Wind</th>
+        </tr>
+      </thead>
+      <tbody>
+        {ranked.map((c, idx) => (
+          <tr data-q={`${c.city} ${c.state} ${c.pollen.category}`.toLowerCase()}>
+            <td class="mono" style="color:var(--ink-muted);">{idx + 1}</td>
+            <td style="font-weight:700;"><a href={`/cities/${c.slug}/`}>{c.city}, {c.state}</a></td>
+            <td class="num">
+              <span class:list={['badge', c.pollen.overall < 10 ? 'badge-ok' : c.pollen.overall < 30 ? 'badge-moderate' : 'badge-severe']}>
+                {c.pollen.overall}
+              </span>
+            </td>
+            <td>{c.pollen.category}</td>
+            <td class="num mono">{c.pollen.grass}</td>
+            <td class="num mono">{c.pollen.birch}</td>
+            <td class="num mono">{c.pollen.ragweed}</td>
+            <td class="num">{c.tempF.toFixed(0)}&deg;F / {c.windMph.toFixed(0)} mph</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <script is:inline>
+    const qEl = document.getElementById('pollen-search');
+    const trs = Array.from(document.querySelectorAll('#pollen-table tbody tr'));
+    qEl.addEventListener('input', () => {
+      const q = (qEl.value || '').trim().toLowerCase();
+      for (const r of trs) r.style.display = !q || (r.dataset.q || '').includes(q) ? '' : 'none';
+    });
+  </script>
+</BaseLayout>

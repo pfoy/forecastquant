@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro';
 import { SITE_URL, CALCULATORS } from '../config';
 import { getAllNews, getAllGuides, getAllStates } from '../lib/content';
+import citiesData from '../data/us_cities.json';
 
 export const GET: APIRoute = () => {
   const today = new Date().toISOString().slice(0, 10);
@@ -11,6 +12,10 @@ export const GET: APIRoute = () => {
     '/earthquakes/',
     '/space-weather/',
     '/cities/',
+    '/air-quality/',
+    '/uv-index/',
+    '/pollen/',
+    '/sunrise-sunset/',
     '/calculators/',
     '/news/',
     '/guides/',
@@ -24,6 +29,7 @@ export const GET: APIRoute = () => {
   ];
 
   const stateUrls = getAllStates().map((s) => `/states/${s.slug}/`);
+  const cityUrls = citiesData.cities.map((c) => `/cities/${c.slug}/`);
   const calcUrls = CALCULATORS.map((c) => `/calculators/${c.slug}/`);
   const newsUrls = getAllNews().map((n) => ({
     path: `/news/${n.slug}/`,
@@ -37,6 +43,7 @@ export const GET: APIRoute = () => {
   const entries = [
     ...staticUrls.map((p) => ({ path: p, lastmod: today })),
     ...stateUrls.map((p) => ({ path: p, lastmod: today })),
+    ...cityUrls.map((p) => ({ path: p, lastmod: today })),
     ...calcUrls.map((p) => ({ path: p, lastmod: today })),
     ...newsUrls,
     ...guideUrls,

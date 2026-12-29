@@ -24,7 +24,7 @@ const stateAlerts = alertsData.alerts.filter((a) => a.states.includes(state.code
 const severeCount = stateAlerts.filter((a) => a.severity === 'Severe' || a.severity === 'Extreme').length;
 const moderateCount = stateAlerts.filter((a) => a.severity === 'Moderate').length;
 
-const stateCities = citiesData.cities.filter((c) => c.state === state.code);
+const stateCities = citiesData.cities.filter((c) => c.state === state.code).slice(0, 6);
 const currentKp = Number(swData.latestKp ?? 0);
 const kpDelta = Math.max(0, +(state.auroraKpHorizon - currentKp).toFixed(2));
 const auroraStatus =
@@ -144,14 +144,14 @@ const pageSchema = [
   {stateCities.length > 0 && (
     <>
       <div class="section-head">
-        <h2>Live {state.name} Metro Weather &amp; Degree Days</h2>
-        <a href="/cities/" class="section-link">20-City US Board &rarr;</a>
+        <h2>Live {state.name} Metro Weather, AQI &amp; Degree Days</h2>
+        <a href="/cities/" class="section-link">Top 500 US Cities &rarr;</a>
       </div>
       <div class="grid-2" style="margin-bottom:28px;">
         {stateCities.map((c) => (
           <div class="card">
             <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
-              <h3 style="margin:0;">{c.city}, {c.state}</h3>
+              <h3 style="margin:0;"><a href={`/cities/${c.slug}/`} style="color:var(--ink);">{c.city}, {c.state}</a></h3>
               <span class="badge badge-cyan">{c.tempF.toFixed(1)}&deg;F (Feels {c.feelsLikeF.toFixed(1)}&deg;F)</span>
             </div>
             <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;font-size:13px;">

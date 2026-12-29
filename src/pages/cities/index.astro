@@ -2,86 +2,122 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import citiesData from '../../data/us_cities.json';
 
-const sortedCities = [...citiesData.cities].sort((a, b) => b.hdd - a.hdd);
+const cities = citiesData.cities;
+const statesList = Array.from(new Set(cities.map((c) => c.state))).sort();
 ---
 
 <BaseLayout
-  title="20-City US Weather, Barometric Pressure & Heating Degree Days"
-  description="Live NOAA GFS temperature, feels-like wind chill, barometric pressure, wind speed, and 65 F base Heating/Cooling Degree Days across 20 major US metros."
+  title="Top 500 US Cities Live Weather, AQI, UV & Degree-Day Terminal"
+  description="Live Open-Meteo & NOAA GFS weather telemetry across the Top 500 U.S. cities in all 50 states plus DC: current temperature, dew point, 65 F HDD/CDD, US AQI, UV peak, pollen, and sunrise/sunset."
 >
   <div class="page-header">
-    <p class="eyebrow">Live NOAA GFS Meteorological Model Board</p>
-    <h1>20-City US Weather &amp; Degree-Day Telemetry</h1>
+    <p class="eyebrow">Live Open-Meteo &amp; NOAA GFS Primary-Data Terminal</p>
+    <h1>Top 500 U.S. Cities Weather, AQI &amp; Degree-Day Board</h1>
     <p class="lead">
-      Current temperatures, sea-level pressure, peak winds, and 65 F base Heating Degree Days (HDD) across 20 major US utility and population hubs. Updated {citiesData.fetchedAt.replace('T', ' ').replace('Z', ' UTC')}.
+      Live temperature, feels-like wind chill, dew point, barometric pressure, 65&deg;F Heating/Cooling Degree Days, US AQI, daily UV peak, and daylight across all {citiesData.totalCities} tracked U.S. cities spanning {citiesData.statesCovered} states and D.C. Updated {citiesData.fetchedAt.replace('T', ' ').replace('Z', ' UTC')}.
     </p>
   </div>
 
   <div class="grid-4" style="margin-bottom:24px;">
     <div class="kpi-card">
-      <div class="kpi-label">20-City Mean HDD</div>
-      <div class="kpi-value">{citiesData.avgHdd}</div>
-      <div class="kpi-sub">65 F NOAA heating base</div>
+      <div class="kpi-label">500-City Mean HDD / AQI</div>
+      <div class="kpi-value">{citiesData.avgHdd} / {citiesData.avgAqi}</div>
+      <div class="kpi-sub">65&deg;F NOAA base &middot; Mean US AQI</div>
     </div>
     <div class="kpi-card">
-      <div class="kpi-label">Coldest Metro</div>
+      <div class="kpi-label">Coldest U.S. City</div>
       <div class="kpi-value" style="color:var(--cyan);">{citiesData.coldest.tempF}&deg;F</div>
-      <div class="kpi-sub">{citiesData.coldest.city}, {citiesData.coldest.state} ({citiesData.coldest.hdd} HDD)</div>
+      <div class="kpi-sub"><a href={`/cities/${citiesData.coldest.slug}/`}>{citiesData.coldest.city}, {citiesData.coldest.state}</a> ({citiesData.coldest.hdd} HDD)</div>
     </div>
     <div class="kpi-card">
-      <div class="kpi-label">Warmest Metro</div>
+      <div class="kpi-label">Warmest U.S. City</div>
       <div class="kpi-value" style="color:var(--moderate);">{citiesData.warmest.tempF}&deg;F</div>
-      <div class="kpi-sub">{citiesData.warmest.city}, {citiesData.warmest.state}</div>
+      <div class="kpi-sub"><a href={`/cities/${citiesData.warmest.slug}/`}>{citiesData.warmest.city}, {citiesData.warmest.state}</a></div>
     </div>
     <div class="kpi-card">
-      <div class="kpi-label">Windiest Peak</div>
-      <div class="kpi-value">{citiesData.windiest.maxWindMph} mph</div>
-      <div class="kpi-sub">{citiesData.windiest.city}, {citiesData.windiest.state}</div>
+      <div class="kpi-label">Highest US AQI</div>
+      <div class="kpi-value" style="color:var(--severe);">{citiesData.highestAqi.usAqi}</div>
+      <div class="kpi-sub"><a href={`/cities/${citiesData.highestAqi.slug}/`}>{citiesData.highestAqi.city}, {citiesData.highestAqi.state}</a> (PM2.5 {citiesData.highestAqi.pm25})</div>
     </div>
   </div>
 
+  <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px;">
+    <a href="/air-quality/" class="btn">Air Quality (AQI) Rankings</a>
+    <a href="/uv-index/" class="btn">UV Index Rankings</a>
+    <a href="/pollen/" class="btn">Pollen Index Rankings</a>
+    <a href="/sunrise-sunset/" class="btn">Sunrise &amp; Sunset Times</a>
+    <a href="/api/v1/cities.json" class="section-link" style="align-self:center;margin-left:auto;">JSON API (/api/v1/cities.json) &rarr;</a>
+  </div>
+
+  <div class="filter-bar">
+    <input id="city-search" type="search" placeholder="Search 500 U.S. cities by name or state (e.g., Austin, Seattle, Anchorage)..." />
+    <select id="city-state">
+      <option value="ALL">All 50 States + DC ({cities.length})</option>
+      {statesList.map((st) => (
+        <option value={st}>{st}</option>
+      ))}
+    </select>
+  </div>
+
   <div class="table-wrap">
-    <table>
+    <table id="cities-table">
       <thead>
         <tr>
-          <th>Metro</th>
+          <th>#</th>
+          <th>City</th>
           <th class="num">Temp</th>
-          <th class="num">Feels Like</th>
+          <th class="num">Feels</th>
           <th class="num">High / Low</th>
           <th class="num">HDD</th>
-          <th class="num">Wind</th>
+          <th class="num">US AQI</th>
+          <th class="num">UV Max</th>
+          <th class="num">Dew Pt</th>
           <th class="num">Pressure</th>
-          <th class="num">Humidity</th>
         </tr>
       </thead>
       <tbody>
-        {sortedCities.map((c) => (
-          <tr>
-            <td style="font-weight:700;">{c.city}, {c.state}</td>
+        {cities.map((c) => (
+          <tr data-state={c.state} data-q={`${c.city} ${c.state}`.toLowerCase()}>
+            <td class="mono" style="color:var(--ink-muted);">{c.rank}</td>
+            <td style="font-weight:700;">
+              <a href={`/cities/${c.slug}/`}>{c.city}, {c.state}</a>
+            </td>
             <td class="num" style="font-weight:700;">{c.tempF.toFixed(1)}&deg;F</td>
             <td class="num">{c.feelsLikeF.toFixed(1)}&deg;F</td>
-            <td class="num">{c.highF?.toFixed(0)}&deg; / {c.lowF?.toFixed(0)}&deg;</td>
+            <td class="num">{c.highF.toFixed(0)}&deg; / {c.lowF.toFixed(0)}&deg;</td>
             <td class="num">
               <span class:list={['badge', c.hdd >= 28 ? 'badge-accent' : c.hdd > 0 ? 'badge-cyan' : 'badge-ok']}>
                 {c.hdd.toFixed(1)}
               </span>
             </td>
-            <td class="num">{c.windMph.toFixed(1)} mph</td>
-            <td class="num">{c.pressureHpa.toFixed(1)} hPa</td>
-            <td class="num">{c.humidity}%</td>
+            <td class="num">
+              <span class:list={['badge', c.usAqi <= 50 ? 'badge-ok' : c.usAqi <= 100 ? 'badge-moderate' : 'badge-severe']}>
+                {c.usAqi}
+              </span>
+            </td>
+            <td class="num">{c.uvMax.toFixed(1)}</td>
+            <td class="num">{c.dewPointF.toFixed(0)}&deg;F</td>
+            <td class="num">{c.pressureHpa.toFixed(0)} hPa</td>
           </tr>
         ))}
       </tbody>
     </table>
   </div>
 
-  <div class="card" style="margin-top:24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;">
-    <div>
-      <h3 style="margin-bottom:4px;">Estimate Monthly Heating or Cooling Utility Bills</h3>
-      <p style="margin:0;font-size:14px;color:var(--ink-secondary);">
-        Turn any metro's daily HDD or CDD value into projected monthly kWh or natural gas costs with our Degree-Day Calculator.
-      </p>
-    </div>
-    <a href="/calculators/degree-days/" class="btn">Open HDD/CDD Calculator &rarr;</a>
-  </div>
+  <script is:inline>
+    const qInput = document.getElementById('city-search');
+    const stSelect = document.getElementById('city-state');
+    const rows = Array.from(document.querySelectorAll('#cities-table tbody tr'));
+    function filterCities() {
+      const q = (qInput.value || '').trim().toLowerCase();
+      const st = stSelect.value;
+      for (const r of rows) {
+        const matchSt = st === 'ALL' || r.dataset.state === st;
+        const matchQ = !q || (r.dataset.q || '').includes(q);
+        r.style.display = matchSt && matchQ ? '' : 'none';
+      }
+    }
+    qInput.addEventListener('input', filterCities);
+    stSelect.addEventListener('change', filterCities);
+  </script>
 </BaseLayout>

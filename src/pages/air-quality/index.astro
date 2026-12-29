@@ -1,0 +1,115 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_URL } from '../../config';
+import citiesData from '../../data/us_cities.json';
+
+const ranked = [...citiesData.cities].sort((a, b) => b.usAqi - a.usAqi || b.pm25 - a.pm25);
+const cleanest = [...citiesData.cities].sort((a, b) => a.usAqi - b.usAqi || a.pm25 - b.pm25)[0];
+const worst = ranked[0];
+const elevatedCount = ranked.filter((c) => c.usAqi > 50).length;
+const unhealthyCount = ranked.filter((c) => c.usAqi > 100).length;
+
+const datasetSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'U.S. Top 500 Cities Live Air Quality (US AQI & PM2.5) Index',
+  description: 'Live US Air Quality Index (AQI), PM2.5, PM10, Ozone, and NO2 concentrations across the Top 500 U.S. cities.',
+  url: `${SITE_URL}/air-quality/`,
+  dateModified: citiesData.fetchedAt,
+};
+---
+
+<BaseLayout
+  title="Live US Air Quality (AQI & PM2.5) Rankings: Top 500 Cities"
+  description="Real-time US Air Quality Index (AQI), PM2.5, PM10, Ozone, and NO2 rankings across the Top 500 U.S. cities. Identify cleanest air metros and wildfire smoke or inversion hotspots."
+  jsonLd={datasetSchema}
+>
+  <div class="page-header">
+    <p class="eyebrow">Live Environmental Air Quality Terminal</p>
+    <h1>U.S. Air Quality (US AQI &amp; PM2.5) Rankings</h1>
+    <p class="lead">
+      Live US AQI, fine particulate matter (PM2.5), coarse dust (PM10), ground-level ozone (O<sub>3</sub>), and nitrogen dioxide (NO<sub>2</sub>) across {citiesData.totalCities} U.S. cities in all 50 states and D.C. Updated {citiesData.fetchedAt.replace('T', ' ').replace('Z', ' UTC')}.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">500-City Mean US AQI</div>
+      <div class="kpi-value">{citiesData.avgAqi}</div>
+      <div class="kpi-sub">{elevatedCount} Moderate+ &middot; {unhealthyCount} USG/Unhealthy</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Highest AQI Metro</div>
+      <div class="kpi-value" style="color:var(--severe);">{worst.usAqi}</div>
+      <div class="kpi-sub"><a href={`/cities/${worst.slug}/`}>{worst.city}, {worst.state}</a> (PM2.5 {worst.pm25} &mu;g/m&sup3;)</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Cleanest AQI Metro</div>
+      <div class="kpi-value" style="color:var(--ok);">{cleanest.usAqi}</div>
+      <div class="kpi-sub"><a href={`/cities/${cleanest.slug}/`}>{cleanest.city}, {cleanest.state}</a> (PM2.5 {cleanest.pm25} &mu;g/m&sup3;)</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Open JSON Feed</div>
+      <div class="kpi-value" style="font-size:1.1rem;color:var(--cyan);">/api/v1/</div>
+      <div class="kpi-sub"><a href="/api/v1/air-quality.json">Download air-quality.json &rarr;</a></div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:24px;">
+    <h2 style="font-size:1.15rem;margin-top:0;margin-bottom:10px;">Official EPA US Air Quality Index (AQI) Scale</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px;font-size:12.5px;">
+      <div style="background:var(--surface-alt);padding:8px;border-radius:6px;border-left:4px solid var(--ok);"><strong>0 - 50 Good</strong><br/>Satisfactory air quality.</div>
+      <div style="background:var(--surface-alt);padding:8px;border-radius:6px;border-left:4px solid var(--moderate);"><strong>51 - 100 Moderate</strong><br/>Acceptable; mild risk for sensitive groups.</div>
+      <div style="background:var(--surface-alt);padding:8px;border-radius:6px;border-left:4px solid #ea580c;"><strong>101 - 150 USG</strong><br/>Sensitive groups reduce prolonged exertion.</div>
+      <div style="background:var(--surface-alt);padding:8px;border-radius:6px;border-left:4px solid var(--severe);"><strong>151+ Unhealthy</strong><br/>Health effects possible for general public.</div>
+    </div>
+  </div>
+
+  <div class="filter-bar">
+    <input id="aqi-search" type="search" placeholder="Filter 500 cities by name, state (CA, UT, NY), or AQI category..." />
+  </div>
+
+  <div class="table-wrap">
+    <table id="aqi-table">
+      <thead>
+        <tr>
+          <th>Rank</th>
+          <th>City</th>
+          <th class="num">US AQI</th>
+          <th>EPA Category</th>
+          <th class="num">PM2.5 (&mu;g/m&sup3;)</th>
+          <th class="num">PM10</th>
+          <th class="num">Ozone (O<sub>3</sub>)</th>
+          <th class="num">NO<sub>2</sub></th>
+        </tr>
+      </thead>
+      <tbody>
+        {ranked.map((c, idx) => (
+          <tr data-q={`${c.city} ${c.state} ${c.aqiCategory}`.toLowerCase()}>
+            <td class="mono" style="color:var(--ink-muted);">{idx + 1}</td>
+            <td style="font-weight:700;"><a href={`/cities/${c.slug}/`}>{c.city}, {c.state}</a></td>
+            <td class="num">
+              <span class:list={['badge', c.usAqi <= 50 ? 'badge-ok' : c.usAqi <= 100 ? 'badge-moderate' : 'badge-severe']}>
+                {c.usAqi}
+              </span>
+            </td>
+            <td>{c.aqiCategory}</td>
+            <td class="num mono">{c.pm25.toFixed(1)}</td>
+            <td class="num mono">{c.pm10.toFixed(1)}</td>
+            <td class="num mono">{c.ozone.toFixed(1)}</td>
+            <td class="num mono">{c.no2.toFixed(1)}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <script is:inline>
+    const qEl = document.getElementById('aqi-search');
+    const trs = Array.from(document.querySelectorAll('#aqi-table tbody tr'));
+    qEl.addEventListener('input', () => {
+      const q = (qEl.value || '').trim().toLowerCase();
+      for (const r of trs) r.style.display = !q || (r.dataset.q || '').includes(q) ? '' : 'none';
+    });
+  </script>
+</BaseLayout>

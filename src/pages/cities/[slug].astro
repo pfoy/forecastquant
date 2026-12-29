@@ -1,0 +1,271 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_URL } from '../../config';
+import citiesData from '../../data/us_cities.json';
+import alertsData from '../../data/alerts.json';
+import { getStateByCode } from '../../lib/content';
+
+export function getStaticPaths() {
+  return citiesData.cities.map((city) => ({
+    params: { slug: city.slug },
+    props: { city },
+  }));
+}
+
+const { city } = Astro.props;
+const stateHub = getStateByCode(city.state);
+const stateName = stateHub?.name ?? city.state;
+
+const stateAlerts = alertsData.alerts.filter((a) => a.states.includes(city.state));
+const severeAlerts = stateAlerts.filter((a) => a.severity === 'Severe' || a.severity === 'Extreme');
+
+const siblingCities = citiesData.cities
+  .filter((c) => c.state === city.state && c.slug !== city.slug)
+  .slice(0, 6);
+
+const aqiBadgeClass =
+  city.usAqi <= 50 ? 'badge-ok' : city.usAqi <= 100 ? 'badge-moderate' : 'badge-severe';
+const uvBadgeClass =
+  city.uvMax < 3 ? 'badge-ok' : city.uvMax < 6 ? 'badge-moderate' : 'badge-severe';
+const pollenBadgeClass =
+  city.pollen.overall < 10 ? 'badge-ok' : city.pollen.overall < 30 ? 'badge-moderate' : 'badge-severe';
+
+const formatDaylight = (sec: number) => {
+  const h = Math.floor(sec / 3600);
+  const m = Math.round((sec % 3600) / 60);
+  return `${h}h ${m}m`;
+};
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: `${city.city}, ${city.state} Weather, 7-Day Forecast, Air Quality (AQI), UV & Pollen`,
+    description: `Live weather telemetry for ${city.city}, ${stateName}: ${city.tempF} F, US AQI ${city.usAqi} (${city.aqiCategory}), PM2.5 ${city.pm25} ug/m3, UV peak ${city.uvMax}, dew point ${city.dewPointF} F, sunrise ${city.sunrise}, sunset ${city.sunset}, and active NOAA alerts.`,
+    url: `${SITE_URL}/cities/${city.slug}/`,
+    dateModified: citiesData.fetchedAt,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+      { '@type': 'ListItem', position: 2, name: 'US Cities', item: `${SITE_URL}/cities/` },
+      { '@type': 'ListItem', position: 3, name: `${city.city}, ${city.state}`, item: `${SITE_URL}/cities/${city.slug}/` },
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title={`${city.city}, ${city.state} Weather, 7-Day Forecast, AQI, UV & Pollen`}
+  description={`Live NOAA GFS & Open-Meteo telemetry for ${city.city}, ${stateName}: ${city.tempF} F (${city.condition}), US AQI ${city.usAqi} (${city.aqiCategory}), PM2.5 ${city.pm25} ug/m3, UV max ${city.uvMax}, pollen levels, sunrise ${city.sunrise}, sunset ${city.sunset}, and active ${city.state} NWS alerts.`}
+  jsonLd={schemas}
+>
+  <div class="page-header">
+    <p class="eyebrow">
+      <a href="/cities/">Top 500 US Cities</a> /
+      {stateHub ? <a href={`/states/${stateHub.slug}/`}>{stateName}</a> : stateName} /
+      Rank #{city.rank} ({city.population.toLocaleString()} pop.)
+    </p>
+    <h1>{city.city}, {city.state} Weather, Air Quality &amp; Environmental Telemetry</h1>
+    <p class="lead">
+      Current conditions: <strong>{city.tempF.toFixed(1)}&deg;F</strong> ({city.condition}, feels like {city.feelsLikeF.toFixed(1)}&deg;F), US AQI <strong>{city.usAqi} ({city.aqiCategory})</strong>, daily UV peak <strong>{city.uvMax.toFixed(1)}</strong>, and <strong>{formatDaylight(city.daylightSec)}</strong> of daylight. Updated {citiesData.fetchedAt.replace('T', ' ').replace('Z', ' UTC')}.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Current Temp / Feels Like</div>
+      <div class="kpi-value">{city.tempF.toFixed(1)}&deg;F</div>
+      <div class="kpi-sub">Feels {city.feelsLikeF.toFixed(1)}&deg;F &middot; {city.condition}</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Live US AQI &amp; PM2.5</div>
+      <div class="kpi-value">
+        {city.usAqi} <span class:list={['badge', aqiBadgeClass]} style="font-size:11px;vertical-align:middle;">{city.aqiCategory}</span>
+      </div>
+      <div class="kpi-sub">PM2.5: {city.pm25} &mu;g/m&sup3; &middot; O<sub>3</sub>: {city.ozone} &mu;g/m&sup3;</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Daily UV Index Peak</div>
+      <div class="kpi-value">
+        {city.uvMax.toFixed(1)} <span class:list={['badge', uvBadgeClass]} style="font-size:11px;vertical-align:middle;">{city.uvCategory}</span>
+      </div>
+      <div class="kpi-sub"><a href="/uv-index/">National UV Rankings &rarr;</a></div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Sunrise / Sunset ({city.tzAbbr})</div>
+      <div class="kpi-value" style="font-size:1.25rem;">{city.sunrise} / {city.sunset}</div>
+      <div class="kpi-sub">Daylight: {formatDaylight(city.daylightSec)}</div>
+    </div>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card">
+      <h2 style="font-size:1.2rem;margin-top:0;margin-bottom:12px;">Atmospheric &amp; Energy Telemetry</h2>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:13.5px;">
+        <div style="background:var(--surface-alt);padding:10px;border-radius:6px;">
+          <div style="font-size:11px;color:var(--ink-muted);text-transform:uppercase;">Dew Point / Humidity</div>
+          <div class="mono" style="font-weight:700;">{city.dewPointF.toFixed(1)}&deg;F / {city.humidity}%</div>
+        </div>
+        <div style="background:var(--surface-alt);padding:10px;border-radius:6px;">
+          <div style="font-size:11px;color:var(--ink-muted);text-transform:uppercase;">Barometric Pressure</div>
+          <div class="mono" style="font-weight:700;">{city.pressureHpa.toFixed(1)} hPa</div>
+        </div>
+        <div style="background:var(--surface-alt);padding:10px;border-radius:6px;">
+          <div style="font-size:11px;color:var(--ink-muted);text-transform:uppercase;">Wind / Daily Peak</div>
+          <div class="mono" style="font-weight:700;">{city.windMph.toFixed(1)} / {city.maxWindMph.toFixed(1)} mph</div>
+        </div>
+        <div style="background:var(--surface-alt);padding:10px;border-radius:6px;">
+          <div style="font-size:11px;color:var(--ink-muted);text-transform:uppercase;">Today 65&deg;F HDD / CDD</div>
+          <div class="mono" style="font-weight:700;">{city.hdd.toFixed(1)} HDD / {city.cdd.toFixed(1)} CDD</div>
+        </div>
+        <div style="background:var(--surface-alt);padding:10px;border-radius:6px;">
+          <div style="font-size:11px;color:var(--ink-muted);text-transform:uppercase;">PM10 / NO<sub>2</sub></div>
+          <div class="mono" style="font-weight:700;">{city.pm10} / {city.no2} &mu;g/m&sup3;</div>
+        </div>
+        <div style="background:var(--surface-alt);padding:10px;border-radius:6px;">
+          <div style="font-size:11px;color:var(--ink-muted);text-transform:uppercase;">Coordinates</div>
+          <div class="mono" style="font-weight:700;">{city.lat.toFixed(2)}&deg;N, {Math.abs(city.lon).toFixed(2)}&deg;W</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <h2 style="font-size:1.2rem;margin:0;">Pollen &amp; Allergy Levels</h2>
+        <span class:list={['badge', pollenBadgeClass]}>{city.pollen.category} Risk ({city.pollen.overall})</span>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:12px;">
+        <div style="background:var(--surface-alt);padding:10px;border-radius:6px;text-align:center;">
+          <div style="font-size:11px;color:var(--ink-muted);text-transform:uppercase;">Grass Pollen</div>
+          <div class="mono" style="font-size:1.15rem;font-weight:700;">{city.pollen.grass}</div>
+        </div>
+        <div style="background:var(--surface-alt);padding:10px;border-radius:6px;text-align:center;">
+          <div style="font-size:11px;color:var(--ink-muted);text-transform:uppercase;">Birch / Tree</div>
+          <div class="mono" style="font-size:1.15rem;font-weight:700;">{city.pollen.birch}</div>
+        </div>
+        <div style="background:var(--surface-alt);padding:10px;border-radius:6px;text-align:center;">
+          <div style="font-size:11px;color:var(--ink-muted);text-transform:uppercase;">Ragweed</div>
+          <div class="mono" style="font-size:1.15rem;font-weight:700;">{city.pollen.ragweed}</div>
+        </div>
+      </div>
+      <p style="font-size:12.5px;color:var(--ink-muted);margin:0;">
+        Source: {city.pollen.source}. Compare across 500 US metros on our <a href="/pollen/">National Pollen Index Hub</a> or check live <a href="/air-quality/">US Air Quality Rankings</a>.
+      </p>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>7-Day Weather, UV &amp; Solar Forecast for {city.city}, {city.state}</h2>
+    <a href="/sunrise-sunset/" class="section-link">National Sunrise/Sunset Board &rarr;</a>
+  </div>
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Condition</th>
+          <th class="num">High / Low</th>
+          <th class="num">Precip</th>
+          <th class="num">Max Wind</th>
+          <th class="num">UV Peak</th>
+          <th class="num">Sunrise / Sunset</th>
+        </tr>
+      </thead>
+      <tbody>
+        {city.forecast7d.map((day) => (
+          <tr>
+            <td class="mono" style="font-weight:700;">{day.date}</td>
+            <td>{day.condition}</td>
+            <td class="num" style="font-weight:700;">{day.highF.toFixed(0)}&deg; / {day.lowF.toFixed(0)}&deg;F</td>
+            <td class="num">{day.precipIn.toFixed(2)} in</td>
+            <td class="num">{day.maxWindMph.toFixed(1)} mph</td>
+            <td class="num">{day.uvMax.toFixed(1)}</td>
+            <td class="num mono">{day.sunrise} / {day.sunset}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-head">
+    <h2>Active NOAA NWS Weather Alerts for {stateName} ({city.state})</h2>
+    {stateHub ? (
+      <a href={`/states/${stateHub.slug}/`} class="section-link">Full {stateName} Alert Hub &rarr;</a>
+    ) : (
+      <a href="/alerts/" class="section-link">All US Alerts &rarr;</a>
+    )}
+  </div>
+  {stateAlerts.length > 0 ? (
+    <div class="table-wrap" style="margin-bottom:28px;">
+      <table>
+        <thead>
+          <tr>
+            <th>Severity</th>
+            <th>Hazard</th>
+            <th>Affected Area &amp; Bulletin</th>
+            <th>Issuing WFO</th>
+          </tr>
+        </thead>
+        <tbody>
+          {stateAlerts.slice(0, 12).map((a) => (
+            <tr>
+              <td>
+                <span class:list={['badge', a.severity === 'Severe' || a.severity === 'Extreme' ? 'badge-severe' : 'badge-moderate']}>
+                  {a.severity}
+                </span>
+              </td>
+              <td style="font-weight:700;min-width:155px;">{a.event}</td>
+              <td>
+                <div style="font-weight:600;margin-bottom:2px;">{a.area}</div>
+                <div style="font-size:12.5px;color:var(--ink-muted);">{a.summary}</div>
+              </td>
+              <td style="font-size:13px;color:var(--ink-secondary);">{a.sender}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  ) : (
+    <div class="card" style="margin-bottom:28px;border-left:4px solid var(--ok);">
+      <h3 style="margin-top:0;margin-bottom:6px;">No Active Severe or Moderate NWS Warnings in {stateName}</h3>
+      <p style="margin:0;font-size:14px;color:var(--ink-secondary);">
+        NOAA's CAP v1.2 feed currently reports zero Extreme, Severe, or Moderate land-zone alerts for {city.state} ({severeAlerts.length} severe). Check the <a href="/alerts/">national alerts board</a> for adjacent states or marine corridors.
+      </p>
+    </div>
+  )}
+
+  <div class="card" style="margin-bottom:28px;">
+    <h3 style="margin-top:0;margin-bottom:10px;">Run {city.city} Conditions Through Quantitative Calculators</h3>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;">
+      <a href="/calculators/wind-chill-heat-index/" class="btn">Wind Chill &amp; Heat Index</a>
+      <a href="/calculators/dew-point-cloud-base/" class="btn">Dew Point &amp; Cloud Base</a>
+      <a href="/calculators/degree-days/" class="btn">HDD / CDD Energy Cost</a>
+      <a href="/calculators/aurora-visibility/" class="btn">Aurora Kp Visibility</a>
+    </div>
+  </div>
+
+  {siblingCities.length > 0 && (
+    <div>
+      <div class="section-head">
+        <h2>Other Tracked Cities in {stateName}</h2>
+        <a href="/cities/" class="section-link">All 500 US Cities &rarr;</a>
+      </div>
+      <div class="grid-3">
+        {siblingCities.map((c) => (
+          <a href={`/cities/${c.slug}/`} class="card" style="color:var(--ink);text-decoration:none;display:block;">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+              <strong>{c.city}, {c.state}</strong>
+              <span class="badge badge-cyan">{c.tempF.toFixed(1)}&deg;F</span>
+            </div>
+            <p style="margin:0;font-size:13px;color:var(--ink-muted);">
+              AQI {c.usAqi} ({c.aqiCategory}) &middot; UV {c.uvMax.toFixed(1)} &middot; {c.hdd.toFixed(1)} HDD
+            </p>
+          </a>
+        ))}
+      </div>
+    </div>
+  )}
+</BaseLayout>

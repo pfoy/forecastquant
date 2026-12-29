@@ -1,0 +1,114 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_URL } from '../../config';
+import citiesData from '../../data/us_cities.json';
+
+const ranked = [...citiesData.cities].sort((a, b) => b.uvMax - a.uvMax || a.lat - b.lat);
+const peak = ranked[0];
+const highCount = ranked.filter((c) => c.uvMax >= 6).length;
+const modCount = ranked.filter((c) => c.uvMax >= 3 && c.uvMax < 6).length;
+
+const datasetSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'U.S. Top 500 Cities Daily UV Index Peak Rankings',
+  description: 'Daily maximum ultraviolet (UV) index forecasts across the Top 500 U.S. cities.',
+  url: `${SITE_URL}/uv-index/`,
+  dateModified: citiesData.fetchedAt,
+};
+---
+
+<BaseLayout
+  title="Live US UV Index Rankings: Top 500 Cities Solar Exposure"
+  description="Daily UV Index peak rankings across the Top 500 U.S. cities with EPA solar protection tiers, local temperature, and daylight hours."
+  jsonLd={datasetSchema}
+>
+  <div class="page-header">
+    <p class="eyebrow">Live Solar Radiation &amp; UV Terminal</p>
+    <h1>U.S. Daily UV Index Rankings (Top 500 Cities)</h1>
+    <p class="lead">
+      Daily peak ultraviolet (UV) radiation forecasts across {citiesData.totalCities} U.S. cities. Solar zenith angle, elevation, cloud cover, and ozone column depth govern daily UV peaks. Updated {citiesData.fetchedAt.replace('T', ' ').replace('Z', ' UTC')}.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">500-City Mean UV Peak</div>
+      <div class="kpi-value">{citiesData.avgUv}</div>
+      <div class="kpi-sub">National daily average</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Highest UV City Today</div>
+      <div class="kpi-value" style="color:var(--moderate);">{peak.uvMax.toFixed(1)}</div>
+      <div class="kpi-sub"><a href={`/cities/${peak.slug}/`}>{peak.city}, {peak.state}</a> ({peak.uvCategory})</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Moderate / High+ Cities</div>
+      <div class="kpi-value">{modCount} / {highCount}</div>
+      <div class="kpi-sub">UV 3-5 Moderate &middot; UV 6+ High</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Open JSON Feed</div>
+      <div class="kpi-value" style="font-size:1.1rem;color:var(--cyan);">/api/v1/</div>
+      <div class="kpi-sub"><a href="/api/v1/uv-index.json">Download uv-index.json &rarr;</a></div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:24px;">
+    <h2 style="font-size:1.15rem;margin-top:0;margin-bottom:10px;">EPA / WHO UV Index Protection Scale</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px;font-size:12.5px;">
+      <div style="background:var(--surface-alt);padding:8px;border-radius:6px;border-left:4px solid var(--ok);"><strong>0 - 2 Low</strong><br/>Minimal protection needed for normal exposure.</div>
+      <div style="background:var(--surface-alt);padding:8px;border-radius:6px;border-left:4px solid var(--moderate);"><strong>3 - 5 Moderate</strong><br/>SPF 30+ sunscreen and sunglasses midday.</div>
+      <div style="background:var(--surface-alt);padding:8px;border-radius:6px;border-left:4px solid #ea580c;"><strong>6 - 7 High</strong><br/>Seek shade 10 AM to 4 PM; protective clothing.</div>
+      <div style="background:var(--surface-alt);padding:8px;border-radius:6px;border-left:4px solid var(--severe);"><strong>8 - 11+ Very High / Extreme</strong><br/>Unprotected skin burns rapidly in minutes.</div>
+    </div>
+  </div>
+
+  <div class="filter-bar">
+    <input id="uv-search" type="search" placeholder="Filter 500 cities by name, state (FL, HI, AZ, CO), or UV tier..." />
+  </div>
+
+  <div class="table-wrap">
+    <table id="uv-table">
+      <thead>
+        <tr>
+          <th>Rank</th>
+          <th>City</th>
+          <th class="num">UV Peak</th>
+          <th>EPA Tier</th>
+          <th class="num">High Temp</th>
+          <th>Condition</th>
+          <th class="num">Latitude</th>
+          <th class="num">Daylight</th>
+        </tr>
+      </thead>
+      <tbody>
+        {ranked.map((c, idx) => (
+          <tr data-q={`${c.city} ${c.state} ${c.uvCategory}`.toLowerCase()}>
+            <td class="mono" style="color:var(--ink-muted);">{idx + 1}</td>
+            <td style="font-weight:700;"><a href={`/cities/${c.slug}/`}>{c.city}, {c.state}</a></td>
+            <td class="num">
+              <span class:list={['badge', c.uvMax < 3 ? 'badge-ok' : c.uvMax < 6 ? 'badge-moderate' : 'badge-severe']}>
+                {c.uvMax.toFixed(1)}
+              </span>
+            </td>
+            <td>{c.uvCategory}</td>
+            <td class="num">{c.highF.toFixed(0)}&deg;F</td>
+            <td>{c.condition}</td>
+            <td class="num mono">{c.lat.toFixed(2)}&deg;N</td>
+            <td class="num mono">{c.daylightHours.toFixed(2)} h</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <script is:inline>
+    const qEl = document.getElementById('uv-search');
+    const trs = Array.from(document.querySelectorAll('#uv-table tbody tr'));
+    qEl.addEventListener('input', () => {
+      const q = (qEl.value || '').trim().toLowerCase();
+      for (const r of trs) r.style.display = !q || (r.dataset.q || '').includes(q) ? '' : 'none';
+    });
+  </script>
+</BaseLayout>
