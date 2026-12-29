@@ -1,0 +1,166 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_URL } from '../../config';
+import resData from '../../data/reservoirs.json';
+
+const reservoirs = resData.reservoirs;
+const statesList = Array.from(new Set(reservoirs.map((r) => r.state))).sort();
+const mead = reservoirs.find((r) => r.slug === 'lake-mead');
+const powell = reservoirs.find((r) => r.slug === 'lake-powell');
+const shasta = reservoirs.find((r) => r.slug === 'lake-shasta');
+
+const fmtAf = (val: number | null) =>
+  val === null ? 'N/A' : val >= 1000000 ? `${(val / 1000000).toFixed(2)}M AF` : `${val.toLocaleString()} AF`;
+
+const datasetSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'Top 100 U.S. Reservoirs & Lake Levels (USGS / USBR / CDEC)',
+  description: 'Live daily water surface elevation, storage in acre-feet, percent of capacity, and year-over-year changes across the Top 100 U.S. reservoirs and major lakes.',
+  url: `${SITE_URL}/reservoirs/`,
+  dateModified: resData.fetchedAt,
+};
+---
+
+<BaseLayout
+  title="U.S. Major Reservoirs & Lake Levels: Top 100 Live Water Tracker"
+  description="Live daily water elevation, acre-feet storage, and percent of capacity for the Top 100 U.S. reservoirs including Lake Mead, Lake Powell, Lake Shasta, Lake Oroville, Great Salt Lake, and Lake Travis."
+  jsonLd={datasetSchema}
+>
+  <div class="page-header">
+    <p class="eyebrow">Live Federal Hydrologic &amp; Water Storage Terminal</p>
+    <h1>U.S. Major Reservoirs &amp; Lake Levels (Top {resData.totalReservoirs})</h1>
+    <p class="lead">
+      Daily water surface elevation, storage in acre-feet, percent of full-pool capacity, and 1-year historical comparisons sourced directly from USGS Water Services (NWIS), USBR, and California DWR CDEC. Updated {resData.fetchedAt.replace('T', ' ').replace('Z', ' UTC')}.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Monitored U.S. Reservoirs</div>
+      <div class="kpi-value">{resData.totalReservoirs}</div>
+      <div class="kpi-sub">Across {resData.statesCovered} U.S. states</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Tracked Water Storage</div>
+      <div class="kpi-value" style="color:var(--cyan);">{resData.trackedStorageMaf} MAF</div>
+      <div class="kpi-sub">Avg {resData.avgPercentCapacity}% of full capacity</div>
+    </div>
+    {mead ? (
+      <div class="kpi-card">
+        <div class="kpi-label">Lake Mead (Hoover Dam)</div>
+        <div class="kpi-value">{mead.elevationFt ? `${mead.elevationFt.toFixed(1)} ft` : fmtAf(mead.storageAf)}</div>
+        <div class="kpi-sub"><a href="/reservoirs/lake-mead/">{mead.percentCapacity ? `${mead.percentCapacity}% full` : 'View live gauge'} &rarr;</a></div>
+      </div>
+    ) : (
+      <div class="kpi-card">
+        <div class="kpi-label">Lake Shasta (CDEC)</div>
+        <div class="kpi-value">{shasta?.percentCapacity ?? 0}%</div>
+        <div class="kpi-sub"><a href="/reservoirs/lake-shasta/">View live gauge &rarr;</a></div>
+      </div>
+    )}
+    {powell ? (
+      <div class="kpi-card">
+        <div class="kpi-label">Lake Powell (Glen Canyon)</div>
+        <div class="kpi-value">{powell.elevationFt ? `${powell.elevationFt.toFixed(1)} ft` : fmtAf(powell.storageAf)}</div>
+        <div class="kpi-sub"><a href="/reservoirs/lake-powell/">{powell.percentCapacity ? `${powell.percentCapacity}% full` : 'View live gauge'} &rarr;</a></div>
+      </div>
+    ) : (
+      <div class="kpi-card">
+        <div class="kpi-label">Open JSON Feed</div>
+        <div class="kpi-value" style="font-size:1.1rem;color:var(--cyan);">/api/v1/</div>
+        <div class="kpi-sub"><a href="/api/v1/reservoirs.json">reservoirs.json &rarr;</a></div>
+      </div>
+    )}
+  </div>
+
+  <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px;">
+    <a href="/drought-monitor/" class="btn">U.S. Drought Monitor (D0-D4)</a>
+    <a href="/reservoirs/lake-mead/" class="btn">Lake Mead</a>
+    <a href="/reservoirs/lake-powell/" class="btn">Lake Powell</a>
+    <a href="/reservoirs/lake-shasta/" class="btn">Lake Shasta</a>
+    <a href="/reservoirs/lake-oroville/" class="btn">Lake Oroville</a>
+    <a href="/api/v1/reservoirs.json" class="section-link" style="align-self:center;margin-left:auto;">JSON API (/api/v1/reservoirs.json) &rarr;</a>
+  </div>
+
+  <div class="filter-bar">
+    <input id="res-search" type="search" placeholder="Search 100 U.S. reservoirs by lake name, river, dam, or state (CA, NV, UT, TX)..." />
+    <select id="res-state">
+      <option value="ALL">All States ({reservoirs.length})</option>
+      {statesList.map((st) => (
+        <option value={st}>{st}</option>
+      ))}
+    </select>
+  </div>
+
+  <div class="table-wrap">
+    <table id="res-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Reservoir / Lake</th>
+          <th>State</th>
+          <th class="num">Water Elevation</th>
+          <th class="num">Live Storage</th>
+          <th class="num">% Capacity</th>
+          <th class="num">YoY Change</th>
+          <th>Source</th>
+        </tr>
+      </thead>
+      <tbody>
+        {reservoirs.map((r) => (
+          <tr data-state={r.state} data-q={`${r.name} ${r.state} ${r.river} ${r.dam}`.toLowerCase()}>
+            <td class="mono" style="color:var(--ink-muted);">{r.rank}</td>
+            <td style="font-weight:700;">
+              <a href={`/reservoirs/${r.slug}/`}>{r.name}</a>
+              <div style="font-size:12px;color:var(--ink-muted);font-weight:400;">{r.river}</div>
+            </td>
+            <td class="mono">{r.state}</td>
+            <td class="num mono">{r.elevationFt !== null ? `${r.elevationFt.toFixed(1)} ft` : 'N/A'}</td>
+            <td class="num mono">{fmtAf(r.storageAf)}</td>
+            <td class="num">
+              {r.percentCapacity !== null ? (
+                <span class:list={['badge', r.percentCapacity >= 65 ? 'badge-ok' : r.percentCapacity >= 40 ? 'badge-moderate' : 'badge-severe']}>
+                  {r.percentCapacity.toFixed(1)}%
+                </span>
+              ) : (
+                <span style="color:var(--ink-muted);font-size:12.5px;">Level Only</span>
+              )}
+            </td>
+            <td class="num mono" style="font-size:12.5px;">
+              {r.yoyDeltaFt !== null ? (
+                <span style={r.yoyDeltaFt >= 0 ? 'color:var(--ok);' : 'color:var(--severe);'}>
+                  {r.yoyDeltaFt >= 0 ? '+' : ''}{r.yoyDeltaFt.toFixed(1)} ft
+                </span>
+              ) : r.yoyDeltaAf !== null ? (
+                <span style={r.yoyDeltaAf >= 0 ? 'color:var(--ok);' : 'color:var(--severe);'}>
+                  {r.yoyDeltaAf >= 0 ? '+' : ''}{Math.round(r.yoyDeltaAf / 1000)}k AF
+                </span>
+              ) : (
+                <span style="color:var(--ink-muted);">--</span>
+              )}
+            </td>
+            <td style="font-size:12.5px;color:var(--ink-secondary);">{r.sourceAgency}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <script is:inline>
+    const qInput = document.getElementById('res-search');
+    const stSelect = document.getElementById('res-state');
+    const rows = Array.from(document.querySelectorAll('#res-table tbody tr'));
+    function filterRes() {
+      const q = (qInput.value || '').trim().toLowerCase();
+      const st = stSelect.value;
+      for (const r of rows) {
+        const matchSt = st === 'ALL' || r.dataset.state === st;
+        const matchQ = !q || (r.dataset.q || '').includes(q);
+        r.style.display = matchSt && matchQ ? '' : 'none';
+      }
+    }
+    qInput.addEventListener('input', filterRes);
+    stSelect.addEventListener('change', filterRes);
+  </script>
+</BaseLayout>

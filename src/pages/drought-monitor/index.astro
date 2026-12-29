@@ -1,0 +1,187 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_URL } from '../../config';
+import droughtData from '../../data/drought_monitor.json';
+import { getStateByCode } from '../../lib/content';
+
+const conus = droughtData.conus;
+const states = droughtData.states;
+const counties = droughtData.topCounties;
+const worstState = states[0];
+
+const datasetSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'Weekly U.S. Drought Monitor (D0-D4) State & County Statistics',
+  description: 'Official weekly U.S. Drought Monitor area percentages across CONUS, all 50 states plus DC, and the Top 150 most drought-affected U.S. counties.',
+  url: `${SITE_URL}/drought-monitor/`,
+  creator: { '@type': 'Organization', name: 'National Drought Mitigation Center / USDA / NOAA' },
+  dateModified: droughtData.fetchedAt,
+};
+---
+
+<BaseLayout
+  title="Live U.S. Drought Monitor (D0-D4) State & County Tracker"
+  description="Official weekly U.S. Drought Monitor statistics for the contiguous U.S., all 50 states plus DC, and the Top 150 drought-impacted counties (D0 Abnormally Dry through D4 Exceptional Drought)."
+  jsonLd={datasetSchema}
+>
+  <div class="page-header">
+    <p class="eyebrow">Live NDMC / USDA / NOAA U.S. Drought Monitor Feed</p>
+    <h1>U.S. Drought Monitor: State &amp; County Tracker</h1>
+    <p class="lead">
+      Weekly D0 through D4 drought area percentages across the contiguous United States, all {droughtData.statesCount} states and D.C., and the {droughtData.topCountiesCount} most severely affected U.S. counties. Official USDM release: <strong>{droughtData.mapDate}</strong>.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">CONUS D0+ (Abnormally Dry)</div>
+      <div class="kpi-value" style="color:var(--moderate);">{conus.d0.toFixed(1)}%</div>
+      <div class="kpi-sub">{conus.none.toFixed(1)}% of CONUS drought-free</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">CONUS D1+ (Moderate Drought)</div>
+      <div class="kpi-value" style="color:#ea580c;">{conus.d1.toFixed(1)}%</div>
+      <div class="kpi-sub">D2+ Severe Drought: {conus.d2.toFixed(1)}%</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">CONUS D3+ / D4 Extreme</div>
+      <div class="kpi-value" style="color:var(--severe);">{conus.d3.toFixed(1)}% / {conus.d4.toFixed(1)}%</div>
+      <div class="kpi-sub">Extreme (D3+) &amp; Exceptional (D4)</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Most Impacted State</div>
+      <div class="kpi-value" style="font-size:1.3rem;">{worstState?.name ?? 'N/A'}</div>
+      <div class="kpi-sub">D3+: {worstState?.d3 ?? 0}% &middot; D4: {worstState?.d4 ?? 0}%</div>
+    </div>
+  </div>
+
+  <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px;">
+    <a href="/reservoirs/" class="btn">Top 100 U.S. Reservoirs</a>
+    <a href="/reservoirs/lake-mead/" class="btn">Lake Mead Level</a>
+    <a href="/reservoirs/lake-powell/" class="btn">Lake Powell Level</a>
+    <a href="/api/v1/drought-monitor.json" class="section-link" style="align-self:center;margin-left:auto;">JSON API (/api/v1/drought-monitor.json) &rarr;</a>
+  </div>
+
+  {droughtData.conusTrend.length > 0 && (
+    <div class="card" style="margin-bottom:28px;">
+      <h2 style="font-size:1.2rem;margin-top:0;margin-bottom:12px;">Contiguous U.S. (CONUS) Weekly Drought Trend</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>USDM Map Date</th>
+              <th class="num">D0+ Abnormally Dry</th>
+              <th class="num">D1+ Moderate</th>
+              <th class="num">D2+ Severe</th>
+              <th class="num">D3+ Extreme</th>
+              <th class="num">D4 Exceptional</th>
+            </tr>
+          </thead>
+          <tbody>
+            {droughtData.conusTrend.map((w) => (
+              <tr>
+                <td class="mono" style="font-weight:700;">{w.mapDate}</td>
+                <td class="num mono">{w.d0.toFixed(2)}%</td>
+                <td class="num mono">{w.d1.toFixed(2)}%</td>
+                <td class="num mono">{w.d2.toFixed(2)}%</td>
+                <td class="num mono" style="color:var(--severe);font-weight:700;">{w.d3.toFixed(2)}%</td>
+                <td class="num mono" style="color:var(--severe);font-weight:700;">{w.d4.toFixed(2)}%</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  )}
+
+  <div class="section-head">
+    <h2>State-by-State Drought Severity (All {droughtData.statesCount} States &amp; D.C.)</h2>
+  </div>
+  <div class="filter-bar">
+    <input id="usdm-state-search" type="search" placeholder="Filter states by name or code (TX, CA, NM, AZ, CO)..." />
+  </div>
+  <div class="table-wrap" style="margin-bottom:32px;">
+    <table id="usdm-state-table">
+      <thead>
+        <tr>
+          <th>State</th>
+          <th class="num">None</th>
+          <th class="num">D0+ Dry</th>
+          <th class="num">D1+ Mod</th>
+          <th class="num">D2+ Sev</th>
+          <th class="num">D3+ Ext</th>
+          <th class="num">D4 Exc</th>
+        </tr>
+      </thead>
+      <tbody>
+        {states.map((s) => {
+          const hub = getStateByCode(s.code);
+          return (
+            <tr data-q={`${s.name} ${s.code}`.toLowerCase()}>
+              <td style="font-weight:700;">
+                {hub ? <a href={`/states/${hub.slug}/`}>{s.name} ({s.code})</a> : `${s.name} (${s.code})`}
+              </td>
+              <td class="num mono">{s.none.toFixed(1)}%</td>
+              <td class="num mono">{s.d0.toFixed(1)}%</td>
+              <td class="num mono">{s.d1.toFixed(1)}%</td>
+              <td class="num mono">{s.d2.toFixed(1)}%</td>
+              <td class="num mono" style={s.d3 > 0 ? 'color:var(--severe);font-weight:700;' : ''}>{s.d3.toFixed(1)}%</td>
+              <td class="num mono" style={s.d4 > 0 ? 'color:var(--severe);font-weight:700;' : ''}>{s.d4.toFixed(1)}%</td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-head">
+    <h2>Top {counties.length} Most Drought-Impacted U.S. Counties</h2>
+  </div>
+  <div class="filter-bar">
+    <input id="usdm-county-search" type="search" placeholder="Search counties by name or state abbreviation..." />
+  </div>
+  <div class="table-wrap">
+    <table id="usdm-county-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>County</th>
+          <th>State</th>
+          <th class="num">D1+ Mod</th>
+          <th class="num">D2+ Sev</th>
+          <th class="num">D3+ Ext</th>
+          <th class="num">D4 Exc</th>
+        </tr>
+      </thead>
+      <tbody>
+        {counties.map((c, idx) => (
+          <tr data-q={`${c.county} ${c.state}`.toLowerCase()}>
+            <td class="mono" style="color:var(--ink-muted);">{idx + 1}</td>
+            <td style="font-weight:700;">{c.county}</td>
+            <td class="mono">{c.state}</td>
+            <td class="num mono">{c.d1.toFixed(1)}%</td>
+            <td class="num mono">{c.d2.toFixed(1)}%</td>
+            <td class="num mono" style={c.d3 > 0 ? 'color:var(--severe);font-weight:700;' : ''}>{c.d3.toFixed(1)}%</td>
+            <td class="num mono" style={c.d4 > 0 ? 'color:var(--severe);font-weight:700;' : ''}>{c.d4.toFixed(1)}%</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <script is:inline>
+    const stIn = document.getElementById('usdm-state-search');
+    const stRows = Array.from(document.querySelectorAll('#usdm-state-table tbody tr'));
+    stIn.addEventListener('input', () => {
+      const q = (stIn.value || '').trim().toLowerCase();
+      for (const r of stRows) r.style.display = !q || (r.dataset.q || '').includes(q) ? '' : 'none';
+    });
+    const ctIn = document.getElementById('usdm-county-search');
+    const ctRows = Array.from(document.querySelectorAll('#usdm-county-table tbody tr'));
+    ctIn.addEventListener('input', () => {
+      const q = (ctIn.value || '').trim().toLowerCase();
+      for (const r of ctRows) r.style.display = !q || (r.dataset.q || '').includes(q) ? '' : 'none';
+    });
+  </script>
+</BaseLayout>

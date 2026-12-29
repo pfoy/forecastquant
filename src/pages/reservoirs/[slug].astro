@@ -1,0 +1,266 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_URL } from '../../config';
+import resData from '../../data/reservoirs.json';
+import droughtData from '../../data/drought_monitor.json';
+import alertsData from '../../data/alerts.json';
+import { getStateByCode } from '../../lib/content';
+
+export function getStaticPaths() {
+  return resData.reservoirs.map((res) => ({
+    params: { slug: res.slug },
+    props: { res },
+  }));
+}
+
+const { res } = Astro.props;
+const stateHub = getStateByCode(res.state);
+const stateName = stateHub?.name ?? res.state;
+const stateDrought = droughtData.states.find((s) => s.code === res.state);
+const stateAlerts = alertsData.alerts.filter((a) => a.states.includes(res.state)).slice(0, 8);
+const siblingReservoirs = resData.reservoirs
+  .filter((r) => r.state === res.state && r.slug !== res.slug)
+  .slice(0, 6);
+
+const fmtAf = (val: number | null) =>
+  val === null ? 'Not Reported' : `${val.toLocaleString()} acre-feet`;
+
+const poolDeltaFt =
+  res.elevationFt !== null && res.fullPoolFt !== null
+    ? +(res.elevationFt - res.fullPoolFt).toFixed(2)
+    : null;
+
+const capBadge =
+  res.percentCapacity === null
+    ? 'badge-cyan'
+    : res.percentCapacity >= 65
+      ? 'badge-ok'
+      : res.percentCapacity >= 40
+        ? 'badge-moderate'
+        : 'badge-severe';
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: `${res.name} Water Level, Storage Capacity & Hydrologic Status (${res.state})`,
+    description: `Live water elevation (${res.elevationFt !== null ? `${res.elevationFt} ft` : 'gauge monitored'}), storage (${fmtAf(res.storageAf)}), and basin drought conditions for ${res.name} in ${stateName}.`,
+    url: `${SITE_URL}/reservoirs/${res.slug}/`,
+    dateModified: resData.fetchedAt,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+      { '@type': 'ListItem', position: 2, name: 'U.S. Reservoirs', item: `${SITE_URL}/reservoirs/` },
+      { '@type': 'ListItem', position: 3, name: res.name, item: `${SITE_URL}/reservoirs/${res.slug}/` },
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title={`${res.name} Water Level, Elevation & Storage Capacity (${res.state})`}
+  description={`Live ${res.sourceAgency} water level for ${res.name} (${stateName}): elevation ${res.elevationFt !== null ? `${res.elevationFt} ft` : 'monitored'}, storage ${fmtAf(res.storageAf)}${res.percentCapacity !== null ? ` (${res.percentCapacity}% of capacity)` : ''}, plus state U.S. Drought Monitor status.`}
+  jsonLd={schemas}
+>
+  <div class="page-header">
+    <p class="eyebrow">
+      <a href="/reservoirs/">U.S. Reservoirs</a> /
+      {stateHub ? <a href={`/states/${stateHub.slug}/`}>{stateName}</a> : stateName} /
+      Station {res.stationId}
+    </p>
+    <h1>{res.name} Water Level &amp; Storage Tracker</h1>
+    <p class="lead">
+      Live hydrologic gauge telemetry for <strong>{res.name}</strong> ({res.river}, {res.dam}) sourced from <strong>{res.sourceAgency}</strong>. Latest observation date: <strong>{res.observedDate}</strong>.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Water Surface Elevation</div>
+      <div class="kpi-value" style="color:var(--cyan);">
+        {res.elevationFt !== null ? `${res.elevationFt.toFixed(2)} ft` : 'Storage Gauge'}
+      </div>
+      <div class="kpi-sub">
+        {poolDeltaFt !== null
+          ? `${poolDeltaFt >= 0 ? '+' : ''}${poolDeltaFt} ft vs. ${res.fullPoolFt} ft full pool`
+          : `Observed ${res.observedDate}`}
+      </div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Current Water Storage</div>
+      <div class="kpi-value" style="font-size:1.35rem;">
+        {res.storageAf !== null ? `${res.storageAf.toLocaleString()} AF` : 'Elevation Only'}
+      </div>
+      <div class="kpi-sub">
+        {res.capacityAf !== null ? `Max capacity: ${res.capacityAf.toLocaleString()} AF` : res.sourceAgency}
+      </div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Percent of Capacity</div>
+      <div class="kpi-value">
+        {res.percentCapacity !== null ? (
+          <span class:list={['badge', capBadge]} style="font-size:1.15rem;padding:4px 10px;">
+            {res.percentCapacity.toFixed(1)}%
+          </span>
+        ) : (
+          <span style="font-size:1.1rem;color:var(--ink-muted);">N/A</span>
+        )}
+      </div>
+      <div class="kpi-sub">
+        {res.percentCapacity !== null
+          ? res.percentCapacity >= 65
+            ? 'Healthy Storage Band'
+            : res.percentCapacity >= 40
+              ? 'Below Full Pool Watch'
+              : 'Low Storage / Shortage Watch'
+          : 'Elevation-tracked gauge'}
+      </div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">1-Year Historical Change</div>
+      <div class="kpi-value" style="font-size:1.25rem;">
+        {res.yoyDeltaFt !== null
+          ? `${res.yoyDeltaFt >= 0 ? '+' : ''}${res.yoyDeltaFt.toFixed(2)} ft`
+          : res.yoyDeltaAf !== null
+            ? `${res.yoyDeltaAf >= 0 ? '+' : ''}${res.yoyDeltaAf.toLocaleString()} AF`
+            : 'Live Baseline'}
+      </div>
+      <div class="kpi-sub">
+        {res.yoyDeltaAf !== null
+          ? `${res.yoyDeltaAf >= 0 ? '+' : ''}${res.yoyDeltaAf.toLocaleString()} AF YoY`
+          : 'Compared vs. same week prior year'}
+      </div>
+    </div>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card">
+      <h2 style="font-size:1.2rem;margin-top:0;margin-bottom:12px;">Reservoir &amp; Gauge Specifications</h2>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:13.5px;">
+        <div style="background:var(--surface-alt);padding:10px;border-radius:6px;">
+          <div style="font-size:11px;color:var(--ink-muted);text-transform:uppercase;">River / Basin</div>
+          <div style="font-weight:700;">{res.river}</div>
+        </div>
+        <div style="background:var(--surface-alt);padding:10px;border-radius:6px;">
+          <div style="font-size:11px;color:var(--ink-muted);text-transform:uppercase;">Primary Impoundment</div>
+          <div style="font-weight:700;">{res.dam}</div>
+        </div>
+        <div style="background:var(--surface-alt);padding:10px;border-radius:6px;">
+          <div style="font-size:11px;color:var(--ink-muted);text-transform:uppercase;">Agency / Station ID</div>
+          <div class="mono" style="font-weight:700;">{res.stationId}</div>
+        </div>
+        <div style="background:var(--surface-alt);padding:10px;border-radius:6px;">
+          <div style="font-size:11px;color:var(--ink-muted);text-transform:uppercase;">Coordinates</div>
+          <div class="mono" style="font-weight:700;">{res.lat.toFixed(3)}&deg;N, {Math.abs(res.lon).toFixed(3)}&deg;W</div>
+        </div>
+      </div>
+      <p style="font-size:13px;color:var(--ink-muted);margin:12px 0 0;">
+        Primary feed: {res.sourceAgency}. Access machine-readable daily reservoir data at <a href="/api/v1/reservoirs.json">/api/v1/reservoirs.json</a>.
+      </p>
+    </div>
+
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+        <h2 style="font-size:1.2rem;margin:0;">{stateName} Weekly Drought Context</h2>
+        <a href="/drought-monitor/" class="section-link">Full USDM Map &rarr;</a>
+      </div>
+      {stateDrought ? (
+        <>
+          <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-bottom:12px;text-align:center;">
+            <div style="background:var(--surface-alt);padding:8px 4px;border-radius:6px;">
+              <div style="font-size:10.5px;color:var(--ink-muted);">D0+ Dry</div>
+              <div class="mono" style="font-weight:700;">{stateDrought.d0}%</div>
+            </div>
+            <div style="background:var(--surface-alt);padding:8px 4px;border-radius:6px;">
+              <div style="font-size:10.5px;color:var(--ink-muted);">D1+ Mod</div>
+              <div class="mono" style="font-weight:700;">{stateDrought.d1}%</div>
+            </div>
+            <div style="background:var(--surface-alt);padding:8px 4px;border-radius:6px;">
+              <div style="font-size:10.5px;color:var(--ink-muted);">D2+ Sev</div>
+              <div class="mono" style="font-weight:700;">{stateDrought.d2}%</div>
+            </div>
+            <div style="background:var(--surface-alt);padding:8px 4px;border-radius:6px;">
+              <div style="font-size:10.5px;color:var(--ink-muted);">D3+ Ext</div>
+              <div class="mono" style="font-weight:700;color:var(--severe);">{stateDrought.d3}%</div>
+            </div>
+            <div style="background:var(--surface-alt);padding:8px 4px;border-radius:6px;">
+              <div style="font-size:10.5px;color:var(--ink-muted);">D4 Exc</div>
+              <div class="mono" style="font-weight:700;color:var(--severe);">{stateDrought.d4}%</div>
+            </div>
+          </div>
+          <p style="font-size:13px;color:var(--ink-secondary);margin:0;">
+            U.S. Drought Monitor release {stateDrought.mapDate}: <strong>{stateDrought.none}%</strong> of {stateName} is currently drought-free, while <strong>{stateDrought.d1}%</strong> is in Moderate Drought (D1) or worse.
+          </p>
+        </>
+      ) : (
+        <p style="font-size:13.5px;color:var(--ink-secondary);margin:0;">
+          Explore national and state-by-state D0-D4 drought coverage on our <a href="/drought-monitor/">U.S. Drought Monitor Dashboard</a>.
+        </p>
+      )}
+    </div>
+  </div>
+
+  {stateAlerts.length > 0 && (
+    <div style="margin-bottom:28px;">
+      <div class="section-head">
+        <h2>Active NOAA NWS Weather &amp; Flood Alerts in {stateName}</h2>
+        <a href={stateHub ? `/states/${stateHub.slug}/` : '/alerts/'} class="section-link">All {stateName} Alerts &rarr;</a>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Severity</th>
+              <th>Hazard</th>
+              <th>Affected Area</th>
+              <th>Issuing Office</th>
+            </tr>
+          </thead>
+          <tbody>
+            {stateAlerts.map((a) => (
+              <tr>
+                <td>
+                  <span class:list={['badge', a.severity === 'Severe' || a.severity === 'Extreme' ? 'badge-severe' : 'badge-moderate']}>
+                    {a.severity}
+                  </span>
+                </td>
+                <td style="font-weight:700;">{a.event}</td>
+                <td style="font-size:13px;">{a.area}</td>
+                <td style="font-size:13px;color:var(--ink-secondary);">{a.sender}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  )}
+
+  {siblingReservoirs.length > 0 && (
+    <div>
+      <div class="section-head">
+        <h2>Other Monitored Reservoirs in {stateName}</h2>
+        <a href="/reservoirs/" class="section-link">All 100 U.S. Reservoirs &rarr;</a>
+      </div>
+      <div class="grid-3">
+        {siblingReservoirs.map((r) => (
+          <a href={`/reservoirs/${r.slug}/`} class="card" style="color:var(--ink);text-decoration:none;display:block;">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+              <strong>{r.name}</strong>
+              {r.percentCapacity !== null ? (
+                <span class="badge badge-cyan">{r.percentCapacity.toFixed(1)}%</span>
+              ) : (
+                <span class="badge badge-accent">{r.elevationFt ? `${r.elevationFt.toFixed(0)} ft` : r.state}</span>
+              )}
+            </div>
+            <p style="margin:0;font-size:13px;color:var(--ink-muted);">
+              {r.river} &middot; {r.storageAf ? `${r.storageAf.toLocaleString()} AF` : `Elev ${r.elevationFt ?? 'N/A'} ft`}
+            </p>
+          </a>
+        ))}
+      </div>
+    </div>
+  )}
+</BaseLayout>

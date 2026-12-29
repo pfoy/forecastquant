@@ -2,6 +2,7 @@ import type { APIRoute } from 'astro';
 import { CALCULATORS } from '../config';
 import { getAllNews, getAllGuides, getAllStates } from '../lib/content';
 import citiesData from '../data/us_cities.json';
+import resData from '../data/reservoirs.json';
 
 export const GET: APIRoute = () => {
   const items = [
@@ -14,6 +15,14 @@ export const GET: APIRoute = () => {
     { type: 'Tracker', title: 'Live US Daily UV Index Rankings', url: '/uv-index/', excerpt: 'Top 500 US cities ranked by daily UV index peak and EPA solar protection tier.' },
     { type: 'Tracker', title: 'US Pollen & Allergy Index Rankings', url: '/pollen/', excerpt: 'Top 500 US cities ranked by grass, birch/tree, and ragweed pollen indices.' },
     { type: 'Tracker', title: 'US Sunrise, Sunset & Daylight Duration Table', url: '/sunrise-sunset/', excerpt: 'Top 500 US cities ranked by daily sunrise, sunset, and exact daylight hours.' },
+    { type: 'Tracker', title: 'Top 100 U.S. Reservoirs & Lake Levels (USGS / CDEC)', url: '/reservoirs/', excerpt: 'Live daily water elevation, acre-feet storage, and percent of capacity for Lake Mead, Lake Powell, Lake Shasta, Lake Oroville, and 100 major U.S. reservoirs.' },
+    { type: 'Tracker', title: 'Live U.S. Drought Monitor (D0-D4) State & County Tracker', url: '/drought-monitor/', excerpt: 'Official weekly U.S. Drought Monitor area percentages across CONUS, all 50 states plus DC, and the Top 150 drought-impacted counties.' },
+    ...resData.reservoirs.map((r) => ({
+      type: 'Reservoir',
+      title: `${r.name} (${r.state}) Water Level & Storage Capacity`,
+      url: `/reservoirs/${r.slug}/`,
+      excerpt: `${r.river} (${r.sourceAgency}): elevation ${r.elevationFt ?? 'N/A'} ft, storage ${r.storageAf ? r.storageAf.toLocaleString() + ' AF' : 'level monitored'}.`,
+    })),
     ...getAllStates().map((s) => ({
       type: 'State Hub',
       title: `${s.name} (${s.code}) Weather Alerts, Climate Normals & Aurora Kp`,
