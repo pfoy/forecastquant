@@ -1,0 +1,206 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_URL } from '../../config';
+import hurData from '../../data/hurricanes.json';
+import { SAFFIR_SIMPSON_SCALE } from '../../data/facts';
+
+const datasetSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'NOAA National Hurricane Center Active Tropical Cyclones & Seasonal Data',
+  description: 'Live NOAA NHC active Atlantic and Eastern Pacific tropical storms and hurricanes, official 2026 and 2027 storm name lists, Saffir-Simpson wind scale, and historical seasonal benchmarks.',
+  url: `${SITE_URL}/hurricanes/`,
+  creator: { '@type': 'Organization', name: 'NOAA National Hurricane Center' },
+  dateModified: hurData.fetchedAt,
+};
+---
+
+<BaseLayout
+  title="Live Hurricane Tracker (NOAA NHC), 2026-2027 Names & Season Stats"
+  description="Live NOAA National Hurricane Center active storms, track/intensity summary, official 2026 and 2027 Atlantic and Eastern Pacific hurricane name lists, Saffir-Simpson wind scale, and historical ACE statistics."
+  jsonLd={datasetSchema}
+>
+  <div class="page-header">
+    <p class="eyebrow">Live NOAA National Hurricane Center (NHC) Feed</p>
+    <h1>Live Hurricane &amp; Tropical Cyclone Tracker</h1>
+    <p class="lead">
+      Real-time Atlantic and Eastern Pacific tropical cyclone monitoring from NOAA NHC (<code>CurrentStorms.json</code>), paired with official 2026 and 2027 WMO storm name lists, Saffir-Simpson wind categories, and historical seasonal benchmarks. Updated {hurData.fetchedAt.replace('T', ' ').replace('Z', ' UTC')}.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Active NHC Storms</div>
+      <div class="kpi-value" style={hurData.activeCount > 0 ? 'color:var(--severe);' : 'color:var(--ok);'}>
+        {hurData.activeCount}
+      </div>
+      <div class="kpi-sub">Atlantic &amp; East Pacific basins</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Atlantic Season Window</div>
+      <div class="kpi-value" style="font-size:1.15rem;">Jun 1 - Nov 30</div>
+      <div class="kpi-sub">Climatological peak: Sept 10</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">NOAA 30-Yr Atlantic Avg</div>
+      <div class="kpi-value" style="font-size:1.2rem;">14 / 7 / 3</div>
+      <div class="kpi-sub">Named / Hurricanes / Major (Cat 3+)</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Open JSON Feed</div>
+      <div class="kpi-value" style="font-size:1.1rem;color:var(--cyan);">/api/v1/</div>
+      <div class="kpi-sub"><a href="/api/v1/hurricanes.json">hurricanes.json &rarr;</a></div>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Active Atlantic &amp; Eastern Pacific Tropical Cyclones</h2>
+    <a href="/calculators/hurricane-wind-pressure/" class="section-link">Storm Wind &amp; Surge Calculator &rarr;</a>
+  </div>
+
+  {hurData.activeStorms.length > 0 ? (
+    <div class="table-wrap" style="margin-bottom:28px;">
+      <table>
+        <thead>
+          <tr>
+            <th>Storm</th>
+            <th>Class</th>
+            <th class="num">Max Winds</th>
+            <th class="num">Pressure</th>
+            <th>Position / Motion</th>
+            <th>NHC Advisory</th>
+          </tr>
+        </thead>
+        <tbody>
+          {hurData.activeStorms.map((s) => (
+            <tr>
+              <td style="font-weight:700;">{s.name}</td>
+              <td><span class="badge badge-severe">{s.classification}</span></td>
+              <td class="num mono">{s.intensityKt} kt</td>
+              <td class="num mono">{s.pressureMb} mb</td>
+              <td class="mono" style="font-size:13px;">{s.lat}&deg;, {s.lon}&deg; ({s.movementDir} @ {s.movementSpeedKt} kt)</td>
+              <td>
+                {s.publicAdvisoryUrl ? (
+                  <a href={s.publicAdvisoryUrl} target="_blank" rel="noopener noreferrer">Official Advisory &rarr;</a>
+                ) : (
+                  'Active'
+                )}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  ) : (
+    <div class="card" style="margin-bottom:28px;border-left:4px solid var(--ok);">
+      <h3 style="margin-top:0;margin-bottom:6px;">No Active Tropical Cyclones in the Atlantic or Eastern Pacific</h3>
+      <p style="margin:0;font-size:14px;color:var(--ink-secondary);">
+        NOAA's National Hurricane Center currently reports zero active tropical depressions, tropical storms, or hurricanes. Monitor active U.S. coastal wind and marine warnings on our <a href="/alerts/">Live NWS Alerts Board</a> or coastal state hubs (<a href="/states/florida/">Florida</a>, <a href="/states/texas/">Texas</a>, <a href="/states/louisiana/">Louisiana</a>, <a href="/states/north-carolina/">North Carolina</a>).
+      </p>
+    </div>
+  )}
+
+  <div class="section-head">
+    <h2>Official 2026 &amp; 2027 WMO / NOAA Storm Name Lists</h2>
+  </div>
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card">
+      <h3 style="margin-top:0;margin-bottom:10px;">Atlantic Basin Names (2026 &amp; 2027)</h3>
+      <div style="margin-bottom:12px;">
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;color:var(--ink-muted);margin-bottom:6px;">2026 Atlantic List (21 Names)</div>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;">
+          {hurData.stormNames.atlantic2026.map((n) => (
+            <span class="badge badge-accent">{n}</span>
+          ))}
+        </div>
+      </div>
+      <div>
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;color:var(--ink-muted);margin-bottom:6px;">2027 Atlantic List (21 Names)</div>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;">
+          {hurData.stormNames.atlantic2027.map((n) => (
+            <span class="badge badge-cyan">{n}</span>
+          ))}
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 style="margin-top:0;margin-bottom:10px;">Eastern Pacific Basin Names (2026 &amp; 2027)</h3>
+      <div style="margin-bottom:12px;">
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;color:var(--ink-muted);margin-bottom:6px;">2026 Eastern Pacific List (24 Names)</div>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;">
+          {hurData.stormNames.epac2026.map((n) => (
+            <span class="badge badge-accent">{n}</span>
+          ))}
+        </div>
+      </div>
+      <div>
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;color:var(--ink-muted);margin-bottom:6px;">2027 Eastern Pacific List (24 Names)</div>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;">
+          {hurData.stormNames.epac2027.map((n) => (
+            <span class="badge badge-cyan">{n}</span>
+          ))}
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Historical Atlantic Hurricane Season Benchmarks (NOAA NHC)</h2>
+  </div>
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Season</th>
+          <th class="num">Named Storms</th>
+          <th class="num">Hurricanes</th>
+          <th class="num">Major (Cat 3+)</th>
+          <th class="num">ACE Index</th>
+          <th>Season Summary</th>
+        </tr>
+      </thead>
+      <tbody>
+        {hurData.historicalSeasons.map((s) => (
+          <tr>
+            <td style="font-weight:700;white-space:nowrap;">{s.year}</td>
+            <td class="num mono">{s.named}</td>
+            <td class="num mono">{s.hurricanes}</td>
+            <td class="num mono" style="font-weight:700;">{s.major}</td>
+            <td class="num mono">{s.ace}</td>
+            <td style="font-size:13.5px;color:var(--ink-secondary);">{s.notes}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-head">
+    <h2>Official NOAA NHC Saffir-Simpson Hurricane Wind Scale</h2>
+    <a href="/guides/saffir-simpson-hurricane-scale-and-squared-wind-pressure/" class="section-link">Squared Wind Physics Guide &rarr;</a>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Category</th>
+          <th class="num">1-Min Sustained (mph)</th>
+          <th class="num">Knots</th>
+          <th class="num">km/h</th>
+          <th>Damage Profile</th>
+        </tr>
+      </thead>
+      <tbody>
+        {SAFFIR_SIMPSON_SCALE.map((row) => (
+          <tr>
+            <td style="font-weight:700;white-space:nowrap;">{row.category}</td>
+            <td class="num mono">{row.mph}</td>
+            <td class="num mono">{row.knots}</td>
+            <td class="num mono">{row.kph}</td>
+            <td style="font-size:13.5px;">{row.damage}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</BaseLayout>

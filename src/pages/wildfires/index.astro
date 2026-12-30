@@ -1,0 +1,146 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_URL } from '../../config';
+import wfData from '../../data/wildfires.json';
+import { getStateByCode } from '../../lib/content';
+
+const incidents = wfData.incidents;
+const statesList = Array.from(new Set(incidents.map((i) => i.state).filter((s) => s && s !== 'NA'))).sort();
+
+const datasetSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'NIFC Active U.S. Wildfire Incidents & Acres Burned Feed',
+  description: 'Live active U.S. wildfire incidents, acres burned, percent containment, cause, and state breakdown from the National Interagency Fire Center (NIFC WFIGS).',
+  url: `${SITE_URL}/wildfires/`,
+  creator: { '@type': 'Organization', name: 'National Interagency Fire Center (NIFC)' },
+  dateModified: wfData.fetchedAt,
+};
+---
+
+<BaseLayout
+  title="Live U.S. Active Wildfires Tracker (NIFC): Acres Burned & Containment"
+  description="Real-time National Interagency Fire Center (NIFC) active U.S. wildfire tracker with acres burned, percent containment, state breakdown, and linked smoke/AQI alerts."
+  jsonLd={datasetSchema}
+>
+  <div class="page-header">
+    <p class="eyebrow">Live National Interagency Fire Center (NIFC WFIGS) Feed</p>
+    <h1>Live U.S. Active Wildfires &amp; Smoke Risk Tracker</h1>
+    <p class="lead">
+      Monitoring <strong>{wfData.activeCount}</strong> active wildfire incidents totaling <strong>{wfData.totalAcres.toLocaleString()} acres</strong> across <strong>{wfData.statesAffected}</strong> U.S. states directly from the NIFC WFIGS federal ArcGIS feed. Updated {wfData.fetchedAt.replace('T', ' ').replace('Z', ' UTC')}.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Active NIFC Wildfires</div>
+      <div class="kpi-value" style="color:var(--severe);">{wfData.activeCount}</div>
+      <div class="kpi-sub">{wfData.largeIncidentCount} large incidents (&ge; 100 acres)</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Total Active Acres Burned</div>
+      <div class="kpi-value">{Math.round(wfData.totalAcres).toLocaleString()}</div>
+      <div class="kpi-sub">Across {wfData.statesAffected} affected states</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Smoke &amp; PM2.5 Monitor</div>
+      <div class="kpi-value" style="font-size:1.15rem;color:var(--moderate);">US AQI Board</div>
+      <div class="kpi-sub"><a href="/air-quality/">Check live PM2.5 smoke hotspots &rarr;</a></div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Open JSON Feed</div>
+      <div class="kpi-value" style="font-size:1.1rem;color:var(--cyan);">/api/v1/</div>
+      <div class="kpi-sub"><a href="/api/v1/wildfires.json">wildfires.json &rarr;</a></div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:24px;">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px;">
+      <h2 style="font-size:1.2rem;margin:0;">Active Wildfires by State (Click State for NWS Red Flag Alerts)</h2>
+      <a href="/drought-monitor/" class="section-link">Check U.S. Drought Monitor &rarr;</a>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;">
+      {wfData.stateBreakdown.map((st) => {
+        const hub = getStateByCode(st.state);
+        return hub ? (
+          <a href={`/states/${hub.slug}/`} class="badge badge-severe" style="text-decoration:none;">
+            {hub.name} ({st.state}): {st.incidents} fires ({Math.round(st.acres).toLocaleString()} ac)
+          </a>
+        ) : (
+          <span class="badge badge-moderate">
+            {st.state}: {st.incidents} fires ({Math.round(st.acres).toLocaleString()} ac)
+          </span>
+        );
+      })}
+    </div>
+  </div>
+
+  <div class="filter-bar">
+    <input id="wf-search" type="search" placeholder="Search active wildfires by incident name, county, state (CA, TX, OK, AZ), or cause..." />
+    <select id="wf-state">
+      <option value="ALL">All States ({incidents.length} incidents)</option>
+      {statesList.map((st) => (
+        <option value={st}>{st}</option>
+      ))}
+    </select>
+  </div>
+
+  <div class="table-wrap">
+    <table id="wf-table">
+      <thead>
+        <tr>
+          <th>Incident Name</th>
+          <th>State</th>
+          <th>County</th>
+          <th class="num">Acres</th>
+          <th class="num">Containment</th>
+          <th>Cause</th>
+          <th>Discovered</th>
+        </tr>
+      </thead>
+      <tbody>
+        {incidents.map((f) => {
+          const hub = getStateByCode(f.state);
+          return (
+            <tr data-state={f.state} data-q={`${f.name} ${f.county} ${f.state} ${f.cause}`.toLowerCase()}>
+              <td style="font-weight:700;">{f.name}</td>
+              <td class="mono">
+                {hub ? <a href={`/states/${hub.slug}/`}>{f.state}</a> : f.state}
+              </td>
+              <td>{f.county}</td>
+              <td class="num mono" style="font-weight:700;">{f.acres.toLocaleString()}</td>
+              <td class="num">
+                {f.percentContained !== null ? (
+                  <span class:list={['badge', f.percentContained >= 80 ? 'badge-ok' : f.percentContained >= 30 ? 'badge-moderate' : 'badge-severe']}>
+                    {f.percentContained}%
+                  </span>
+                ) : (
+                  <span style="color:var(--ink-muted);font-size:12.5px;">Unreported</span>
+                )}
+              </td>
+              <td style="font-size:13px;color:var(--ink-secondary);">{f.cause}</td>
+              <td class="mono" style="font-size:12.5px;">{f.discoveryDate || '--'}</td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  </div>
+
+  <script is:inline>
+    const qIn = document.getElementById('wf-search');
+    const stSel = document.getElementById('wf-state');
+    const rows = Array.from(document.querySelectorAll('#wf-table tbody tr'));
+    function filterWf() {
+      const q = (qIn.value || '').trim().toLowerCase();
+      const st = stSel.value;
+      for (const r of rows) {
+        const okSt = st === 'ALL' || r.dataset.state === st;
+        const okQ = !q || (r.dataset.q || '').includes(q);
+        r.style.display = okSt && okQ ? '' : 'none';
+      }
+    }
+    qIn.addEventListener('input', filterWf);
+    stSel.addEventListener('change', filterWf);
+  </script>
+</BaseLayout>

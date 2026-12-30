@@ -1,0 +1,175 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_URL } from '../../config';
+import tornData from '../../data/tornadoes.json';
+import { getStateByCode } from '../../lib/content';
+
+const reports = tornData.reports;
+
+const typeLabel = (t: string) => (t === 'torn' ? 'Tornado' : t === 'hail' ? 'Hail' : 'Damaging Wind');
+const typeBadge = (t: string) => (t === 'torn' ? 'badge-severe' : t === 'hail' ? 'badge-cyan' : 'badge-moderate');
+
+const datasetSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'NOAA Storm Prediction Center (SPC) 14-Day Tornado, Hail & Wind Storm Reports',
+  description: 'Live 14-day rolling NOAA SPC filtered tornado, large hail, and damaging wind storm reports paired with active NWS Tornado and Severe Thunderstorm Watches.',
+  url: `${SITE_URL}/tornadoes/`,
+  creator: { '@type': 'Organization', name: 'NOAA Storm Prediction Center' },
+  dateModified: tornData.fetchedAt,
+};
+---
+
+<BaseLayout
+  title="Live Tornado, Hail & Severe Storm Reports (NOAA SPC)"
+  description="Live 14-day NOAA Storm Prediction Center (SPC) tornado, hail, and damaging wind storm reports plus active NWS Tornado and Severe Thunderstorm Watches across the United States."
+  jsonLd={datasetSchema}
+>
+  <div class="page-header">
+    <p class="eyebrow">Live NOAA Storm Prediction Center (SPC) &amp; NWS CAP Feed</p>
+    <h1>Live Tornado, Hail &amp; Severe Storm Tracker</h1>
+    <p class="lead">
+      Tracking <strong>{tornData.totalReports}</strong> filtered severe storm reports over the last {tornData.windowDays} days ({tornData.tornadoCount} tornadoes, {tornData.hailCount} hail events, {tornData.windCount} damaging wind reports) plus live NWS Tornado &amp; Severe Thunderstorm Watches. Updated {tornData.fetchedAt.replace('T', ' ').replace('Z', ' UTC')}.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">14-Day Tornado Reports</div>
+      <div class="kpi-value" style="color:var(--severe);">{tornData.tornadoCount}</div>
+      <div class="kpi-sub">Filtered NOAA SPC reports</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">14-Day Hail / Wind Reports</div>
+      <div class="kpi-value">{tornData.hailCount} / {tornData.windCount}</div>
+      <div class="kpi-sub">Large hail &amp; damaging wind</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Active Tornado / SVR Watches</div>
+      <div class="kpi-value" style={tornData.activeWatchCount > 0 ? 'color:var(--severe);' : 'color:var(--ok);'}>
+        {tornData.activeWatchCount}
+      </div>
+      <div class="kpi-sub"><a href="/alerts/">Full NWS alerts board &rarr;</a></div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Open JSON Feed</div>
+      <div class="kpi-value" style="font-size:1.1rem;color:var(--cyan);">/api/v1/</div>
+      <div class="kpi-sub"><a href="/api/v1/tornadoes.json">tornadoes.json &rarr;</a></div>
+    </div>
+  </div>
+
+  {tornData.activeWatches.length > 0 ? (
+    <div style="margin-bottom:28px;">
+      <div class="section-head">
+        <h2>Active NWS Tornado &amp; Severe Thunderstorm Watches / Warnings</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Event</th>
+              <th>Affected Area</th>
+              <th>Headline</th>
+              <th>Office</th>
+            </tr>
+          </thead>
+          <tbody>
+            {tornData.activeWatches.map((w) => (
+              <tr>
+                <td><span class="badge badge-severe">{w.event}</span></td>
+                <td style="font-weight:600;font-size:13px;">{w.area}</td>
+                <td style="font-size:13px;color:var(--ink-secondary);">{w.headline}</td>
+                <td style="font-size:12.5px;">{w.sender}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  ) : (
+    <div class="card" style="margin-bottom:24px;border-left:4px solid var(--ok);">
+      <h3 style="margin-top:0;margin-bottom:6px;">No Active Tornado or Severe Thunderstorm Watches Right Now</h3>
+      <p style="margin:0;font-size:14px;color:var(--ink-secondary);">
+        NOAA's CAP v1.2 feed currently reports zero active Tornado or Severe Thunderstorm Watches/Warnings. Check our <a href="/alerts/">Live NWS Alerts Board</a> for winter storm, wind, and flood warnings, or compute storm approach timing with the <a href="/calculators/lightning-distance/">Lightning Distance Calculator</a>.
+      </p>
+    </div>
+  )}
+
+  {tornData.topStates.length > 0 && (
+    <div class="card" style="margin-bottom:24px;">
+      <h2 style="font-size:1.15rem;margin-top:0;margin-bottom:10px;">Most Active States (Last {tornData.windowDays} Days)</h2>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;">
+        {tornData.topStates.map((st) => {
+          const hub = getStateByCode(st.state);
+          return hub ? (
+            <a href={`/states/${hub.slug}/`} class="badge badge-accent" style="text-decoration:none;">
+              {hub.name} ({st.state}): {st.reports}
+            </a>
+          ) : (
+            <span class="badge badge-accent">{st.state}: {st.reports}</span>
+          );
+        })}
+      </div>
+    </div>
+  )}
+
+  <div class="filter-bar">
+    <input id="spc-search" type="search" placeholder="Filter storm reports by state (TX, OK, CA, FL), county, location, or remarks..." />
+    <select id="spc-type">
+      <option value="ALL">All Report Types ({reports.length})</option>
+      <option value="torn">Tornadoes Only ({tornData.tornadoCount})</option>
+      <option value="hail">Hail Only ({tornData.hailCount})</option>
+      <option value="wind">Damaging Wind Only ({tornData.windCount})</option>
+    </select>
+  </div>
+
+  <div class="table-wrap">
+    <table id="spc-table">
+      <thead>
+        <tr>
+          <th>Date / UTC</th>
+          <th>Hazard</th>
+          <th>State</th>
+          <th>Location &amp; County</th>
+          <th class="num">Metric</th>
+          <th>NOAA SPC Spotter Remarks</th>
+        </tr>
+      </thead>
+      <tbody>
+        {reports.map((r) => {
+          const hub = getStateByCode(r.state);
+          return (
+            <tr data-type={r.type} data-q={`${r.state} ${r.county} ${r.location} ${r.comments}`.toLowerCase()}>
+              <td class="mono" style="white-space:nowrap;font-size:12.5px;">{r.date} {r.timeUtc}Z</td>
+              <td><span class:list={['badge', typeBadge(r.type)]}>{typeLabel(r.type)}</span></td>
+              <td class="mono">{hub ? <a href={`/states/${hub.slug}/`}>{r.state}</a> : r.state}</td>
+              <td>
+                <div style="font-weight:600;">{r.location}</div>
+                <div style="font-size:12px;color:var(--ink-muted);">{r.county} County</div>
+              </td>
+              <td class="num mono">{r.metric || '--'}</td>
+              <td style="font-size:12.5px;color:var(--ink-secondary);">{r.comments}</td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  </div>
+
+  <script is:inline>
+    const qIn = document.getElementById('spc-search');
+    const tpSel = document.getElementById('spc-type');
+    const rows = Array.from(document.querySelectorAll('#spc-table tbody tr'));
+    function filterSpc() {
+      const q = (qIn.value || '').trim().toLowerCase();
+      const tp = tpSel.value;
+      for (const r of rows) {
+        const okTp = tp === 'ALL' || r.dataset.type === tp;
+        const okQ = !q || (r.dataset.q || '').includes(q);
+        r.style.display = okTp && okQ ? '' : 'none';
+      }
+    }
+    qIn.addEventListener('input', filterSpc);
+    tpSel.addEventListener('change', filterSpc);
+  </script>
+</BaseLayout>

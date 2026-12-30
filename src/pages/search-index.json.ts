@@ -17,6 +17,9 @@ export const GET: APIRoute = () => {
     { type: 'Tracker', title: 'US Sunrise, Sunset & Daylight Duration Table', url: '/sunrise-sunset/', excerpt: 'Top 500 US cities ranked by daily sunrise, sunset, and exact daylight hours.' },
     { type: 'Tracker', title: 'Top 100 U.S. Reservoirs & Lake Levels (USGS / CDEC)', url: '/reservoirs/', excerpt: 'Live daily water elevation, acre-feet storage, and percent of capacity for Lake Mead, Lake Powell, Lake Shasta, Lake Oroville, and 100 major U.S. reservoirs.' },
     { type: 'Tracker', title: 'Live U.S. Drought Monitor (D0-D4) State & County Tracker', url: '/drought-monitor/', excerpt: 'Official weekly U.S. Drought Monitor area percentages across CONUS, all 50 states plus DC, and the Top 150 drought-impacted counties.' },
+    { type: 'Tracker', title: 'Live Hurricane & Tropical Cyclone Tracker (NOAA NHC)', url: '/hurricanes/', excerpt: 'Live NOAA NHC active Atlantic and East Pacific storms, 2026-2027 storm names, Saffir-Simpson wind scale, and historical season benchmarks.' },
+    { type: 'Tracker', title: 'Live U.S. Active Wildfires Tracker (NIFC)', url: '/wildfires/', excerpt: 'Real-time NIFC active U.S. wildfire incidents, acres burned, percent containment, state breakdown, and smoke/AQI links.' },
+    { type: 'Tracker', title: 'Live Tornado, Hail & Severe Storm Reports (NOAA SPC)', url: '/tornadoes/', excerpt: '14-day rolling NOAA Storm Prediction Center tornado, hail, and damaging wind storm reports plus active NWS watches.' },
     ...resData.reservoirs.map((r) => ({
       type: 'Reservoir',
       title: `${r.name} (${r.state}) Water Level & Storage Capacity`,
