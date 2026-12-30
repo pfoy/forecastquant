@@ -24,6 +24,7 @@ export const GET: APIRoute = () => {
     '/wildfires/',
     '/tornadoes/',
     '/tides/',
+    '/hardiness-zones/',
     '/calculators/',
     '/news/',
     '/guides/',

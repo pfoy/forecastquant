@@ -1,0 +1,256 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_URL } from '../../config';
+import hzData from '../../data/hardiness_zones.json';
+import citiesData from '../../data/us_cities.json';
+
+const zones = hzData.zones;
+const cities = citiesData.cities;
+const zoneLookupJson = JSON.stringify(
+  Object.fromEntries(zones.map((z) => [z.zone, z]))
+);
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'USDA 2023 Plant Hardiness Zone & Average Frost Dates ZIP Lookup',
+    url: `${SITE_URL}/hardiness-zones/`,
+    applicationCategory: 'UtilityApplication',
+    operatingSystem: 'Any',
+    description:
+      'Instant lookup of official USDA 2023 Plant Hardiness Zones, annual extreme minimum temperature ranges, and average spring/fall frost dates across all 39,921 U.S. ZIP codes.',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name: 'USDA 2023 Plant Hardiness Zone Map ZIP Code Table (PHZM)',
+    description: 'Official USDA ARS / Oregon State PRISM 2023 Plant Hardiness Zone classifications for 39,921 U.S. ZIP codes and Top 500 U.S. cities.',
+    url: `${SITE_URL}/hardiness-zones/`,
+    creator: { '@type': 'Organization', name: 'USDA Agricultural Research Service / Oregon State PRISM' },
+    dateModified: hzData.fetchedAt,
+  },
+];
+---
+
+<BaseLayout
+  title="USDA 2023 Plant Hardiness Zone & Frost Dates Lookup (All U.S. ZIP Codes)"
+  description="Look up your official USDA 2023 Plant Hardiness Zone, average annual extreme minimum temperature, and spring/fall frost dates for any of the 39,921 U.S. ZIP codes plus Top 500 U.S. cities."
+  jsonLd={schemas}
+>
+  <div class="page-header">
+    <p class="eyebrow">Official USDA 2023 PHZM (39,921 U.S. ZIP Codes)</p>
+    <h1>USDA Plant Hardiness Zones &amp; Frost Dates Lookup</h1>
+    <p class="lead">
+      Enter any 5-digit U.S. ZIP code to look up its official <strong>USDA 2023 Plant Hardiness Zone</strong> (1991-2020 PRISM 30-year normal), average annual extreme minimum temperature band, and estimated spring/fall frost dates.
+    </p>
+  </div>
+
+  <div class="calc-grid" style="margin-bottom:28px;">
+    <div class="card">
+      <h2 style="font-size:1.2rem;margin-top:0;margin-bottom:12px;">Instant U.S. ZIP Code Lookup</h2>
+      <div class="field">
+        <label for="zip-input">Enter 5-Digit U.S. ZIP Code</label>
+        <input id="zip-input" type="text" inputmode="numeric" maxlength="5" value="10001" placeholder="e.g., 10001, 60601, 90210, 78701" />
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;">
+        <button type="button" class="badge badge-accent zip-preset" data-zip="10001" style="cursor:pointer;border:none;">10001 (NYC)</button>
+        <button type="button" class="badge badge-accent zip-preset" data-zip="60601" style="cursor:pointer;border:none;">60601 (Chicago)</button>
+        <button type="button" class="badge badge-accent zip-preset" data-zip="78701" style="cursor:pointer;border:none;">78701 (Austin)</button>
+        <button type="button" class="badge badge-accent zip-preset" data-zip="90210" style="cursor:pointer;border:none;">90210 (LA)</button>
+        <button type="button" class="badge badge-accent zip-preset" data-zip="33101" style="cursor:pointer;border:none;">33101 (Miami)</button>
+        <button type="button" class="badge badge-accent zip-preset" data-zip="99501" style="cursor:pointer;border:none;">99501 (Anchorage)</button>
+      </div>
+      <p id="zip-status" style="font-size:12.5px;color:var(--ink-muted);margin:12px 0 0;">
+        Indexed {hzData.totalZipCodes.toLocaleString()} official USDA 2023 ZIP codes. Open JSON API: <a href="/api/v1/hardiness-zips.json">/api/v1/hardiness-zips.json</a>.
+      </p>
+    </div>
+
+    <div class="result-panel">
+      <div class="kpi-label">Official USDA 2023 Hardiness Zone</div>
+      <div class="result-big" id="out-zone">Zone 7b</div>
+      <div class="result-row">
+        <span>ZIP Code</span>
+        <span id="out-zip">10001</span>
+      </div>
+      <div class="result-row">
+        <span>Avg Annual Extreme Min Temp</span>
+        <span id="out-temp">5 to 10 &deg;F</span>
+      </div>
+      <div class="result-row">
+        <span>Est. Last Spring Frost</span>
+        <span id="out-spring">Mar 20 - Apr 5</span>
+      </div>
+      <div class="result-row">
+        <span>Est. First Fall Frost</span>
+        <span id="out-fall">Nov 1 - Nov 15</span>
+      </div>
+      <div class="result-row">
+        <span>Approx. Growing Season</span>
+        <span id="out-days">~225 frost-free days</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:28px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Official ZIP Codes</div>
+      <div class="kpi-value">{hzData.totalZipCodes.toLocaleString()}</div>
+      <div class="kpi-sub">USDA 2023 PRISM dataset</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Most Common U.S. Zone</div>
+      <div class="kpi-value" style="color:var(--ok);">Zone {hzData.mostCommonZone}</div>
+      <div class="kpi-sub">{hzData.mostCommonZoneZipCount.toLocaleString()} U.S. ZIP codes</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Cities Mapped</div>
+      <div class="kpi-value">{hzData.citiesEnriched}</div>
+      <div class="kpi-sub">Embedded on every /cities/ page</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Open JSON Feeds</div>
+      <div class="kpi-value" style="font-size:1.1rem;color:var(--cyan);">/api/v1/</div>
+      <div class="kpi-sub"><a href="/api/v1/hardiness-zones.json">hardiness-zones.json &rarr;</a></div>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Official USDA 2023 Plant Hardiness Zone Table (1a to 13b)</h2>
+  </div>
+  <div class="table-wrap" style="margin-bottom:32px;">
+    <table>
+      <thead>
+        <tr>
+          <th>USDA Zone</th>
+          <th class="num">Avg Annual Min Temp (&deg;F)</th>
+          <th>Est. Last Spring Frost</th>
+          <th>Est. First Fall Frost</th>
+          <th class="num">Growing Season</th>
+          <th class="num">U.S. ZIP Codes</th>
+        </tr>
+      </thead>
+      <tbody>
+        {zones.map((z) => (
+          <tr>
+            <td><span class="badge badge-accent">Zone {z.zone}</span></td>
+            <td class="num mono" style="font-weight:700;">{z.tempRangeF} &deg;F</td>
+            <td>{z.lastSpringFrost}</td>
+            <td>{z.firstFallFrost}</td>
+            <td class="num mono">~{z.growingDays} days</td>
+            <td class="num mono">{z.zipCount.toLocaleString()}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-head">
+    <h2>Top 500 U.S. Cities by USDA 2023 Hardiness Zone &amp; Frost Dates</h2>
+    <a href="/cities/" class="section-link">Live 500-City Weather Board &rarr;</a>
+  </div>
+  <div class="filter-bar">
+    <input id="hz-city-search" type="search" placeholder="Search 500 cities by name, state (TX, CA, OH, WA), ZIP, or zone (e.g., 7b, 9a)..." />
+  </div>
+  <div class="table-wrap">
+    <table id="hz-city-table">
+      <thead>
+        <tr>
+          <th>City</th>
+          <th>State</th>
+          <th class="num">ZIP</th>
+          <th>USDA 2023 Zone</th>
+          <th class="num">Extreme Min Temp</th>
+          <th>Last Spring Frost</th>
+          <th>First Fall Frost</th>
+          <th class="num">Growing Days</th>
+        </tr>
+      </thead>
+      <tbody>
+        {cities.map((c) => (
+          <tr data-q={`${c.city} ${c.state} ${c.usdaZip} ${c.usdaZone}`.toLowerCase()}>
+            <td style="font-weight:700;"><a href={`/cities/${c.slug}/`}>{c.city}</a></td>
+            <td class="mono">{c.state}</td>
+            <td class="num mono">{c.usdaZip}</td>
+            <td><span class="badge badge-ok">Zone {c.usdaZone}</span></td>
+            <td class="num mono">{c.usdaTempRangeF} &deg;F</td>
+            <td style="font-size:13px;">{c.avgLastSpringFrost}</td>
+            <td style="font-size:13px;">{c.avgFirstFallFrost}</td>
+            <td class="num mono">{c.growingSeasonDays}d</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <script is:inline define:vars={{ zoneLookupJson }}>
+    const ZONE_META = JSON.parse(zoneLookupJson);
+    const zipInput = document.getElementById('zip-input');
+    const zipStatus = document.getElementById('zip-status');
+    let zipMap = null;
+    let loading = false;
+
+    async function ensureZipMap() {
+      if (zipMap) return zipMap;
+      if (loading) return null;
+      loading = true;
+      zipStatus.textContent = 'Loading 39,921 official USDA 2023 ZIP codes...';
+      try {
+        const res = await fetch('/api/v1/hardiness-zips.json');
+        zipMap = await res.json();
+        zipStatus.textContent = 'Loaded ' + Object.keys(zipMap).length.toLocaleString() + ' official USDA 2023 ZIP codes.';
+        return zipMap;
+      } catch (e) {
+        zipStatus.textContent = 'Could not load ZIP table; try refreshing.';
+        return null;
+      } finally {
+        loading = false;
+      }
+    }
+
+    async function lookupZip(raw) {
+      const z = (raw || '').replace(/\D/g, '').slice(0, 5);
+      if (z.length < 5) {
+        document.getElementById('out-zone').textContent = 'Enter 5 digits';
+        document.getElementById('out-zip').textContent = z || '--';
+        return;
+      }
+      const map = await ensureZipMap();
+      if (!map) return;
+      const zn = map[z];
+      if (!zn || !ZONE_META[zn]) {
+        document.getElementById('out-zone').textContent = 'ZIP Not Found';
+        document.getElementById('out-zip').textContent = z;
+        document.getElementById('out-temp').textContent = '--';
+        document.getElementById('out-spring').textContent = '--';
+        document.getElementById('out-fall').textContent = '--';
+        document.getElementById('out-days').textContent = '--';
+        return;
+      }
+      const m = ZONE_META[zn];
+      document.getElementById('out-zone').textContent = 'Zone ' + zn;
+      document.getElementById('out-zip').textContent = z;
+      document.getElementById('out-temp').textContent = m.tempRangeF + ' °F';
+      document.getElementById('out-spring').textContent = m.lastSpringFrost;
+      document.getElementById('out-fall').textContent = m.firstFallFrost;
+      document.getElementById('out-days').textContent = '~' + m.growingDays + ' frost-free days';
+    }
+
+    zipInput.addEventListener('input', () => lookupZip(zipInput.value));
+    document.querySelectorAll('.zip-preset').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        zipInput.value = btn.dataset.zip;
+        lookupZip(btn.dataset.zip);
+      });
+    });
+
+    const citySearch = document.getElementById('hz-city-search');
+    const cityRows = Array.from(document.querySelectorAll('#hz-city-table tbody tr'));
+    citySearch.addEventListener('input', () => {
+      const q = (citySearch.value || '').trim().toLowerCase();
+      for (const r of cityRows) r.style.display = !q || (r.dataset.q || '').includes(q) ? '' : 'none';
+    });
+
+    lookupZip(zipInput.value);
+  </script>
+</BaseLayout>

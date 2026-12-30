@@ -126,8 +126,14 @@ const schemas = [
           <div class="mono" style="font-weight:700;">{city.pm10} / {city.no2} &mu;g/m&sup3;</div>
         </div>
         <div style="background:var(--surface-alt);padding:10px;border-radius:6px;">
-          <div style="font-size:11px;color:var(--ink-muted);text-transform:uppercase;">Coordinates</div>
-          <div class="mono" style="font-weight:700;">{city.lat.toFixed(2)}&deg;N, {Math.abs(city.lon).toFixed(2)}&deg;W</div>
+          <div style="font-size:11px;color:var(--ink-muted);text-transform:uppercase;">USDA 2023 Zone (ZIP {city.usdaZip})</div>
+          <div class="mono" style="font-weight:700;">
+            <a href="/hardiness-zones/">Zone {city.usdaZone}</a> ({city.usdaTempRangeF}&deg;F)
+          </div>
+        </div>
+        <div style="background:var(--surface-alt);padding:10px;border-radius:6px;">
+          <div style="font-size:11px;color:var(--ink-muted);text-transform:uppercase;">Frost Window ({city.growingSeasonDays}d)</div>
+          <div style="font-weight:700;font-size:12.5px;">{city.avgLastSpringFrost} &rarr; {city.avgFirstFallFrost}</div>
         </div>
       </div>
     </div>

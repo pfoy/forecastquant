@@ -22,6 +22,7 @@ export const GET: APIRoute = () => {
     { type: 'Tracker', title: 'Live U.S. Active Wildfires Tracker (NIFC)', url: '/wildfires/', excerpt: 'Real-time NIFC active U.S. wildfire incidents, acres burned, percent containment, state breakdown, and smoke/AQI links.' },
     { type: 'Tracker', title: 'Live Tornado, Hail & Severe Storm Reports (NOAA SPC)', url: '/tornadoes/', excerpt: '14-day rolling NOAA Storm Prediction Center tornado, hail, and damaging wind storm reports plus active NWS watches.' },
     { type: 'Tracker', title: 'U.S. Coastal Tide Charts & Buoy Water Temps (Top 250 NOAA Stations)', url: '/tides/', excerpt: '48-hour High/Low MLLW tide tables, water temperatures, and NDBC buoy wind/wave heights across 250 U.S. coastal and Great Lakes stations.' },
+    { type: 'Tracker', title: 'USDA 2023 Plant Hardiness Zone & Frost Dates ZIP Lookup', url: '/hardiness-zones/', excerpt: 'Instant lookup across all 39,921 U.S. ZIP codes for official USDA 2023 Plant Hardiness Zones, annual extreme minimum temperatures, and spring/fall frost dates.' },
     ...tidesData.stations.map((t) => ({
       type: 'Tide Station',
       title: `${t.name}, ${t.state} Tide Chart & Water Temperature (NOAA #${t.stationId})`,
