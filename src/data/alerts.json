@@ -1,20 +1,20 @@
 {
-  "fetchedAt": "2026-12-30T03:16:09Z",
+  "fetchedAt": "2026-12-30T06:16:10Z",
   "source": "NOAA National Weather Service API (api.weather.gov)",
-  "totalActive": 484,
+  "totalActive": 498,
   "severityCounts": {
     "Extreme": 6,
-    "Severe": 231,
-    "Moderate": 247
+    "Severe": 244,
+    "Moderate": 248
   },
   "topEvents": [
     {
       "event": "Gale Warning",
-      "count": 147
+      "count": 145
     },
     {
       "event": "Flood Warning",
-      "count": 87
+      "count": 88
     },
     {
       "event": "Storm Warning",
@@ -26,11 +26,11 @@
     },
     {
       "event": "Winter Weather Advisory",
-      "count": 33
+      "count": 32
     },
     {
       "event": "Dense Fog Advisory",
-      "count": 25
+      "count": 28
     },
     {
       "event": "Winter Storm Warning",
@@ -38,7 +38,7 @@
     },
     {
       "event": "Wind Advisory",
-      "count": 20
+      "count": 19
     },
     {
       "event": "Flood Watch",
@@ -53,34 +53,34 @@
       "count": 8
     },
     {
-      "event": "Blizzard Warning",
-      "count": 6
+      "event": "High Wind Watch",
+      "count": 8
     }
   ],
   "topStates": [
     {
       "state": "PK",
-      "count": 186
+      "count": 192
     },
     {
       "state": "CA",
-      "count": 60
+      "count": 73
     },
     {
       "state": "PZ",
-      "count": 44
+      "count": 37
     },
     {
       "state": "FL",
-      "count": 23
+      "count": 27
     },
     {
       "state": "VA",
-      "count": 17
+      "count": 15
     },
     {
       "state": "NV",
-      "count": 16
+      "count": 15
     },
     {
       "state": "ID",
@@ -95,24 +95,24 @@
       "count": 11
     },
     {
-      "state": "WA",
-      "count": 11
-    },
-    {
-      "state": "IA",
-      "count": 9
-    },
-    {
       "state": "GA",
-      "count": 9
+      "count": 10
+    },
+    {
+      "state": "WA",
+      "count": 10
     },
     {
       "state": "NC",
       "count": 9
     },
     {
-      "state": "OR",
+      "state": "MA",
       "count": 9
+    },
+    {
+      "state": "OR",
+      "count": 8
     },
     {
       "state": "NJ",
@@ -120,6 +120,22 @@
     }
   ],
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.1d8faf5199da440ceb94e55dcad18b594fcf70a6.001.1",
+      "event": "Blizzard Warning",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Yosemite NP outside of the valley; Upper San Joaquin River; Kaiser to Rodgers Ridge; Kings Canyon NP; Grant Grove Area; Sequoia NP; South End of the Upper Sierr...",
+      "states": [
+        "CA"
+      ],
+      "headline": "Blizzard Warning issued December 29 at 8:03PM PST until January 2 at 4:00AM PST by NWS Hanford CA",
+      "sender": "NWS Hanford CA",
+      "effective": "2026-12-29T20:03:00-08:00",
+      "expires": "2026-12-30T05:00:00-08:00",
+      "summary": "* WHAT...Heavy snow and gusty winds expected above 6,000 feet. The worst conditions will be mainly above 8,000 feet due to the combination of heavy snow accumulations and the strongest expected winds. Total snow accumulations of 2 to 4 feet above 6,000 feet, 4 to 7 feet above 7,000 feet, and 7 to 10 feet above 8,000 feet. Winds gusting..."
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.603d338a2fd97dcdec5789d9735078a8d3e88277.001.1",
       "event": "Blizzard Warning",
@@ -135,22 +151,6 @@
       "effective": "2026-12-29T13:49:00-09:00",
       "expires": "2026-12-30T03:00:00-09:00",
       "summary": "* WHAT...Blizzard conditions expected. Total snow accumulations between 3 and 5 inches possible. Winds could gust as high as 45 mph.  * WHERE...Thompson Pass.  * WHEN...Until 3 AM AKST Wednesday.  * IMPACTS...Travel could be very difficult. Widespread blowing snow could significantly reduce visibility. Visibilities reduced to one quarter..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.513e0a2b6c18fd0dffd65a048742a27dc56d29aa.001.1",
-      "event": "Blizzard Warning",
-      "severity": "Extreme",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Yosemite NP outside of the valley; Upper San Joaquin River; Kaiser to Rodgers Ridge; Kings Canyon NP; Grant Grove Area; Sequoia NP; South End of the Upper Sierr...",
-      "states": [
-        "CA"
-      ],
-      "headline": "Blizzard Warning issued December 29 at 11:35AM PST until January 2 at 4:00AM PST by NWS Hanford CA",
-      "sender": "NWS Hanford CA",
-      "effective": "2026-12-29T11:35:00-08:00",
-      "expires": "2026-12-29T20:30:00-08:00",
-      "summary": "* WHAT...Heavy snow and gusty winds expected above 6,000 feet. The worst conditions will be mainly above 8,000 feet due to the combination of heavy snow accumulations and the strongest expected winds. Total snow accumulations of 2 to 4 feet above 6,000 feet, 4 to 7 feet above 7,000 feet, and 7 to 10 feet above 8,000 feet. Winds gusting..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.e95d3e110259cb5eaa6a40ccc4c78a8947692380.001.1",
@@ -218,6 +218,875 @@
       "summary": "...A SERIES OF MAJOR WINTER STORMS WILL BRING WIDESPREAD IMPACTS DUE TO HEAVY SNOW AND STRONG WINDS...  * CHANGES...None.  * WHAT...Blizzard conditions with heavy, wet snow. Snow accumulations of 2 to 4 feet along US-395, locally up to 6 feet between June Lake and Mammoth Lakes. Snow accumulations of 6 to 9 feet above 8000 ft, locally up..."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.a3feb43bef042d1230d1c61b3d62c4efefaabd1f.001.1",
+      "event": "Flash Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Likely",
+      "area": "Sonoma, CA",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flash Flood Warning issued December 29 at 10:13PM PST until December 30 at 1:45AM PST by NWS San Francisco CA",
+      "sender": "NWS San Francisco CA",
+      "effective": "2026-12-29T22:13:00-08:00",
+      "expires": "2026-12-30T01:45:00-08:00",
+      "summary": "FFWMTR  The National Weather Service in San Francisco has extended the  * Flash Flood Warning for... Central Sonoma County in northern California...  * Until 145 AM PST.  * At 1013 PM PST, local law enforcement reported heavy rain in Mark West Creek Watershed. Flash flooding is ongoing or expected to begin shortly.  HAZARD...Flash..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.c1d291466042604be9c977475339a2ae88af26f0.001.1",
+      "event": "Flash Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Likely",
+      "area": "Marin, CA; Napa, CA; Sonoma, CA",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flash Flood Warning issued December 29 at 10:12PM PST until December 30 at 1:45AM PST by NWS San Francisco CA",
+      "sender": "NWS San Francisco CA",
+      "effective": "2026-12-29T22:12:00-08:00",
+      "expires": "2026-12-30T01:45:00-08:00",
+      "summary": "FFWMTR  The National Weather Service in San Francisco has extended the  * Flash Flood Warning for... Northern Marin County in northern California... Southern Napa County in northern California... Southeastern Sonoma County in northern California...  * Until 145 AM PST.  * At 1012 PM PST, local law enforcement reported heavy rain in Santa..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.8c0212f1bbc7ad18b7060694067bfd6948720586.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "San Francisco, CA; San Mateo, CA; Santa Clara, CA",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flood Warning issued December 29 at 10:09PM PST until December 30 at 1:15AM PST by NWS San Francisco CA",
+      "sender": "NWS San Francisco CA",
+      "effective": "2026-12-29T22:09:00-08:00",
+      "expires": "2026-12-30T01:15:00-08:00",
+      "summary": "* WHAT...Urban areas and small streams flooding caused by excessive rainfall is expected.  * WHERE...San Francisco County in northern California... San Mateo County in northern California... Northwestern Santa Clara County in northern California...  * WHEN...Until 115 AM PST.  * IMPACTS...Flooding of rivers, creeks, streams, and other..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.2b6509deebab54df662e25aaf78edf0577a870dd.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Mendocino, CA",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flood Warning issued December 29 at 10:02PM PST until December 30 at 7:00AM PST by NWS Eureka CA",
+      "sender": "NWS Eureka CA",
+      "effective": "2026-12-29T22:02:00-08:00",
+      "expires": "2026-12-30T07:00:00-08:00",
+      "summary": "...The Flood Warning continues for the following rivers in California...  Russian River near Hopland affecting Mendocino County.  For the Russian River...including Hopland...Minor flooding is forecast.  * WHAT...Minor flooding is forecast.  * WHERE...Russian River near Hopland.  * WHEN...Until Wednesday morning.  * IMPACTS...At 15.0..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.06245c14c05a89715597849467e6cbad2a34d331.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Mendocino, CA",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flood Warning issued December 29 at 10:00PM PST until December 30 at 11:00AM PST by NWS Eureka CA",
+      "sender": "NWS Eureka CA",
+      "effective": "2026-12-29T22:00:00-08:00",
+      "expires": "2026-12-30T11:00:00-08:00",
+      "summary": "...The Flood Warning is extended for the following rivers in California...  Navarro River at Navarro affecting Mendocino County.  For the Navarro River...including Navarro...Minor flooding is forecast.  * WHAT...Minor flooding is forecast.  * WHERE...Navarro River at Navarro.  * WHEN...Until Wednesday morning.  * IMPACTS...At 23.0 feet,..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.1a0e5ee82140bea376d5c52d46400bd0483ad05d.001.1",
+      "event": "Flash Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Likely",
+      "area": "San Mateo, CA; Santa Clara, CA; Santa Cruz, CA",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flash Flood Warning issued December 29 at 9:55PM PST until December 30 at 1:00AM PST by NWS San Francisco CA",
+      "sender": "NWS San Francisco CA",
+      "effective": "2026-12-29T21:55:00-08:00",
+      "expires": "2026-12-30T01:00:00-08:00",
+      "summary": "FFWMTR  The National Weather Service in San Francisco has issued a  * Flash Flood Warning for... Southeastern San Mateo County in northern California... Southwestern Santa Clara County in northern California... Santa Cruz County in northern California...  * Until 100 AM PST.  * At 955 PM PST, Doppler radar indicated heavy rain across the..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.5064c3e18293fa038dca4028dd23f6544bd15900.001.2",
+      "event": "Freeze Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Bradford; Eastern Alachua; Western Clay; Western Alachua; Western Duval",
+      "states": [
+        "FL"
+      ],
+      "headline": "Freeze Warning issued December 30 at 12:54AM EST until December 30 at 9:00AM EST by NWS Jacksonville FL",
+      "sender": "NWS Jacksonville FL",
+      "effective": "2026-12-30T00:54:00-05:00",
+      "expires": "2026-12-30T09:00:00-05:00",
+      "summary": "* WHAT...For the Freeze Warning, sub-freezing temperatures as low as 32 expected. For the Frost Advisory, temperatures as low as 33 will result in frost formation.  * WHERE...Western Clay, Western Duval, Bradford, Eastern Alachua, and Western Alachua Counties.  * WHEN...For the Freeze Warning, until 9 AM EST this morning. For the Frost..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.5064c3e18293fa038dca4028dd23f6544bd15900.002.1",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Suwannee; Baker; Inland Nassau; Union; Gilchrist; Eastern Hamilton; Western Hamilton; Northern Columbia; Southeastern Columbia; Southwestern Columbia; Coffee; J...",
+      "states": [
+        "FL",
+        "GA"
+      ],
+      "headline": "Freeze Watch issued December 30 at 12:54AM EST until December 31 at 8:00AM EST by NWS Jacksonville FL",
+      "sender": "NWS Jacksonville FL",
+      "effective": "2026-12-30T00:54:00-05:00",
+      "expires": "2026-12-30T09:00:00-05:00",
+      "summary": "* WHAT...For the Freeze Warning, sub-freezing temperatures as low as 32 expected. For the Freeze Watch, sub-freezing temperatures as low as 30 possible.  * WHERE...Portions of northeast and northern Florida and southeast Georgia.  * WHEN...For the Freeze Warning, until 9 AM EST this morning. For the Freeze Watch, from late tonight..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.5064c3e18293fa038dca4028dd23f6544bd15900.002.2",
+      "event": "Freeze Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Suwannee; Baker; Inland Nassau; Union; Gilchrist; Eastern Hamilton; Western Hamilton; Northern Columbia; Southeastern Columbia; Southwestern Columbia; Coffee; J...",
+      "states": [
+        "FL",
+        "GA"
+      ],
+      "headline": "Freeze Warning issued December 30 at 12:54AM EST until December 30 at 9:00AM EST by NWS Jacksonville FL",
+      "sender": "NWS Jacksonville FL",
+      "effective": "2026-12-30T00:54:00-05:00",
+      "expires": "2026-12-30T09:00:00-05:00",
+      "summary": "* WHAT...For the Freeze Warning, sub-freezing temperatures as low as 32 expected. For the Freeze Watch, sub-freezing temperatures as low as 30 possible.  * WHERE...Portions of northeast and northern Florida and southeast Georgia.  * WHEN...For the Freeze Warning, until 9 AM EST this morning. For the Freeze Watch, from late tonight..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.6a257191db42f8e7df739107072640df3a43b69b.001.1",
+      "event": "Flash Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Likely",
+      "area": "Alameda, CA; Contra Costa, CA; Santa Clara, CA",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flash Flood Warning issued December 29 at 9:50PM PST until December 30 at 12:45AM PST by NWS San Francisco CA",
+      "sender": "NWS San Francisco CA",
+      "effective": "2026-12-29T21:50:00-08:00",
+      "expires": "2026-12-30T00:45:00-08:00",
+      "summary": "FFWMTR  The National Weather Service in San Francisco has issued a  * Flash Flood Warning for... Alameda County in northern California... Southeastern Contra Costa County in northern California... North Central Santa Clara County in northern California...  * Until 1245 AM PST.  * At 950 PM PST, Doppler radar indicated heavy rain. Flash..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.25c0e14989026ceeb6369612622f51d47dc19aee.002.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Dixon Entrance to Cape Decision out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 29 at 8:45PM AKST until December 30 at 5:00AM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-29T20:45:00-09:00",
+      "expires": "2026-12-30T07:00:00-09:00",
+      "summary": "Southeast Alaska Coastal Waters from Dixon Entrance to Cape Suckling out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Seas forecasts represent the average of the highest one-third of the combined windwave and swell height.  .TONIGHT...E wind 25 kt becoming SE 50 kt. Seas 13 ft building to 20 ft late...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.25c0e14989026ceeb6369612622f51d47dc19aee.005.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Cape Decision to Cape Edgecumbe from 15 to 80 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 29 at 8:45PM AKST until December 30 at 5:00PM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-29T20:45:00-09:00",
+      "expires": "2026-12-30T07:00:00-09:00",
+      "summary": "Southeast Alaska Coastal Waters from Dixon Entrance to Cape Suckling out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Seas forecasts represent the average of the highest one-third of the combined windwave and swell height.  .TONIGHT...E wind 35 kt increasing to 50 kt late. Gusts to 65 kt late. Seas 19 ft..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.25c0e14989026ceeb6369612622f51d47dc19aee.003.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Dixon Entrance to Cape Decision from 15 to 90 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 29 at 8:45PM AKST until December 30 at 5:00AM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-29T20:45:00-09:00",
+      "expires": "2026-12-30T07:00:00-09:00",
+      "summary": "Southeast Alaska Coastal Waters from Dixon Entrance to Cape Suckling out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Seas forecasts represent the average of the highest one-third of the combined windwave and swell height.  .TONIGHT...E wind 30 kt becoming SE 50 kt. Seas 15 ft building to 34 ft late...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ce88908cb64e8db90d0eae385dae65fb2f76f4a8.002.2",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Dixon Entrance to Cape Decision from 15 to 90 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 29 at 8:45PM AKST until December 30 at 6:00AM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-29T20:45:00-09:00",
+      "expires": "2026-12-30T04:45:00-09:00",
+      "summary": "* WHAT...For the Storm Warning, southeast winds 35 to 50 kt with gusts up to 65 kt and seas 30 to 35 ft expected. For the Gale Warning, southeast winds 35 to 45 kt with gusts up to 55 kt and seas 29 to 34 ft expected.  * WHERE...Dixon Entrance to Cape Decision from 15 to 90 NM.  * WHEN...For the Storm Warning, until 6 AM AKST Wednesday...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ce88908cb64e8db90d0eae385dae65fb2f76f4a8.003.2",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Cape Decision to Cape Edgecumbe from 15 to 80 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 29 at 8:45PM AKST until December 30 at 9:00AM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-29T20:45:00-09:00",
+      "expires": "2026-12-30T04:45:00-09:00",
+      "summary": "* WHAT...For the Storm Warning, east winds 30 to 50 kt with gusts up to 65 kt and seas 28 to 33 ft expected. For the Gale Warning, southeast winds 35 to 45 kt with gusts up to 55 kt and seas 26 to 31 ft expected.  * WHERE...Cape Decision to Cape Edgecumbe from 15 to 80 NM.  * WHEN...For the Storm Warning, until 9 AM AKST Wednesday. For..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ce88908cb64e8db90d0eae385dae65fb2f76f4a8.001.2",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Dixon Entrance to Cape Decision out to 15 NM",
+      "states": [
+        "PK"
+      ],
+      "headline": "Storm Warning issued December 29 at 8:45PM AKST until December 30 at 3:00AM AKST by NWS Juneau AK",
+      "sender": "NWS Juneau AK",
+      "effective": "2026-12-29T20:45:00-09:00",
+      "expires": "2026-12-30T04:45:00-09:00",
+      "summary": "* WHAT...For the Storm Warning, southeast winds 40 to 50 kt with gusts up to 60 kt and seas 14 to 19 ft expected. For the Gale Warning, southeast winds 35 to 45 kt with gusts up to 55 kt and seas 20 to 25 ft expected.  * WHERE...Dixon Entrance to Cape Decision out to 15 NM.  * WHEN...For the Storm Warning, until 3 AM AKST Wednesday. For..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.335c18399347e4c4d1b3cbfdcb61a90d9b4a03c8.001.1",
+      "event": "Flash Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Likely",
+      "area": "Marin, CA",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flash Flood Warning issued December 29 at 9:32PM PST until December 30 at 1:00AM PST by NWS San Francisco CA",
+      "sender": "NWS San Francisco CA",
+      "effective": "2026-12-29T21:32:00-08:00",
+      "expires": "2026-12-30T01:00:00-08:00",
+      "summary": "FFWMTR  The National Weather Service in San Francisco has extended the  * Flash Flood Warning for... Southeastern Marin County in northern California...  * Until 100 AM PST.  * At 932 PM PST, Doppler radar indicated heavy rain in Highway 101, Corte Madera, and San Anselmo Creek. Flash flooding is already occurring.  HAZARD...Flash..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.7ad38ce8e7b74b1111365a2c665630b006bd46b6.001.1",
+      "event": "Flash Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Likely",
+      "area": "Alameda, CA; Contra Costa, CA",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flash Flood Warning issued December 29 at 9:25PM PST until December 30 at 12:30AM PST by NWS San Francisco CA",
+      "sender": "NWS San Francisco CA",
+      "effective": "2026-12-29T21:25:00-08:00",
+      "expires": "2026-12-30T00:30:00-08:00",
+      "summary": "FFWMTR  The National Weather Service in San Francisco has issued a  * Flash Flood Warning for... Western Alameda County in northern California... Contra Costa County in northern California...  * Until 1230 AM PST.  * At 925 PM PST, Doppler radar indicated heavy rain. Flash flooding is already occurring in Hayward and Rodeo. ..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.6f1bdca04af1e6e6e68e86a1764ed6952be9420f.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Santa Cruz, CA",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flood Warning issued December 29 at 9:12PM PST until December 30 at 9:15AM PST by NWS San Francisco CA",
+      "sender": "NWS San Francisco CA",
+      "effective": "2026-12-29T21:12:00-08:00",
+      "expires": "2026-12-30T09:15:00-08:00",
+      "summary": "* WHAT...Small stream flooding caused by excessive rainfall is expected.  * WHERE...Santa Cruz County in northern California...  * WHEN...Until 915 AM PST Wednesday.  * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. Streams continue to rise due to excess runoff from..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ab4f101041ba2b4e452244fe9831d33922a7eb1f.002.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Northern Lake; Western Lake; Southwestern Lake; Eastern Lake",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flood Watch issued December 29 at 8:46PM PST until January 1 at 4:00AM PST by NWS Eureka CA",
+      "sender": "NWS Eureka CA",
+      "effective": "2026-12-29T20:46:00-08:00",
+      "expires": "2026-12-30T11:00:00-08:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of central California, including the following area, Lake County  * WHEN...Through late Thursday night.  * IMPACTS...There will be an increased risk of rock and land slides along roadways. Excessive runoff may result in flooding of rivers,..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ab4f101041ba2b4e452244fe9831d33922a7eb1f.003.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Northern Coastal Humboldt",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flood Watch issued December 29 at 8:46PM PST until December 30 at 4:00PM PST by NWS Eureka CA",
+      "sender": "NWS Eureka CA",
+      "effective": "2026-12-29T20:46:00-08:00",
+      "expires": "2026-12-30T11:00:00-08:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of northwest California, including the following area, Northern Coastal Humboldt.  * WHEN...Through Wednesday afternoon.  * IMPACTS...There will be an increased risk of rock and land slides along roadways. Excessive runoff may result in flooding..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ab4f101041ba2b4e452244fe9831d33922a7eb1f.001.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Coastal Mendocino; Northwestern Interior Mendocino; Northeastern Interior Mendocino; Southwestern Interior Mendocino; Southeastern Interior Mendocino",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flood Watch issued December 29 at 8:46PM PST until January 1 at 4:00AM PST by NWS Eureka CA",
+      "sender": "NWS Eureka CA",
+      "effective": "2026-12-29T20:46:00-08:00",
+      "expires": "2026-12-30T11:00:00-08:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of northwest California, including the following areas, Mendocino County.  * WHEN...Through late Thursday night.  * IMPACTS...There will be an increased risk of rock and land slides along roadways. Excessive runoff may result in flooding of..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ab4f101041ba2b4e452244fe9831d33922a7eb1f.004.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Southwestern Humboldt; Northeastern Interior Humboldt; Southeastern Interior Humboldt",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flood Watch issued December 29 at 8:46PM PST until December 30 at 4:00PM PST by NWS Eureka CA",
+      "sender": "NWS Eureka CA",
+      "effective": "2026-12-29T20:46:00-08:00",
+      "expires": "2026-12-30T11:00:00-08:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of central California, including the following area, Humboldt County  * WHEN...Through Wednesday afternoon.  * IMPACTS...There will be an increased risk of rock and land slides along roadways. Excessive runoff may result in flooding of rivers,..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.78420fece6919e9d705fe151b4d44d3f2a5d41ca.011.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Monterey Bay",
+      "states": [
+        "PZ"
+      ],
+      "headline": "Storm Warning issued December 29 at 8:45PM PST until December 30 at 3:00AM PST by NWS San Francisco CA",
+      "sender": "NWS San Francisco CA",
+      "effective": "2026-12-29T20:45:00-08:00",
+      "expires": "2026-12-30T03:00:00-08:00",
+      "summary": "* WHAT...South winds 35 to 45 kt with gusts up to 55 kt and seas 9 to 14 ft.  * WHERE...Monterey Bay.  * WHEN...Until 3 AM PST Wednesday.  * IMPACTS...Storm force winds and hazardous seas will capsize or damage vessels and reduce visibility."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.78420fece6919e9d705fe151b4d44d3f2a5d41ca.009.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Coastal Waters from Pigeon Point to Point Pinos California out to 10 nm",
+      "states": [
+        "PZ"
+      ],
+      "headline": "Storm Warning issued December 29 at 8:45PM PST until December 30 at 3:00AM PST by NWS San Francisco CA",
+      "sender": "NWS San Francisco CA",
+      "effective": "2026-12-29T20:45:00-08:00",
+      "expires": "2026-12-30T03:00:00-08:00",
+      "summary": "* WHAT...South winds 35 to 45 kt with gusts up to 55 kt and seas 13 to 18 ft.  * WHERE...Coastal Waters from Pigeon Point to Point Pinos California out to 10 NM.  * WHEN...Until 3 AM PST Wednesday.  * IMPACTS...Storm force winds and hazardous seas will capsize or damage vessels and reduce visibility."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.78420fece6919e9d705fe151b4d44d3f2a5d41ca.010.1",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Coastal Waters from Point Pinos to Point Piedras Blancas California out to 10 nm",
+      "states": [
+        "PZ"
+      ],
+      "headline": "Storm Warning issued December 29 at 8:45PM PST until December 30 at 3:00AM PST by NWS San Francisco CA",
+      "sender": "NWS San Francisco CA",
+      "effective": "2026-12-29T20:45:00-08:00",
+      "expires": "2026-12-30T03:00:00-08:00",
+      "summary": "* WHAT...South winds 35 to 45 kt with gusts up to 55 kt and seas 13 to 18 ft.  * WHERE...Coastal Waters from Point Pinos to Point Piedras Blancas California out to 10 NM.  * WHEN...Until 3 AM PST Wednesday.  * IMPACTS...Storm force winds and hazardous seas will capsize or damage vessels and reduce visibility."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.5ef98ca922ec1207beea88990228902134b95c97.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Essex, MA",
+      "states": [
+        "MA"
+      ],
+      "headline": "Flood Warning issued December 29 at 11:41PM EST until January 1 at 1:00AM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-29T23:41:00-05:00",
+      "expires": "2026-12-30T14:00:00-05:00",
+      "summary": "...The National Weather Service in Norton has issued a Flood Warning for the following rivers in Massachusetts...  Shawsheen River At Andover affecting Essex County.  For the Shawsheen River...including Andover...Minor flooding is forecast.  * WHAT...Minor flooding is forecast.  * WHERE...Shawsheen River at Andover.  * WHEN...From late..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.e9fb0c97617e233940e4f292dbebd04ef541d1c7.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Norfolk, MA; Suffolk, MA",
+      "states": [
+        "MA"
+      ],
+      "headline": "Flood Warning issued December 29 at 11:37PM EST until December 31 at 1:00AM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-29T23:37:00-05:00",
+      "expires": "2026-12-30T14:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Massachusetts...  Charles River At Dover affecting Norfolk and Middlesex Counties.  Neponset River At Norwood affecting Suffolk and Norfolk Counties.  For the Charles River...including Dover...Minor flooding is forecast. For the Neponset River...including Norwood...Minor flooding..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.e9fb0c97617e233940e4f292dbebd04ef541d1c7.002.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Middlesex, MA; Norfolk, MA",
+      "states": [
+        "MA"
+      ],
+      "headline": "Flood Warning issued December 29 at 11:37PM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-29T23:37:00-05:00",
+      "expires": "2026-12-30T14:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Massachusetts...  Charles River At Dover affecting Norfolk and Middlesex Counties.  Neponset River At Norwood affecting Suffolk and Norfolk Counties.  For the Charles River...including Dover...Minor flooding is forecast. For the Neponset River...including Norwood...Minor flooding..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.2414ab260dda420ea09f0d7a61df60afe32962a7.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Middlesex, CT",
+      "states": [
+        "CT"
+      ],
+      "headline": "Flood Warning issued December 29 at 11:35PM EST until January 1 at 5:00AM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-29T23:35:00-05:00",
+      "expires": "2026-12-30T14:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Connecticut...  Connecticut River At Middle Haddam affecting Middlesex County.  Connecticut River At Hartford affecting Hartford and Middlesex Counties.  For the Connecticut River...including Montague, Northampton, Holyoke Dam, Holyoke, Springfield, Thompsonville, Hartford,..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.2414ab260dda420ea09f0d7a61df60afe32962a7.002.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Hartford, CT; Middlesex, CT",
+      "states": [
+        "CT"
+      ],
+      "headline": "Flood Warning issued December 29 at 11:35PM EST until January 1 at 5:00AM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-29T23:35:00-05:00",
+      "expires": "2026-12-30T14:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Connecticut...  Connecticut River At Middle Haddam affecting Middlesex County.  Connecticut River At Hartford affecting Hartford and Middlesex Counties.  For the Connecticut River...including Montague, Northampton, Holyoke Dam, Holyoke, Springfield, Thompsonville, Hartford,..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.99caf46be2dc9525cf0e951d1ea7d4dd145813ab.005.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "New London, CT; Washington, RI",
+      "states": [
+        "CT",
+        "RI"
+      ],
+      "headline": "Flood Warning issued December 29 at 11:33PM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-29T23:33:00-05:00",
+      "expires": "2026-12-30T14:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Rhode Island...Massachusetts...Connecticut...  Blackstone River At Woonsocket affecting Worcester and Providence Counties.  Wood River At Hope Valley affecting Washington County.  Pawtuxet River At Cranston affecting Providence and Kent Counties.  Pawcatuck River At Wood River..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.99caf46be2dc9525cf0e951d1ea7d4dd145813ab.003.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Bristol, MA; Plymouth, MA",
+      "states": [
+        "MA"
+      ],
+      "headline": "Flood Warning issued December 29 at 11:33PM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-29T23:33:00-05:00",
+      "expires": "2026-12-30T14:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Rhode Island...Massachusetts...Connecticut...  Blackstone River At Woonsocket affecting Worcester and Providence Counties.  Wood River At Hope Valley affecting Washington County.  Pawtuxet River At Cranston affecting Providence and Kent Counties.  Pawcatuck River At Wood River..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.99caf46be2dc9525cf0e951d1ea7d4dd145813ab.002.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Washington, RI",
+      "states": [
+        "RI"
+      ],
+      "headline": "Flood Warning issued December 29 at 11:33PM EST until January 1 at 7:00AM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-29T23:33:00-05:00",
+      "expires": "2026-12-30T14:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Rhode Island...Massachusetts...Connecticut...  Blackstone River At Woonsocket affecting Worcester and Providence Counties.  Wood River At Hope Valley affecting Washington County.  Pawtuxet River At Cranston affecting Providence and Kent Counties.  Pawcatuck River At Wood River..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.99caf46be2dc9525cf0e951d1ea7d4dd145813ab.004.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Washington, RI",
+      "states": [
+        "RI"
+      ],
+      "headline": "Flood Warning issued December 29 at 11:33PM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-29T23:33:00-05:00",
+      "expires": "2026-12-30T14:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Rhode Island...Massachusetts...Connecticut...  Blackstone River At Woonsocket affecting Worcester and Providence Counties.  Wood River At Hope Valley affecting Washington County.  Pawtuxet River At Cranston affecting Providence and Kent Counties.  Pawcatuck River At Wood River..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.99caf46be2dc9525cf0e951d1ea7d4dd145813ab.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Worcester, MA; Providence, RI",
+      "states": [
+        "MA",
+        "RI"
+      ],
+      "headline": "Flood Warning issued December 29 at 11:33PM EST until December 30 at 10:00PM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-29T23:33:00-05:00",
+      "expires": "2026-12-30T14:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Rhode Island...Massachusetts...Connecticut...  Blackstone River At Woonsocket affecting Worcester and Providence Counties.  Wood River At Hope Valley affecting Washington County.  Pawtuxet River At Cranston affecting Providence and Kent Counties.  Pawcatuck River At Wood River..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.99caf46be2dc9525cf0e951d1ea7d4dd145813ab.006.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Kent, RI; Providence, RI",
+      "states": [
+        "RI"
+      ],
+      "headline": "Flood Warning issued December 29 at 11:33PM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-29T23:33:00-05:00",
+      "expires": "2026-12-30T14:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Rhode Island...Massachusetts...Connecticut...  Blackstone River At Woonsocket affecting Worcester and Providence Counties.  Wood River At Hope Valley affecting Washington County.  Pawtuxet River At Cranston affecting Providence and Kent Counties.  Pawcatuck River At Wood River..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.7f2e813eccaa0ba568b3ac07cb275bc2ae8beaec.002.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Middlesex, MA; Worcester, MA",
+      "states": [
+        "MA"
+      ],
+      "headline": "Flood Warning issued December 29 at 11:25PM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-29T23:25:00-05:00",
+      "expires": "2026-12-30T14:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Massachusetts...New Hampshire...  Assabet River At Maynard affecting Worcester and Middlesex Counties.  Sudbury River At Saxonville affecting Middlesex County.  Nashua River At East Pepperell affecting Worcester, Hillsborough and Middlesex Counties.  Shawsheen River Near..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.7f2e813eccaa0ba568b3ac07cb275bc2ae8beaec.003.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Middlesex, MA",
+      "states": [
+        "MA"
+      ],
+      "headline": "Flood Warning issued December 29 at 11:25PM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-29T23:25:00-05:00",
+      "expires": "2026-12-30T14:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Massachusetts...New Hampshire...  Assabet River At Maynard affecting Worcester and Middlesex Counties.  Sudbury River At Saxonville affecting Middlesex County.  Nashua River At East Pepperell affecting Worcester, Hillsborough and Middlesex Counties.  Shawsheen River Near..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.7f2e813eccaa0ba568b3ac07cb275bc2ae8beaec.004.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Middlesex, MA; Worcester, MA; Hillsborough, NH",
+      "states": [
+        "MA",
+        "NH"
+      ],
+      "headline": "Flood Warning issued December 29 at 11:25PM EST until January 1 at 9:00AM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-29T23:25:00-05:00",
+      "expires": "2026-12-30T14:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Massachusetts...New Hampshire...  Assabet River At Maynard affecting Worcester and Middlesex Counties.  Sudbury River At Saxonville affecting Middlesex County.  Nashua River At East Pepperell affecting Worcester, Hillsborough and Middlesex Counties.  Shawsheen River Near..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.7f2e813eccaa0ba568b3ac07cb275bc2ae8beaec.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Essex, MA; Middlesex, MA",
+      "states": [
+        "MA"
+      ],
+      "headline": "Flood Warning issued December 29 at 11:25PM EST until December 30 at 10:00PM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-29T23:25:00-05:00",
+      "expires": "2026-12-30T14:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Massachusetts...New Hampshire...  Assabet River At Maynard affecting Worcester and Middlesex Counties.  Sudbury River At Saxonville affecting Middlesex County.  Nashua River At East Pepperell affecting Worcester, Hillsborough and Middlesex Counties.  Shawsheen River Near..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.5d10dabbf543ca4536b98978f3393a254c5dfd9c.001.2",
+      "event": "Storm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Point Piedras Blancas to Point Sal westward out to 10 NM; Point Piedras Blancas to Point Sal from 10 to 60 NM",
+      "states": [
+        "PZ"
+      ],
+      "headline": "Storm Warning issued December 29 at 8:07PM PST until December 30 at 2:00PM PST by NWS Los Angeles/Oxnard CA",
+      "sender": "NWS Los Angeles/Oxnard CA",
+      "effective": "2026-12-29T20:07:00-08:00",
+      "expires": "2026-12-30T03:00:00-08:00",
+      "summary": "* WHAT...For the Gale Warning, south winds 25 to 35 kt with gusts up to 40 kt and combined seas 12 to 17 ft expected when conditions are worst. For the Storm Warning, south winds 30 to 40 kt with gusts up to 50 kt and combined seas 13 to 18 ft expected when conditions are worst.  * WHERE...Point Piedras Blancas to Point Sal westward out..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d97017274d251a78898252a4c326ae63dae1d758.001.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Okanogan Highlands; Western Okanogan County",
+      "states": [
+        "WA"
+      ],
+      "headline": "Winter Storm Warning issued December 29 at 7:56PM PST until December 30 at 11:00PM PST by NWS Spokane WA",
+      "sender": "NWS Spokane WA",
+      "effective": "2026-12-29T19:56:00-08:00",
+      "expires": "2026-12-30T10:00:00-08:00",
+      "summary": "* WHAT...Heavy snow possible. Total snow accumulations between 5 and 12 inches in the mountains above 3000 feet and 2 to 6 inches in the valleys possible.  * WHERE...Inchelium, Methow, Sherman Pass, Highway 20 Wauconda Summit, Loup Loup Pass, Chesaw Road, Mazama, Wauconda, Winthrop, Conconully, Twisp, Republic, and Boulder Creek Road.  *..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.39e9decf65116d896b1f861959e0159e6d36858c.003.1",
+      "event": "High Wind Watch",
+      "severity": "Severe",
+      "urgency": "Past",
+      "certainty": "Observed",
+      "area": "Northern Ventura County Mountains; Eastern San Gabriel Mountains",
+      "states": [
+        "CA"
+      ],
+      "headline": "The High Wind Watch has been replaced. Please see the latest information from NWS Los Angeles/Oxnard CA on this developing situation.",
+      "sender": "NWS Los Angeles/Oxnard CA",
+      "effective": "2026-12-29T19:44:00-08:00",
+      "expires": "2026-12-29T19:59:56-08:00",
+      "summary": "The High Wind Watch has been replaced. Please see the latest information from NWS Los Angeles/Oxnard CA on this developing situation."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.39e9decf65116d896b1f861959e0159e6d36858c.003.2",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Northern Ventura County Mountains; Eastern San Gabriel Mountains",
+      "states": [
+        "CA"
+      ],
+      "headline": "High Wind Warning issued December 29 at 7:44PM PST until January 1 at 4:00PM PST by NWS Los Angeles/Oxnard CA",
+      "sender": "NWS Los Angeles/Oxnard CA",
+      "effective": "2026-12-29T19:44:00-08:00",
+      "expires": "2026-12-30T15:00:00-08:00",
+      "summary": "* WHAT...South winds 30 to 45 mph with damaging gusts of 60 to 70 mph possible.  * WHERE...Eastern San Gabriel Mountains and Northern Ventura County Mountains.  * WHEN...Until 4 PM PST Friday.  * IMPACTS...Damaging winds will blow down trees and power lines. Widespread power outages are expected. Travel will be difficult, especially for..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.39e9decf65116d896b1f861959e0159e6d36858c.002.1",
+      "event": "High Wind Watch",
+      "severity": "Severe",
+      "urgency": "Past",
+      "certainty": "Observed",
+      "area": "Santa Susana Mountains; Interstate 5 Corridor; Western San Gabriel Mountains and Highway 14 Corridor; Western Antelope Valley Foothills; Eastern Antelope Valley...",
+      "states": [
+        "CA"
+      ],
+      "headline": "The High Wind Watch has been replaced. Please see the latest information from NWS Los Angeles/Oxnard CA on this developing situation.",
+      "sender": "NWS Los Angeles/Oxnard CA",
+      "effective": "2026-12-29T19:44:00-08:00",
+      "expires": "2026-12-29T19:59:56-08:00",
+      "summary": "The High Wind Watch has been replaced. Please see the latest information from NWS Los Angeles/Oxnard CA on this developing situation."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.39e9decf65116d896b1f861959e0159e6d36858c.005.1",
+      "event": "High Wind Watch",
+      "severity": "Severe",
+      "urgency": "Past",
+      "certainty": "Observed",
+      "area": "Santa Ynez Mountains Eastern Range",
+      "states": [
+        "CA"
+      ],
+      "headline": "The High Wind Watch has been replaced. Please see the latest information from NWS Los Angeles/Oxnard CA on this developing situation.",
+      "sender": "NWS Los Angeles/Oxnard CA",
+      "effective": "2026-12-29T19:44:00-08:00",
+      "expires": "2026-12-29T19:59:56-08:00",
+      "summary": "The High Wind Watch has been replaced. Please see the latest information from NWS Los Angeles/Oxnard CA on this developing situation."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.39e9decf65116d896b1f861959e0159e6d36858c.002.2",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Santa Susana Mountains; Interstate 5 Corridor; Western San Gabriel Mountains and Highway 14 Corridor; Western Antelope Valley Foothills; Eastern Antelope Valley...",
+      "states": [
+        "CA"
+      ],
+      "headline": "High Wind Warning issued December 29 at 7:44PM PST until December 31 at 10:00AM PST by NWS Los Angeles/Oxnard CA",
+      "sender": "NWS Los Angeles/Oxnard CA",
+      "effective": "2026-12-29T19:44:00-08:00",
+      "expires": "2026-12-30T15:00:00-08:00",
+      "summary": "* WHAT...South winds 25 to 40 mph with gusts up to 70 mph.  * WHERE...Antelope Valley, Eastern Antelope Valley Foothills, Interstate 5 Corridor, Santa Susana Mountains, Western Antelope Valley Foothills, and Western San Gabriel Mountains and Highway 14 Corridor.  * WHEN...Until 10 AM PST Thursday.  * IMPACTS...Damaging winds will blow..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.39e9decf65116d896b1f861959e0159e6d36858c.001.1",
+      "event": "High Wind Watch",
+      "severity": "Severe",
+      "urgency": "Past",
+      "certainty": "Observed",
+      "area": "Santa Lucia Mountains; San Luis Obispo County Interior Valleys; San Luis Obispo County Mountains; Santa Barbara County Southwestern Coast; Santa Ynez Mountains ...",
+      "states": [
+        "CA"
+      ],
+      "headline": "The High Wind Watch has been replaced. Please see the latest information from NWS Los Angeles/Oxnard CA on this developing situation.",
+      "sender": "NWS Los Angeles/Oxnard CA",
+      "effective": "2026-12-29T19:44:00-08:00",
+      "expires": "2026-12-29T19:59:56-08:00",
+      "summary": "The High Wind Watch has been replaced. Please see the latest information from NWS Los Angeles/Oxnard CA on this developing situation."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.39e9decf65116d896b1f861959e0159e6d36858c.001.2",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Santa Lucia Mountains; San Luis Obispo County Interior Valleys; San Luis Obispo County Mountains; Santa Barbara County Southwestern Coast; Santa Ynez Mountains ...",
+      "states": [
+        "CA"
+      ],
+      "headline": "High Wind Warning issued December 29 at 7:44PM PST until December 30 at 9:00PM PST by NWS Los Angeles/Oxnard CA",
+      "sender": "NWS Los Angeles/Oxnard CA",
+      "effective": "2026-12-29T19:44:00-08:00",
+      "expires": "2026-12-30T15:00:00-08:00",
+      "summary": "* WHAT...South winds 25 to 40 mph with gusts up to 65 mph.  * WHERE...San Luis Obispo County Interior Valleys, San Luis Obispo County Mountains, Santa Barbara County Interior Mountains, Santa Barbara County Southwestern Coast, Santa Lucia Mountains, and Santa Ynez Mountains Western Range.  * WHEN...Until 9 PM PST Wednesday.  *..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.39e9decf65116d896b1f861959e0159e6d36858c.004.1",
+      "event": "High Wind Watch",
+      "severity": "Severe",
+      "urgency": "Past",
+      "certainty": "Observed",
+      "area": "Cuyama Valley",
+      "states": [
+        "CA"
+      ],
+      "headline": "The High Wind Watch has been replaced. Please see the latest information from NWS Los Angeles/Oxnard CA on this developing situation.",
+      "sender": "NWS Los Angeles/Oxnard CA",
+      "effective": "2026-12-29T19:44:00-08:00",
+      "expires": "2026-12-29T19:59:56-08:00",
+      "summary": "The High Wind Watch has been replaced. Please see the latest information from NWS Los Angeles/Oxnard CA on this developing situation."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.8030b834e3aaf56427f38d1cff204bc02c3ca021.002.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "San Joaquin River Canyon",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flood Watch issued December 29 at 7:32PM PST until January 2 at 4:00AM PST by NWS Hanford CA",
+      "sender": "NWS Hanford CA",
+      "effective": "2026-12-29T19:32:00-08:00",
+      "expires": "2026-12-30T04:00:00-08:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...San Joaquin River Canyon.  * WHEN...Through late Friday night.  * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations. Flooding may occur in poor drainage and urban areas.  *..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.8030b834e3aaf56427f38d1cff204bc02c3ca021.001.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "West Side Mountains north of 198; Los Banos - Dos Palos; Merced - Madera - Mendota; Planada - Le Grand - Snelling; Coalinga - Avenal; West Side of Fresno and Ki...",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flood Watch issued December 29 at 7:32PM PST until January 2 at 4:00AM PST by NWS Hanford CA",
+      "sender": "NWS Hanford CA",
+      "effective": "2026-12-29T19:32:00-08:00",
+      "expires": "2026-12-30T04:00:00-08:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...San Joaquin Valley, higher terrain adjacent to the western San Joaquin Valley, Sierra Nevada Foothills, Sierra Nevada below 6000 feet, Tehachapi area, Lake Isabella and the Kern River Valley, Mojave Desert and adjacent slopes, Frazier Park and Grapevine..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.f42eeebdeb941acfc1cd0196b063f811e4a45d06.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Warren, NY",
+      "states": [
+        "NY"
+      ],
+      "headline": "Flood Warning issued December 29 at 10:29PM EST until January 1 at 1:00AM EST by NWS Albany NY",
+      "sender": "NWS Albany NY",
+      "effective": "2026-12-29T22:29:00-05:00",
+      "expires": "2026-12-30T15:00:00-05:00",
+      "summary": "* WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Schroon River at Riverbank.  * WHEN...Until late Thursday night.  * IMPACTS...At 7.0 feet, Water reaches minor flood stage with water in nearby lowlands and outbuildings.  * ADDITIONAL DETAILS... - At 9:30 PM EST Tuesday the stage was 7.2 feet. - Bankfull..."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.3a2a1b4ddfeb180363dc149c39d63fae6a6b4de5.001.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -232,22 +1101,6 @@
       "effective": "2026-12-29T22:09:00-05:00",
       "expires": "2026-12-30T10:15:00-05:00",
       "summary": "...The Flood Warning continues for the following rivers in Virginia...  Roanoke (Staunton) River at Randolph affecting Charlotte and Halifax Counties.  For the Roanoke River...including Randolph...Minor flooding is forecast.  * WHAT...Minor flooding is occurring.  * WHERE...Roanoke (Staunton) River at Randolph.  * WHEN...Until Wednesday..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.a4c427331ed7db46d5f396008b3cdeb53a766d58.001.1",
-      "event": "Flash Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Likely",
-      "area": "Marin, CA",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flash Flood Warning issued December 29 at 7:00PM PST until December 29 at 10:00PM PST by NWS San Francisco CA",
-      "sender": "NWS San Francisco CA",
-      "effective": "2026-12-29T19:00:00-08:00",
-      "expires": "2026-12-29T22:00:00-08:00",
-      "summary": "FFWMTR  The National Weather Service in San Francisco has issued a  * Flash Flood Warning for... Southeastern Marin County in northern California...  * Until 1000 PM PST.  * At 700 PM PST, Doppler radar indicated heavy rain along the Highway 101 corridor. Flash flooding is already occurring.  HAZARD...Life threatening flash flooding...."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.21ab3c45ac4758adda073e2d506ef589de589763.001.1",
@@ -394,54 +1247,6 @@
       "summary": "* WHAT...South winds 30 to 40 mph with gusts of 80 to 90 mph expected, especially across the higher terrain.  * WHERE...The Bay Area and Central Coast.  * WHEN...Until 1 AM PST Wednesday.  * IMPACTS...Destructive winds will blow down trees and power lines, causing property damage and widespread, prolonged power outages. Travel will..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.cc590189d74c22b45658fff60fe1d4d0fb818e11.002.3",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Dixon Entrance to Cape Decision out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 29 at 5:32PM AKST until December 30 at 3:00AM AKST by NWS Juneau AK",
-      "sender": "NWS Juneau AK",
-      "effective": "2026-12-29T17:32:00-09:00",
-      "expires": "2026-12-30T01:45:00-09:00",
-      "summary": "* WHAT...For the first Gale Warning, east winds 25 to 35 kt with gusts up to 40 kt and seas 9 to 14 ft expected. For the Storm Warning, southeast winds 40 to 50 kt with gusts up to 60 kt and seas 14 to 19 ft expected. For the second Gale Warning, southeast winds 35 to 45 kt with gusts up to 55 kt and seas 20 to 25 ft expected.  *..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.cc590189d74c22b45658fff60fe1d4d0fb818e11.006.2",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Cape Decision to Cape Edgecumbe from 15 to 80 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 29 at 5:32PM AKST until December 30 at 9:00AM AKST by NWS Juneau AK",
-      "sender": "NWS Juneau AK",
-      "effective": "2026-12-29T17:32:00-09:00",
-      "expires": "2026-12-30T01:45:00-09:00",
-      "summary": "* WHAT...For the first Gale Warning, east winds 20 to 30 kt with gusts up to 40 kt and seas 15 to 20 ft. For the Storm Warning, east winds 30 to 50 kt with gusts up to 65 kt and seas 28 to 33 ft expected. For the second Gale Warning, southeast winds 35 to 45 kt with gusts up to 55 kt and seas 26 to 31 ft expected.  * WHERE...Cape..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.cc590189d74c22b45658fff60fe1d4d0fb818e11.005.2",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Dixon Entrance to Cape Decision from 15 to 90 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 29 at 5:32PM AKST until December 30 at 6:00AM AKST by NWS Juneau AK",
-      "sender": "NWS Juneau AK",
-      "effective": "2026-12-29T17:32:00-09:00",
-      "expires": "2026-12-30T01:45:00-09:00",
-      "summary": "* WHAT...For the first Gale Warning, east winds 25 to 35 kt with gusts up to 45 kt and seas 14 to 19 ft. For the Storm Warning, southeast winds 35 to 50 kt with gusts up to 65 kt and seas 30 to 35 ft expected. For the second Gale Warning, southeast winds 35 to 45 kt with gusts up to 55 kt and seas 29 to 34 ft expected.  * WHERE...Dixon..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.18a39d3c67fe9be994f3202d2ff7d2a02224a110.002.1",
       "event": "Storm Warning",
       "severity": "Severe",
@@ -570,22 +1375,6 @@
       "summary": "...The Flood Warning is extended for the following rivers in North Carolina...  Cape Fear River At William O Huske Lock And Dam 3 affecting Bladen and Cumberland Counties.  Northeast Cape Fear River Near Burgaw affecting Pender County.  ...The Flood Warning continues for the following rivers in North Carolina...South Carolina...  Lumber..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.03d1b8e3d7cdf64add84a8939e66044fc681da86.004.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Robeson, NC",
-      "states": [
-        "NC"
-      ],
-      "headline": "Flood Warning issued December 29 at 8:58PM EST by NWS Wilmington NC",
-      "sender": "NWS Wilmington NC",
-      "effective": "2026-12-29T20:58:00-05:00",
-      "expires": "2026-12-30T13:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in North Carolina...  Cape Fear River At William O Huske Lock And Dam 3 affecting Bladen and Cumberland Counties.  Northeast Cape Fear River Near Burgaw affecting Pender County.  ...The Flood Warning continues for the following rivers in North Carolina...South Carolina...  Lumber..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.03d1b8e3d7cdf64add84a8939e66044fc681da86.002.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -602,20 +1391,20 @@
       "summary": "...The Flood Warning is extended for the following rivers in North Carolina...  Cape Fear River At William O Huske Lock And Dam 3 affecting Bladen and Cumberland Counties.  Northeast Cape Fear River Near Burgaw affecting Pender County.  ...The Flood Warning continues for the following rivers in North Carolina...South Carolina...  Lumber..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.9ea814d50edfb09cb39d96e40ea9899656b341fe.001.1",
+      "id": "urn:oid:2.49.0.1.840.0.03d1b8e3d7cdf64add84a8939e66044fc681da86.004.1",
       "event": "Flood Warning",
       "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Sonoma, CA",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Robeson, NC",
       "states": [
-        "CA"
+        "NC"
       ],
-      "headline": "Flood Warning issued December 29 at 5:52PM PST until December 30 at 8:00AM PST by NWS San Francisco CA",
-      "sender": "NWS San Francisco CA",
-      "effective": "2026-12-29T17:52:00-08:00",
-      "expires": "2026-12-30T08:00:00-08:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall is expected.  * WHERE...Mark West Creek Watershed in Central Sonoma County in northern California...  * WHEN...Until 800 AM PST Wednesday.  * IMPACTS...Routes and infrastructure adjacent to creeks, small streams, and tributaries in the Mark West Creek watershed will be impacted by flood..."
+      "headline": "Flood Warning issued December 29 at 8:58PM EST by NWS Wilmington NC",
+      "sender": "NWS Wilmington NC",
+      "effective": "2026-12-29T20:58:00-05:00",
+      "expires": "2026-12-30T13:00:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in North Carolina...  Cape Fear River At William O Huske Lock And Dam 3 affecting Bladen and Cumberland Counties.  Northeast Cape Fear River Near Burgaw affecting Pender County.  ...The Flood Warning continues for the following rivers in North Carolina...South Carolina...  Lumber..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.001.1",
@@ -682,22 +1471,6 @@
       "summary": "...The Flood Warning continues for the following rivers in Florida...  Ochlockonee River near Havana (US 27) affecting Leon and Gadsden Counties.  Ochlockonee River near Concord (CR 12) affecting Leon and Gadsden Counties.  ...The Flood Warning is cancelled for the following rivers in Florida...  Ochlockonee River near Bloxham (SR 20)..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.6149d38ccf9ec3d3ebe0ee754cb63649e685b939.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Walton, FL; Washington, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 29 at 8:38PM EST until January 3 at 5:00AM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-29T20:38:00-05:00",
-      "expires": "2026-12-30T11:45:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Choctawhatchee River near Bruce (SR 20) affecting Washington and Walton Counties.  Chipola River near Altha (CR 274) affecting Calhoun County.  ...The Flood Warning continues for the following rivers in Florida...  Chipola River at Marianna (US 90) affecting Jackson..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.6149d38ccf9ec3d3ebe0ee754cb63649e685b939.003.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -708,6 +1481,22 @@
         "FL"
       ],
       "headline": "Flood Warning issued December 29 at 8:38PM EST until December 31 at 11:30AM EST by NWS Tallahassee FL",
+      "sender": "NWS Tallahassee FL",
+      "effective": "2026-12-29T20:38:00-05:00",
+      "expires": "2026-12-30T11:45:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Choctawhatchee River near Bruce (SR 20) affecting Washington and Walton Counties.  Chipola River near Altha (CR 274) affecting Calhoun County.  ...The Flood Warning continues for the following rivers in Florida...  Chipola River at Marianna (US 90) affecting Jackson..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.6149d38ccf9ec3d3ebe0ee754cb63649e685b939.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Walton, FL; Washington, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued December 29 at 8:38PM EST until January 3 at 5:00AM EST by NWS Tallahassee FL",
       "sender": "NWS Tallahassee FL",
       "effective": "2026-12-29T20:38:00-05:00",
       "expires": "2026-12-30T11:45:00-05:00",
@@ -826,22 +1615,6 @@
       "summary": "...The Flood Warning is extended for the following rivers in Georgia...Florida...  Withlacoochee River above Valdosta (Skipper Bridge Rd) affecting Lowndes and Brooks Counties.  Suwannee River at Ellaville (US 90) affecting Suwannee, Hamilton and Madison Counties.  Suwannee River at Luraville (SR 51) affecting Suwannee and Lafayette..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.c7065a2d0f6ebc039d8c223f71dfe055c64e24f9.007.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Brooks, GA; Lowndes, GA",
-      "states": [
-        "GA"
-      ],
-      "headline": "Flood Warning issued December 29 at 8:32PM EST until January 3 at 2:12AM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-29T20:32:00-05:00",
-      "expires": "2026-12-30T12:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Georgia...Florida...  Withlacoochee River above Valdosta (Skipper Bridge Rd) affecting Lowndes and Brooks Counties.  Suwannee River at Ellaville (US 90) affecting Suwannee, Hamilton and Madison Counties.  Suwannee River at Luraville (SR 51) affecting Suwannee and Lafayette..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.c7065a2d0f6ebc039d8c223f71dfe055c64e24f9.008.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -852,6 +1625,22 @@
         "FL"
       ],
       "headline": "Flood Warning issued December 29 at 8:32PM EST by NWS Tallahassee FL",
+      "sender": "NWS Tallahassee FL",
+      "effective": "2026-12-29T20:32:00-05:00",
+      "expires": "2026-12-30T12:00:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Georgia...Florida...  Withlacoochee River above Valdosta (Skipper Bridge Rd) affecting Lowndes and Brooks Counties.  Suwannee River at Ellaville (US 90) affecting Suwannee, Hamilton and Madison Counties.  Suwannee River at Luraville (SR 51) affecting Suwannee and Lafayette..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.c7065a2d0f6ebc039d8c223f71dfe055c64e24f9.007.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Brooks, GA; Lowndes, GA",
+      "states": [
+        "GA"
+      ],
+      "headline": "Flood Warning issued December 29 at 8:32PM EST until January 3 at 2:12AM EST by NWS Tallahassee FL",
       "sender": "NWS Tallahassee FL",
       "effective": "2026-12-29T20:32:00-05:00",
       "expires": "2026-12-30T12:00:00-05:00",
@@ -1002,22 +1791,6 @@
       "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Sanford affecting Seminole County.  .Water levels on the St Johns River near Sanford will continue a gradual decline through Moderate Flood stage, as past upstream heavy rainfall drains through the basin. It will still be several more weeks before..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.4f49a48ddbf602a08330ee727e9dc7032c98e689.004.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Amelia, VA; Cumberland, VA; Prince Edward, VA",
-      "states": [
-        "VA"
-      ],
-      "headline": "Flood Warning issued December 29 at 8:21PM EST until December 30 at 4:43AM EST by NWS Wakefield VA",
-      "sender": "NWS Wakefield VA",
-      "effective": "2026-12-29T20:21:00-05:00",
-      "expires": "2026-12-30T04:45:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Virginia...  James River At Richmond Locks affecting Henrico and City of Richmond independent cities.  James River At Richmond Westham affecting Chesterfield, Henrico and City of Richmond independent cities.  Appomattox River At Matoaca affecting Chesterfield, Dinwiddie and..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.4f49a48ddbf602a08330ee727e9dc7032c98e689.002.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -1130,16 +1903,16 @@
       "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Cocoa 9w affecting Brevard County.  .Water levels on the St Johns River near Cocoa are on a slow decline. It will be at least another one to two weeks before water levels drop below flood stage. Any additional rainfall could slow the decline or..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.cff48adb3cfc2045de0b689881ab1a0422060cc7.003.1",
+      "id": "urn:oid:2.49.0.1.840.0.cff48adb3cfc2045de0b689881ab1a0422060cc7.001.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Brantley, GA",
+      "area": "Appling, GA; Tattnall, GA; Toombs, GA; Wayne, GA",
       "states": [
         "GA"
       ],
-      "headline": "Flood Warning issued December 29 at 8:19PM EST by NWS Jacksonville FL",
+      "headline": "Flood Warning issued December 29 at 8:19PM EST until December 31 at 1:00AM EST by NWS Jacksonville FL",
       "sender": "NWS Jacksonville FL",
       "effective": "2026-12-29T20:19:00-05:00",
       "expires": "2026-12-30T20:30:00-05:00",
@@ -1162,16 +1935,16 @@
       "summary": "...The Flood Warning continues for the following rivers in Georgia...  Altamaha River At Baxley affecting Tattnall, Appling, Wayne and Toombs Counties.  Satilla River At Waycross affecting Ware and Pierce Counties.  Satilla River At Atkinson affecting Brantley County.  Additional information is available at..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.cff48adb3cfc2045de0b689881ab1a0422060cc7.001.1",
+      "id": "urn:oid:2.49.0.1.840.0.cff48adb3cfc2045de0b689881ab1a0422060cc7.003.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Appling, GA; Tattnall, GA; Toombs, GA; Wayne, GA",
+      "area": "Brantley, GA",
       "states": [
         "GA"
       ],
-      "headline": "Flood Warning issued December 29 at 8:19PM EST until December 31 at 1:00AM EST by NWS Jacksonville FL",
+      "headline": "Flood Warning issued December 29 at 8:19PM EST by NWS Jacksonville FL",
       "sender": "NWS Jacksonville FL",
       "effective": "2026-12-29T20:19:00-05:00",
       "expires": "2026-12-30T20:30:00-05:00",
@@ -1272,775 +2045,6 @@
       "effective": "2026-12-29T20:04:00-05:00",
       "expires": "2026-12-30T20:15:00-05:00",
       "summary": "...The Flood Warning is extended for the following rivers in Florida...  Santa Fe River Near O'Leno State Park affecting Alachua and Columbia Counties.  ...The Flood Warning continues for the following rivers in Georgia... Florida...  Alapaha River At Statenville affecting Echols County.  Santa Fe River At Three Rivers Estates affecting..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.eee8189d9e2ff410a6f11f38e8db19f5045eee7f.003.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Echols, GA",
-      "states": [
-        "GA"
-      ],
-      "headline": "Flood Warning issued December 29 at 8:04PM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-29T20:04:00-05:00",
-      "expires": "2026-12-30T20:15:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Santa Fe River Near O'Leno State Park affecting Alachua and Columbia Counties.  ...The Flood Warning continues for the following rivers in Georgia... Florida...  Alapaha River At Statenville affecting Echols County.  Santa Fe River At Three Rivers Estates affecting..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.eee8189d9e2ff410a6f11f38e8db19f5045eee7f.002.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Columbia, FL; Gilchrist, FL; Suwannee, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 29 at 8:04PM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-29T20:04:00-05:00",
-      "expires": "2026-12-30T20:15:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Santa Fe River Near O'Leno State Park affecting Alachua and Columbia Counties.  ...The Flood Warning continues for the following rivers in Georgia... Florida...  Alapaha River At Statenville affecting Echols County.  Santa Fe River At Three Rivers Estates affecting..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.eee8189d9e2ff410a6f11f38e8db19f5045eee7f.004.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Baker, FL; Nassau, FL; Charlton, GA",
-      "states": [
-        "FL",
-        "GA"
-      ],
-      "headline": "Flood Warning issued December 29 at 8:04PM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-29T20:04:00-05:00",
-      "expires": "2026-12-30T20:15:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Santa Fe River Near O'Leno State Park affecting Alachua and Columbia Counties.  ...The Flood Warning continues for the following rivers in Georgia... Florida...  Alapaha River At Statenville affecting Echols County.  Santa Fe River At Three Rivers Estates affecting..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.3d5ee31360040e7a8e3b467e88227fef089e4dac.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Jones, NC",
-      "states": [
-        "NC"
-      ],
-      "headline": "Flood Warning issued December 29 at 8:01PM EST by NWS Newport/Morehead City NC",
-      "sender": "NWS Newport/Morehead City NC",
-      "effective": "2026-12-29T20:01:00-05:00",
-      "expires": "2026-12-30T08:15:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in North Carolina...  Trent River At Trenton affecting Jones County.  * WHAT...Minor flooding is occurring.  * WHERE...Trent River at Trenton.  * WHEN...Until further notice.  * IMPACTS...At 14.0 feet, Boat Launch area at the end of Landfill Road is flooded, and parts of Landfill..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.5e474fd3eff732fedd7c45913352af63c9596dc9.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Pitt, NC",
-      "states": [
-        "NC"
-      ],
-      "headline": "Flood Warning issued December 29 at 7:56PM EST until January 3 at 1:00AM EST by NWS Newport/Morehead City NC",
-      "sender": "NWS Newport/Morehead City NC",
-      "effective": "2026-12-29T19:56:00-05:00",
-      "expires": "2026-12-30T08:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in North Carolina...  Tar River At Greenville affecting Pitt County.  For the Tar River...including Greenville...Minor flooding is forecast.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Tar River at Greenville.  * WHEN...Until late Saturday night...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.22c30edda9717a43910fa10bb6db5a3c18cc2bb8.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Jones, NC; Lenoir, NC",
-      "states": [
-        "NC"
-      ],
-      "headline": "Flood Warning issued December 29 at 7:55PM EST by NWS Newport/Morehead City NC",
-      "sender": "NWS Newport/Morehead City NC",
-      "effective": "2026-12-29T19:55:00-05:00",
-      "expires": "2026-12-30T08:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in North Carolina...  Neuse River At Kinston affecting Lenoir and Jones Counties.  Contentnea Creek Near Hookerton affecting Pitt, Greene and Lenoir Counties.  For the Neuse River...including Kinston, Fort Barnwell...Minor flooding is forecast.  * WHAT...Minor flooding is occurring..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.22c30edda9717a43910fa10bb6db5a3c18cc2bb8.002.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Greene, NC; Lenoir, NC; Pitt, NC",
-      "states": [
-        "NC"
-      ],
-      "headline": "Flood Warning issued December 29 at 7:55PM EST by NWS Newport/Morehead City NC",
-      "sender": "NWS Newport/Morehead City NC",
-      "effective": "2026-12-29T19:55:00-05:00",
-      "expires": "2026-12-30T08:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in North Carolina...  Neuse River At Kinston affecting Lenoir and Jones Counties.  Contentnea Creek Near Hookerton affecting Pitt, Greene and Lenoir Counties.  For the Neuse River...including Kinston, Fort Barnwell...Minor flooding is forecast.  * WHAT...Minor flooding is occurring..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.188f3a5c52c92ad55bc1a26db2a3b3d7791dbbca.014.1",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Southwest of Saint Lawrence Island from 15 to 100 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 29 at 3:49PM AKST until December 30 at 5:00PM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2026-12-29T15:49:00-09:00",
-      "expires": "2026-12-30T06:00:00-09:00",
-      "summary": "Northwestern Alaska Coastal Waters out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one- third of the combined wind-wave and swell height.  .TONIGHT...N winds 15 kt. Seas 7 ft. Extreme freezing spray. .WED...N winds 10 kt. Seas 4 ft. Heavy freezing spray...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.f120db1d0f5e80672c575b79d572d2be6d7df64b.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Greensville, VA; Southampton, VA; City of Emporia, VA",
-      "states": [
-        "VA"
-      ],
-      "headline": "Flood Warning issued December 29 at 7:48PM EST until December 31 at 6:00PM EST by NWS Wakefield VA",
-      "sender": "NWS Wakefield VA",
-      "effective": "2026-12-29T19:48:00-05:00",
-      "expires": "2026-12-30T09:00:00-05:00",
-      "summary": "...The National Weather Service in Wakefield has issued a Flood Warning for the following rivers in Virginia...  Meherrin River At Emporia affecting Southampton, City of Emporia and Greensville independent cities.  For the Chowan Basin...including Franklin at US Highway 58/258, Rawlings, Stony Creek, Sebrell, Lawrenceville, Emporia,..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2a4c76cbac26ebab2a6f29a278407173a93f3ded.002.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Catalina and Santa Barbara Islands; Santa Clarita Valley; Malibu Coast; Los Angeles County Beaches; Palos Verdes Hills; Los Angeles County Inland Coast includin...",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flood Watch issued December 29 at 4:23PM PST until January 2 at 4:00AM PST by NWS Los Angeles/Oxnard CA",
-      "sender": "NWS Los Angeles/Oxnard CA",
-      "effective": "2026-12-29T16:23:00-08:00",
-      "expires": "2026-12-30T15:00:00-08:00",
-      "summary": "* WHAT...Flash flooding caused by excessive rainfall continues to be possible.  * WHERE...Los Angeles County in southwest California  * WHEN...From Wednesday evening through late Friday night.  * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations including area..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2a4c76cbac26ebab2a6f29a278407173a93f3ded.001.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Cuyama Valley; San Luis Obispo County Beaches; San Luis Obispo County Inland Central Coast; Santa Lucia Mountains; Southern Salinas Valley; San Luis Obispo Coun...",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flood Watch issued December 29 at 4:23PM PST until January 2 at 4:00AM PST by NWS Los Angeles/Oxnard CA",
-      "sender": "NWS Los Angeles/Oxnard CA",
-      "effective": "2026-12-29T16:23:00-08:00",
-      "expires": "2026-12-30T15:00:00-08:00",
-      "summary": "* WHAT...Flash flooding caused by excessive rainfall continues to be possible.  * WHERE...Ventura, Santa Barbara, and San Luis Obispo Counties in southwest California  * WHEN...From Wednesday morning through late Friday night.  * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.6c5c7a25da019385bb54763004a3359c24eb60dc.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Santa Clara, CA",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flood Warning issued December 29 at 4:03PM PST until December 30 at 6:00AM PST by NWS San Francisco CA",
-      "sender": "NWS San Francisco CA",
-      "effective": "2026-12-29T16:03:00-08:00",
-      "expires": "2026-12-30T04:15:00-08:00",
-      "summary": "...The Flood Warning continues for the following rivers in California...  Guadalupe River above Guadalupe River abv Almaden Expwy affecting Santa Clara County.  For the Guadalupe River...including Guadalupe River abv Almaden Expwy...Moderate flooding is forecast.  * WHAT...Moderate flooding is forecast. This approaches the flood of..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.511615b7b7697bd052581ffa8df4a48282badccd.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Somerset, NJ",
-      "states": [
-        "NJ"
-      ],
-      "headline": "Flood Warning issued December 29 at 6:30PM EST until December 30 at 11:00AM EST by NWS Mount Holly NJ",
-      "sender": "NWS Mount Holly NJ",
-      "effective": "2026-12-29T18:30:00-05:00",
-      "expires": "2026-12-30T11:00:00-05:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall is occurring along the Millstone River at Griggstown.  * WHERE...South Central Somerset County in northern New Jersey...  * WHEN...Until 1100 AM EST Wednesday.  * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. Low-water..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.504becbe7feb04828a78dc85fb9ad20fd139828a.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Cumberland, NJ; Salem, NJ",
-      "states": [
-        "NJ"
-      ],
-      "headline": "Flood Warning issued December 29 at 6:29PM EST until December 30 at 10:45AM EST by NWS Mount Holly NJ",
-      "sender": "NWS Mount Holly NJ",
-      "effective": "2026-12-29T18:29:00-05:00",
-      "expires": "2026-12-30T10:45:00-05:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall continues along the Maurice River at Norma.  * WHERE...North Central Cumberland County in southern New Jersey... East Central Salem County in southern New Jersey...  * WHEN...Until 1045 AM EST Wednesday.  * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.edbbda79b3b08130a60c25e939e469bd421142de.002.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Dixon Entrance to Cape Decision out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 29 at 2:27PM AKST until December 30 at 5:00AM AKST by NWS Juneau AK",
-      "sender": "NWS Juneau AK",
-      "effective": "2026-12-29T14:27:00-09:00",
-      "expires": "2026-12-30T07:00:00-09:00",
-      "summary": "Southeast Alaska Coastal Waters from Dixon Entrance to Cape Suckling out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Seas forecasts represent the average of the highest one-third of the combined windwave and swell height.  .TONIGHT...E wind 25 kt becoming SE 50 kt. Seas 13 ft building to 20 ft late...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.edbbda79b3b08130a60c25e939e469bd421142de.005.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Cape Decision to Cape Edgecumbe from 15 to 80 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 29 at 2:27PM AKST until December 30 at 5:00PM AKST by NWS Juneau AK",
-      "sender": "NWS Juneau AK",
-      "effective": "2026-12-29T14:27:00-09:00",
-      "expires": "2026-12-30T07:00:00-09:00",
-      "summary": "Southeast Alaska Coastal Waters from Dixon Entrance to Cape Suckling out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Seas forecasts represent the average of the highest one-third of the combined windwave and swell height.  .TONIGHT...E wind 35 kt increasing to 50 kt late. Gusts to 65 kt late. Seas 19 ft..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.edbbda79b3b08130a60c25e939e469bd421142de.003.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Dixon Entrance to Cape Decision from 15 to 90 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 29 at 2:27PM AKST until December 30 at 5:00AM AKST by NWS Juneau AK",
-      "sender": "NWS Juneau AK",
-      "effective": "2026-12-29T14:27:00-09:00",
-      "expires": "2026-12-30T07:00:00-09:00",
-      "summary": "Southeast Alaska Coastal Waters from Dixon Entrance to Cape Suckling out 100 NM  Wind forecasts reflect the predominant speed and direction expected. Seas forecasts represent the average of the highest one-third of the combined windwave and swell height.  .TONIGHT...E wind 30 kt becoming SE 50 kt. Seas 15 ft building to 34 ft late...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2df66cceed70cb4d5a24f4713bfcd871d59275f8.002.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Sitkinak to Castle Cape out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 29 at 2:27PM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-29T14:27:00-09:00",
-      "expires": "2026-12-30T03:00:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NW wind increasing to 40..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2df66cceed70cb4d5a24f4713bfcd871d59275f8.005.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Castle Cape to Cape Tolstoi from 15 to 100 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 29 at 2:27PM AKST until December 30 at 5:00PM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-29T14:27:00-09:00",
-      "expires": "2026-12-30T03:00:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NW wind 40 kt. Seas 17..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2df66cceed70cb4d5a24f4713bfcd871d59275f8.022.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Seguam to Adak Bering Side out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 29 at 2:27PM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-29T14:27:00-09:00",
-      "expires": "2026-12-30T03:00:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NW wind 20 kt. Seas 8 ft...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2df66cceed70cb4d5a24f4713bfcd871d59275f8.021.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Nikolski to Seguam Pacific Side from 15 to 75 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 29 at 2:27PM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-29T14:27:00-09:00",
-      "expires": "2026-12-30T03:00:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NW wind 25 kt. Seas 15..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2df66cceed70cb4d5a24f4713bfcd871d59275f8.037.2",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Saint Matthew Island Waters",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 29 at 2:27PM AKST until December 30 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-29T14:27:00-09:00",
-      "expires": "2026-12-30T03:00:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...N wind 25 kt. Seas 10 ft...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2df66cceed70cb4d5a24f4713bfcd871d59275f8.023.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Seguam to Adak Bering Side from 15 to 85 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 29 at 2:27PM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-29T14:27:00-09:00",
-      "expires": "2026-12-30T03:00:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NW wind 20 kt. Seas 10..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2df66cceed70cb4d5a24f4713bfcd871d59275f8.032.1",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Bristol Bay from Port Heiden to Cape Chichagof out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 29 at 2:27PM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-29T14:27:00-09:00",
-      "expires": "2026-12-30T03:00:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NW wind 30 kt. Seas 10..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2df66cceed70cb4d5a24f4713bfcd871d59275f8.003.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Sitkinak to Castle Cape from 15 to 100 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 29 at 2:27PM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-29T14:27:00-09:00",
-      "expires": "2026-12-30T03:00:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NW wind increasing to 40..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2df66cceed70cb4d5a24f4713bfcd871d59275f8.008.2",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Port Heiden to Nelson Lagoon out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 29 at 2:27PM AKST until December 30 at 5:00PM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-29T14:27:00-09:00",
-      "expires": "2026-12-30T03:00:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NW wind 35 kt. Seas 14..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2df66cceed70cb4d5a24f4713bfcd871d59275f8.031.2",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Bristol Bay greater than 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 29 at 2:27PM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-29T14:27:00-09:00",
-      "expires": "2026-12-30T03:00:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NW wind 35 kt. Seas 12..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2df66cceed70cb4d5a24f4713bfcd871d59275f8.020.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Nikolski to Seguam Pacfic Side out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 29 at 2:27PM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-29T14:27:00-09:00",
-      "expires": "2026-12-30T03:00:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NW wind 25 kt. Seas 12..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2df66cceed70cb4d5a24f4713bfcd871d59275f8.009.2",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Port Heiden to Nelson Lagoon from 15 to 60 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 29 at 2:27PM AKST until December 30 at 5:00PM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-29T14:27:00-09:00",
-      "expires": "2026-12-30T03:00:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NW wind 35 kt. Seas 15..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2df66cceed70cb4d5a24f4713bfcd871d59275f8.024.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Seguam to Adak Pacific Side out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 29 at 2:27PM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-29T14:27:00-09:00",
-      "expires": "2026-12-30T03:00:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NW wind 20 kt. Seas 10..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2df66cceed70cb4d5a24f4713bfcd871d59275f8.025.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Seguam to Adak Pacific Side from 15 to 75 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 29 at 2:27PM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-29T14:27:00-09:00",
-      "expires": "2026-12-30T03:00:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...SW wind 20 kt. Seas 13..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2df66cceed70cb4d5a24f4713bfcd871d59275f8.002.2",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Sitkinak to Castle Cape out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 29 at 2:27PM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-29T14:27:00-09:00",
-      "expires": "2026-12-30T03:00:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NW wind increasing to 40..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2df66cceed70cb4d5a24f4713bfcd871d59275f8.019.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Nikolski to Seguam Bering Side from 15 to 85 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 29 at 2:27PM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-29T14:27:00-09:00",
-      "expires": "2026-12-30T03:00:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NW wind 25 kt. Seas 12..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2df66cceed70cb4d5a24f4713bfcd871d59275f8.018.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Nikolski to Seguam Bering Side out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 29 at 2:27PM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-29T14:27:00-09:00",
-      "expires": "2026-12-30T03:00:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NW wind 25 kt. Seas 11..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2df66cceed70cb4d5a24f4713bfcd871d59275f8.033.1",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Bristol Bay from Cape Chichagof to Cape Pierce out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 29 at 2:27PM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-29T14:27:00-09:00",
-      "expires": "2026-12-30T03:00:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NW wind 30 kt. Seas in..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2df66cceed70cb4d5a24f4713bfcd871d59275f8.035.2",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Kuskokwim Delta from 15 to 80 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 29 at 2:27PM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-29T14:27:00-09:00",
-      "expires": "2026-12-30T03:00:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...N wind 35 kt. Seas in ice..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2df66cceed70cb4d5a24f4713bfcd871d59275f8.036.1",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "North and West of Nunivak Island",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 29 at 2:27PM AKST until December 30 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-29T14:27:00-09:00",
-      "expires": "2026-12-30T03:00:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...N wind 25 kt. Seas in ice..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.fe32575160db879314cff6cf11072d37b21afca2.003.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Gulf of Alaska South of 57 Degrees North and East of 144 W",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 29 at 2:27PM AKST until December 30 at 5:00PM AKST by NWS Juneau AK",
-      "sender": "NWS Juneau AK",
-      "effective": "2026-12-29T14:27:00-09:00",
-      "expires": "2026-12-30T08:30:00-09:00",
-      "summary": "Offshore waters forecast for Gulf of Alaska east of 144W  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent the average of the highest one-third of the combined windwave and swell height.  .TONIGHT...E wind 30 kt increasing to 45 kt late. Seas 18 ft. Rain. .WED...E wind 50 kt becoming SE 40 kt..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.d8bafd05618c3e1b78b31f716f78c64aaef4885e.005.2",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Bering Sea Offshore East of 171W",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 29 at 2:26PM AKST until December 30 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-29T14:26:00-09:00",
-      "expires": "2026-12-30T05:00:00-09:00",
-      "summary": "Offshore Waters Forecast for the Bering Sea  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NW wind 20 to 30 kt. Seas 10 to 15 ft. Heavy freezing spray N of 57N. .WED...N wind 15 to 30 kt. Seas 7 to 12..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.d8bafd05618c3e1b78b31f716f78c64aaef4885e.004.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Bering Sea Offshore 171W to 180 and South of 56N",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 29 at 2:26PM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-29T14:26:00-09:00",
-      "expires": "2026-12-30T05:00:00-09:00",
-      "summary": "Offshore Waters Forecast for the Bering Sea  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NW wind up to 20 kt becoming S 10 to 25 kt after midnight. Seas 7 to 12 ft. Snow. .WED...S wind 15 to 30 kt...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.d8bafd05618c3e1b78b31f716f78c64aaef4885e.003.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Bering Sea Offshore 171W to 180 and North of 56N",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 29 at 2:26PM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-29T14:26:00-09:00",
-      "expires": "2026-12-30T05:00:00-09:00",
-      "summary": "Offshore Waters Forecast for the Bering Sea  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...N wind 10 to 20 kt. Seas 7 to 12 ft. Freezing spray. .WED...SE wind 15 to 30 kt. Seas 5 to 10 ft. Snow. .WED..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.9316e6b404eb4d8c2ce9f45d69d12ebdbba38b39.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Caroline, MD",
-      "states": [
-        "MD"
-      ],
-      "headline": "Flood Warning issued December 29 at 6:25PM EST until December 30 at 9:45AM EST by NWS Mount Holly NJ",
-      "sender": "NWS Mount Holly NJ",
-      "effective": "2026-12-29T18:25:00-05:00",
-      "expires": "2026-12-30T09:45:00-05:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall is occuring along the Choptank River at Greensboro.  * WHERE...Central Caroline County in eastern Maryland...  * WHEN...Until 945 AM EST Wednesday.  * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. Low-water crossings..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.59697629f4d8aa29751e83ba89076260d708d4a5.015.2",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "West of Barren Islands Including Kamishak Bay",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 29 at 2:16PM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-29T14:16:00-09:00",
-      "expires": "2026-12-30T03:00:00-09:00",
-      "summary": "Coastal Waters Forecast for the Northern Gulf of Alaska Coast up to 100 nm out including Kodiak Island and Cook Inlet.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NW wind 40 kt. Gusts to 55 kt out..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.59697629f4d8aa29751e83ba89076260d708d4a5.022.2",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Shelikof Strait",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 29 at 2:16PM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-29T14:16:00-09:00",
-      "expires": "2026-12-30T03:00:00-09:00",
-      "summary": "Coastal Waters Forecast for the Northern Gulf of Alaska Coast up to 100 nm out including Kodiak Island and Cook Inlet.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NW wind 35 kt. Gusts to 50 kt out..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.59697629f4d8aa29751e83ba89076260d708d4a5.015.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "West of Barren Islands Including Kamishak Bay",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 29 at 2:16PM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-29T14:16:00-09:00",
-      "expires": "2026-12-30T03:00:00-09:00",
-      "summary": "Coastal Waters Forecast for the Northern Gulf of Alaska Coast up to 100 nm out including Kodiak Island and Cook Inlet.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NW wind 40 kt. Gusts to 55 kt out..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.8395abe60de76c394b1e19dbb391ed33db2569d0.001.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "San Francisco; Marin Coastal Range; Sonoma Coastal Range; North Bay Interior Mountains; Coastal North Bay Including Point Reyes National Seashore; North Bay Int...",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flood Watch issued December 29 at 2:43PM PST until January 2 at 4:00AM PST by NWS San Francisco CA",
-      "sender": "NWS San Francisco CA",
-      "effective": "2026-12-29T14:43:00-08:00",
-      "expires": "2026-12-30T15:00:00-08:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall remains possible.  * WHERE...The Bay Area and Central Coast.  * WHEN...Through late Friday night.  * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations. Flooding may occur in poor drainage and urban areas. Low-water..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.7f22a1df1e9f516460b87c07d4611a24d08733dd.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Napa, CA",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flood Warning issued December 29 at 2:41PM PST until December 30 at 9:00AM PST by NWS San Francisco CA",
-      "sender": "NWS San Francisco CA",
-      "effective": "2026-12-29T14:41:00-08:00",
-      "expires": "2026-12-30T02:45:00-08:00",
-      "summary": "...The National Weather Service in San Francisco has issued a Flood Warning for the following rivers in California...  Napa River near St Helena affecting Napa County.  For the Napa River...including St Helena...Minor flooding is forecast.  * WHAT...Minor flooding is forecast.  * WHERE...Napa River near St Helena.  * WHEN...From this..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.07eb4b212c3255e45c3ae5c0906ac93f58ad275c.004.2",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Coastal Waters from Point Pinos to Point Piedras Blancas California out to 10 nm",
-      "states": [
-        "PZ"
-      ],
-      "headline": "Storm Warning issued December 29 at 2:40PM PST until December 30 at 3:00AM PST by NWS San Francisco CA",
-      "sender": "NWS San Francisco CA",
-      "effective": "2026-12-29T14:40:00-08:00",
-      "expires": "2026-12-29T22:45:00-08:00",
-      "summary": "* WHAT...South winds 35 to 45 kt with gusts up to 55 kt and seas 13 to 18 ft expected.  * WHERE...Coastal Waters from Point Pinos to Point Piedras Blancas California out to 10 NM.  * WHEN...Until 3 AM PST Wednesday.  * IMPACTS...Storm force winds and hazardous seas will capsize or damage vessels and reduce visibility."
     }
   ]
 }
