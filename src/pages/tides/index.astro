@@ -1,0 +1,146 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_URL } from '../../config';
+import tidesData from '../../data/tides.json';
+
+const stations = tidesData.stations;
+const statesList = Array.from(new Set(stations.map((s) => s.state))).sort();
+
+const datasetSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'Top 250 U.S. NOAA Coastal Tide Charts & Marine Buoy Water Temperatures',
+  description: 'Live 48-hour NOAA CO-OPS High/Low tide predictions (MLLW), coastal and Great Lakes water temperatures, and nearest NDBC buoy wind and wave height across 250 U.S. stations.',
+  url: `${SITE_URL}/tides/`,
+  creator: { '@type': 'Organization', name: 'NOAA CO-OPS & National Data Buoy Center (NDBC)' },
+  dateModified: tidesData.fetchedAt,
+};
+---
+
+<BaseLayout
+  title="U.S. Coastal Tide Charts & Marine Buoy Water Temperatures (Top 250 NOAA Stations)"
+  description="Live 48-hour NOAA CO-OPS High/Low tide tables (MLLW), coastal and Great Lakes water temperatures (F), and NDBC marine buoy wind and wave heights across 250 U.S. stations."
+  jsonLd={datasetSchema}
+>
+  <div class="page-header">
+    <p class="eyebrow">Live NOAA CO-OPS Tides &amp; NDBC Marine Buoy Network</p>
+    <h1>U.S. Coastal Tide Charts &amp; Water Temperatures (Top {tidesData.totalStations} Stations)</h1>
+    <p class="lead">
+      Daily High/Low tide predictions (MLLW datum), live coastal and Great Lakes water temperatures, and nearest NDBC marine buoy wind speed and wave height across {tidesData.totalStations} official NOAA stations in {tidesData.statesCovered} states and territories. Updated {tidesData.fetchedAt.replace('T', ' ').replace('Z', ' UTC')}.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Active NOAA Stations</div>
+      <div class="kpi-value">{tidesData.totalStations}</div>
+      <div class="kpi-sub">{tidesData.stationsWithTidePredictions} tidal &middot; {tidesData.stationsWithWaterTemp} live water temp</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Warmest Water Temp</div>
+      <div class="kpi-value" style="color:var(--moderate);">
+        {tidesData.warmestWater ? `${tidesData.warmestWater.waterTempF}°F` : 'N/A'}
+      </div>
+      <div class="kpi-sub">
+        {tidesData.warmestWater ? (
+          <a href={`/tides/${tidesData.warmestWater.slug}/`}>{tidesData.warmestWater.name}, {tidesData.warmestWater.state}</a>
+        ) : 'Coastal telemetry'}
+      </div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Coldest Water Temp</div>
+      <div class="kpi-value" style="color:var(--cyan);">
+        {tidesData.coldestWater ? `${tidesData.coldestWater.waterTempF}°F` : 'N/A'}
+      </div>
+      <div class="kpi-sub">
+        {tidesData.coldestWater ? (
+          <a href={`/tides/${tidesData.coldestWater.slug}/`}>{tidesData.coldestWater.name}, {tidesData.coldestWater.state}</a>
+        ) : 'Coastal telemetry'}
+      </div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Largest 48h Tide Swing</div>
+      <div class="kpi-value">
+        {tidesData.largestTideRange ? `${tidesData.largestTideRange.tideRangeFt} ft` : 'N/A'}
+      </div>
+      <div class="kpi-sub">
+        {tidesData.largestTideRange ? (
+          <a href={`/tides/${tidesData.largestTideRange.slug}/`}>{tidesData.largestTideRange.name}, {tidesData.largestTideRange.state}</a>
+        ) : 'MLLW range'}
+      </div>
+    </div>
+  </div>
+
+  <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px;">
+    <a href="/hurricanes/" class="btn">Live Hurricane Tracker</a>
+    <a href="/alerts/" class="btn">NWS Marine &amp; Gale Alerts</a>
+    <a href="/api/v1/tides.json" class="section-link" style="align-self:center;margin-left:auto;">Tides API (/api/v1/tides.json)</a>
+    <a href="/api/v1/buoys.json" class="section-link" style="align-self:center;">Buoys API (/api/v1/buoys.json) &rarr;</a>
+  </div>
+
+  <div class="filter-bar">
+    <input id="tide-search" type="search" placeholder="Search 250 coastal &amp; Great Lakes stations by harbor name, ID, or state (CA, FL, NY, WA, AK)..." />
+    <select id="tide-state">
+      <option value="ALL">All States ({stations.length} stations)</option>
+      {statesList.map((st) => (
+        <option value={st}>{st}</option>
+      ))}
+    </select>
+  </div>
+
+  <div class="table-wrap">
+    <table id="tide-table">
+      <thead>
+        <tr>
+          <th>Station</th>
+          <th>State</th>
+          <th>Type</th>
+          <th class="num">Water Temp</th>
+          <th class="num">Next High Tide</th>
+          <th class="num">Next Low Tide</th>
+          <th class="num">Buoy Wind / Wave</th>
+        </tr>
+      </thead>
+      <tbody>
+        {stations.map((s) => (
+          <tr data-state={s.state} data-q={`${s.name} ${s.state} ${s.stationId} ${s.regionType}`.toLowerCase()}>
+            <td style="font-weight:700;">
+              <a href={`/tides/${s.slug}/`}>{s.name}</a>
+              <div class="mono" style="font-size:11.5px;color:var(--ink-muted);font-weight:400;">NOAA #{s.stationId}</div>
+            </td>
+            <td class="mono">{s.state}</td>
+            <td><span class:list={['badge', s.regionType === 'Great Lakes' ? 'badge-accent' : 'badge-cyan']}>{s.regionType}</span></td>
+            <td class="num mono" style="font-weight:700;">{s.waterTempF !== null ? `${s.waterTempF.toFixed(1)}°F` : '--'}</td>
+            <td class="num mono" style="font-size:12.5px;">
+              {s.nextHigh ? `${s.nextHigh.heightFt.toFixed(1)} ft (${s.nextHigh.time.slice(11)})` : '--'}
+            </td>
+            <td class="num mono" style="font-size:12.5px;">
+              {s.nextLow ? `${s.nextLow.heightFt.toFixed(1)} ft (${s.nextLow.time.slice(11)})` : '--'}
+            </td>
+            <td class="num mono" style="font-size:12.5px;">
+              {s.windMph !== null ? `${s.windMph} mph` : '--'}
+              {s.waveHeightFt !== null ? ` / ${s.waveHeightFt} ft` : ''}
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <script is:inline>
+    const qIn = document.getElementById('tide-search');
+    const stSel = document.getElementById('tide-state');
+    const rows = Array.from(document.querySelectorAll('#tide-table tbody tr'));
+    function filterTides() {
+      const q = (qIn.value || '').trim().toLowerCase();
+      const st = stSel.value;
+      for (const r of rows) {
+        const okSt = st === 'ALL' || r.dataset.state === st;
+        const okQ = !q || (r.dataset.q || '').includes(q);
+        r.style.display = okSt && okQ ? '' : 'none';
+      }
+    }
+    qIn.addEventListener('input', filterTides);
+    stSel.addEventListener('change', filterTides);
+  </script>
+</BaseLayout>

@@ -3,6 +3,7 @@ import { CALCULATORS } from '../config';
 import { getAllNews, getAllGuides, getAllStates } from '../lib/content';
 import citiesData from '../data/us_cities.json';
 import resData from '../data/reservoirs.json';
+import tidesData from '../data/tides.json';
 
 export const GET: APIRoute = () => {
   const items = [
@@ -20,6 +21,13 @@ export const GET: APIRoute = () => {
     { type: 'Tracker', title: 'Live Hurricane & Tropical Cyclone Tracker (NOAA NHC)', url: '/hurricanes/', excerpt: 'Live NOAA NHC active Atlantic and East Pacific storms, 2026-2027 storm names, Saffir-Simpson wind scale, and historical season benchmarks.' },
     { type: 'Tracker', title: 'Live U.S. Active Wildfires Tracker (NIFC)', url: '/wildfires/', excerpt: 'Real-time NIFC active U.S. wildfire incidents, acres burned, percent containment, state breakdown, and smoke/AQI links.' },
     { type: 'Tracker', title: 'Live Tornado, Hail & Severe Storm Reports (NOAA SPC)', url: '/tornadoes/', excerpt: '14-day rolling NOAA Storm Prediction Center tornado, hail, and damaging wind storm reports plus active NWS watches.' },
+    { type: 'Tracker', title: 'U.S. Coastal Tide Charts & Buoy Water Temps (Top 250 NOAA Stations)', url: '/tides/', excerpt: '48-hour High/Low MLLW tide tables, water temperatures, and NDBC buoy wind/wave heights across 250 U.S. coastal and Great Lakes stations.' },
+    ...tidesData.stations.map((t) => ({
+      type: 'Tide Station',
+      title: `${t.name}, ${t.state} Tide Chart & Water Temperature (NOAA #${t.stationId})`,
+      url: `/tides/${t.slug}/`,
+      excerpt: `${t.regionType}: water temp ${t.waterTempF !== null ? `${t.waterTempF} F` : 'monitored'}, ${t.nextHigh ? `next high ${t.nextHigh.heightFt} ft` : 'lake gauge'}.`,
+    })),
     ...resData.reservoirs.map((r) => ({
       type: 'Reservoir',
       title: `${r.name} (${r.state}) Water Level & Storage Capacity`,

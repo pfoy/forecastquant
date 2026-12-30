@@ -1,0 +1,232 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_URL } from '../../config';
+import tidesData from '../../data/tides.json';
+import alertsData from '../../data/alerts.json';
+import { getStateByCode } from '../../lib/content';
+
+export function getStaticPaths() {
+  return tidesData.stations.map((station) => ({
+    params: { slug: station.slug },
+    props: { station },
+  }));
+}
+
+const { station } = Astro.props;
+const stateHub = getStateByCode(station.state);
+const stateName = stateHub?.name ?? station.state;
+const stateAlerts = alertsData.alerts.filter((a) => a.states.includes(station.state)).slice(0, 8);
+const siblingStations = tidesData.stations
+  .filter((s) => s.state === station.state && s.slug !== station.slug)
+  .slice(0, 6);
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: `${station.name}, ${station.state} Tide Chart, Water Temperature & Buoy Data (NOAA #${station.stationId})`,
+    description: `Live NOAA CO-OPS 48-hour High/Low tide table (MLLW), water temperature (${station.waterTempF !== null ? `${station.waterTempF} F` : 'monitored'}), and marine buoy wind/wave conditions for ${station.name}, ${stateName}.`,
+    url: `${SITE_URL}/tides/${station.slug}/`,
+    dateModified: tidesData.fetchedAt,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+      { '@type': 'ListItem', position: 2, name: 'Tides & Water Temps', item: `${SITE_URL}/tides/` },
+      { '@type': 'ListItem', position: 3, name: `${station.name}, ${station.state}`, item: `${SITE_URL}/tides/${station.slug}/` },
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title={`${station.name}, ${station.state} Tide Chart & Water Temperature (NOAA #${station.stationId})`}
+  description={`Live NOAA CO-OPS tide chart for ${station.name}, ${stateName} (Station ${station.stationId}): 48-hour High/Low MLLW predictions, water temperature${station.waterTempF !== null ? ` (${station.waterTempF} F)` : ''}, and NDBC marine buoy wind and wave height.`}
+  jsonLd={schemas}
+>
+  <div class="page-header">
+    <p class="eyebrow">
+      <a href="/tides/">U.S. Tides &amp; Buoys</a> /
+      {stateHub ? <a href={`/states/${stateHub.slug}/`}>{stateName}</a> : stateName} /
+      NOAA Station #{station.stationId}
+    </p>
+    <h1>{station.name}, {station.state} Tide Chart &amp; Marine Conditions</h1>
+    <p class="lead">
+      Official NOAA CO-OPS {station.regionType.toLowerCase()} telemetry for <strong>{station.name}</strong> ({station.lat.toFixed(3)}&deg;N, {Math.abs(station.lon).toFixed(3)}&deg;W), paired with live NDBC marine buoy wind, wave, and water temperature readings. Updated {tidesData.fetchedAt.replace('T', ' ').replace('Z', ' UTC')}.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Live Water Temperature</div>
+      <div class="kpi-value" style="color:var(--cyan);">
+        {station.waterTempF !== null ? `${station.waterTempF.toFixed(1)}°F` : 'N/A'}
+      </div>
+      <div class="kpi-sub">
+        {station.airTempF !== null ? `Marine air temp: ${station.airTempF.toFixed(1)}°F` : 'NOAA CO-OPS / NDBC sensor'}
+      </div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Next High Tide (MLLW)</div>
+      <div class="kpi-value" style="font-size:1.35rem;">
+        {station.nextHigh ? `${station.nextHigh.heightFt.toFixed(2)} ft` : station.regionType}
+      </div>
+      <div class="kpi-sub">
+        {station.nextHigh ? station.nextHigh.time : 'Non-tidal Great Lakes water-level gauge'}
+      </div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Next Low Tide (MLLW)</div>
+      <div class="kpi-value" style="font-size:1.35rem;">
+        {station.nextLow ? `${station.nextLow.heightFt.toFixed(2)} ft` : '--'}
+      </div>
+      <div class="kpi-sub">
+        {station.nextLow ? station.nextLow.time : (station.tideRangeFt ? `48h swing: ${station.tideRangeFt} ft` : 'Lake level monitored')}
+      </div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Marine Wind &amp; Waves</div>
+      <div class="kpi-value" style="font-size:1.25rem;">
+        {station.windMph !== null ? `${station.windMph} mph` : 'N/A'}
+        {station.waveHeightFt !== null ? ` / ${station.waveHeightFt} ft` : ''}
+      </div>
+      <div class="kpi-sub">
+        {station.nearestBuoyId ? `NDBC Buoy #${station.nearestBuoyId} (${station.nearestBuoyDistMi} mi)` : 'No nearby NDBC wave buoy'}
+      </div>
+    </div>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card">
+      <h2 style="font-size:1.2rem;margin-top:0;margin-bottom:12px;">48-Hour High &amp; Low Tide Predictions (MLLW)</h2>
+      {station.predictions.length > 0 ? (
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Local Date &amp; Time</th>
+                <th>Tide</th>
+                <th class="num">Height (ft MLLW)</th>
+              </tr>
+            </thead>
+            <tbody>
+              {station.predictions.map((p) => (
+                <tr>
+                  <td class="mono" style="font-size:13px;">{p.time}</td>
+                  <td>
+                    <span class:list={['badge', p.type === 'High' ? 'badge-accent' : 'badge-cyan']}>
+                      {p.type} Tide
+                    </span>
+                  </td>
+                  <td class="num mono" style="font-weight:700;">{p.heightFt.toFixed(2)} ft</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      ) : (
+        <p style="font-size:14px;color:var(--ink-secondary);margin:0;">
+          {station.name} is an official NOAA {station.regionType} water-level station without astronomical ocean tides. Monitor local wind setup, seiches, and marine gale alerts via <a href="/alerts/">NOAA NWS Alerts</a>.
+        </p>
+      )}
+    </div>
+
+    <div class="card">
+      <h2 style="font-size:1.2rem;margin-top:0;margin-bottom:12px;">Nearest NDBC Buoy &amp; Station Specs</h2>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:13.5px;margin-bottom:14px;">
+        <div style="background:var(--surface-alt);padding:10px;border-radius:6px;">
+          <div style="font-size:11px;color:var(--ink-muted);text-transform:uppercase;">NOAA CO-OPS ID</div>
+          <div class="mono" style="font-weight:700;">#{station.stationId}</div>
+        </div>
+        <div style="background:var(--surface-alt);padding:10px;border-radius:6px;">
+          <div style="font-size:11px;color:var(--ink-muted);text-transform:uppercase;">48h Tide Range</div>
+          <div class="mono" style="font-weight:700;">{station.tideRangeFt !== null ? `${station.tideRangeFt} ft` : 'Non-tidal'}</div>
+        </div>
+        <div style="background:var(--surface-alt);padding:10px;border-radius:6px;">
+          <div style="font-size:11px;color:var(--ink-muted);text-transform:uppercase;">Wind Speed / Gust</div>
+          <div class="mono" style="font-weight:700;">
+            {station.windKt !== null ? `${station.windKt} kt` : 'N/A'}
+            {station.gustMph !== null ? ` (G ${station.gustMph} mph)` : ''}
+          </div>
+        </div>
+        <div style="background:var(--surface-alt);padding:10px;border-radius:6px;">
+          <div style="font-size:11px;color:var(--ink-muted);text-transform:uppercase;">Wave Height / Period</div>
+          <div class="mono" style="font-weight:700;">
+            {station.waveHeightFt !== null ? `${station.waveHeightFt} ft` : 'N/A'}
+            {station.wavePeriodSec !== null ? ` @ ${station.wavePeriodSec}s` : ''}
+          </div>
+        </div>
+        <div style="background:var(--surface-alt);padding:10px;border-radius:6px;">
+          <div style="font-size:11px;color:var(--ink-muted);text-transform:uppercase;">Sea-Level Pressure</div>
+          <div class="mono" style="font-weight:700;">{station.pressureHpa !== null ? `${station.pressureHpa} hPa` : 'N/A'}</div>
+        </div>
+        <div style="background:var(--surface-alt);padding:10px;border-radius:6px;">
+          <div style="font-size:11px;color:var(--ink-muted);text-transform:uppercase;">Nearest NDBC Buoy</div>
+          <div class="mono" style="font-weight:700;">{station.nearestBuoyId ? `#${station.nearestBuoyId} (${station.nearestBuoyDistMi} mi)` : 'N/A'}</div>
+        </div>
+      </div>
+      <p style="font-size:12.5px;color:var(--ink-muted);margin:0;">
+        Tide heights are referenced to Mean Lower Low Water (MLLW) in local station time. Access open JSON feeds at <a href="/api/v1/tides.json">/api/v1/tides.json</a> and <a href="/api/v1/buoys.json">/api/v1/buoys.json</a>.
+      </p>
+    </div>
+  </div>
+
+  {stateAlerts.length > 0 && (
+    <div style="margin-bottom:28px;">
+      <div class="section-head">
+        <h2>Active NOAA NWS Weather &amp; Marine Alerts in {stateName}</h2>
+        <a href={stateHub ? `/states/${stateHub.slug}/` : '/alerts/'} class="section-link">All {stateName} Alerts &rarr;</a>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Severity</th>
+              <th>Hazard</th>
+              <th>Affected Area</th>
+              <th>Issuing Office</th>
+            </tr>
+          </thead>
+          <tbody>
+            {stateAlerts.map((a) => (
+              <tr>
+                <td>
+                  <span class:list={['badge', a.severity === 'Severe' || a.severity === 'Extreme' ? 'badge-severe' : 'badge-moderate']}>
+                    {a.severity}
+                  </span>
+                </td>
+                <td style="font-weight:700;">{a.event}</td>
+                <td style="font-size:13px;">{a.area}</td>
+                <td style="font-size:13px;color:var(--ink-secondary);">{a.sender}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  )}
+
+  {siblingStations.length > 0 && (
+    <div>
+      <div class="section-head">
+        <h2>Nearby NOAA Tide &amp; Water Stations in {stateName}</h2>
+        <a href="/tides/" class="section-link">All 250 NOAA Stations &rarr;</a>
+      </div>
+      <div class="grid-3">
+        {siblingStations.map((s) => (
+          <a href={`/tides/${s.slug}/`} class="card" style="color:var(--ink);text-decoration:none;display:block;">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+              <strong>{s.name}</strong>
+              <span class="badge badge-cyan">{s.waterTempF !== null ? `${s.waterTempF.toFixed(1)}°F` : s.state}</span>
+            </div>
+            <p style="margin:0;font-size:13px;color:var(--ink-muted);">
+              NOAA #{s.stationId} &middot; {s.nextHigh ? `High ${s.nextHigh.heightFt.toFixed(1)} ft` : s.regionType}
+            </p>
+          </a>
+        ))}
+      </div>
+    </div>
+  )}
+</BaseLayout>
