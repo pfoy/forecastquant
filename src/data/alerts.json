@@ -1,20 +1,20 @@
 {
-  "fetchedAt": "2026-12-30T20:07:24Z",
+  "fetchedAt": "2026-12-30T21:16:11Z",
   "source": "NOAA National Weather Service API (api.weather.gov)",
-  "totalActive": 518,
+  "totalActive": 522,
   "severityCounts": {
     "Extreme": 6,
-    "Severe": 267,
-    "Moderate": 245
+    "Severe": 264,
+    "Moderate": 252
   },
   "topEvents": [
     {
       "event": "Gale Warning",
-      "count": 157
+      "count": 156
     },
     {
       "event": "Flood Warning",
-      "count": 76
+      "count": 72
     },
     {
       "event": "Storm Warning",
@@ -22,6 +22,10 @@
     },
     {
       "event": "Winter Weather Advisory",
+      "count": 38
+    },
+    {
+      "event": "Wind Advisory",
       "count": 35
     },
     {
@@ -29,12 +33,8 @@
       "count": 35
     },
     {
-      "event": "Wind Advisory",
-      "count": 32
-    },
-    {
       "event": "Winter Storm Warning",
-      "count": 29
+      "count": 31
     },
     {
       "event": "Flood Watch",
@@ -46,7 +46,7 @@
     },
     {
       "event": "Winter Storm Watch",
-      "count": 10
+      "count": 9
     },
     {
       "event": "High Wind Warning",
@@ -60,11 +60,11 @@
   "topStates": [
     {
       "state": "PK",
-      "count": 228
+      "count": 227
     },
     {
       "state": "CA",
-      "count": 87
+      "count": 92
     },
     {
       "state": "PZ",
@@ -91,12 +91,16 @@
       "count": 11
     },
     {
+      "state": "AK",
+      "count": 11
+    },
+    {
       "state": "GA",
       "count": 10
     },
     {
       "state": "VA",
-      "count": 9
+      "count": 8
     },
     {
       "state": "WA",
@@ -104,10 +108,6 @@
     },
     {
       "state": "MT",
-      "count": 8
-    },
-    {
-      "state": "AK",
       "count": 8
     },
     {
@@ -120,6 +120,22 @@
     }
   ],
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.8baebfdeb3b5b2013c4eb05ac70debd6357f0932.001.1",
+      "event": "Blizzard Warning",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Yosemite NP outside of the valley; Upper San Joaquin River; Kaiser to Rodgers Ridge; Kings Canyon NP; Grant Grove Area; Sequoia NP; South End of the Upper Sierr...",
+      "states": [
+        "CA"
+      ],
+      "headline": "Blizzard Warning issued December 30 at 1:01PM PST until January 2 at 4:00AM PST by NWS Hanford CA",
+      "sender": "NWS Hanford CA",
+      "effective": "2026-12-30T13:01:00-08:00",
+      "expires": "2026-12-30T21:15:00-08:00",
+      "summary": "* WHAT...Blizzard conditions. Additional snow accumulations up to 75 inches. Winds gusting as high as 60 mph.  * WHERE...A portion of central California.  * WHEN...Until 4 AM PST Saturday.  * IMPACTS...Travel could be very difficult to impossible. The hazardous conditions will impact the Wednesday evening and Thursday morning commutes...."
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.813e29dd2af8866ab02211c04b9b748e8b035ab1.001.2",
       "event": "Blizzard Warning",
@@ -135,22 +151,6 @@
       "effective": "2026-12-30T03:47:00-09:00",
       "expires": "2026-12-30T17:00:00-09:00",
       "summary": "* WHAT...Blizzard conditions expected. Total snow accumulations between 5 and 8 inches. Winds gusting as high as 75 mph.  * WHERE...Pribilof Islands.  * WHEN...From 1 AM Thursday to 1 AM AKST Friday.  * IMPACTS...Travel could be very difficult. Widespread blowing snow could significantly reduce visibility. Near whiteout conditions..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.fcc8368d37e0de9febd9b701249f1e375220ae74.001.1",
-      "event": "Blizzard Warning",
-      "severity": "Extreme",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Yosemite NP outside of the valley; Upper San Joaquin River; Kaiser to Rodgers Ridge; Kings Canyon NP; Grant Grove Area; Sequoia NP; South End of the Upper Sierr...",
-      "states": [
-        "CA"
-      ],
-      "headline": "Blizzard Warning issued December 30 at 4:35AM PST until January 2 at 4:00AM PST by NWS Hanford CA",
-      "sender": "NWS Hanford CA",
-      "effective": "2026-12-30T04:35:00-08:00",
-      "expires": "2026-12-30T13:30:00-08:00",
-      "summary": "* WHAT...Heavy snow and gusty winds expected above 6,000 feet. The worst conditions will be mainly above 8,000 feet due to the combination of heavy snow accumulations and the strongest expected winds. Total snow accumulations of 2 to 4 feet above 6,000 feet, 4 to 7 feet above 7,000 feet, and 7 to 10 feet above 8,000 feet. Winds gusting..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.32ec114baf6e71519f99e42aa590ab7bc09da276.001.1",
@@ -218,20 +218,436 @@
       "summary": "...A SERIES OF MAJOR WINTER STORMS WILL BRING WIDESPREAD IMPACTS DUE TO HEAVY SNOW AND STRONG WINDS...  * CHANGES...None.  * WHAT...Blizzard conditions with heavy, wet snow. Snow accumulations of 2 to 4 feet along US-395, locally up to 6 feet between June Lake and Mammoth Lakes. Snow accumulations of 6 to 9 feet above 8000 ft, locally up..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.fcc52fd868fcd86c57e1f8d5c250f50498a96415.002.1",
+      "id": "urn:oid:2.49.0.1.840.0.a0435322364f73b2f2d354df0868b86fd238bbbe.002.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "San Diego County Mountains",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Watch issued December 30 at 1:15PM PST until January 2 at 1:00PM PST by NWS San Diego CA",
+      "sender": "NWS San Diego CA",
+      "effective": "2026-12-30T13:15:00-08:00",
+      "expires": "2026-12-30T21:15:00-08:00",
+      "summary": "* WHAT...Heavy snow possible. Total snow accumulations up to 5 inches possible above 5500 feet. Winds could gust as high as 60 mph.  * WHERE...San Diego County Mountains.  * WHEN...From Friday afternoon through Saturday afternoon.  * IMPACTS...The hazardous conditions could impact the Friday evening commute. Strong winds could cause..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.a0435322364f73b2f2d354df0868b86fd238bbbe.001.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "San Bernardino County Mountains; Riverside County Mountains",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Watch issued December 30 at 1:15PM PST until January 2 at 10:00AM PST by NWS San Diego CA",
+      "sender": "NWS San Diego CA",
+      "effective": "2026-12-30T13:15:00-08:00",
+      "expires": "2026-12-30T21:15:00-08:00",
+      "summary": "* WHAT...Heavy wet snow possible. Total snow accumulations of 10 to 20 inches above 6000 to 6500 feet and 2 to 6 feet above 8000 feet possible. Winds could gust as high as 60 mph.  * WHERE...Riverside County Mountains and San Bernardino County Mountains.  * WHEN...From Thursday afternoon through Saturday morning.  * IMPACTS...Travel..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d68a9faddf9c3695137443a5491da32efeff92a5.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Sonoma, CA",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flood Warning issued December 30 at 1:13PM PST until December 30 at 7:30PM PST by NWS San Francisco CA",
+      "sender": "NWS San Francisco CA",
+      "effective": "2026-12-30T13:13:00-08:00",
+      "expires": "2026-12-30T19:30:00-08:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall continues.  * WHERE...Mark West Creek Watershed in Central Sonoma County in northern California...  * WHEN...Until 730 PM PST Wednesday.  * IMPACTS...Routes and infrastructure adjacent to creeks, small streams, and tributaries in the Mark West Creek watershed will be impacted by flood..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.23142fae0c403221bfcf2c8770852c96770a36a9.002.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "White Mountains of Graham and Greenlee Counties including Hannagan Meadow",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Winter Storm Watch issued December 30 at 2:08PM MST until January 3 at 5:00AM MST by NWS Tucson AZ",
+      "sender": "NWS Tucson AZ",
+      "effective": "2026-12-30T14:08:00-07:00",
+      "expires": "2026-12-31T05:00:00-07:00",
+      "summary": "* WHAT...Heavy snow possible. Total snow accumulations between 6 and 14 inches, locally higher amounts possible. Winds could gust as high as 45 to 55 mph briefly right along the cold front with blowing snow possible.  * WHERE...White Mountains of Graham and Greenlee Counties above 7000 feet.  * WHEN...From late Friday night through late..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.9985ae7365639e13c4493c76c41a4227da4fd675.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Kent, RI; Providence, RI",
+      "states": [
+        "RI"
+      ],
+      "headline": "Flood Warning issued December 30 at 4:06PM EST until January 2 at 1:00AM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-30T16:06:00-05:00",
+      "expires": "2026-12-31T07:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Rhode Island...  Pawtuxet River At Cranston affecting Providence and Kent Counties.  For the Pawtuxet River...including Cranston, Scituate Reservoir... Moderate flooding is forecast.  * WHAT...Moderate flooding is occurring and moderate flooding is forecast.  * WHERE...Pawtuxet..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ef58f9d221b56197141344401b5fab1280c7ecc7.001.1",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Apple and Lucerne Valleys",
+      "states": [
+        "CA"
+      ],
+      "headline": "High Wind Warning issued December 30 at 12:55PM PST until December 31 at 1:00PM PST by NWS San Diego CA",
+      "sender": "NWS San Diego CA",
+      "effective": "2026-12-30T12:55:00-08:00",
+      "expires": "2026-12-31T03:00:00-08:00",
+      "summary": "* WHAT...South winds 20 to 40 mph with gusts up to 65 mph expected.  * WHERE...Apple and Lucerne Valleys.  * WHEN...Until 1 PM PST Thursday.  * IMPACTS...Damaging winds will blow down trees and power lines. Widespread power outages are expected. Travel will be difficult, especially for high profile vehicles."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.7f1ae69d238f7d4374a25c366a3a889e5ee8cb4b.001.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Central Washington; Coastal Washington",
+      "states": [
+        "ME"
+      ],
+      "headline": "Winter Storm Warning issued December 30 at 3:49PM EST until December 30 at 7:00PM EST by NWS Caribou ME",
+      "sender": "NWS Caribou ME",
+      "effective": "2026-12-30T15:49:00-05:00",
+      "expires": "2026-12-30T19:00:00-05:00",
+      "summary": "* WHAT...Heavy snow. Additional snow accumulations up to two inches for a storm total of 9 to 12 inches.  * WHERE...Coastal Washington and Central Washington Counties.  * WHEN...Until 7 PM EST this evening.  * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the evening commute."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.70e6c4baf272ed051338c15b38fe1e4c2aa3cc52.002.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Essex, NJ; Morris, NJ; Passaic, NJ",
+      "states": [
+        "NJ"
+      ],
+      "headline": "Flood Warning issued December 30 at 3:43PM EST by NWS Mount Holly NJ",
+      "sender": "NWS Mount Holly NJ",
+      "effective": "2026-12-30T15:43:00-05:00",
+      "expires": "2026-12-31T03:45:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in New Jersey...  Passaic River At Little Falls affecting Essex and Passaic Counties.  Passaic River At Pine Brook affecting Essex, Passaic and Morris Counties.  Passaic River Above Singac affecting Essex, Passaic and Morris Counties.  .After 4 to 6 inches of rain between December..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.70e6c4baf272ed051338c15b38fe1e4c2aa3cc52.003.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Essex, NJ; Morris, NJ; Passaic, NJ",
+      "states": [
+        "NJ"
+      ],
+      "headline": "Flood Warning issued December 30 at 3:43PM EST by NWS Mount Holly NJ",
+      "sender": "NWS Mount Holly NJ",
+      "effective": "2026-12-30T15:43:00-05:00",
+      "expires": "2026-12-31T03:45:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in New Jersey...  Passaic River At Little Falls affecting Essex and Passaic Counties.  Passaic River At Pine Brook affecting Essex, Passaic and Morris Counties.  Passaic River Above Singac affecting Essex, Passaic and Morris Counties.  .After 4 to 6 inches of rain between December..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.70e6c4baf272ed051338c15b38fe1e4c2aa3cc52.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Essex, NJ; Passaic, NJ",
+      "states": [
+        "NJ"
+      ],
+      "headline": "Flood Warning issued December 30 at 3:43PM EST by NWS Mount Holly NJ",
+      "sender": "NWS Mount Holly NJ",
+      "effective": "2026-12-30T15:43:00-05:00",
+      "expires": "2026-12-31T03:45:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in New Jersey...  Passaic River At Little Falls affecting Essex and Passaic Counties.  Passaic River At Pine Brook affecting Essex, Passaic and Morris Counties.  Passaic River Above Singac affecting Essex, Passaic and Morris Counties.  .After 4 to 6 inches of rain between December..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d95e76723e835cab13954361c20d686d53b07cbd.001.2",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Northern Ventura County Mountains; Eastern San Gabriel Mountains",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Warning issued December 30 at 12:40PM PST until January 2 at 10:00AM PST by NWS Los Angeles/Oxnard CA",
+      "sender": "NWS Los Angeles/Oxnard CA",
+      "effective": "2026-12-30T12:40:00-08:00",
+      "expires": "2027-01-02T10:00:00-08:00",
+      "summary": "* WHAT...Heavy snow with one to two feet or more of snow possible. Damaging wind up to 60 to 70 mph with reduced visibility and drifting of snow possible.  * WHERE...Eastern San Gabriel Mountains, highest snow totals above 6000 to 7000 feet. Lighter accumulations possible down to 4000 to 5000 feet.  * WHEN...From 4 PM Thursday to 10 AM..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.6f0547780007c45c18cc333b3363ecd86bf8abfb.002.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Middlesex, MA",
+      "states": [
+        "MA"
+      ],
+      "headline": "Flood Warning issued December 30 at 3:38PM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-30T15:38:00-05:00",
+      "expires": "2026-12-31T03:45:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Massachusetts...  Sudbury River At Saxonville affecting Middlesex County.  ...The Flood Warning is cancelled for the following rivers in Massachusetts...  Neponset River At Norwood affecting Suffolk and Norfolk Counties.  For the Sudbury River...including Saxonville...Minor..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.25b0c6150c6a04ec35b05ad570bf65ddaa365d2e.002.1",
       "event": "Flood Watch",
       "severity": "Severe",
       "urgency": "Future",
       "certainty": "Possible",
-      "area": "Cave Creek/New River; New River Mesa; Rio Verde/Salt River; Tonto Basin; Mazatzal Mountains; Pinal/Superstition Mountains; San Carlos; Dripping Springs; Globe/M...",
+      "area": "Southwestern Humboldt; Northeastern Interior Humboldt; Southeastern Interior Humboldt",
       "states": [
-        "AZ"
+        "CA"
       ],
-      "headline": "Flood Watch issued December 30 at 12:06PM PST until January 2 at 4:00PM PST by NWS Phoenix AZ",
-      "sender": "NWS Phoenix AZ",
-      "effective": "2026-12-30T12:06:00-08:00",
-      "expires": "2026-12-31T01:00:00-08:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of south central Arizona, including the following areas, Cave Creek/New River, Dripping Springs, Globe/Miami, Mazatzal Mountains, New River Mesa, Pinal/Superstition Mountains, Rio Verde/Salt River, San Carlos, Southeast Gila County and Tonto..."
+      "headline": "Flood Watch issued December 30 at 12:34PM PST until January 1 at 4:00AM PST by NWS Eureka CA",
+      "sender": "NWS Eureka CA",
+      "effective": "2026-12-30T12:34:00-08:00",
+      "expires": "2026-12-30T20:45:00-08:00",
+      "summary": "Rain showers will continue through Thursday. Flood levels should gradually diminish over the next several days.  * WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of northwest California, including the following areas, Northeastern Interior Humboldt, Southeastern Interior Humboldt and..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.25b0c6150c6a04ec35b05ad570bf65ddaa365d2e.001.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Northern Coastal Humboldt",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flood Watch issued December 30 at 12:34PM PST until January 1 at 4:00AM PST by NWS Eureka CA",
+      "sender": "NWS Eureka CA",
+      "effective": "2026-12-30T12:34:00-08:00",
+      "expires": "2026-12-30T20:45:00-08:00",
+      "summary": "Rain showers will continue through Thursday. Flood levels should gradually diminish over the next several days.  * WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of northwest California, including the following area, Northern Coastal Humboldt.  * WHEN...Through late Thursday night.  *..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.25b0c6150c6a04ec35b05ad570bf65ddaa365d2e.003.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Coastal Mendocino; Northwestern Interior Mendocino; Northeastern Interior Mendocino; Southwestern Interior Mendocino; Southeastern Interior Mendocino",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flood Watch issued December 30 at 12:34PM PST until January 1 at 4:00AM PST by NWS Eureka CA",
+      "sender": "NWS Eureka CA",
+      "effective": "2026-12-30T12:34:00-08:00",
+      "expires": "2026-12-30T20:45:00-08:00",
+      "summary": "Rain showers will continue through Thursday. Flood levels should gradually diminish over the next several days.  * WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of northwest California, including the following areas, Mendocino County.  * WHEN...Through late Thursday night.  * IMPACTS...There..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.25b0c6150c6a04ec35b05ad570bf65ddaa365d2e.004.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Northern Lake; Western Lake; Southwestern Lake; Eastern Lake",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flood Watch issued December 30 at 12:34PM PST until January 1 at 4:00AM PST by NWS Eureka CA",
+      "sender": "NWS Eureka CA",
+      "effective": "2026-12-30T12:34:00-08:00",
+      "expires": "2026-12-30T20:45:00-08:00",
+      "summary": "Rain showers will continue through Thursday. Flood levels should gradually diminish over the next several days.  * WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of central California, including the following area, Lake County  * WHEN...Through late Thursday night.  * IMPACTS...There will be..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.e4ef20956c35bb2eb2c82adf1047d41f8a293bd4.001.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "West Side Mountains north of 198; Los Banos - Dos Palos; Merced - Madera - Mendota; Planada - Le Grand - Snelling; Coalinga - Avenal; West Side of Fresno and Ki...",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flood Watch issued December 30 at 12:32PM PST until January 2 at 4:00AM PST by NWS Hanford CA",
+      "sender": "NWS Hanford CA",
+      "effective": "2026-12-30T12:32:00-08:00",
+      "expires": "2026-12-30T20:45:00-08:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of central California, including the following areas, Bakersfield, Buena Vista, Buttonwillow - Lost Hills - I5, Caruthers - San Joaquin - Selma, Coalinga - Avenal, Delano-Wasco-Shafter, Frazier Mountain Communities, Fresno-Clovis, Fresno-Tulare..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.e4ef20956c35bb2eb2c82adf1047d41f8a293bd4.002.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "San Joaquin River Canyon",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flood Watch issued December 30 at 12:32PM PST until January 2 at 4:00AM PST by NWS Hanford CA",
+      "sender": "NWS Hanford CA",
+      "effective": "2026-12-30T12:32:00-08:00",
+      "expires": "2026-12-30T20:45:00-08:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of central California, including the following area, San Joaquin River Canyon.  * WHEN...Through late Friday night.  * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.02d1184ce8a0a165cc84c2b9a0b560066f673d8f.001.1",
+      "event": "Flash Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Likely",
+      "area": "Monterey, CA",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flash Flood Warning issued December 30 at 12:31PM PST until December 30 at 2:45PM PST by NWS San Francisco CA",
+      "sender": "NWS San Francisco CA",
+      "effective": "2026-12-30T12:31:00-08:00",
+      "expires": "2026-12-30T14:45:00-08:00",
+      "summary": "FFWMTR  The National Weather Service in San Francisco has extended the  * Flash Flood Warning for... The Plaskett burn area in... South Central Monterey County in central California...  * Until 245 PM PST.  * At 1231 PM PST, Doppler radar and automated rain gauges indicated heavy rain falling over the Plaskett Burn Area. Flash flooding..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.8f484c812ea3754fda2d45e0827b763a0286077d.001.1",
+      "event": "Flash Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Likely",
+      "area": "Monterey, CA",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flash Flood Warning issued December 30 at 12:30PM PST until December 30 at 2:45PM PST by NWS San Francisco CA",
+      "sender": "NWS San Francisco CA",
+      "effective": "2026-12-30T12:30:00-08:00",
+      "expires": "2026-12-30T14:45:00-08:00",
+      "summary": "FFWMTR  The National Weather Service in San Francisco has extended the  * Flash Flood Warning for... The Timber burn area in... Western Monterey County in central California...  * Until 245 PM PST.  * At 1230 PM PST, Doppler radar and automated rain gauges indicated heavy rain falling over the Timber Burn Area. Flash flooding is ongoing..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.756ecff727541d5a389791ad75adb110cd965e4b.002.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Chesterfield, VA; Dinwiddie, VA; City of Petersburg, VA",
+      "states": [
+        "VA"
+      ],
+      "headline": "Flood Warning issued December 30 at 3:10PM EST until December 31 at 9:00PM EST by NWS Wakefield VA",
+      "sender": "NWS Wakefield VA",
+      "effective": "2026-12-30T15:10:00-05:00",
+      "expires": "2026-12-31T03:15:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Virginia...  Appomattox River At Matoaca affecting City of Petersburg, Chesterfield and Dinwiddie independent cities.  Appomattox River At Mattoax affecting Powhatan, Amelia and Chesterfield Counties.  ...The Flood Warning is extended for the following rivers in Virginia... ..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.756ecff727541d5a389791ad75adb110cd965e4b.003.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Amelia, VA; Chesterfield, VA; Powhatan, VA",
+      "states": [
+        "VA"
+      ],
+      "headline": "Flood Warning issued December 30 at 3:10PM EST until January 2 at 10:00AM EST by NWS Wakefield VA",
+      "sender": "NWS Wakefield VA",
+      "effective": "2026-12-30T15:10:00-05:00",
+      "expires": "2026-12-31T03:15:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Virginia...  Appomattox River At Matoaca affecting City of Petersburg, Chesterfield and Dinwiddie independent cities.  Appomattox River At Mattoax affecting Powhatan, Amelia and Chesterfield Counties.  ...The Flood Warning is extended for the following rivers in Virginia... ..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.756ecff727541d5a389791ad75adb110cd965e4b.004.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Brunswick, VA; Greensville, VA",
+      "states": [
+        "VA"
+      ],
+      "headline": "Flood Warning issued December 30 at 3:10PM EST until December 31 at 2:42PM EST by NWS Wakefield VA",
+      "sender": "NWS Wakefield VA",
+      "effective": "2026-12-30T15:10:00-05:00",
+      "expires": "2026-12-31T03:15:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Virginia...  Appomattox River At Matoaca affecting City of Petersburg, Chesterfield and Dinwiddie independent cities.  Appomattox River At Mattoax affecting Powhatan, Amelia and Chesterfield Counties.  ...The Flood Warning is extended for the following rivers in Virginia... ..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.7a34487a09a36cfb4411b21a1a2835dcd936ae89.002.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Apple and Lucerne Valleys",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flood Watch issued December 30 at 12:08PM PST until January 2 at 8:00AM PST by NWS San Diego CA",
+      "sender": "NWS San Diego CA",
+      "effective": "2026-12-30T12:08:00-08:00",
+      "expires": "2026-12-31T05:00:00-08:00",
+      "summary": "* WHAT...Flash flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of Southwest California, including the following area, Apple and Lucerne Valleys.  * WHEN...From late tonight through Saturday morning.  * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.7a34487a09a36cfb4411b21a1a2835dcd936ae89.001.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "San Bernardino and Riverside County Valleys-The Inland Empire; San Bernardino County Mountains; Santa Ana Mountains and Foothills; Orange County Coastal; Orange...",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flood Watch issued December 30 at 12:08PM PST until January 2 at 8:00AM PST by NWS San Diego CA",
+      "sender": "NWS San Diego CA",
+      "effective": "2026-12-30T12:08:00-08:00",
+      "expires": "2026-12-31T05:00:00-08:00",
+      "summary": "* WHAT...Flash flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of Southwest California, including the following areas, Orange County Coastal Areas, Orange County Inland Areas, San Bernardino County Mountains, San Bernardino and Riverside County Valleys-The Inland Empire and Santa Ana Mountains and..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.7a34487a09a36cfb4411b21a1a2835dcd936ae89.003.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "San Diego County Coastal Areas; San Diego County Inland Valleys; Riverside County Mountains; San Diego County Mountains; Coachella Valley; San Diego County Dese...",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flood Watch issued December 30 at 12:08PM PST until January 2 at 8:00AM PST by NWS San Diego CA",
+      "sender": "NWS San Diego CA",
+      "effective": "2026-12-30T12:08:00-08:00",
+      "expires": "2026-12-31T05:00:00-08:00",
+      "summary": "* WHAT...Flash flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of Southwest California, including the following areas, Coachella Valley, Riverside County Mountains, San Diego County Coastal Areas, San Diego County Deserts, San Diego County Mountains, San Diego County Valleys and San Gorgonio Pass near..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.98ad74e4cbd6066d7bc62289b42057002715859c.001.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Mineral and Southern Lyon Counties; Greater Reno-Carson City-Minden Area; Western Nevada Basin and Range including Pyramid Lake",
+      "states": [
+        "NV"
+      ],
+      "headline": "Flood Watch issued December 30 at 12:08PM PST until January 1 at 4:00AM PST by NWS Reno NV",
+      "sender": "NWS Reno NV",
+      "effective": "2026-12-30T12:08:00-08:00",
+      "expires": "2026-12-31T16:15:00-08:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...Areas below 5500 feet in southern Washoe, Storey, Carson City, Douglas, Lyon, and Mineral Counties, including Sierra valleys in Plumas and Sierra Counties.  * WHEN...Through late Thursday night.  * IMPACTS...Minor flooding in urban areas, low lying and..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.fcc52fd868fcd86c57e1f8d5c250f50498a96415.001.1",
@@ -250,6 +666,22 @@
       "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of southern California, including the following areas, Chiriaco Summit and Joshua Tree NP West.  * WHEN...From late Thursday night through late Friday night.  * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and..."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.fcc52fd868fcd86c57e1f8d5c250f50498a96415.002.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Cave Creek/New River; New River Mesa; Rio Verde/Salt River; Tonto Basin; Mazatzal Mountains; Pinal/Superstition Mountains; San Carlos; Dripping Springs; Globe/M...",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Flood Watch issued December 30 at 12:06PM PST until January 2 at 4:00PM PST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2026-12-30T12:06:00-08:00",
+      "expires": "2026-12-31T01:00:00-08:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of south central Arizona, including the following areas, Cave Creek/New River, Dripping Springs, Globe/Miami, Mazatzal Mountains, New River Mesa, Pinal/Superstition Mountains, Rio Verde/Salt River, San Carlos, Southeast Gila County and Tonto..."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.41e462a39609c0d2434fe71e4f1e64b1d8244913.002.2",
       "event": "Winter Storm Warning",
       "severity": "Severe",
@@ -266,12 +698,12 @@
       "summary": "...PROLONGED ATMOSPHERIC RIVER EVENT BRINGS MODERATE TO HEAVY SNOWFALL TO NORTHERN AND CENTRAL NEVADA...  .Snow levels will waver around 6500 feet through tonight before dropping from northern Nevada into central Nevada Thursday and Thursday night to valley floors as a mix of rain and snow transitions to mostly snow into Thursday and..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.41e462a39609c0d2434fe71e4f1e64b1d8244913.004.1",
+      "id": "urn:oid:2.49.0.1.840.0.41e462a39609c0d2434fe71e4f1e64b1d8244913.003.2",
       "event": "Winter Storm Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Ruby Mountains and East Humboldt Range",
+      "area": "White Pine County; Northwestern Nye County; Northeastern Nye County",
       "states": [
         "NV"
       ],
@@ -282,12 +714,12 @@
       "summary": "...PROLONGED ATMOSPHERIC RIVER EVENT BRINGS MODERATE TO HEAVY SNOWFALL TO NORTHERN AND CENTRAL NEVADA...  .Snow levels will waver around 6500 feet through tonight before dropping from northern Nevada into central Nevada Thursday and Thursday night to valley floors as a mix of rain and snow transitions to mostly snow into Thursday and..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.41e462a39609c0d2434fe71e4f1e64b1d8244913.003.2",
+      "id": "urn:oid:2.49.0.1.840.0.41e462a39609c0d2434fe71e4f1e64b1d8244913.004.1",
       "event": "Winter Storm Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "White Pine County; Northwestern Nye County; Northeastern Nye County",
+      "area": "Ruby Mountains and East Humboldt Range",
       "states": [
         "NV"
       ],
@@ -346,6 +778,22 @@
       "summary": "* WHAT...For the High Wind Warning, south winds 25 to 40 mph with gusts up to 65 mph. For the Wind Advisory, south winds 15 to 25 mph with gusts up to 45 mph expected, turning northwest and weakening Friday night.  * WHERE...San Luis Obispo County Interior Valleys.  * WHEN...For the High Wind Warning, until 9 PM PST this evening. For the..."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.776788cc4b0474e23dfe86c453c39abcf3ae9825.004.2",
+      "event": "High Wind Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Santa Barbara County Southwestern Coast; Santa Ynez Mountains Western Range; Santa Barbara County Interior Mountains",
+      "states": [
+        "CA"
+      ],
+      "headline": "High Wind Watch issued December 30 at 11:34AM PST until January 2 at 9:00AM PST by NWS Los Angeles/Oxnard CA",
+      "sender": "NWS Los Angeles/Oxnard CA",
+      "effective": "2026-12-30T11:34:00-08:00",
+      "expires": "2026-12-30T21:15:00-08:00",
+      "summary": "* WHAT...For the High Wind Warning, south winds 25 to 40 mph with gusts 60 to 70 mph. For the High Wind Watch, southwest winds 25 to 40 mph with gusts 60 to 70 mph  * WHERE...Santa Barbara County Interior Mountains, Santa Barbara County Southwestern Coast, and Santa Ynez Mountains Western Range.  * WHEN...For the High Wind Warning, until..."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.776788cc4b0474e23dfe86c453c39abcf3ae9825.006.1",
       "event": "High Wind Warning",
       "severity": "Severe",
@@ -362,20 +810,20 @@
       "summary": "* WHAT...South winds 30 to 45 mph with damaging gusts of 60 to 70 mph possible.  * WHERE...Eastern San Gabriel Mountains and Northern Ventura County Mountains.  * WHEN...Until 4 PM PST Thursday.  * IMPACTS...Damaging winds could blow down trees and power lines. Widespread power outages are possible. Travel could be difficult, especially..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.776788cc4b0474e23dfe86c453c39abcf3ae9825.004.2",
+      "id": "urn:oid:2.49.0.1.840.0.776788cc4b0474e23dfe86c453c39abcf3ae9825.003.2",
       "event": "High Wind Watch",
       "severity": "Severe",
       "urgency": "Future",
       "certainty": "Possible",
-      "area": "Santa Barbara County Southwestern Coast; Santa Ynez Mountains Western Range; Santa Barbara County Interior Mountains",
+      "area": "Santa Lucia Mountains; San Luis Obispo County Mountains",
       "states": [
         "CA"
       ],
-      "headline": "High Wind Watch issued December 30 at 11:34AM PST until January 2 at 9:00AM PST by NWS Los Angeles/Oxnard CA",
+      "headline": "High Wind Watch issued December 30 at 11:34AM PST until January 1 at 9:00PM PST by NWS Los Angeles/Oxnard CA",
       "sender": "NWS Los Angeles/Oxnard CA",
       "effective": "2026-12-30T11:34:00-08:00",
       "expires": "2026-12-30T21:15:00-08:00",
-      "summary": "* WHAT...For the High Wind Warning, south winds 25 to 40 mph with gusts 60 to 70 mph. For the High Wind Watch, southwest winds 25 to 40 mph with gusts 60 to 70 mph  * WHERE...Santa Barbara County Interior Mountains, Santa Barbara County Southwestern Coast, and Santa Ynez Mountains Western Range.  * WHEN...For the High Wind Warning, until..."
+      "summary": "* WHAT...For the High Wind Warning, southwest winds 25 to 40 mph with gusts up to 60 mph. For the High Wind Watch, southwest winds 25 to 40 mph with gusts up to 60 mph possible.  * WHERE...San Luis Obispo County Mountains and Santa Lucia Mountains.  * WHEN...For the High Wind Warning, until 9 PM PST this evening. For the High Wind Watch,..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.776788cc4b0474e23dfe86c453c39abcf3ae9825.003.1",
@@ -408,22 +856,6 @@
       "effective": "2026-12-30T11:34:00-08:00",
       "expires": "2026-12-30T21:15:00-08:00",
       "summary": "* WHAT...For the High Wind Warning, south winds 25 to 40 mph with gusts 60 to 70 mph. For the High Wind Watch, southwest winds 25 to 40 mph with gusts 60 to 70 mph  * WHERE...Santa Barbara County Interior Mountains, Santa Barbara County Southwestern Coast, and Santa Ynez Mountains Western Range.  * WHEN...For the High Wind Warning, until..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.776788cc4b0474e23dfe86c453c39abcf3ae9825.003.2",
-      "event": "High Wind Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Santa Lucia Mountains; San Luis Obispo County Mountains",
-      "states": [
-        "CA"
-      ],
-      "headline": "High Wind Watch issued December 30 at 11:34AM PST until January 1 at 9:00PM PST by NWS Los Angeles/Oxnard CA",
-      "sender": "NWS Los Angeles/Oxnard CA",
-      "effective": "2026-12-30T11:34:00-08:00",
-      "expires": "2026-12-30T21:15:00-08:00",
-      "summary": "* WHAT...For the High Wind Warning, southwest winds 25 to 40 mph with gusts up to 60 mph. For the High Wind Watch, southwest winds 25 to 40 mph with gusts up to 60 mph possible.  * WHERE...San Luis Obispo County Mountains and Santa Lucia Mountains.  * WHEN...For the High Wind Warning, until 9 PM PST this evening. For the High Wind Watch,..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.776788cc4b0474e23dfe86c453c39abcf3ae9825.005.1",
@@ -650,22 +1082,6 @@
       "summary": "...SNOW SHOWERS WILL CONTINUE THROUGH THIS EVENING WITH LOWERING SNOW LEVELS...  .Showers will continue through tonight and then diminish on Thursday and Thursday night.  * WHAT...Heavy snow above 2500 feet. Additional snow accumulations between 1 and 8 inches.  * WHERE...Northern Trinity.  * WHEN...Until 4 AM PST Friday.  *..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.5a3aed6ba594abe9055a63e074f88dec0248cb42.002.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Northeastern Interior Mendocino",
-      "states": [
-        "CA"
-      ],
-      "headline": "Winter Storm Warning issued December 30 at 10:59AM PST until January 1 at 4:00AM PST by NWS Eureka CA",
-      "sender": "NWS Eureka CA",
-      "effective": "2026-12-30T10:59:00-08:00",
-      "expires": "2026-12-30T19:00:00-08:00",
-      "summary": "...SNOW SHOWERS WILL CONTINUE THROUGH THIS EVENING WITH LOWERING SNOW LEVELS...  .Showers will continue through tonight and then diminish on Thursday and Thursday night.  * WHAT...Heavy snow Above 4000 ft. An additional 3 to 6 inches of snow is expected.  * WHERE...Northeastern Interior Mendocino.  * WHEN...Until 4 AM PST Friday.  *..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.5a3aed6ba594abe9055a63e074f88dec0248cb42.001.1",
       "event": "Winter Storm Warning",
       "severity": "Severe",
@@ -680,6 +1096,22 @@
       "effective": "2026-12-30T10:59:00-08:00",
       "expires": "2026-12-30T19:00:00-08:00",
       "summary": "...SNOW SHOWERS WILL CONTINUE THROUGH THIS EVENING WITH LOWERING SNOW LEVELS...  .Showers will continue through tonight and then diminish on Thursday and Thursday night.  * WHAT...Heavy snow above 3000 feet. Additional snow accumulations between 3 and 11 inches.  * WHERE...Southern Trinity.  * WHEN...Until 4 AM PST Friday.  *..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.5a3aed6ba594abe9055a63e074f88dec0248cb42.002.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Northeastern Interior Mendocino",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Warning issued December 30 at 10:59AM PST until January 1 at 4:00AM PST by NWS Eureka CA",
+      "sender": "NWS Eureka CA",
+      "effective": "2026-12-30T10:59:00-08:00",
+      "expires": "2026-12-30T19:00:00-08:00",
+      "summary": "...SNOW SHOWERS WILL CONTINUE THROUGH THIS EVENING WITH LOWERING SNOW LEVELS...  .Showers will continue through tonight and then diminish on Thursday and Thursday night.  * WHAT...Heavy snow Above 4000 ft. An additional 3 to 6 inches of snow is expected.  * WHERE...Northeastern Interior Mendocino.  * WHEN...Until 4 AM PST Friday.  *..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.89e5c7ecb4b4ac5fb5847d6ee03b6817362f05af.001.2",
@@ -712,70 +1144,6 @@
       "effective": "2026-12-30T11:53:00-07:00",
       "expires": "2026-12-31T05:00:00-07:00",
       "summary": "* WHAT...Southwest winds 30 to 40 mph with gusts up to 65 mph expected.  * WHERE...North Snowy Range Foothills including Arlington and Elk Mountain along Interstate 80.  * WHEN...Until 11 AM MST Thursday.  * IMPACTS...Mainly to transportation. Strong cross winds will be hazardous to light weight or high profile vehicles, including..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.e36571afcf3fae66b88a8c4113847f4e6b66c647.002.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Northern Lake; Western Lake; Southwestern Lake; Eastern Lake",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flood Watch issued December 30 at 10:51AM PST until January 1 at 4:00AM PST by NWS Eureka CA",
-      "sender": "NWS Eureka CA",
-      "effective": "2026-12-30T10:51:00-08:00",
-      "expires": "2026-12-30T19:00:00-08:00",
-      "summary": "Rain showers will continue through Thursday. Flood levels should gradually diminish over the next several days.  * WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of central California, including the following area, Lake County  * WHEN...Through late Thursday night.  * IMPACTS...There will be..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.e36571afcf3fae66b88a8c4113847f4e6b66c647.003.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Northern Coastal Humboldt",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flood Watch issued December 30 at 10:51AM PST until December 30 at 4:00PM PST by NWS Eureka CA",
-      "sender": "NWS Eureka CA",
-      "effective": "2026-12-30T10:51:00-08:00",
-      "expires": "2026-12-30T16:00:00-08:00",
-      "summary": "Rain showers will continue through Thursday. Flood levels should gradually diminish over the next several days.  * WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of northwest California, including the following area, Northern Coastal Humboldt.  * WHEN...Until 4 PM PST this afternoon.  *..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.e36571afcf3fae66b88a8c4113847f4e6b66c647.004.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Southwestern Humboldt; Northeastern Interior Humboldt; Southeastern Interior Humboldt",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flood Watch issued December 30 at 10:51AM PST until December 30 at 4:00PM PST by NWS Eureka CA",
-      "sender": "NWS Eureka CA",
-      "effective": "2026-12-30T10:51:00-08:00",
-      "expires": "2026-12-30T16:00:00-08:00",
-      "summary": "Rain showers will continue through Thursday. Flood levels should gradually diminish over the next several days.  * WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of northwest California, including the following areas, Northeastern Interior Humboldt, Southeastern Interior Humboldt and..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.e36571afcf3fae66b88a8c4113847f4e6b66c647.001.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Coastal Mendocino; Northwestern Interior Mendocino; Northeastern Interior Mendocino; Southwestern Interior Mendocino; Southeastern Interior Mendocino",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flood Watch issued December 30 at 10:51AM PST until January 1 at 4:00AM PST by NWS Eureka CA",
-      "sender": "NWS Eureka CA",
-      "effective": "2026-12-30T10:51:00-08:00",
-      "expires": "2026-12-30T19:00:00-08:00",
-      "summary": "Rain showers will continue through Thursday. Flood levels should gradually diminish over the next several days.  * WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of northwest California, including the following areas, Mendocino County.  * WHEN...Through late Thursday night.  * IMPACTS...There..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.6995e36d7b85fcb1b1e9f4a8957fad28b19b0a8d.001.1",
@@ -938,38 +1306,6 @@
       "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 8 to 10 inches over Monida Pass, between 12 to 16 inches over Raynolds and Targhee Passes, and between 6 to 10 inches around West Yellowstone with higher amounts along the peaks. Winds gusting up to 60 mph.  * WHERE...Gallatin and Madison County Mountains and Centennial..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.4e5af620eca6300e3fb515c1e12171ec09f89331.001.1",
-      "event": "Flash Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Likely",
-      "area": "Monterey, CA",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flash Flood Warning issued December 30 at 10:11AM PST until December 30 at 12:45PM PST by NWS San Francisco CA",
-      "sender": "NWS San Francisco CA",
-      "effective": "2026-12-30T10:11:00-08:00",
-      "expires": "2026-12-30T12:45:00-08:00",
-      "summary": "FFWMTR  The National Weather Service in San Francisco has extended the  * Flash Flood Warning for... The Plaskett burn area in... South Central Monterey County in central California...  * Until 1245 PM PST.  * At 1011 AM PST, Doppler radar and automated rain gauges indicated heavy rain falling over the Plaskett Burn Area. Flash flooding..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2eb34ace84ef20b5ff2178c4b397889e1ec18a33.001.1",
-      "event": "Flash Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Likely",
-      "area": "Monterey, CA",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flash Flood Warning issued December 30 at 10:10AM PST until December 30 at 12:45PM PST by NWS San Francisco CA",
-      "sender": "NWS San Francisco CA",
-      "effective": "2026-12-30T10:10:00-08:00",
-      "expires": "2026-12-30T12:45:00-08:00",
-      "summary": "FFWMTR  The National Weather Service in San Francisco has extended the  * Flash Flood Warning for... The Timber burn area in... Western Monterey County in central California...  * Until 1245 PM PST.  * At 1010 AM PST, Doppler radar and automated rain gauges indicated heavy rain falling over the Timber Burn Area. Flash flooding is ongoing..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.620409d615f5ac0a7939e33781eab70714124470.003.1",
       "event": "High Wind Watch",
       "severity": "Severe",
@@ -1065,22 +1401,6 @@
       "effective": "2026-12-30T09:22:00-08:00",
       "expires": "2026-12-30T21:30:00-08:00",
       "summary": "...Observed flooding changed from Minor to Moderate severity and increased in duration for the following rivers in California...  Carmel River at Robles Del Rio affecting Monterey County.  For the Carmel River...including Robles Del Rio...Minor flooding is forecast.  * WHAT...Moderate flooding is occurring and minor flooding is forecast...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.ef0b65f3e2abba7a538fd97bc7cbf6b14a6815ca.002.1",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "White Mountains of Graham and Greenlee Counties including Hannagan Meadow",
-      "states": [
-        "AZ"
-      ],
-      "headline": "Winter Storm Watch issued December 30 at 10:15AM MST until January 3 at 5:00AM MST by NWS Tucson AZ",
-      "sender": "NWS Tucson AZ",
-      "effective": "2026-12-30T10:15:00-07:00",
-      "expires": "2026-12-31T05:00:00-07:00",
-      "summary": "* WHAT...Heavy snow possible. Total snow accumulations between 6 and 14 inches, locally higher amounts possible. Winds could gust as high as 45 to 55 mph briefly right along the cold front with blowing snow possible.  * WHERE...White Mountains of Graham and Greenlee Counties.  * WHEN...From late Friday night through late Saturday night. ..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.c8b051a3d224439d442f5f27be2c92229df35814.003.1",
@@ -1213,6 +1533,22 @@
       "summary": "* WHAT...Minor flooding is occurring and is forecast.  * WHERE...Schroon River at Riverbank.  * WHEN...Until Friday morning.  * IMPACTS...At 7.0 feet, Water reaches minor flood stage with water in nearby lowlands and outbuildings.  * ADDITIONAL DETAILS... - At 11:00 AM EST Wednesday the stage was 7.3 feet. - Bankfull stage is 7.0 feet. -..."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.43b0e166fbe75d21d2647148956a93b478515394.002.1",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Inland Nassau; Union; Gilchrist",
+      "states": [
+        "FL"
+      ],
+      "headline": "Freeze Watch issued December 30 at 11:40AM EST until January 1 at 9:00AM EST by NWS Jacksonville FL",
+      "sender": "NWS Jacksonville FL",
+      "effective": "2026-12-30T11:40:00-05:00",
+      "expires": "2026-12-30T19:45:00-05:00",
+      "summary": "* WHAT...For the Frost Advisory, temperatures as low as 32 will result in frost formation. For the Freeze Watch, sub-freezing temperatures as low as 32 possible.  * WHERE...Inland Nassau, Gilchrist, and Union Counties.  * WHEN...For the Frost Advisory, from 1 AM to 8 AM EST Thursday. For the Freeze Watch, from late Thursday night through..."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.43b0e166fbe75d21d2647148956a93b478515394.001.1",
       "event": "Freeze Watch",
       "severity": "Severe",
@@ -1228,22 +1564,6 @@
       "effective": "2026-12-30T11:40:00-05:00",
       "expires": "2026-12-30T19:45:00-05:00",
       "summary": "* WHAT...For the Freeze Warning, sub-freezing temperatures as low as 31 expected. For the Freeze Watch, sub-freezing temperatures as low as 29 possible.  * WHERE...Portions of northeast and northern Florida and southeast Georgia.  * WHEN...For the Freeze Warning, from 1 AM to 8 AM EST Thursday. For the Freeze Watch, from late Thursday..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.43b0e166fbe75d21d2647148956a93b478515394.002.1",
-      "event": "Freeze Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Inland Nassau; Union; Gilchrist",
-      "states": [
-        "FL"
-      ],
-      "headline": "Freeze Watch issued December 30 at 11:40AM EST until January 1 at 9:00AM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-30T11:40:00-05:00",
-      "expires": "2026-12-30T19:45:00-05:00",
-      "summary": "* WHAT...For the Frost Advisory, temperatures as low as 32 will result in frost formation. For the Freeze Watch, sub-freezing temperatures as low as 32 possible.  * WHERE...Inland Nassau, Gilchrist, and Union Counties.  * WHEN...For the Frost Advisory, from 1 AM to 8 AM EST Thursday. For the Freeze Watch, from late Thursday night through..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.43b0e166fbe75d21d2647148956a93b478515394.001.2",
@@ -1293,22 +1613,6 @@
       "effective": "2026-12-30T11:35:00-05:00",
       "expires": "2026-12-30T23:45:00-05:00",
       "summary": "...The National Weather Service in Gray has issued a Flood Warning for the following rivers in New Hampshire...  Lamprey River Near Newmarket affecting Strafford and Rockingham Counties.  * WHAT...Minor flooding is forecast.  * WHERE...Lamprey River near Newmarket.  * WHEN...Until late tonight.  * IMPACTS...At 8.0 feet, Bennett Road in..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.b4c992237d0d0545345baf0386367ecc1bdb673b.004.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Middlesex, MA",
-      "states": [
-        "MA"
-      ],
-      "headline": "Flood Warning issued December 30 at 11:27AM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-30T11:27:00-05:00",
-      "expires": "2026-12-30T23:30:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Massachusetts...New Hampshire...  Nashua River At East Pepperell affecting Hillsborough, Middlesex and Worcester Counties.  ...The Flood Warning continues for the following rivers in Massachusetts...  Assabet River At Maynard affecting Middlesex and Worcester Counties. ..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.b4c992237d0d0545345baf0386367ecc1bdb673b.003.1",
@@ -1389,22 +1693,6 @@
       "sender": "NWS Boston/Norton MA",
       "effective": "2026-12-30T11:24:00-05:00",
       "expires": "2026-12-30T23:30:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Massachusetts...  Neponset River At Norwood affecting Suffolk and Norfolk Counties.  Taunton River Near Bridgewater affecting Bristol and Plymouth Counties.  For the Neponset River...including Norwood...Minor flooding is forecast. For the Taunton River...including..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.923e57d475a2400b1b06685c843b51f565dec3c7.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Norfolk, MA; Suffolk, MA",
-      "states": [
-        "MA"
-      ],
-      "headline": "Flood Warning issued December 30 at 11:24AM EST until December 30 at 10:00PM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-30T11:24:00-05:00",
-      "expires": "2026-12-30T22:00:00-05:00",
       "summary": "...The Flood Warning continues for the following rivers in Massachusetts...  Neponset River At Norwood affecting Suffolk and Norfolk Counties.  Taunton River Near Bridgewater affecting Bristol and Plymouth Counties.  For the Neponset River...including Norwood...Minor flooding is forecast. For the Taunton River...including..."
     },
     {
@@ -1489,20 +1777,20 @@
       "summary": "...The Flood Warning is extended for the following rivers in Connecticut...  Connecticut River At Middle Haddam affecting Middlesex County.  ...The Flood Warning continues for the following rivers in Connecticut...  Connecticut River At Hartford affecting Hartford and Middlesex Counties.  For the Connecticut River...including Montague,..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.ee4d8c8575a54cd93f912d6bed7fe3aaa15d37ae.001.1",
-      "event": "Flood Warning",
+      "id": "urn:oid:2.49.0.1.840.0.18d49890c809a02ba9a2b950499e72a568828bcc.005.2",
+      "event": "Storm Watch",
       "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Kent, RI; Providence, RI",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Outer waters from Santa Cruz Island to San Clemente Island to 60 NM offshore including San Nicolas and Santa Barbara Islands",
       "states": [
-        "RI"
+        "PZ"
       ],
-      "headline": "Flood Warning issued December 30 at 11:21AM EST until January 2 at 1:00AM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-30T11:21:00-05:00",
-      "expires": "2026-12-30T23:30:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Rhode Island...  Pawtuxet River At Cranston affecting Providence and Kent Counties.  For the Pawtuxet River...including Cranston, Scituate Reservoir... Major flooding is forecast.  * WHAT...Major flooding is occurring and major flooding is forecast.  * WHERE...Pawtuxet River at..."
+      "headline": "Storm Watch issued December 30 at 8:18AM PST until January 1 at 3:00PM PST by NWS Los Angeles/Oxnard CA",
+      "sender": "NWS Los Angeles/Oxnard CA",
+      "effective": "2026-12-30T08:18:00-08:00",
+      "expires": "2026-12-30T16:30:00-08:00",
+      "summary": "* WHAT...South winds 25 to 35 kt with gusts up to 40 kt and combined seas 12 to 16 ft possible when conditions are worst.  * WHERE...Outer waters from Santa Cruz Island to San Clemente Island to 60 NM offshore including San Nicolas and Santa Barbara Islands.  * WHEN...For the Small Craft Advisory, until 4 AM PST Thursday. For the Storm..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.18d49890c809a02ba9a2b950499e72a568828bcc.001.3",
@@ -1521,22 +1809,6 @@
       "summary": "* WHAT...For the Gale Warning, southwest winds 20 to 30 kt with gusts up to 35 kt and combined seas 15 to 18 ft when conditions are worst. For the Storm Watch, southwest winds 25 to 35 kt with gusts up to 50 kt and combined seas 15 to 17 ft possible when conditions are worst.  * WHERE...Point Piedras Blancas to Point Sal westward out to..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.18d49890c809a02ba9a2b950499e72a568828bcc.005.2",
-      "event": "Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Outer waters from Santa Cruz Island to San Clemente Island to 60 NM offshore including San Nicolas and Santa Barbara Islands",
-      "states": [
-        "PZ"
-      ],
-      "headline": "Storm Watch issued December 30 at 8:18AM PST until January 1 at 3:00PM PST by NWS Los Angeles/Oxnard CA",
-      "sender": "NWS Los Angeles/Oxnard CA",
-      "effective": "2026-12-30T08:18:00-08:00",
-      "expires": "2026-12-30T16:30:00-08:00",
-      "summary": "* WHAT...South winds 25 to 35 kt with gusts up to 40 kt and combined seas 12 to 16 ft possible when conditions are worst.  * WHERE...Outer waters from Santa Cruz Island to San Clemente Island to 60 NM offshore including San Nicolas and Santa Barbara Islands.  * WHEN...For the Small Craft Advisory, until 4 AM PST Thursday. For the Storm..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.18d49890c809a02ba9a2b950499e72a568828bcc.003.2",
       "event": "Storm Watch",
       "severity": "Severe",
@@ -1553,20 +1825,20 @@
       "summary": "* WHAT...For the Gale Warning, southwest winds 20 to 30 kt with gusts up to 35 kt and combined seas 13 to 17 ft when conditions are worst. For the Storm Watch, southwest winds 25 to 35 kt with gusts up to 50 kt and combined seas 14 to 17 ft possible when conditions are worst.  * WHERE...Waters from Pt. Sal to Santa Cruz Island CA and..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.33c87d78089e3301bb143b6719da1ade05dc9312.001.1",
+      "id": "urn:oid:2.49.0.1.840.0.8efc0a8d3a771640eebc0b8aeee7a9fe868d1c13.002.1",
       "event": "Flood Warning",
       "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Somerset, NJ",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Calhoun, SC; Richland, SC",
       "states": [
-        "NJ"
+        "SC"
       ],
-      "headline": "Flood Warning issued December 30 at 10:54AM EST until December 30 at 11:00PM EST by NWS Mount Holly NJ",
-      "sender": "NWS Mount Holly NJ",
-      "effective": "2026-12-30T10:54:00-05:00",
-      "expires": "2026-12-30T23:00:00-05:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall continues.  * WHERE...South Central Somerset County in northern New Jersey...  * WHEN...Until 1100 PM EST Wednesday.  * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. Low-water crossings are inundated with water and may..."
+      "headline": "Flood Warning issued December 30 at 10:45AM EST until December 31 at 1:00PM EST by NWS Columbia SC",
+      "sender": "NWS Columbia SC",
+      "effective": "2026-12-30T10:45:00-05:00",
+      "expires": "2026-12-30T22:45:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in South Carolina...  Congaree River At Carolina Eastman affecting Calhoun, Lexington and Richland Counties.  ...The Flood Warning continues for the following rivers in South Carolina...  Congaree River At Congaree NP Near Gadsden affecting Calhoun and Richland Counties.  *..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.8efc0a8d3a771640eebc0b8aeee7a9fe868d1c13.001.1",
@@ -1579,22 +1851,6 @@
         "SC"
       ],
       "headline": "Flood Warning issued December 30 at 10:45AM EST until December 31 at 7:00AM EST by NWS Columbia SC",
-      "sender": "NWS Columbia SC",
-      "effective": "2026-12-30T10:45:00-05:00",
-      "expires": "2026-12-30T22:45:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in South Carolina...  Congaree River At Carolina Eastman affecting Calhoun, Lexington and Richland Counties.  ...The Flood Warning continues for the following rivers in South Carolina...  Congaree River At Congaree NP Near Gadsden affecting Calhoun and Richland Counties.  *..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.8efc0a8d3a771640eebc0b8aeee7a9fe868d1c13.002.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Calhoun, SC; Richland, SC",
-      "states": [
-        "SC"
-      ],
-      "headline": "Flood Warning issued December 30 at 10:45AM EST until December 31 at 1:00PM EST by NWS Columbia SC",
       "sender": "NWS Columbia SC",
       "effective": "2026-12-30T10:45:00-05:00",
       "expires": "2026-12-30T22:45:00-05:00",
@@ -1791,262 +2047,6 @@
       "effective": "2026-12-30T06:35:00-09:00",
       "expires": "2026-12-30T18:15:00-09:00",
       "summary": "Coastal Waters Forecast for the Northern Gulf of Alaska Coast up to 100 nm out including Kodiak Island and Cook Inlet.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...W wind 45 kt. Seas 13 ft. Heavy..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.428395465e3409d3d5edc9c01cb02ec087d6db9e.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Cumberland, NJ; Salem, NJ",
-      "states": [
-        "NJ"
-      ],
-      "headline": "Flood Warning issued December 30 at 10:33AM EST until December 30 at 10:45PM EST by NWS Mount Holly NJ",
-      "sender": "NWS Mount Holly NJ",
-      "effective": "2026-12-30T10:33:00-05:00",
-      "expires": "2026-12-30T22:45:00-05:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall continues.  * WHERE...North Central Cumberland County in southern New Jersey... East Central Salem County in southern New Jersey...  * WHEN...Until 1045 PM EST Wednesday.  * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.d68aaecdf2f0730b52640e984dff2bb832a08dcc.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Jefferson, FL; Madison, FL; Taylor, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 30 at 10:30AM EST until December 31 at 1:00PM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-30T10:30:00-05:00",
-      "expires": "2026-12-30T23:00:00-05:00",
-      "summary": "...The National Weather Service in Tallahassee has issued a Flood Warning for the following rivers in Florida...  Aucilla River at Lamont (US 27) affecting Jefferson, Taylor and Madison Counties.  * WHAT...Minor flooding is forecast.  * WHERE...Aucilla River at Lamont (US 27).  * WHEN...From this evening to Thursday afternoon.  *..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.d61f064be97d60099f7d8cf353bc0709fbdaba52.002.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Gadsden, FL; Leon, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 30 at 10:28AM EST until December 31 at 4:00PM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-30T10:28:00-05:00",
-      "expires": "2026-12-30T23:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  Ochlockonee River near Havana (US 27) affecting Leon and Gadsden Counties.  Ochlockonee River near Concord (CR 12) affecting Leon and Gadsden Counties.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Ochlockonee River near Concord (CR..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.d61f064be97d60099f7d8cf353bc0709fbdaba52.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Gadsden, FL; Leon, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 30 at 10:28AM EST until December 31 at 4:00PM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-30T10:28:00-05:00",
-      "expires": "2026-12-30T23:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  Ochlockonee River near Havana (US 27) affecting Leon and Gadsden Counties.  Ochlockonee River near Concord (CR 12) affecting Leon and Gadsden Counties.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Ochlockonee River near Havana (US..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.bb4ba7f3b231446c446d0e29aa878497e86c8ebc.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Dixie, FL; Gilchrist, FL; Lafayette, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 30 at 10:25AM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-30T10:25:00-05:00",
-      "expires": "2026-12-30T23:00:00-05:00",
-      "summary": "...Forecast flooding changed from Minor to Moderate severity for the following rivers in Florida...  Suwannee River at Rock Bluff near Bell (CR 340) affecting Lafayette, Gilchrist and Dixie Counties.  * WHAT...Moderate flooding is forecast.  * WHERE...Suwannee River at Rock Bluff near Bell (CR 340).  * WHEN...From Thursday evening until..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.a5783dfe1710191e9247ecbfb64df00d055d80ee.002.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Lafayette, FL; Suwannee, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 30 at 10:23AM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-30T10:23:00-05:00",
-      "expires": "2026-12-30T23:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Suwannee River at Ellaville (US 90) affecting Suwannee, Hamilton and Madison Counties.  Suwannee River at Luraville (SR 51) affecting Suwannee and Lafayette Counties.  Suwannee River at Branford (US 27) affecting Suwannee and Lafayette Counties.  Suwannee River at..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.a5783dfe1710191e9247ecbfb64df00d055d80ee.004.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Lafayette, FL; Madison, FL; Suwannee, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 30 at 10:23AM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-30T10:23:00-05:00",
-      "expires": "2026-12-30T23:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Suwannee River at Ellaville (US 90) affecting Suwannee, Hamilton and Madison Counties.  Suwannee River at Luraville (SR 51) affecting Suwannee and Lafayette Counties.  Suwannee River at Branford (US 27) affecting Suwannee and Lafayette Counties.  Suwannee River at..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.a5783dfe1710191e9247ecbfb64df00d055d80ee.003.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Lafayette, FL; Suwannee, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 30 at 10:23AM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-30T10:23:00-05:00",
-      "expires": "2026-12-30T23:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Suwannee River at Ellaville (US 90) affecting Suwannee, Hamilton and Madison Counties.  Suwannee River at Luraville (SR 51) affecting Suwannee and Lafayette Counties.  Suwannee River at Branford (US 27) affecting Suwannee and Lafayette Counties.  Suwannee River at..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.a5783dfe1710191e9247ecbfb64df00d055d80ee.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Hamilton, FL; Madison, FL; Suwannee, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 30 at 10:23AM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-30T10:23:00-05:00",
-      "expires": "2026-12-30T23:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Suwannee River at Ellaville (US 90) affecting Suwannee, Hamilton and Madison Counties.  Suwannee River at Luraville (SR 51) affecting Suwannee and Lafayette Counties.  Suwannee River at Branford (US 27) affecting Suwannee and Lafayette Counties.  Suwannee River at..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.34b027fa2b17f3117fdb41f438987f5649b0e1d6.003.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Brooks, GA; Lowndes, GA",
-      "states": [
-        "GA"
-      ],
-      "headline": "Flood Warning issued December 30 at 10:17AM EST until January 1 at 4:00AM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-30T10:17:00-05:00",
-      "expires": "2026-12-30T23:15:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  Withlacoochee River near Pinetta (CR 150) affecting Hamilton and Madison Counties.  ...The Flood Warning is extended for the following rivers in Georgia...  Withlacoochee River near Quitman (US 84) affecting Brooks and Lowndes Counties.  Withlacoochee River above..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.34b027fa2b17f3117fdb41f438987f5649b0e1d6.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Hamilton, FL; Madison, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 30 at 10:17AM EST until January 5 at 12:15PM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-30T10:17:00-05:00",
-      "expires": "2026-12-30T23:15:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  Withlacoochee River near Pinetta (CR 150) affecting Hamilton and Madison Counties.  ...The Flood Warning is extended for the following rivers in Georgia...  Withlacoochee River near Quitman (US 84) affecting Brooks and Lowndes Counties.  Withlacoochee River above..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.34b027fa2b17f3117fdb41f438987f5649b0e1d6.002.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Brooks, GA; Lowndes, GA",
-      "states": [
-        "GA"
-      ],
-      "headline": "Flood Warning issued December 30 at 10:17AM EST until January 3 at 3:24AM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2026-12-30T10:17:00-05:00",
-      "expires": "2026-12-30T23:15:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  Withlacoochee River near Pinetta (CR 150) affecting Hamilton and Madison Counties.  ...The Flood Warning is extended for the following rivers in Georgia...  Withlacoochee River near Quitman (US 84) affecting Brooks and Lowndes Counties.  Withlacoochee River above..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.21a82d5c25a28852140bc87253208f7a9e2cd236.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Brantley, GA",
-      "states": [
-        "GA"
-      ],
-      "headline": "Flood Warning issued December 30 at 9:59AM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-30T09:59:00-05:00",
-      "expires": "2026-12-31T10:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in southeast Georgia...  Satilla River At Atkinson affecting Brantley County.  Additional information is available at https://water.weather.gov/wfo/JAX  The next statement will be issued Thursday morning at 1000 AM EST.  * WHAT...Major flooding is occurring and major flooding is..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.0823d2c5223d77a1c3d064954c4634339f7895a1.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Pierce, GA; Ware, GA",
-      "states": [
-        "GA"
-      ],
-      "headline": "Flood Warning issued December 30 at 9:58AM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-30T09:58:00-05:00",
-      "expires": "2026-12-31T10:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in southeast Georgia...  Satilla River At Waycross affecting Pierce and Ware Counties.  Additional information is available at https://water.weather.gov/wfo/JAX  The next statement will be issued Thursday morning at 1000 AM EST.  * WHAT...Moderate flooding is occurring and moderate..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.ec6f036021b8a891718ffac65b4ceaf0a14d9270.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Appling, GA; Tattnall, GA; Toombs, GA; Wayne, GA",
-      "states": [
-        "GA"
-      ],
-      "headline": "Flood Warning issued December 30 at 9:57AM EST until December 31 at 3:00AM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-30T09:57:00-05:00",
-      "expires": "2026-12-31T03:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in southeast Georgia...  Altamaha River At Baxley affecting Tattnall, Appling, Toombs and Wayne Counties.  Additional information is available at https://water.weather.gov/wfo/JAX  The next statement will be issued late tonight at 300 AM EST.  * WHAT...Minor flooding is occurring..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.449e559104b56142491a132f6fe6562584478f91.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Sonoma, CA",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flood Warning issued December 30 at 6:51AM PST until December 30 at 1:30PM PST by NWS San Francisco CA",
-      "sender": "NWS San Francisco CA",
-      "effective": "2026-12-30T06:51:00-08:00",
-      "expires": "2026-12-30T13:30:00-08:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall continues.  * WHERE...Mark West Creek Watershed in Central Sonoma County in northern California...  * WHEN...Until 130 PM PST Wednesday.  * IMPACTS...Routes and infrastructure adjacent to creeks, small streams, and tributaries in the Mark West Creek watershed will be impacted by flood..."
     }
   ]
 }
