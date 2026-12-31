@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-31T21:16:09Z",
+  "fetchedAt": "2026-12-31T22:14:19Z",
   "source": "NOAA National Weather Service API (api.weather.gov)",
-  "totalActive": 396,
+  "totalActive": 401,
   "severityCounts": {
     "Extreme": 10,
-    "Severe": 227,
-    "Moderate": 159
+    "Severe": 238,
+    "Moderate": 153
   },
   "topEvents": [
     {
       "event": "Gale Warning",
-      "count": 87
+      "count": 89
     },
     {
       "event": "Storm Warning",
@@ -29,12 +29,16 @@
       "count": 25
     },
     {
-      "event": "Wind Advisory",
-      "count": 23
+      "event": "Winter Weather Advisory",
+      "count": 22
     },
     {
-      "event": "Winter Weather Advisory",
-      "count": 21
+      "event": "Winter Storm Watch",
+      "count": 22
+    },
+    {
+      "event": "Wind Advisory",
+      "count": 22
     },
     {
       "event": "Heavy Freezing Spray Warning",
@@ -45,30 +49,34 @@
       "count": 12
     },
     {
-      "event": "Winter Storm Watch",
-      "count": 11
-    },
-    {
-      "event": "Special Weather Statement",
+      "event": "Blizzard Warning",
       "count": 6
     },
     {
-      "event": "Rip Current Statement",
-      "count": 6
+      "event": "High Wind Warning",
+      "count": 5
     }
   ],
   "topStates": [
     {
       "state": "PK",
-      "count": 165
+      "count": 164
     },
     {
       "state": "CA",
-      "count": 75
+      "count": 76
     },
     {
       "state": "FL",
       "count": 26
+    },
+    {
+      "state": "NV",
+      "count": 19
+    },
+    {
+      "state": "AK",
+      "count": 18
     },
     {
       "state": "AZ",
@@ -77,14 +85,6 @@
     {
       "state": "PZ",
       "count": 17
-    },
-    {
-      "state": "NV",
-      "count": 17
-    },
-    {
-      "state": "AK",
-      "count": 12
     },
     {
       "state": "WY",
@@ -120,6 +120,71 @@
     }
   ],
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.7d3285cd71c05363da4581b63b17b297a062d9a0.003.1",
+      "event": "Blizzard Warning",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Mono",
+      "states": [
+        "CA"
+      ],
+      "headline": "Blizzard Warning issued December 31 at 2:04PM PST until January 2 at 4:00AM PST by NWS Reno NV",
+      "sender": "NWS Reno NV",
+      "effective": "2026-12-31T14:04:00-08:00",
+      "expires": "2027-01-01T17:30:00-08:00",
+      "summary": "...A SERIES OF MAJOR WINTER STORMS CONTINUES TO BRING WIDESPREAD IMPACTS DUE TO HEAVY SNOW AND STRONG WINDS...  * CHANGES...Additional snowfall totals added and winds updated.  * WHAT...Blizzard conditions with heavy, wet snow. Additional snow accumulations of 6 to 12 inches along US-395, locally up to 18 inches between June Lake and..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.7d3285cd71c05363da4581b63b17b297a062d9a0.002.1",
+      "event": "Blizzard Warning",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Greater Lake Tahoe Area; Greater Lake Tahoe Area",
+      "states": [
+        "CA",
+        "NV"
+      ],
+      "headline": "Blizzard Warning issued December 31 at 2:04PM PST until January 2 at 4:00AM PST by NWS Reno NV",
+      "sender": "NWS Reno NV",
+      "effective": "2026-12-31T14:04:00-08:00",
+      "expires": "2027-01-01T17:30:00-08:00",
+      "summary": "...A SERIES OF MAJOR WINTER STORMS CONTINUES TO BRING WIDESPREAD IMPACTS DUE TO HEAVY SNOW AND STRONG WINDS...  * CHANGES...Additional snowfall totals added and winds updated.  * WHAT...Blizzard conditions with heavy, wet snow. Additional snow accumulations of 6 to 12 inches below 7000 ft, with 1 to 2 feet above 7000 ft, locally up to 3..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.e354f4d145b55ee129e8a6d318fce4ae25ea98fa.003.1",
+      "event": "Blizzard Warning",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Sierra Nevada of Sierra-Nevada-Placer Counties Above 5000 ft Including Interstate 80; Sierra Nevada of El Dorado-Amador-Northern Alpine Counties Above 5000 ft I...",
+      "states": [
+        "CA"
+      ],
+      "headline": "Blizzard Warning issued December 31 at 1:37PM PST until January 2 at 4:00AM PST by NWS Sacramento CA",
+      "sender": "NWS Sacramento CA",
+      "effective": "2026-12-31T13:37:00-08:00",
+      "expires": "2026-12-31T21:45:00-08:00",
+      "summary": "* WHAT...Heavy snow expected with near zero visibility. Additional snow accumulations up to 2 to 4 feet between 5000 to 7000 feet, and up to 5 feet above 7000 feet. Accumulations 2 to 4 inches down to 4000 feet. Winds gusting as high as 75 mph.  * WHERE...Northern Sierra above 5000 feet.  * WHEN...Until 4 AM PST Saturday.  *..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.f280165d39b93ba9eefebd48363d6e863cba9620.001.1",
+      "event": "Blizzard Warning",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Yosemite NP outside of the valley; Upper San Joaquin River; Kaiser to Rodgers Ridge; Kings Canyon NP; Grant Grove Area; Sequoia NP; South End of the Upper Sierr...",
+      "states": [
+        "CA"
+      ],
+      "headline": "Blizzard Warning issued December 31 at 1:37PM PST until January 2 at 4:00AM PST by NWS Hanford CA",
+      "sender": "NWS Hanford CA",
+      "effective": "2026-12-31T13:37:00-08:00",
+      "expires": "2026-12-31T21:45:00-08:00",
+      "summary": "* WHAT...Heavy snow and gusty winds expected above 6,000 feet. The worst conditions will be mainly above 8,000 feet due to the combination of heavy snow accumulations and the strongest expected winds. Additional snow accumulations of 2 to 3 feet above 6,000 feet, 3 to 4 feet above 8,000 feet. Winds gusting as high as 70 mph, mainly above..."
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.4a693f1d1e493dabec32963438ff4a9492e4191d.029.1",
       "event": "Hurricane Force Wind Warning",
@@ -167,22 +232,6 @@
       "effective": "2026-12-31T03:44:00-09:00",
       "expires": "2026-12-31T17:00:00-09:00",
       "summary": "* WHAT...Blizzard conditions expected. Total snow accumulations between 6 and 10 inches. Winds gusting as high as 75 mph.  * WHERE...Pribilof Islands.  * WHEN...Until 9 AM AKST Friday.  * IMPACTS...Travel could be very difficult. Widespread blowing snow could significantly reduce visibility. Near whiteout conditions possible at times due..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.befd8fc94d362ddf1723681ec730571c0f2df8e4.001.1",
-      "event": "Blizzard Warning",
-      "severity": "Extreme",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Yosemite NP outside of the valley; Upper San Joaquin River; Kaiser to Rodgers Ridge; Kings Canyon NP; Grant Grove Area; Sequoia NP; South End of the Upper Sierr...",
-      "states": [
-        "CA"
-      ],
-      "headline": "Blizzard Warning issued December 31 at 4:16AM PST until January 2 at 4:00AM PST by NWS Hanford CA",
-      "sender": "NWS Hanford CA",
-      "effective": "2026-12-31T04:16:00-08:00",
-      "expires": "2026-12-31T14:00:00-08:00",
-      "summary": "* WHAT...Heavy snow and gusty winds expected above 6,000 feet. The worst conditions will be mainly above 8,000 feet due to the combination of heavy snow accumulations and the strongest expected winds. Total snow accumulations of 2 to 4 feet above 6,000 feet, 4 to 7 feet above 7,000 feet, and 7 to 10 feet above 8,000 feet. Winds gusting..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.5d1d942e08d37cc9669d81c915ea909d6aa3e506.001.1",
@@ -233,56 +282,55 @@
       "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...S wind 40 kt becoming W..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.28bbeb8de660566c6c65461ffd5cafa151f91ea4.001.1",
-      "event": "Blizzard Warning",
-      "severity": "Extreme",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Sierra Nevada of Sierra-Nevada-Placer Counties Above 5000 ft Including Interstate 80; Sierra Nevada of El Dorado-Amador-Northern Alpine Counties Above 5000 ft I...",
+      "id": "urn:oid:2.49.0.1.840.0.b2756f7b34873ba5040a6c6a57aa1f8c7b347758.001.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "San Francisco; Marin Coastal Range; Sonoma Coastal Range; North Bay Interior Mountains; Coastal North Bay Including Point Reyes National Seashore; North Bay Int...",
       "states": [
         "CA"
       ],
-      "headline": "Blizzard Warning issued December 30 at 3:48PM PST until January 2 at 4:00AM PST by NWS Sacramento CA",
-      "sender": "NWS Sacramento CA",
-      "effective": "2026-12-30T15:48:00-08:00",
-      "expires": "2026-12-31T17:00:00-08:00",
-      "summary": "* WHAT...Heavy snow expected with near zero visibility. Additional snow accumulations up to 2 to 4 feet between 5000 to 7000 feet, and up to 5 feet above 7000 feet. Accumulations 2 to 4 inches down to 4000 feet. Winds gusting as high as 75 mph.  * WHERE...Northern Sierra above 5000 feet.  * WHEN...Until 4 AM PST Saturday.  *..."
+      "headline": "Flood Watch issued December 31 at 2:08PM PST until January 2 at 4:00AM PST by NWS San Francisco CA",
+      "sender": "NWS San Francisco CA",
+      "effective": "2026-12-31T14:08:00-08:00",
+      "expires": "2027-01-01T06:00:00-08:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall remains possible.  * WHERE...The Bay Area and Central Coast.  * WHEN...Through late Friday night.  * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations. Flooding may occur in poor drainage and urban areas. Low-water..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.fd6e73cd4833487e5e174808490e7863596e48d8.001.1",
-      "event": "Blizzard Warning",
-      "severity": "Extreme",
+      "id": "urn:oid:2.49.0.1.840.0.7d3285cd71c05363da4581b63b17b297a062d9a0.005.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Greater Lake Tahoe Area; Greater Lake Tahoe Area",
+      "area": "Greater Reno-Carson City-Minden Area",
       "states": [
-        "CA",
         "NV"
       ],
-      "headline": "Blizzard Warning issued December 30 at 2:44PM PST until January 2 at 4:00AM PST by NWS Reno NV",
+      "headline": "Winter Storm Warning issued December 31 at 2:04PM PST until January 1 at 4:00PM PST by NWS Reno NV",
       "sender": "NWS Reno NV",
-      "effective": "2026-12-30T14:44:00-08:00",
-      "expires": "2026-12-31T16:00:00-08:00",
-      "summary": "...A SERIES OF MAJOR WINTER STORMS CONTINUES TO BRING WIDESPREAD IMPACTS DUE TO HEAVY SNOW AND STRONG WINDS...  * CHANGES...None  * WHAT...Blizzard conditions with heavy, wet snow. Total snow accumulations of 2 to 5 feet below 7000 ft, with 6 to 9 feet above 7000 ft, locally up to 10 feet along the highest peaks. Winds gusting 45 to 55..."
+      "effective": "2026-12-31T14:04:00-08:00",
+      "expires": "2027-01-01T16:00:00-08:00",
+      "summary": "...A SERIES OF MAJOR WINTER STORMS CONTINUES TO BRING WIDESPREAD IMPACTS DUE TO HEAVY SNOW AND STRONG WINDS...  * CHANGES...Additional snowfall totals updated.  * WHAT...Heavy, wet snow. Below 5500 feet, additional snow accumulations ranging between 1 to 4 inches. Above 5500 feet, additional snow accumulations of 5 to 10 inches, locally..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.fd6e73cd4833487e5e174808490e7863596e48d8.002.1",
-      "event": "Blizzard Warning",
-      "severity": "Extreme",
+      "id": "urn:oid:2.49.0.1.840.0.7d3285cd71c05363da4581b63b17b297a062d9a0.004.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Mono",
+      "area": "Lassen-Eastern Plumas-Eastern Sierra Counties",
       "states": [
         "CA"
       ],
-      "headline": "Blizzard Warning issued December 30 at 2:44PM PST until January 2 at 4:00AM PST by NWS Reno NV",
+      "headline": "Winter Storm Warning issued December 31 at 2:04PM PST until January 2 at 4:00AM PST by NWS Reno NV",
       "sender": "NWS Reno NV",
-      "effective": "2026-12-30T14:44:00-08:00",
-      "expires": "2026-12-31T16:00:00-08:00",
-      "summary": "...A SERIES OF MAJOR WINTER STORMS CONTINUES TO BRING WIDESPREAD IMPACTS DUE TO HEAVY SNOW AND STRONG WINDS...  * CHANGES...None  * WHAT...Blizzard conditions with heavy, wet snow. Total snow accumulations of 2 to 4 feet along US-395, locally up to 6 feet between June Lake and Mammoth Lakes. Snow accumulations of 6 to 9 feet above 8000..."
+      "effective": "2026-12-31T14:04:00-08:00",
+      "expires": "2027-01-01T17:30:00-08:00",
+      "summary": "...A SERIES OF MAJOR WINTER STORMS CONTINUES TO BRING WIDESPREAD IMPACTS DUE TO HEAVY SNOW AND STRONG WINDS...  * CHANGES...Additional snowfall totals updated.  * WHAT...Heavy, wet snow. Additional snow accumulations of 3 to 8 inches below 5500 feet, with 10 to 18 inches above 5500 feet.  * WHERE...Lassen-Eastern Plumas-Eastern Sierra..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.5b7ef046a2a7b768c9b56b1bc020b2386a1d2823.002.1",
+      "id": "urn:oid:2.49.0.1.840.0.3bac275b6949f7bc73221ee41f780312bf2eeec4.001.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
@@ -291,11 +339,299 @@
       "states": [
         "NJ"
       ],
-      "headline": "Flood Warning issued December 31 at 3:56PM EST until January 3 at 10:00AM EST by NWS Mount Holly NJ",
+      "headline": "Flood Warning issued December 31 at 4:58PM EST until January 2 at 7:00PM EST by NWS Mount Holly NJ",
       "sender": "NWS Mount Holly NJ",
-      "effective": "2026-12-31T15:56:00-05:00",
-      "expires": "2027-01-01T04:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in New Jersey...  Passaic River At Little Falls affecting Passaic and Essex Counties.  Passaic River At Pine Brook affecting Passaic, Essex and Morris Counties.  Passaic River Above Singac affecting Passaic, Essex and Morris Counties.  .After 4 to 6 inches of rain between December..."
+      "effective": "2026-12-31T16:58:00-05:00",
+      "expires": "2027-01-01T05:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in New Jersey...  Passaic River Above Singac affecting Morris, Essex and Passaic Counties.  .After 4 to 6 inches of rain between December 24 and December 28, minor to moderate river flooding is occurring across the Passaic River. The river has crested and will slowly recede as the..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.47e6b66d047638fcd24e28f6c67328b450448626.001.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Eastern San Juan Mountains Above 10000 Ft",
+      "states": [
+        "CO"
+      ],
+      "headline": "Winter Storm Watch issued December 31 at 2:50PM MST until January 3 at 8:00AM MST by NWS Pueblo CO",
+      "sender": "NWS Pueblo CO",
+      "effective": "2026-12-31T14:50:00-07:00",
+      "expires": "2026-12-31T23:00:00-07:00",
+      "summary": "* WHAT...Heavy snow possible. Total snow accumulations between 8 and 16 inches possible. Winds could gust as high as 60 mph.  * WHERE...Eastern San Juan Mountains Above 10000 Feet.  * WHEN...From late Friday night through Sunday morning.  * IMPACTS...Travel could be very difficult to impossible. Widespread blowing snow could..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.aecb521f01b278840c1bcc7848360df7b9111146.003.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Southern Trinity; Northwestern and Central Trinity; Northeastern Trinity",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Watch issued December 31 at 1:48PM PST until January 3 at 10:00PM PST by NWS Eureka CA",
+      "sender": "NWS Eureka CA",
+      "effective": "2026-12-31T13:48:00-08:00",
+      "expires": "2027-01-01T02:00:00-08:00",
+      "summary": "* WHAT...Heavy snow for elevations above 2000 feet. Total snow accumulations of 4 to 8 inches along highway passes on 36, and 3. Up to 14 inches at Scott Mountain Pass on highway 3. Wet snow accumulations possible as low as valley floors around Weaverville and Hayfork.  * WHERE...Northeastern Trinity. This includes Highway 3 at Scott..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.e354f4d145b55ee129e8a6d318fce4ae25ea98fa.001.2",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Western Shasta County Mountains Above 3000 ft; Eastern Shasta County Mountains and Southern Cascades Above 3000 ft; Burney Basin",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Watch issued December 31 at 1:37PM PST until January 3 at 10:00PM PST by NWS Sacramento CA",
+      "sender": "NWS Sacramento CA",
+      "effective": "2026-12-31T13:37:00-08:00",
+      "expires": "2026-12-31T21:45:00-08:00",
+      "summary": "* WHAT...Heavy snow. Additional snow accumulations up to 8 inches, locally up to 12 inches over the highest peaks. For the Winter Storm Watch for elevations above 3000 feet, heavy snow possible.  * WHERE...Shasta County mountains, northern Coast Range and Burney Basin  * WHEN...Until 4 AM PST Saturday.  * IMPACTS...Travel will be..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.e354f4d145b55ee129e8a6d318fce4ae25ea98fa.004.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Lassen Volcanic National Park; Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Warning issued December 31 at 1:37PM PST until January 2 at 4:00AM PST by NWS Sacramento CA",
+      "sender": "NWS Sacramento CA",
+      "effective": "2026-12-31T13:37:00-08:00",
+      "expires": "2026-12-31T21:45:00-08:00",
+      "summary": "* WHAT...Heavy snow. Additional snow accumulations up to 1 to 2 feet, with 3 to 8 inches down to around 4000 feet. Winds gusting as high as 50 mph.  * WHERE...Lassen Volcanic National Park and northern Sierra above 4000 ft.  * WHEN...Until 4 AM PST Saturday.  * IMPACTS...Travel could be very difficult to impossible through Saturday..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.e354f4d145b55ee129e8a6d318fce4ae25ea98fa.002.2",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Tehama County Coast Range Above 3000 ft; Glenn and Colusa County Coast Range Above 3000 ft",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Watch issued December 31 at 1:37PM PST until January 3 at 10:00PM PST by NWS Sacramento CA",
+      "sender": "NWS Sacramento CA",
+      "effective": "2026-12-31T13:37:00-08:00",
+      "expires": "2026-12-31T21:45:00-08:00",
+      "summary": "* WHAT...For the Winter Storm Warning, until 4 AM PST Saturday. For the Winter Storm Watch for elevations above 3000 feet, heavy wet snow possible. Total snow accumulations up to 12 inches possible. Winds could gust as high as 50 mph.  * WHERE...Shasta County mountains, northern Coast Range and Burney Basin  * WHEN...Until 4 AM PST..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.e354f4d145b55ee129e8a6d318fce4ae25ea98fa.002.3",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Tehama County Coast Range Above 3000 ft; Glenn and Colusa County Coast Range Above 3000 ft",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Warning issued December 31 at 1:37PM PST until January 2 at 4:00AM PST by NWS Sacramento CA",
+      "sender": "NWS Sacramento CA",
+      "effective": "2026-12-31T13:37:00-08:00",
+      "expires": "2026-12-31T21:45:00-08:00",
+      "summary": "* WHAT...For the Winter Storm Warning, until 4 AM PST Saturday. For the Winter Storm Watch for elevations above 3000 feet, heavy wet snow possible. Total snow accumulations up to 12 inches possible. Winds could gust as high as 50 mph.  * WHERE...Shasta County mountains, northern Coast Range and Burney Basin  * WHEN...Until 4 AM PST..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.e354f4d145b55ee129e8a6d318fce4ae25ea98fa.001.3",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Western Shasta County Mountains Above 3000 ft; Eastern Shasta County Mountains and Southern Cascades Above 3000 ft; Burney Basin",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Warning issued December 31 at 1:37PM PST until January 2 at 4:00AM PST by NWS Sacramento CA",
+      "sender": "NWS Sacramento CA",
+      "effective": "2026-12-31T13:37:00-08:00",
+      "expires": "2026-12-31T21:45:00-08:00",
+      "summary": "* WHAT...Heavy snow. Additional snow accumulations up to 8 inches, locally up to 12 inches over the highest peaks. For the Winter Storm Watch for elevations above 3000 feet, heavy snow possible.  * WHERE...Shasta County mountains, northern Coast Range and Burney Basin  * WHEN...Until 4 AM PST Saturday.  * IMPACTS...Travel will be..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.3a744a2ac4837c594fe72a1cb673689c09c49d5b.001.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Western Arctic Coast; Northwest Arctic Coast",
+      "states": [
+        "AK"
+      ],
+      "headline": "Winter Storm Watch issued December 31 at 12:36PM AKST until January 4 at 3:00PM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2026-12-31T12:36:00-09:00",
+      "expires": "2027-01-01T07:00:00-09:00",
+      "summary": "* WHAT...Heavy snow and gusty winds possible. Total snow accumulations of 3 to 6 inches possible. North winds could gust as high as 45 mph.  * WHERE...Northwest and Western Arctic Coast from Wainwright and Atqasuk to Point Hope.  * WHEN...From Saturday afternoon through Monday afternoon.  * IMPACTS...Travel could be very difficult. Areas..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.76f0e66c46f6613225f8d468e43adf9fb4253337.004.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Western Siskiyou County",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Watch issued December 31 at 1:35PM PST until January 4 at 4:00AM PST by NWS Medford OR",
+      "sender": "NWS Medford OR",
+      "effective": "2026-12-31T13:35:00-08:00",
+      "expires": "2027-01-01T04:00:00-08:00",
+      "summary": "* WHAT...Heavy snow possible above 3000 feet. Total snow accumulations of 6 to 12 inches possible, except up to 18 inches possible above 5000 feet. Winds could gust as high as 50 mph.  * WHERE...In Western Siskiyou County, mainly the higher terrain above 3000 feet, but including portions of Highway 3, and Sawyers Bar Road west of Etna. ..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.76f0e66c46f6613225f8d468e43adf9fb4253337.005.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "South Central Siskiyou County; North Central and Southeast Siskiyou County",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Watch issued December 31 at 1:35PM PST until January 4 at 4:00AM PST by NWS Medford OR",
+      "sender": "NWS Medford OR",
+      "effective": "2026-12-31T13:35:00-08:00",
+      "expires": "2027-01-01T04:00:00-08:00",
+      "summary": "* WHAT...Heavy snow possible. Total snow accumulations of 6 to 12 inches possible, except up to 18 inches possible above 4500 feet possible. Winds could gust as high as 55 mph.  * WHERE...All areas in south Central Siskiyou County, including the Shasta and Medicine Lake highlands, I-5 from Weed to Dunsmuir, including Mt Shasta City, and..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ffcb89b90e943e51bdcc4c212a1100d08679894e.003.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Upper Kobuk Valleys; Lower Koyukuk Valley; Middle Yukon Valley",
+      "states": [
+        "AK"
+      ],
+      "headline": "Winter Storm Watch issued December 31 at 12:32PM AKST until January 4 at 3:00AM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2026-12-31T12:32:00-09:00",
+      "expires": "2027-01-01T07:00:00-09:00",
+      "summary": "* WHAT...Heavy snow possible. Total snow accumulations of 5 to 10 inches possible.  * WHERE...Lower Koyukuk Valley, Middle Yukon Valley, and Upper Kobuk Valleys.  * WHEN...From Friday evening through late Sunday night.  * IMPACTS...Travel could be very difficult. Falling snow could reduce visibility below 1/2 mile at times.  * ADDITIONAL..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ffcb89b90e943e51bdcc4c212a1100d08679894e.001.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Lower Yukon and Innoko Valleys; Upper Kuskokwim Valley",
+      "states": [
+        "AK"
+      ],
+      "headline": "Winter Storm Watch issued December 31 at 12:32PM AKST until January 4 at 3:00AM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2026-12-31T12:32:00-09:00",
+      "expires": "2027-01-01T07:00:00-09:00",
+      "summary": "* WHAT...Heavy snow possible. Total snow accumulations of 5 to 10 inches possible west of McGrath, with 2 to 5 inches possible in McGrath east to Nikolai. North winds could gust as high as 30 mph in the Yukon Valley.  * WHERE...Lower Yukon, Innoko, and Upper Kuskokwim Valleys.  * WHEN...From Friday morning through late Sunday night.  *..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ffcb89b90e943e51bdcc4c212a1100d08679894e.005.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Noatak Valley; Kivalina and Red Dog Dock; Lower Kobuk Valley; Baldwin Peninsula; Northern Seward Peninsula",
+      "states": [
+        "AK"
+      ],
+      "headline": "Winter Storm Watch issued December 31 at 12:32PM AKST until January 4 at 3:00AM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2026-12-31T12:32:00-09:00",
+      "expires": "2027-01-01T07:00:00-09:00",
+      "summary": "* WHAT...Heavy snow possible. Total snow accumulations of 5 to 10 inches possible.  * WHERE...Baldwin Peninsula, Kivalina and Red Dog Dock, Lower Kobuk Valley, Noatak Valley, and Northern Seward Peninsula.  * WHEN...From late Friday night through late Sunday night.  * IMPACTS...Travel could be very difficult. Falling snow could reduce..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ffcb89b90e943e51bdcc4c212a1100d08679894e.007.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "St Lawrence Island",
+      "states": [
+        "AK"
+      ],
+      "headline": "Winter Storm Watch issued December 31 at 12:32PM AKST until January 4 at 3:00AM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2026-12-31T12:32:00-09:00",
+      "expires": "2027-01-01T07:00:00-09:00",
+      "summary": "* WHAT...Snow and gusty winds possible. Total snow accumulations of 2 to 4 inches possible. North winds could gust as high as 45 mph.  * WHERE...St Lawrence Island.  * WHEN...From Saturday afternoon through late Sunday night.  * IMPACTS...Travel could be very difficult. Areas of falling and blowing snow could reduce visibility below 1/2..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ffcb89b90e943e51bdcc4c212a1100d08679894e.004.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Southern Seward Peninsula Coast; Interior Seward Peninsula; Eastern Norton Sound and Nulato Hills",
+      "states": [
+        "AK"
+      ],
+      "headline": "Winter Storm Watch issued December 31 at 12:32PM AKST until January 3 at 3:00PM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2026-12-31T12:32:00-09:00",
+      "expires": "2027-01-01T07:00:00-09:00",
+      "summary": "* WHAT...Heavy snow and gusty winds possible. Total snow accumulations of 5 to 10 inches possible, with highest amounts expected east of Nome. North winds could gust as high as 35 mph across the Eastern Norton Sound and higher elevations.  * WHERE...Eastern Norton Sound and Nulato Hills, Interior Seward Peninsula, and Southern Seward..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ffcb89b90e943e51bdcc4c212a1100d08679894e.006.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Shishmaref; Bering Strait Coast",
+      "states": [
+        "AK"
+      ],
+      "headline": "Winter Storm Watch issued December 31 at 12:32PM AKST until January 4 at 3:00AM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2026-12-31T12:32:00-09:00",
+      "expires": "2027-01-01T07:00:00-09:00",
+      "summary": "* WHAT...Heavy snow and gusty winds possible. Total snow accumulations of 4 to 8 inches possible. North winds could gust as high as 45 mph, especially through the Bering Strait.  * WHERE...Bering Strait Coast, Diomede, and Shishmaref.  * WHEN...From Saturday afternoon through late Sunday night.  * IMPACTS...Travel could be very..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ffcb89b90e943e51bdcc4c212a1100d08679894e.002.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Yukon Delta Coast; Lower Yukon River",
+      "states": [
+        "AK"
+      ],
+      "headline": "Winter Storm Watch issued December 31 at 12:32PM AKST until January 3 at 3:00PM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2026-12-31T12:32:00-09:00",
+      "expires": "2027-01-01T07:00:00-09:00",
+      "summary": "* WHAT...Heavy snow and gusty winds possible. Total snow accumulations of 4 to 8 inches possible. North winds could gust as high as 40 mph.  * WHERE...Lower Yukon River and Yukon Delta Coast.  * WHEN...From Friday afternoon through Sunday afternoon.  * IMPACTS...Travel could be very difficult. Areas of falling and blowing snow could..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.b43595f7008347c5232015a82ae2510919ce1922.001.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "San Bernardino County Mountains; Riverside County Mountains",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Warning issued December 31 at 1:16PM PST until January 2 at 4:00AM PST by NWS San Diego CA",
+      "sender": "NWS San Diego CA",
+      "effective": "2026-12-31T13:16:00-08:00",
+      "expires": "2026-12-31T21:30:00-08:00",
+      "summary": "* WHAT...Heavy snow expected. Total snow accumulations up to 10 inches 5000 to 6000 feet, up to 24 inches 6000 to 7500 feet, and up to 7 feet above 8000 feet. Winds gusting as high as 65 mph.  * WHERE...Riverside County Mountains and San Bernardino County Mountains.  * WHEN...From 1 PM Friday to 4 AM PST Saturday.  * IMPACTS...Travel..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.5b7ef046a2a7b768c9b56b1bc020b2386a1d2823.001.1",
@@ -314,7 +650,7 @@
       "summary": "...The Flood Warning continues for the following rivers in New Jersey...  Passaic River At Little Falls affecting Passaic and Essex Counties.  Passaic River At Pine Brook affecting Passaic, Essex and Morris Counties.  Passaic River Above Singac affecting Passaic, Essex and Morris Counties.  .After 4 to 6 inches of rain between December..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.5b7ef046a2a7b768c9b56b1bc020b2386a1d2823.003.1",
+      "id": "urn:oid:2.49.0.1.840.0.5b7ef046a2a7b768c9b56b1bc020b2386a1d2823.002.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
@@ -323,7 +659,7 @@
       "states": [
         "NJ"
       ],
-      "headline": "Flood Warning issued December 31 at 3:56PM EST until January 2 at 7:00PM EST by NWS Mount Holly NJ",
+      "headline": "Flood Warning issued December 31 at 3:56PM EST until January 3 at 10:00AM EST by NWS Mount Holly NJ",
       "sender": "NWS Mount Holly NJ",
       "effective": "2026-12-31T15:56:00-05:00",
       "expires": "2027-01-01T04:00:00-05:00",
@@ -698,38 +1034,6 @@
       "summary": "* WHAT...South winds 25 to 35 mph with gusts up to 65 mph expected, locally higher at Kitt Peak.  * WHERE...Baboquivari Mountains and Tohono O'odham Nation.  * WHEN...From 7 PM Friday to 2 AM MST Saturday.  * IMPACTS...Damaging winds will blow down trees and power lines. Widespread power outages are possible. Travel will be difficult,..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.37d95436637937bc58688bf20cc5dda3219444be.004.1",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Western Siskiyou County",
-      "states": [
-        "CA"
-      ],
-      "headline": "Winter Storm Watch issued December 31 at 10:32AM PST until January 4 at 4:00AM PST by NWS Medford OR",
-      "sender": "NWS Medford OR",
-      "effective": "2026-12-31T10:32:00-08:00",
-      "expires": "2027-01-01T04:00:00-08:00",
-      "summary": "* WHAT...Heavy snow possible above 3000 feet. Total snow accumulations of 6 to 12 inches possible, except up to 18 inches possible above 5000 feet. Winds could gust as high as 50 mph.  * WHERE...In Western Siskiyou County, mainly the higher terrain above 3000 feet, but including portions of Highway 3, and Sawyers Bar Road west of Etna. ..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.37d95436637937bc58688bf20cc5dda3219444be.005.1",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "South Central Siskiyou County; North Central and Southeast Siskiyou County",
-      "states": [
-        "CA"
-      ],
-      "headline": "Winter Storm Watch issued December 31 at 10:32AM PST until January 4 at 4:00AM PST by NWS Medford OR",
-      "sender": "NWS Medford OR",
-      "effective": "2026-12-31T10:32:00-08:00",
-      "expires": "2027-01-01T04:00:00-08:00",
-      "summary": "* WHAT...Heavy snow possible. Total snow accumulations of 6 to 12 inches possible, except up to 18 inches possible above 4500 feet possible. Winds could gust as high as 55 mph.  * WHERE...All areas in south Central Siskiyou County, including the Shasta and Medicine Lake highlands, I-5 from Weed to Dunsmuir, including Mt Shasta City, and..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.acd278418581968a4978aa5236e76f4c04bc47b7.003.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -1038,22 +1342,6 @@
       "summary": "* WHAT...Heavy snow. Additional snow accumulations between 4 and 8 inches with localized higher amounts in higher elevations. Southwest winds could gust as high as 30 to 40 mph at times.  * WHERE...Wind River Mountains East.  * WHEN...Until 11 AM MST Friday.  * IMPACTS...Travel could be very difficult to impossible. The hazardous..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.0b65a0e1516fd24b78f7d1e2a48089c3cf391dbf.001.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Yellowstone National Park",
-      "states": [
-        "WY"
-      ],
-      "headline": "Winter Storm Warning issued December 31 at 10:35AM MST until January 1 at 11:00AM MST by NWS Riverton WY",
-      "sender": "NWS Riverton WY",
-      "effective": "2026-12-31T10:35:00-07:00",
-      "expires": "2027-01-01T07:00:00-07:00",
-      "summary": "* WHAT...Heavy snow. Additional snow accumulations between 4 and 8 inches with higher amounts up to 10 inches over Pitchstone Plateau. Additional snow accumulations of 1 to 2 inches around Mammoth and the Lamar Valley. South-southwest winds gusting as high as 25 to 30 mph.  * WHERE...Yellowstone National Park.  * WHEN...Until 11 AM MST..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.0b65a0e1516fd24b78f7d1e2a48089c3cf391dbf.003.1",
       "event": "Winter Storm Warning",
       "severity": "Severe",
@@ -1070,12 +1358,12 @@
       "summary": "* WHAT...Heavy snow. Additional snow accumulations between 4 and 8 inches with localized higher amounts.  * WHERE...Jackson Hole.  * WHEN...Until 11 AM MST Friday.  * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday evening and Friday morning commutes."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.0b65a0e1516fd24b78f7d1e2a48089c3cf391dbf.004.1",
+      "id": "urn:oid:2.49.0.1.840.0.0b65a0e1516fd24b78f7d1e2a48089c3cf391dbf.001.1",
       "event": "Winter Storm Warning",
       "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Wind River Mountains West",
+      "area": "Yellowstone National Park",
       "states": [
         "WY"
       ],
@@ -1083,7 +1371,7 @@
       "sender": "NWS Riverton WY",
       "effective": "2026-12-31T10:35:00-07:00",
       "expires": "2027-01-01T07:00:00-07:00",
-      "summary": "* WHAT...Heavy snow. Additional snow accumulations between 6 and 8 inches with higher amounts of up to a foot across elevations above 9,500 feet. Southwest winds could gust as high as 30 to 40 mph at times.  * WHERE...Wind River Mountains West.  * WHEN...Until 11 AM MST Friday.  * IMPACTS...Travel could be difficult. The hazardous..."
+      "summary": "* WHAT...Heavy snow. Additional snow accumulations between 4 and 8 inches with higher amounts up to 10 inches over Pitchstone Plateau. Additional snow accumulations of 1 to 2 inches around Mammoth and the Lamar Valley. South-southwest winds gusting as high as 25 to 30 mph.  * WHERE...Yellowstone National Park.  * WHEN...Until 11 AM MST..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.0b65a0e1516fd24b78f7d1e2a48089c3cf391dbf.002.1",
@@ -1100,6 +1388,22 @@
       "effective": "2026-12-31T10:35:00-07:00",
       "expires": "2027-01-01T07:00:00-07:00",
       "summary": "* WHAT...Heavy snow. Additional snow accumulations between 4 and 8 inches with amounts of over a foot across the higher peaks. Winds gusting as high as 30 to 35 mph at times.  * WHERE...Teton and Gros Ventre Mountains and Salt River and Wyoming Ranges.  * WHEN...Until 11 AM MST Friday.  * IMPACTS...Travel could be very difficult. The..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.0b65a0e1516fd24b78f7d1e2a48089c3cf391dbf.004.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Wind River Mountains West",
+      "states": [
+        "WY"
+      ],
+      "headline": "Winter Storm Warning issued December 31 at 10:35AM MST until January 1 at 11:00AM MST by NWS Riverton WY",
+      "sender": "NWS Riverton WY",
+      "effective": "2026-12-31T10:35:00-07:00",
+      "expires": "2027-01-01T07:00:00-07:00",
+      "summary": "* WHAT...Heavy snow. Additional snow accumulations between 6 and 8 inches with higher amounts of up to a foot across elevations above 9,500 feet. Southwest winds could gust as high as 30 to 40 mph at times.  * WHERE...Wind River Mountains West.  * WHEN...Until 11 AM MST Friday.  * IMPACTS...Travel could be difficult. The hazardous..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.86b73f68dbb028a16960eaf0e33f185af1bbd36b.001.1",
@@ -1198,22 +1502,6 @@
       "summary": "...The Flood Warning continues for the following rivers in Massachusetts...New Hampshire...  Nashua River At East Pepperell affecting Worcester, Hillsborough and Middlesex Counties.  Sudbury River At Saxonville affecting Middlesex County.  Charles River At Dover affecting Norfolk and Middlesex Counties.  ...The Flood Warning is extended..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.b1f90f955494156919ffcdafba5a5b933029907e.004.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Middlesex, MA",
-      "states": [
-        "MA"
-      ],
-      "headline": "Flood Warning issued December 31 at 11:11AM EST until January 2 at 7:00PM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-31T11:11:00-05:00",
-      "expires": "2027-01-01T07:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Massachusetts...New Hampshire...  Nashua River At East Pepperell affecting Worcester, Hillsborough and Middlesex Counties.  Sudbury River At Saxonville affecting Middlesex County.  Charles River At Dover affecting Norfolk and Middlesex Counties.  ...The Flood Warning is extended..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.b1f90f955494156919ffcdafba5a5b933029907e.003.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -1224,6 +1512,22 @@
         "MA"
       ],
       "headline": "Flood Warning issued December 31 at 11:11AM EST until January 1 at 7:00PM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-31T11:11:00-05:00",
+      "expires": "2027-01-01T07:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Massachusetts...New Hampshire...  Nashua River At East Pepperell affecting Worcester, Hillsborough and Middlesex Counties.  Sudbury River At Saxonville affecting Middlesex County.  Charles River At Dover affecting Norfolk and Middlesex Counties.  ...The Flood Warning is extended..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.b1f90f955494156919ffcdafba5a5b933029907e.004.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Middlesex, MA",
+      "states": [
+        "MA"
+      ],
+      "headline": "Flood Warning issued December 31 at 11:11AM EST until January 2 at 7:00PM EST by NWS Boston/Norton MA",
       "sender": "NWS Boston/Norton MA",
       "effective": "2026-12-31T11:11:00-05:00",
       "expires": "2027-01-01T07:00:00-05:00",
@@ -1344,22 +1648,6 @@
       "summary": "...The Flood Warning continues for the following rivers in Massachusetts...  Taunton River Near Bridgewater affecting Plymouth and Bristol Counties.  For the Taunton River...including Bridgewater...Minor flooding is forecast.  * WHAT...Moderate flooding is occurring and minor flooding is forecast.  * WHERE...Taunton River near..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.570784fccb703ebb70e5551ce634728b51385847.002.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Middlesex, CT",
-      "states": [
-        "CT"
-      ],
-      "headline": "Flood Warning issued December 31 at 11:06AM EST until January 1 at 7:00AM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2026-12-31T11:06:00-05:00",
-      "expires": "2027-01-01T07:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Connecticut...  Connecticut River At Hartford affecting Hartford and Middlesex Counties.  ...The Flood Warning continues for the following rivers in Connecticut...  Connecticut River At Middle Haddam affecting Middlesex County.  For the Connecticut River...including Montague,..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.570784fccb703ebb70e5551ce634728b51385847.001.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -1373,6 +1661,22 @@
       "sender": "NWS Boston/Norton MA",
       "effective": "2026-12-31T11:06:00-05:00",
       "expires": "2027-01-01T06:30:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Connecticut...  Connecticut River At Hartford affecting Hartford and Middlesex Counties.  ...The Flood Warning continues for the following rivers in Connecticut...  Connecticut River At Middle Haddam affecting Middlesex County.  For the Connecticut River...including Montague,..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.570784fccb703ebb70e5551ce634728b51385847.002.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Middlesex, CT",
+      "states": [
+        "CT"
+      ],
+      "headline": "Flood Warning issued December 31 at 11:06AM EST until January 1 at 7:00AM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2026-12-31T11:06:00-05:00",
+      "expires": "2027-01-01T07:00:00-05:00",
       "summary": "...The Flood Warning is extended for the following rivers in Connecticut...  Connecticut River At Hartford affecting Hartford and Middlesex Counties.  ...The Flood Warning continues for the following rivers in Connecticut...  Connecticut River At Middle Haddam affecting Middlesex County.  For the Connecticut River...including Montague,..."
     },
     {
@@ -1425,22 +1729,6 @@
       "summary": "...The Flood Warning continues for the following rivers in Florida...  Chipola River near Altha (CR 274) affecting Calhoun County.  * WHAT...Moderate flooding is occurring and moderate flooding is forecast.  * WHERE...Chipola River near Altha (CR 274).  * WHEN...Until Saturday afternoon.  * ADDITIONAL DETAILS... - At 8:00 AM CST Thursday..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.9b29c94da203d6072042a909396328eaad71afee.002.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Brantley, GA",
-      "states": [
-        "GA"
-      ],
-      "headline": "Flood Warning issued December 31 at 10:08AM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-31T10:08:00-05:00",
-      "expires": "2027-01-01T10:15:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Georgia...  Satilla River At Waycross affecting Ware and Pierce Counties.  Satilla River At Atkinson affecting Brantley County.  Additional information is available at https://water.weather.gov/wfo/JAX  The next statement will be issued Friday morning at 1015 AM EST.  *..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.9b29c94da203d6072042a909396328eaad71afee.001.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -1451,6 +1739,22 @@
         "GA"
       ],
       "headline": "Flood Warning issued December 31 at 10:08AM EST until January 1 at 5:00PM EST by NWS Jacksonville FL",
+      "sender": "NWS Jacksonville FL",
+      "effective": "2026-12-31T10:08:00-05:00",
+      "expires": "2027-01-01T10:15:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Georgia...  Satilla River At Waycross affecting Ware and Pierce Counties.  Satilla River At Atkinson affecting Brantley County.  Additional information is available at https://water.weather.gov/wfo/JAX  The next statement will be issued Friday morning at 1015 AM EST.  *..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.9b29c94da203d6072042a909396328eaad71afee.002.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Brantley, GA",
+      "states": [
+        "GA"
+      ],
+      "headline": "Flood Warning issued December 31 at 10:08AM EST by NWS Jacksonville FL",
       "sender": "NWS Jacksonville FL",
       "effective": "2026-12-31T10:08:00-05:00",
       "expires": "2027-01-01T10:15:00-05:00",
@@ -1697,22 +2001,6 @@
       "summary": "...The National Weather Service in Tallahassee has issued a Flood Warning for the following rivers in Florida...  Suwannee River near Wilcox (US 19) affecting Levy, Gilchrist and Dixie Counties.  * WHAT...Minor flooding is forecast.  * WHERE...Suwannee River near Wilcox (US 19).  * WHEN...From Monday morning until further notice.  *..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.fbc73afb90debb4c970eb95b3b469ac2a7b59e31.001.1",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Eastern San Juan Mountains Above 10000 Ft",
-      "states": [
-        "CO"
-      ],
-      "headline": "Winter Storm Watch issued December 31 at 7:39AM MST until January 3 at 8:00AM MST by NWS Pueblo CO",
-      "sender": "NWS Pueblo CO",
-      "effective": "2026-12-31T07:39:00-07:00",
-      "expires": "2026-12-31T15:45:00-07:00",
-      "summary": "* WHAT...Heavy snow possible. Total snow accumulations between 8 and 16 inches possible. Winds could gust as high as 60 mph.  * WHERE...Eastern San Juan Mountains Above 10000 Feet.  * WHEN...From late Friday night through Sunday morning.  * IMPACTS...Travel could be very difficult to impossible. Widespread blowing snow could..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.57b115e4939bdeda75b3ad8cf0f6640ad4aee05d.002.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -1760,294 +2048,6 @@
       "effective": "2026-12-31T09:30:00-05:00",
       "expires": "2027-01-01T09:30:00-05:00",
       "summary": "...The Flood Warning continues for the following rivers in Florida... Georgia...  Santa Fe River Near O'Leno State Park affecting Columbia and Alachua Counties.  Santa Fe River At Hildreth On U.S. 129 Bridge affecting Gilchrist and Suwannee Counties.  St Mary's River At Macclenny affecting Baker, Charlton and Nassau Counties.  Additional..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.d90946fc49f194f40a696b2e0d30202bfd625919.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Echols, GA",
-      "states": [
-        "GA"
-      ],
-      "headline": "Flood Warning issued December 31 at 9:17AM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-31T09:17:00-05:00",
-      "expires": "2027-01-01T09:30:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Georgia...  Alapaha River At Statenville affecting Echols County.  Additional information is available at https://water.weather.gov/wfo/JAX  The next statement will be issued Friday morning at 930 AM EST.  * WHAT...Major flooding is occurring and major flooding is forecast.  *..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.f2fa4b79cca3e3c584fec9e8c6d909e7574a95b5.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Lake, FL; Volusia, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 31 at 9:09AM EST by NWS Melbourne FL",
-      "sender": "NWS Melbourne FL",
-      "effective": "2026-12-31T09:09:00-05:00",
-      "expires": "2026-12-31T23:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Astor affecting Volusia and Lake Counties.  .Water levels on the St Johns River at Astor are forecast to continue a very slow decline. However, it will be weeks to months before levels drop below flood stage. Downstream wind, tidal effects, and any..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.85f4f9add1ef893046808d09ee9b6ac24ed969df.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Lake, FL; Volusia, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 31 at 9:04AM EST by NWS Melbourne FL",
-      "sender": "NWS Melbourne FL",
-      "effective": "2026-12-31T09:04:00-05:00",
-      "expires": "2026-12-31T23:15:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Deland affecting Volusia and Lake Counties.  .Water levels on the St Johns River near DeLand remain in Major Flood Stage and will continue a slow decline as past upstream heavy rainfall drains through the basin. It will be weeks to months before..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.c057d68130a94b9561932fc18f7cc9d871be4d8a.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Cumberland, NJ; Salem, NJ",
-      "states": [
-        "NJ"
-      ],
-      "headline": "Flood Warning issued December 31 at 8:58AM EST until December 31 at 10:45PM EST by NWS Mount Holly NJ",
-      "sender": "NWS Mount Holly NJ",
-      "effective": "2026-12-31T08:58:00-05:00",
-      "expires": "2026-12-31T22:45:00-05:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall continues.  * WHERE...North Central Cumberland County in southern New Jersey... East Central Salem County in southern New Jersey...  * WHEN...Until 1045 PM EST Thursday.  * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is occurring. Low-water..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.e7e80867e375f38ea9feab5cbcc15c42b3388011.001.1",
-      "event": "Red Flag Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Maui Leeward West; Maui Central Valley North; Maui Central Valley South; Big Island South; Big Island Southeast; Kohala; Big Island Interior",
-      "states": [
-        "HI"
-      ],
-      "headline": "Red Flag Warning issued December 31 at 3:46AM HST until December 31 at 6:00PM HST by NWS Honolulu HI",
-      "sender": "NWS Honolulu HI",
-      "effective": "2026-12-31T03:46:00-10:00",
-      "expires": "2026-12-31T18:00:00-10:00",
-      "summary": "...RED FLAG WARNING FOR KOHALA, BIG ISLAND INTERIOR, BIG ISLAND SOUTH AND SOUTHEAST, MAUI CENTRAL AND SOUTH VALLEY, AND MAUI LEEWARD WEST...  .Strong winds and low relative humidities will produce critical fire weather conditions today over portions of the Big Island and Maui where it has been determined that fuels are dry enough to burn..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.e22eb3dd6408c8569ca9335ec166c7433a019162.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Seminole, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued December 31 at 8:46AM EST by NWS Melbourne FL",
-      "sender": "NWS Melbourne FL",
-      "effective": "2026-12-31T08:46:00-05:00",
-      "expires": "2026-12-31T23:15:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Sanford affecting Seminole County.  .Water levels on the St Johns River near Sanford will continue a gradual decline through Moderate Flood stage, as past upstream heavy rainfall drains through the basin. It will still be several more weeks before..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.4a693f1d1e493dabec32963438ff4a9492e4191d.031.2",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Bristol Bay greater than 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 31 at 4:43AM AKST until January 1 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-31T04:43:00-09:00",
-      "expires": "2026-12-31T17:00:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...NE wind 15 kt becoming E 25..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.4a693f1d1e493dabec32963438ff4a9492e4191d.023.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Seguam to Adak Bering Side from 15 to 85 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 31 at 4:43AM AKST until January 1 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-31T04:43:00-09:00",
-      "expires": "2026-12-31T17:00:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...S wind 40 kt becoming W 60..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.4a693f1d1e493dabec32963438ff4a9492e4191d.033.2",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Bristol Bay from Cape Chichagof to Cape Pierce out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 31 at 4:43AM AKST until January 1 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-31T04:43:00-09:00",
-      "expires": "2026-12-31T17:00:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...NE wind 15 kt increasing to..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.4a693f1d1e493dabec32963438ff4a9492e4191d.026.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Adak to Kiska Bering Side",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 31 at 4:43AM AKST until December 31 at 5:00PM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-31T04:43:00-09:00",
-      "expires": "2026-12-31T17:00:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...W wind 60 kt. Seas 30 ft...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.4a693f1d1e493dabec32963438ff4a9492e4191d.018.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Nikolski to Seguam Bering Side out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 31 at 4:43AM AKST until December 31 at 5:00PM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-31T04:43:00-09:00",
-      "expires": "2026-12-31T17:00:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...S wind 50 kt. Seas 18 ft...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.4a693f1d1e493dabec32963438ff4a9492e4191d.013.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Unalga Pass to Nikolski Bering Side out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 31 at 4:43AM AKST until December 31 at 5:00PM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-31T04:43:00-09:00",
-      "expires": "2026-12-31T17:00:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...SE wind 50 kt becoming S 35..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.4a693f1d1e493dabec32963438ff4a9492e4191d.012.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Unimak Pass",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 31 at 4:43AM AKST until December 31 at 5:00PM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-31T04:43:00-09:00",
-      "expires": "2026-12-31T17:00:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...S wind 50 kt. Seas 13 ft...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.4a693f1d1e493dabec32963438ff4a9492e4191d.011.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Nelson Lagoon to Unalga Pass from 15 to 70 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 31 at 4:43AM AKST until December 31 at 5:00PM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-31T04:43:00-09:00",
-      "expires": "2026-12-31T17:00:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...SE wind 50 kt. Seas 12 ft...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.4a693f1d1e493dabec32963438ff4a9492e4191d.028.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Kiska to Attu Bering Side",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 31 at 4:43AM AKST until December 31 at 5:00PM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-31T04:43:00-09:00",
-      "expires": "2026-12-31T17:00:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...W wind 60 kt diminishing to..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.4a693f1d1e493dabec32963438ff4a9492e4191d.037.2",
-      "event": "Heavy Freezing Spray Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Saint Matthew Island Waters",
-      "states": [
-        "PK"
-      ],
-      "headline": "Heavy Freezing Spray Warning issued December 31 at 4:43AM AKST until January 1 at 5:00PM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-31T04:43:00-09:00",
-      "expires": "2026-12-31T17:00:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...E wind 40 kt E of Saint..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.4a693f1d1e493dabec32963438ff4a9492e4191d.024.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Seguam to Adak Pacific Side out to 15 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 31 at 4:43AM AKST until December 31 at 5:00PM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-31T04:43:00-09:00",
-      "expires": "2026-12-31T17:00:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...SW wind 55 kt. Seas 29 ft...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.4a693f1d1e493dabec32963438ff4a9492e4191d.019.1",
-      "event": "Storm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Nikolski to Seguam Bering Side from 15 to 85 NM",
-      "states": [
-        "PK"
-      ],
-      "headline": "Storm Warning issued December 31 at 4:43AM AKST until January 1 at 5:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-31T04:43:00-09:00",
-      "expires": "2026-12-31T17:00:00-09:00",
-      "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TODAY...S wind 55 kt. Seas 20 ft...."
     }
   ]
 }
