@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-31T12:42:03Z",
+  "fetchedAt": "2026-12-31T13:13:01Z",
   "source": "NOAA National Weather Service API (api.weather.gov)",
-  "totalActive": 505,
+  "totalActive": 508,
   "severityCounts": {
     "Extreme": 8,
-    "Severe": 263,
-    "Moderate": 234
+    "Severe": 260,
+    "Moderate": 240
   },
   "topEvents": [
     {
       "event": "Gale Warning",
-      "count": 121
+      "count": 127
     },
     {
       "event": "Storm Warning",
@@ -46,7 +46,7 @@
     },
     {
       "event": "Dense Fog Advisory",
-      "count": 16
+      "count": 15
     },
     {
       "event": "Winter Storm Watch",
@@ -60,7 +60,7 @@
   "topStates": [
     {
       "state": "PK",
-      "count": 213
+      "count": 219
     },
     {
       "state": "CA",
@@ -68,7 +68,7 @@
     },
     {
       "state": "FL",
-      "count": 27
+      "count": 24
     },
     {
       "state": "NV",
@@ -88,6 +88,10 @@
     },
     {
       "state": "AK",
+      "count": 11
+    },
+    {
+      "state": "OH",
       "count": 10
     },
     {
@@ -99,12 +103,8 @@
       "count": 9
     },
     {
-      "state": "OH",
-      "count": 9
-    },
-    {
       "state": "GA",
-      "count": 9
+      "count": 8
     },
     {
       "state": "ID",
@@ -120,6 +120,22 @@
     }
   ],
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.e8fab161e2bc66bf593f2f0fb31b37f226cb2f93.001.1",
+      "event": "Blizzard Warning",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Pribilof Islands",
+      "states": [
+        "AK"
+      ],
+      "headline": "Blizzard Warning issued December 31 at 3:44AM AKST until January 1 at 9:00AM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-31T03:44:00-09:00",
+      "expires": "2026-12-31T17:00:00-09:00",
+      "summary": "* WHAT...Blizzard conditions expected. Total snow accumulations between 6 and 10 inches. Winds gusting as high as 75 mph.  * WHERE...Pribilof Islands.  * WHEN...Until 9 AM AKST Friday.  * IMPACTS...Travel could be very difficult. Widespread blowing snow could significantly reduce visibility. Near whiteout conditions possible at times due..."
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.befd8fc94d362ddf1723681ec730571c0f2df8e4.001.1",
       "event": "Blizzard Warning",
@@ -201,22 +217,6 @@
       "summary": "* WHAT...Heavy snow expected with near zero visibility. Additional snow accumulations up to 2 to 4 feet between 5000 to 7000 feet, and up to 5 feet above 7000 feet. Accumulations 2 to 4 inches down to 4000 feet. Winds gusting as high as 75 mph.  * WHERE...Northern Sierra above 5000 feet.  * WHEN...Until 4 AM PST Saturday.  *..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.b4b78f7a4493b7758158380a653e928fa0c27957.001.1",
-      "event": "Blizzard Warning",
-      "severity": "Extreme",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Pribilof Islands",
-      "states": [
-        "AK"
-      ],
-      "headline": "Blizzard Warning issued December 30 at 1:44PM AKST until January 1 at 9:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-30T13:44:00-09:00",
-      "expires": "2026-12-31T06:00:00-09:00",
-      "summary": "* WHAT...Blizzard conditions expected. Total snow accumulations between 6 and 10 inches. Winds gusting as high as 75 mph.  * WHERE...Pribilof Islands.  * WHEN...From 3 AM Thursday to 9 AM AKST Friday.  * IMPACTS...Travel could be very difficult. Widespread blowing snow could significantly reduce visibility. Near whiteout conditions..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.fd6e73cd4833487e5e174808490e7863596e48d8.001.1",
       "event": "Blizzard Warning",
       "severity": "Extreme",
@@ -248,6 +248,87 @@
       "effective": "2026-12-30T14:44:00-08:00",
       "expires": "2026-12-31T16:00:00-08:00",
       "summary": "...A SERIES OF MAJOR WINTER STORMS CONTINUES TO BRING WIDESPREAD IMPACTS DUE TO HEAVY SNOW AND STRONG WINDS...  * CHANGES...None  * WHAT...Blizzard conditions with heavy, wet snow. Total snow accumulations of 2 to 4 feet along US-395, locally up to 6 feet between June Lake and Mammoth Lakes. Snow accumulations of 6 to 9 feet above 8000..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.5b219fee666da7b33c243cd1d9220b868f2154d6.002.2",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Union; Gilchrist",
+      "states": [
+        "FL"
+      ],
+      "headline": "Freeze Watch issued December 31 at 7:58AM EST until January 1 at 9:00AM EST by NWS Jacksonville FL",
+      "sender": "NWS Jacksonville FL",
+      "effective": "2026-12-31T07:58:00-05:00",
+      "expires": "2026-12-31T16:00:00-05:00",
+      "summary": "* WHAT...Sub-freezing temperatures as low as 32 possible.  * WHERE...Gilchrist and Union Counties.  * WHEN...From late tonight through Friday morning.  * IMPACTS...Appropriate action should be taken to ensure tender vegetation and outdoor pets have adequate protection from the cold temperatures. Young children, the elderly and the..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.5b219fee666da7b33c243cd1d9220b868f2154d6.001.2",
+      "event": "Freeze Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Suwannee; Baker; Inland Nassau; Eastern Hamilton; Western Hamilton; Northern Columbia; Southeastern Columbia; Southwestern Columbia; Coffee; Jeff Davis; Bacon; ...",
+      "states": [
+        "FL",
+        "GA"
+      ],
+      "headline": "Freeze Watch issued December 31 at 7:58AM EST until January 1 at 9:00AM EST by NWS Jacksonville FL",
+      "sender": "NWS Jacksonville FL",
+      "effective": "2026-12-31T07:58:00-05:00",
+      "expires": "2026-12-31T16:00:00-05:00",
+      "summary": "* WHAT...Sub-freezing temperatures as low as 30 possible.  * WHERE...Portions of northeast and northern Florida and southeast Georgia.  * WHEN...From late tonight through Friday morning.  * IMPACTS...Appropriate action should be taken to ensure tender vegetation and outdoor pets have adequate protection from the cold temperatures. Young..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d71d357403acb9040aa6aa032022c8c96a1ed9cb.001.1",
+      "event": "Flash Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Likely",
+      "area": "Monterey, CA",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flash Flood Warning issued December 31 at 4:53AM PST until December 31 at 9:00AM PST by NWS San Francisco CA",
+      "sender": "NWS San Francisco CA",
+      "effective": "2026-12-31T04:53:00-08:00",
+      "expires": "2026-12-31T09:00:00-08:00",
+      "summary": "At 453 AM PST, Doppler radar and automated rain gauges indicated that heavy rain was falling over the Plaskett Burn Area. Flash flooding is ongoing or expected to begin shortly. Excessive rainfall over the burn scar will result in debris flow moving through the Alder, Plaskett, and Prewitt Creeks. The debris flow can consist of rock,..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.9b4cffe057e9b6bd3a26b339d6d537338fac653e.001.1",
+      "event": "Flash Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Likely",
+      "area": "Monterey, CA",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flash Flood Warning issued December 31 at 4:51AM PST until December 31 at 9:00AM PST by NWS San Francisco CA",
+      "sender": "NWS San Francisco CA",
+      "effective": "2026-12-31T04:51:00-08:00",
+      "expires": "2026-12-31T09:00:00-08:00",
+      "summary": "At 451 AM PST, Doppler radar and automated rain gauges indicated that heavy rain was falling over the Timber Burn Area. Flash flooding is ongoing or expected to begin shortly. Excessive rainfall over the burn scar will result in debris flow moving through the Drainages within Lafler, Castro and Graves Canyons, as well as drainages..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.3a2fb392e49033aa044ad91ad6113e681e0ebc09.001.1",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Atka and Adak",
+      "states": [
+        "AK"
+      ],
+      "headline": "High Wind Warning issued December 31 at 3:45AM AKST until December 31 at 7:00PM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2026-12-31T03:45:00-09:00",
+      "expires": "2026-12-31T17:00:00-09:00",
+      "summary": "* WHAT...West winds 35 to 45 mph with gusts up to 80 mph expected.  * WHERE...Atka and Adak. Strongest winds expected mainly in and around Adak.  * WHEN...From 7 AM this morning to 7 PM AKST this evening.  * IMPACTS...High winds may move loose debris, damage property, and cause power outages. Travel will be difficult.  * ADDITIONAL..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.98a55a493f8a47d1403091c983ef11ebb917084a.003.1",
@@ -1260,38 +1341,6 @@
       "summary": "FFWLOX  The National Weather Service in Los Angeles/Oxnard has issued a  * Flash Flood Warning for... Central Ventura County in southwestern California...  * Until 530 AM PST.  * At 1135 PM PST, Doppler radar and automated rain gauges indicated showers and thunderstorms producing heavy rain across the warned area. The expected rainfall..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.5a83f06e5562af3618c5106897f715dc0b75f0b7.001.1",
-      "event": "Flash Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Likely",
-      "area": "Monterey, CA",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flash Flood Warning issued December 30 at 11:32PM PST until December 31 at 9:00AM PST by NWS San Francisco CA",
-      "sender": "NWS San Francisco CA",
-      "effective": "2026-12-30T23:32:00-08:00",
-      "expires": "2026-12-31T09:00:00-08:00",
-      "summary": "FFWMTR  The National Weather Service in San Francisco has extended the  * Flash Flood Warning for... The Timber burn area in... Western Monterey County in central California...  * Until 900 AM PST Thursday.  * At 1132 PM PST, Doppler radar and automated rain gauges indicated heavy rain falling over the Plaskett Burn Area. Flash flooding..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.c7d735c42c6be535b6abc4edfb3e67cc77163b07.001.1",
-      "event": "Flash Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Likely",
-      "area": "Monterey, CA",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flash Flood Warning issued December 30 at 11:31PM PST until December 31 at 9:00AM PST by NWS San Francisco CA",
-      "sender": "NWS San Francisco CA",
-      "effective": "2026-12-30T23:31:00-08:00",
-      "expires": "2026-12-31T09:00:00-08:00",
-      "summary": "FFWMTR  The National Weather Service in San Francisco has extended the  * Flash Flood Warning for... The Plaskett burn area in... South Central Monterey County in central California...  * Until 900 AM PST Thursday.  * At 1131 PM PST, Doppler radar and automated rain gauges indicated heavy rain falling over the Plaskett Burn Area. Flash..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.9077b85c7f44dbb58fcd4b12bfc7450890c706b5.006.1",
       "event": "High Wind Watch",
       "severity": "Severe",
@@ -1595,88 +1644,6 @@
       "effective": "2026-12-30T20:45:00-08:00",
       "expires": "2026-12-31T11:00:00-08:00",
       "summary": "Rain showers will continue through Thursday. Flood levels should gradually diminish over the next several days.  * WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of central California, including the following area, Lake County  * WHEN...Through late Thursday night.  * IMPACTS...There will be..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.41e515b144cb3ee3319503218642352c0e5a56f0.001.2",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Inland Nassau",
-      "states": [
-        "FL"
-      ],
-      "headline": "Freeze Warning issued December 30 at 11:17PM EST until December 31 at 8:00AM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-30T23:17:00-05:00",
-      "expires": "2026-12-31T09:30:00-05:00",
-      "summary": "* WHAT...For the Freeze Warning, sub-freezing temperatures as low as 32 expected. For the Freeze Watch, sub-freezing temperatures as low as 32 possible.  * WHERE...Inland Nassau County.  * WHEN...For the Freeze Warning, until 8 AM EST Thursday. For the Freeze Watch, from late Thursday night through Friday morning.  *..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.41e515b144cb3ee3319503218642352c0e5a56f0.004.2",
-      "event": "Freeze Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Union; Gilchrist",
-      "states": [
-        "FL"
-      ],
-      "headline": "Freeze Watch issued December 30 at 11:17PM EST until January 1 at 9:00AM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-30T23:17:00-05:00",
-      "expires": "2026-12-31T09:30:00-05:00",
-      "summary": "* WHAT...For the Frost Advisory, temperatures as low as 34 will result in frost formation. For the Freeze Watch, sub-freezing temperatures as low as 32 possible.  * WHERE...Gilchrist and Union Counties.  * WHEN...For the Frost Advisory, until 8 AM EST Thursday. For the Freeze Watch, from late Thursday night through Friday morning.  *..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.41e515b144cb3ee3319503218642352c0e5a56f0.001.3",
-      "event": "Freeze Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Inland Nassau",
-      "states": [
-        "FL"
-      ],
-      "headline": "Freeze Watch issued December 30 at 11:17PM EST until January 1 at 9:00AM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-30T23:17:00-05:00",
-      "expires": "2026-12-31T09:30:00-05:00",
-      "summary": "* WHAT...For the Freeze Warning, sub-freezing temperatures as low as 32 expected. For the Freeze Watch, sub-freezing temperatures as low as 32 possible.  * WHERE...Inland Nassau County.  * WHEN...For the Freeze Warning, until 8 AM EST Thursday. For the Freeze Watch, from late Thursday night through Friday morning.  *..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.41e515b144cb3ee3319503218642352c0e5a56f0.002.1",
-      "event": "Freeze Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Suwannee; Baker; Eastern Hamilton; Western Hamilton; Northern Columbia; Southeastern Columbia; Southwestern Columbia; Coffee; Jeff Davis; Bacon; Appling; Wayne;...",
-      "states": [
-        "FL",
-        "GA"
-      ],
-      "headline": "Freeze Warning issued December 30 at 11:17PM EST until December 31 at 8:00AM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-30T23:17:00-05:00",
-      "expires": "2026-12-31T09:30:00-05:00",
-      "summary": "* WHAT...For the Freeze Warning, sub-freezing temperatures as low as 32 expected. For the Freeze Watch, sub-freezing temperatures as low as 30 possible.  * WHERE...Portions of northeast and northern Florida and southeast Georgia.  * WHEN...For the Freeze Warning, until 8 AM EST Thursday. For the Freeze Watch, from late Thursday night..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.41e515b144cb3ee3319503218642352c0e5a56f0.002.2",
-      "event": "Freeze Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Suwannee; Baker; Eastern Hamilton; Western Hamilton; Northern Columbia; Southeastern Columbia; Southwestern Columbia; Coffee; Jeff Davis; Bacon; Appling; Wayne;...",
-      "states": [
-        "FL",
-        "GA"
-      ],
-      "headline": "Freeze Watch issued December 30 at 11:17PM EST until January 1 at 9:00AM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2026-12-30T23:17:00-05:00",
-      "expires": "2026-12-31T09:30:00-05:00",
-      "summary": "* WHAT...For the Freeze Warning, sub-freezing temperatures as low as 32 expected. For the Freeze Watch, sub-freezing temperatures as low as 30 possible.  * WHERE...Portions of northeast and northern Florida and southeast Georgia.  * WHEN...For the Freeze Warning, until 8 AM EST Thursday. For the Freeze Watch, from late Thursday night..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.cf9f9040b6a6ae8d99b7ecfb8ff3ceedff344c15.001.1",
@@ -2043,6 +2010,38 @@
         "GA"
       ],
       "headline": "Flood Warning issued December 30 at 8:54PM EST until January 1 at 4:00AM EST by NWS Tallahassee FL",
+      "sender": "NWS Tallahassee FL",
+      "effective": "2026-12-30T20:54:00-05:00",
+      "expires": "2026-12-31T12:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Florida... Georgia...  Withlacoochee River near Pinetta (CR 150) affecting Hamilton and Madison Counties.  Withlacoochee River near Quitman (US 84) affecting Brooks and Lowndes Counties.  Withlacoochee River above Valdosta (Skipper Bridge Rd) affecting Brooks and Lowndes..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.4fe81d19e7add4c9bea767bef2245a84776ba543.002.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Brooks, GA; Lowndes, GA",
+      "states": [
+        "GA"
+      ],
+      "headline": "Flood Warning issued December 30 at 8:54PM EST until January 2 at 10:00AM EST by NWS Tallahassee FL",
+      "sender": "NWS Tallahassee FL",
+      "effective": "2026-12-30T20:54:00-05:00",
+      "expires": "2026-12-31T12:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Florida... Georgia...  Withlacoochee River near Pinetta (CR 150) affecting Hamilton and Madison Counties.  Withlacoochee River near Quitman (US 84) affecting Brooks and Lowndes Counties.  Withlacoochee River above Valdosta (Skipper Bridge Rd) affecting Brooks and Lowndes..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.4fe81d19e7add4c9bea767bef2245a84776ba543.006.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Hamilton, FL; Madison, FL; Suwannee, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued December 30 at 8:54PM EST by NWS Tallahassee FL",
       "sender": "NWS Tallahassee FL",
       "effective": "2026-12-30T20:54:00-05:00",
       "expires": "2026-12-31T12:00:00-05:00",
