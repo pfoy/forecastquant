@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2027-01-01T09:16:06Z",
+  "fetchedAt": "2027-01-01T10:19:31Z",
   "source": "NOAA National Weather Service API (api.weather.gov)",
-  "totalActive": 331,
+  "totalActive": 333,
   "severityCounts": {
     "Extreme": 3,
-    "Severe": 177,
-    "Moderate": 151
+    "Severe": 178,
+    "Moderate": 152
   },
   "topEvents": [
     {
@@ -21,11 +21,11 @@
       "count": 32
     },
     {
-      "event": "Winter Weather Advisory",
-      "count": 25
+      "event": "Dense Fog Advisory",
+      "count": 27
     },
     {
-      "event": "Dense Fog Advisory",
+      "event": "Winter Weather Advisory",
       "count": 24
     },
     {
@@ -54,7 +54,7 @@
     },
     {
       "event": "Special Weather Statement",
-      "count": 7
+      "count": 6
     }
   ],
   "topStates": [
@@ -72,6 +72,10 @@
     },
     {
       "state": "PZ",
+      "count": 20
+    },
+    {
+      "state": "AZ",
       "count": 19
     },
     {
@@ -79,16 +83,16 @@
       "count": 19
     },
     {
-      "state": "AZ",
-      "count": 19
-    },
-    {
       "state": "AK",
-      "count": 13
+      "count": 12
     },
     {
       "state": "UT",
       "count": 10
+    },
+    {
+      "state": "KS",
+      "count": 7
     },
     {
       "state": "WY",
@@ -99,15 +103,11 @@
       "count": 7
     },
     {
+      "state": "TX",
+      "count": 6
+    },
+    {
       "state": "OK",
-      "count": 6
-    },
-    {
-      "state": "MN",
-      "count": 6
-    },
-    {
-      "state": "KS",
       "count": 6
     },
     {
@@ -120,6 +120,22 @@
     }
   ],
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.447c5ec43ffba30cbbad9c28a951e7c9ee9bf219.002.1",
+      "event": "Blizzard Warning",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Pribilof Islands",
+      "states": [
+        "AK"
+      ],
+      "headline": "Blizzard Warning issued January 1 at 12:45AM AKST until January 1 at 9:00AM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2027-01-01T00:45:00-09:00",
+      "expires": "2027-01-01T09:00:00-09:00",
+      "summary": "* WHAT...Blizzard conditions occurring. Total snow accumulations between 6 and 10 inches. Winds gusting as high as 75 mph.  * WHERE...Pribilof Islands.  * WHEN...Until 9 AM AKST this morning.  * IMPACTS...Travel could be very difficult. Widespread blowing snow could significantly reduce visibility. Near whiteout conditions at times due..."
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.79a4f60aaa95d9e67e8b10f7d89ed56b16c2eebf.001.1",
       "event": "Blizzard Warning",
@@ -153,20 +169,84 @@
       "summary": "* WHAT...Blizzard conditions expected. Total snow accumulations of 6 to 12 inches between 5000 and 7000 feet; 18 to 36 inches between 7000 and 8000 feet; 3 to 6 feet between 8000 and 9500 feet and locally higher totals over 6 feet along the crest. Winds could gust as high as 65 mph.  * WHERE...Eastern Sierra Slopes.  * WHEN...Until 4 AM..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.a49c8c4c9b209fd4153641ea369ac14ae8b55ee4.002.1",
-      "event": "Blizzard Warning",
-      "severity": "Extreme",
-      "urgency": "Expected",
+      "id": "urn:oid:2.49.0.1.840.0.567494e8bfe83a7f1f8a6ec2a1c3e9b93c6c7129.001.1",
+      "event": "Special Marine Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
       "certainty": "Likely",
-      "area": "Pribilof Islands",
+      "area": "East Santa Barbara Channel from Pt. Conception to Pt. Mugu CA including Santa Cruz Island; Waters from Pt. Sal to Santa Cruz Island CA and westward 60 nm includ...",
+      "states": [
+        "PZ"
+      ],
+      "headline": "Special Marine Warning issued January 1 at 2:10AM PST until January 1 at 4:15AM PST by NWS Los Angeles/Oxnard CA",
+      "sender": "NWS Los Angeles/Oxnard CA",
+      "effective": "2027-01-01T02:10:00-08:00",
+      "expires": "2027-01-01T04:15:00-08:00",
+      "summary": "SMWLOX  The National Weather Service in Los Angeles/Oxnard has issued a  * Special Marine Warning for... Western Santa Barbara Channel from Pt. Conception to Pt. Mugu CA including Santa Cruz Island... Waters from Pt. Sal to Santa Cruz Island CA and westward 60 nm including San Miguel and Santa Rosa Islands... Outer waters from Santa Cruz..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.b8fff746b691ae5fe7b173afa05bd7f0a7ca295d.001.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Western Arctic Coast; Northwest Arctic Coast",
       "states": [
         "AK"
       ],
-      "headline": "Blizzard Warning issued December 31 at 2:17PM AKST until January 1 at 9:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2026-12-31T14:17:00-09:00",
-      "expires": "2027-01-01T06:00:00-09:00",
-      "summary": "* WHAT...Blizzard conditions occurring. Total snow accumulations between 6 and 10 inches. Winds gusting as high as 75 mph.  * WHERE...Pribilof Islands.  * WHEN...Until 9 AM AKST Friday.  * IMPACTS...Travel could be very difficult. Widespread blowing snow could significantly reduce visibility. Near whiteout conditions at times due to..."
+      "headline": "Winter Storm Watch issued January 1 at 12:37AM AKST until January 4 at 3:00PM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2027-01-01T00:37:00-09:00",
+      "expires": "2027-01-01T16:00:00-09:00",
+      "summary": "* WHAT...Heavy snow and gusty winds possible. Total snow accumulations of 3 to 6 inches possible. North winds could gust as high as 45 mph.  * WHERE...Northwest and Western Arctic Coast from Wainwright and Atqasuk to Point Hope.  * WHEN...From Saturday afternoon through Monday afternoon.  * IMPACTS...Travel could be very difficult. Areas..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.814fd28833755f4586648528ea6300b4ef02f6df.002.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "White Mountains of Graham and Greenlee Counties including Hannagan Meadow",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Winter Storm Warning issued January 1 at 2:21AM MST until January 3 at 5:00AM MST by NWS Tucson AZ",
+      "sender": "NWS Tucson AZ",
+      "effective": "2027-01-01T02:21:00-07:00",
+      "expires": "2027-01-01T17:00:00-07:00",
+      "summary": "* WHAT...Heavy snow possible. Total snow accumulations between 8 and 16 inches, locally higher amounts possible. Winds could gust as high as 45 to 60 mph briefly right along the cold front with blowing snow possible.  * WHERE...White Mountains of Graham and Greenlee Counties above 7000 feet.  * WHEN...From midnight tonight to 5 AM MST..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.7a827d4af7ec88c6d5d7627054f6b211c57ae09f.002.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Beaverhead/Lemhi Highlands; Lost River Valleys; Lost River Range; Sun Valley Region; Big Lost Highlands/Copper Basin; Wood River Foothills",
+      "states": [
+        "ID"
+      ],
+      "headline": "Winter Storm Watch issued January 1 at 2:19AM MST until January 2 at 8:00PM MST by NWS Pocatello ID",
+      "sender": "NWS Pocatello ID",
+      "effective": "2027-01-01T02:19:00-07:00",
+      "expires": "2027-01-01T16:15:00-07:00",
+      "summary": "* WHAT...Heavy snow possible. Total snow accumulations 12 to 24 inches possible above 6500 feet.  * WHERE...Big Lost Highlands/Copper Basin, Lost River Range, Lost River Valley, Sun Valley Region, Wood River Foothills, and Beaverhead - Lemhi Highlands.  * WHEN...From this evening through Saturday evening.  * IMPACTS...Travel could be..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.7a827d4af7ec88c6d5d7627054f6b211c57ae09f.001.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Marsh and Arbon Highlands; Bear River Range; Blackfoot Mountains; Caribou Range",
+      "states": [
+        "ID"
+      ],
+      "headline": "Winter Storm Warning issued January 1 at 2:19AM MST until January 1 at 5:00AM MST by NWS Pocatello ID",
+      "sender": "NWS Pocatello ID",
+      "effective": "2027-01-01T02:19:00-07:00",
+      "expires": "2027-01-01T05:00:00-07:00",
+      "summary": "* WHAT...Snow. Additional snow accumulations of one to four inches.  * WHERE...Bear River Range, Blackfoot Mountains, Caribou Range, and Marsh and Arbon Highlands.  * WHEN...Until 5 AM MST early this morning.  * IMPACTS...Plan on slippery road conditions."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.c451ea218693126867f7b78e0a05a96c3fe9dd67.001.1",
@@ -217,22 +297,6 @@
       "summary": "...Forecast flooding changed from Unknown to Minor severity for the following rivers in California...  Santa Margarita River At Santa Margarita river at Ysidora affecting San Diego County Coastal Areas zone.  For the Santa Margarita River...including Santa Margarita river at Ysidora...flooding is possible.  * WHAT...Flooding is possible...."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.b2885267b0466bdca1add03636c6b325cfed804b.003.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "San Diego County Coastal Areas; San Diego County Inland Valleys; Riverside County Mountains; San Diego County Mountains; Coachella Valley; San Diego County Dese...",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flood Watch issued January 1 at 12:52AM PST until January 2 at 8:00AM PST by NWS San Diego CA",
-      "sender": "NWS San Diego CA",
-      "effective": "2027-01-01T00:52:00-08:00",
-      "expires": "2027-01-01T14:00:00-08:00",
-      "summary": "* WHAT...Flash flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of Southwest California, including the following areas, Coachella Valley, Riverside County Mountains, San Diego County Coastal Areas, San Diego County Deserts, San Diego County Mountains, San Diego County Valleys and San Gorgonio Pass near..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.b2885267b0466bdca1add03636c6b325cfed804b.002.1",
       "event": "Flood Watch",
       "severity": "Severe",
@@ -247,6 +311,22 @@
       "effective": "2027-01-01T00:52:00-08:00",
       "expires": "2027-01-01T14:00:00-08:00",
       "summary": "* WHAT...Flash flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of Southwest California, including the following areas, Orange County Coastal Areas, Orange County Inland Areas, San Bernardino County Mountains, San Bernardino and Riverside County Valleys-The Inland Empire and Santa Ana Mountains and..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.b2885267b0466bdca1add03636c6b325cfed804b.003.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "San Diego County Coastal Areas; San Diego County Inland Valleys; Riverside County Mountains; San Diego County Mountains; Coachella Valley; San Diego County Dese...",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flood Watch issued January 1 at 12:52AM PST until January 2 at 8:00AM PST by NWS San Diego CA",
+      "sender": "NWS San Diego CA",
+      "effective": "2027-01-01T00:52:00-08:00",
+      "expires": "2027-01-01T14:00:00-08:00",
+      "summary": "* WHAT...Flash flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of Southwest California, including the following areas, Coachella Valley, Riverside County Mountains, San Diego County Coastal Areas, San Diego County Deserts, San Diego County Mountains, San Diego County Valleys and San Gorgonio Pass near..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.b2885267b0466bdca1add03636c6b325cfed804b.001.1",
@@ -297,16 +377,16 @@
       "summary": "...The Flood Warning continues for the following rivers in Massachusetts...  Assabet River At Maynard affecting Middlesex and Worcester Counties.  Sudbury River At Saxonville affecting Middlesex County.  Concord River At Lowell affecting Middlesex County.  Charles River At Dover affecting Middlesex and Norfolk Counties.  Taunton River..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.919518a7c5b6284c994b1d0346a964aed1d0c0c9.005.1",
+      "id": "urn:oid:2.49.0.1.840.0.919518a7c5b6284c994b1d0346a964aed1d0c0c9.003.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Middlesex, MA; Norfolk, MA",
+      "area": "Middlesex, MA; Worcester, MA",
       "states": [
         "MA"
       ],
-      "headline": "Flood Warning issued January 1 at 3:22AM EST by NWS Boston/Norton MA",
+      "headline": "Flood Warning issued January 1 at 3:22AM EST until January 1 at 7:00PM EST by NWS Boston/Norton MA",
       "sender": "NWS Boston/Norton MA",
       "effective": "2027-01-01T03:22:00-05:00",
       "expires": "2027-01-01T13:00:00-05:00",
@@ -329,16 +409,16 @@
       "summary": "...The Flood Warning continues for the following rivers in Massachusetts...  Assabet River At Maynard affecting Middlesex and Worcester Counties.  Sudbury River At Saxonville affecting Middlesex County.  Concord River At Lowell affecting Middlesex County.  Charles River At Dover affecting Middlesex and Norfolk Counties.  Taunton River..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.919518a7c5b6284c994b1d0346a964aed1d0c0c9.003.1",
+      "id": "urn:oid:2.49.0.1.840.0.919518a7c5b6284c994b1d0346a964aed1d0c0c9.005.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Middlesex, MA; Worcester, MA",
+      "area": "Middlesex, MA; Norfolk, MA",
       "states": [
         "MA"
       ],
-      "headline": "Flood Warning issued January 1 at 3:22AM EST until January 1 at 7:00PM EST by NWS Boston/Norton MA",
+      "headline": "Flood Warning issued January 1 at 3:22AM EST by NWS Boston/Norton MA",
       "sender": "NWS Boston/Norton MA",
       "effective": "2027-01-01T03:22:00-05:00",
       "expires": "2027-01-01T13:00:00-05:00",
@@ -393,6 +473,22 @@
       "summary": "...The Flood Warning is extended for the following rivers in Rhode Island...  Wood River At Hope Valley affecting Washington County.  ...The Flood Warning continues for the following rivers in Rhode Island...Connecticut...  Pawtuxet River At Cranston affecting Providence and Kent Counties.  Pawcatuck River At Wood River Junction..."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.9d3767654482b01b97f38262356f8efe9d05b483.004.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Kent, RI; Providence, RI",
+      "states": [
+        "RI"
+      ],
+      "headline": "Flood Warning issued January 1 at 3:21AM EST until January 1 at 11:00PM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2027-01-01T03:21:00-05:00",
+      "expires": "2027-01-01T13:00:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Rhode Island...  Wood River At Hope Valley affecting Washington County.  ...The Flood Warning continues for the following rivers in Rhode Island...Connecticut...  Pawtuxet River At Cranston affecting Providence and Kent Counties.  Pawcatuck River At Wood River Junction..."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.9d3767654482b01b97f38262356f8efe9d05b483.003.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -404,22 +500,6 @@
         "RI"
       ],
       "headline": "Flood Warning issued January 1 at 3:21AM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2027-01-01T03:21:00-05:00",
-      "expires": "2027-01-01T13:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Rhode Island...  Wood River At Hope Valley affecting Washington County.  ...The Flood Warning continues for the following rivers in Rhode Island...Connecticut...  Pawtuxet River At Cranston affecting Providence and Kent Counties.  Pawcatuck River At Wood River Junction..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.9d3767654482b01b97f38262356f8efe9d05b483.004.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Kent, RI; Providence, RI",
-      "states": [
-        "RI"
-      ],
-      "headline": "Flood Warning issued January 1 at 3:21AM EST until January 1 at 11:00PM EST by NWS Boston/Norton MA",
       "sender": "NWS Boston/Norton MA",
       "effective": "2027-01-01T03:21:00-05:00",
       "expires": "2027-01-01T13:00:00-05:00",
@@ -507,22 +587,6 @@
       "summary": "* WHAT...Heavy snow expected. Additional snow accumulations between 3 and 8 inches above 4000 feet, locally up to 12 inches. Highest amounts expected south of US 50. Minor accumulations down to around 3500 feet.  * WHERE...Northern Sierra above 5000 feet.  * WHEN...Until 4 AM PST Saturday.  * IMPACTS...Travel will be difficult through..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.11200b0cad0492cdf0f52f2b260db7033fbda2e3.002.2",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Western Shasta County Mountains Above 3000 ft; Eastern Shasta County Mountains and Southern Cascades Above 3000 ft; Burney Basin",
-      "states": [
-        "CA"
-      ],
-      "headline": "Winter Storm Watch issued December 31 at 11:56PM PST until January 3 at 10:00PM PST by NWS Sacramento CA",
-      "sender": "NWS Sacramento CA",
-      "effective": "2026-12-31T23:56:00-08:00",
-      "expires": "2027-01-01T17:15:00-08:00",
-      "summary": "* WHAT...For the Winter Storm Warning, additional snow accumulations 2 to 4 inches, locally up to 6 inches over the highest peaks. For the Winter Storm Watch for elevations above 3000 feet, heavy snow possible. Total snow accumulations of 7 to 15 inches above 3000 feet, with up to nearly 3 feet at the highest peaks. Minor accumulations..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.11200b0cad0492cdf0f52f2b260db7033fbda2e3.003.1",
       "event": "Winter Storm Warning",
       "severity": "Severe",
@@ -537,6 +601,22 @@
       "effective": "2026-12-31T23:56:00-08:00",
       "expires": "2027-01-01T17:15:00-08:00",
       "summary": "* WHAT...For the Winter Storm Warning, additional snow accumulations 2 to 4 inches, locally up to 6 inches over the highest peaks. For the Winter Storm Watch, heavy snow possible. Total snow accumulations of 7 to 15 inches above 3000 feet, with up to 2 feet at the highest peaks. Minor accumulations down to 2500 feet. Winds could gust as..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.11200b0cad0492cdf0f52f2b260db7033fbda2e3.002.2",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Western Shasta County Mountains Above 3000 ft; Eastern Shasta County Mountains and Southern Cascades Above 3000 ft; Burney Basin",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Watch issued December 31 at 11:56PM PST until January 3 at 10:00PM PST by NWS Sacramento CA",
+      "sender": "NWS Sacramento CA",
+      "effective": "2026-12-31T23:56:00-08:00",
+      "expires": "2027-01-01T17:15:00-08:00",
+      "summary": "* WHAT...For the Winter Storm Warning, additional snow accumulations 2 to 4 inches, locally up to 6 inches over the highest peaks. For the Winter Storm Watch for elevations above 3000 feet, heavy snow possible. Total snow accumulations of 7 to 15 inches above 3000 feet, with up to nearly 3 feet at the highest peaks. Minor accumulations..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.11200b0cad0492cdf0f52f2b260db7033fbda2e3.003.2",
@@ -1005,22 +1085,6 @@
       "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...San Joaquin Valley, higher terrain adjacent to the western San Joaquin Valley, Sierra Nevada Foothills, Tehachapi area, Lake Isabella and the Kern River Valley, Mojave Desert and adjacent slopes, Frazier Park and Grapevine areas.  * WHEN...Through late..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.e2ea1851fd6d4e670ebac7ed3807f31f70bdc134.001.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "White Mountains of Graham and Greenlee Counties including Hannagan Meadow",
-      "states": [
-        "AZ"
-      ],
-      "headline": "Winter Storm Warning issued December 31 at 8:45PM MST until January 3 at 5:00AM MST by NWS Tucson AZ",
-      "sender": "NWS Tucson AZ",
-      "effective": "2026-12-31T20:45:00-07:00",
-      "expires": "2027-01-01T05:00:00-07:00",
-      "summary": "* WHAT...Heavy snow possible. Total snow accumulations between 6 and 14 inches, locally higher amounts possible. Winds could gust as high as 45 to 60 mph briefly right along the cold front with blowing snow possible.  * WHERE...White Mountains of Graham and Greenlee Counties above 7000 feet.  * WHEN...From midnight Friday Night to 5 AM..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.d892599b72a62ef715650e6fef152ea7e11e29b9.002.1",
       "event": "High Wind Warning",
       "severity": "Severe",
@@ -1261,16 +1325,16 @@
       "summary": "...The Flood Warning continues for the following rivers in Florida... Georgia...  Withlacoochee River near Pinetta (CR 150) affecting Madison and Hamilton Counties.  Withlacoochee River near Quitman (US 84) affecting Brooks and Lowndes Counties.  Suwannee River at Branford (US 27) affecting Suwannee and Lafayette Counties.  Suwannee..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.774b4179fe0eb51adb41d54ac6c221d7165284e4.002.1",
+      "id": "urn:oid:2.49.0.1.840.0.774b4179fe0eb51adb41d54ac6c221d7165284e4.003.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Brooks, GA; Lowndes, GA",
+      "area": "Dixie, FL; Gilchrist, FL; Lafayette, FL",
       "states": [
-        "GA"
+        "FL"
       ],
-      "headline": "Flood Warning issued December 31 at 9:19PM EST until January 2 at 5:48PM EST by NWS Tallahassee FL",
+      "headline": "Flood Warning issued December 31 at 9:19PM EST by NWS Tallahassee FL",
       "sender": "NWS Tallahassee FL",
       "effective": "2026-12-31T21:19:00-05:00",
       "expires": "2027-01-01T12:00:00-05:00",
@@ -1293,28 +1357,28 @@
       "summary": "...The Flood Warning continues for the following rivers in Florida... Georgia...  Withlacoochee River near Pinetta (CR 150) affecting Madison and Hamilton Counties.  Withlacoochee River near Quitman (US 84) affecting Brooks and Lowndes Counties.  Suwannee River at Branford (US 27) affecting Suwannee and Lafayette Counties.  Suwannee..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.774b4179fe0eb51adb41d54ac6c221d7165284e4.005.1",
+      "id": "urn:oid:2.49.0.1.840.0.774b4179fe0eb51adb41d54ac6c221d7165284e4.002.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Lafayette, FL; Suwannee, FL",
+      "area": "Brooks, GA; Lowndes, GA",
       "states": [
-        "FL"
+        "GA"
       ],
-      "headline": "Flood Warning issued December 31 at 9:19PM EST by NWS Tallahassee FL",
+      "headline": "Flood Warning issued December 31 at 9:19PM EST until January 2 at 5:48PM EST by NWS Tallahassee FL",
       "sender": "NWS Tallahassee FL",
       "effective": "2026-12-31T21:19:00-05:00",
       "expires": "2027-01-01T12:00:00-05:00",
       "summary": "...The Flood Warning continues for the following rivers in Florida... Georgia...  Withlacoochee River near Pinetta (CR 150) affecting Madison and Hamilton Counties.  Withlacoochee River near Quitman (US 84) affecting Brooks and Lowndes Counties.  Suwannee River at Branford (US 27) affecting Suwannee and Lafayette Counties.  Suwannee..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.774b4179fe0eb51adb41d54ac6c221d7165284e4.003.1",
+      "id": "urn:oid:2.49.0.1.840.0.774b4179fe0eb51adb41d54ac6c221d7165284e4.005.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Dixie, FL; Gilchrist, FL; Lafayette, FL",
+      "area": "Lafayette, FL; Suwannee, FL",
       "states": [
         "FL"
       ],
@@ -1486,22 +1550,6 @@
       "summary": "...The Flood Warning continues for the following rivers in Florida...  Chipola River near Altha (CR 274) affecting Calhoun County.  Choctawhatchee River near Bruce (SR 20) affecting Washington and Walton Counties.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Choctawhatchee River near Bruce (SR 20).  *..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.21976ef592a71ca803a386003d6bf8df15e33b22.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Essex, NJ; Passaic, NJ",
-      "states": [
-        "NJ"
-      ],
-      "headline": "Flood Warning issued December 31 at 8:53PM EST until January 2 at 7:00AM EST by NWS Mount Holly NJ",
-      "sender": "NWS Mount Holly NJ",
-      "effective": "2026-12-31T20:53:00-05:00",
-      "expires": "2027-01-01T09:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in New Jersey...  Passaic River At Little Falls affecting Essex and Passaic Counties.  Passaic River At Pine Brook affecting Morris, Essex and Passaic Counties.  Passaic River Above Singac affecting Morris, Essex and Passaic Counties.  .After 4 to 6 inches of rain between December..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.21976ef592a71ca803a386003d6bf8df15e33b22.002.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -1512,6 +1560,22 @@
         "NJ"
       ],
       "headline": "Flood Warning issued December 31 at 8:53PM EST until January 3 at 10:00AM EST by NWS Mount Holly NJ",
+      "sender": "NWS Mount Holly NJ",
+      "effective": "2026-12-31T20:53:00-05:00",
+      "expires": "2027-01-01T09:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in New Jersey...  Passaic River At Little Falls affecting Essex and Passaic Counties.  Passaic River At Pine Brook affecting Morris, Essex and Passaic Counties.  Passaic River Above Singac affecting Morris, Essex and Passaic Counties.  .After 4 to 6 inches of rain between December..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.21976ef592a71ca803a386003d6bf8df15e33b22.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Essex, NJ; Passaic, NJ",
+      "states": [
+        "NJ"
+      ],
+      "headline": "Flood Warning issued December 31 at 8:53PM EST until January 2 at 7:00AM EST by NWS Mount Holly NJ",
       "sender": "NWS Mount Holly NJ",
       "effective": "2026-12-31T20:53:00-05:00",
       "expires": "2027-01-01T09:00:00-05:00",
@@ -1710,16 +1774,16 @@
       "summary": "...The Flood Warning is extended for the following rivers in North Carolina...  Tar River At Greenville affecting Pitt County.  For the Tar River...including Greenville...Minor flooding is forecast.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Tar River at Greenville.  * WHEN...Until Saturday evening. ..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.0a1128b4d034de0c7a5ee14f566af4b69f315675.004.1",
+      "id": "urn:oid:2.49.0.1.840.0.0a1128b4d034de0c7a5ee14f566af4b69f315675.003.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Greensville, VA; Sussex, VA",
+      "area": "Amelia, VA; Chesterfield, VA; Powhatan, VA",
       "states": [
         "VA"
       ],
-      "headline": "Flood Warning issued December 31 at 7:42PM EST until January 1 at 8:04PM EST by NWS Wakefield VA",
+      "headline": "Flood Warning issued December 31 at 7:42PM EST until January 2 at 1:00PM EST by NWS Wakefield VA",
       "sender": "NWS Wakefield VA",
       "effective": "2026-12-31T19:42:00-05:00",
       "expires": "2027-01-01T08:30:00-05:00",
@@ -1742,16 +1806,16 @@
       "summary": "...The Flood Warning is extended for the following rivers in Virginia...  Nottoway River At Sebrell affecting Sussex and Southampton Counties.  ...The Flood Warning continues for the following rivers in Virginia...  Appomattox River At Mattoax affecting Powhatan, Amelia and Chesterfield Counties.  Nottoway River Near Stony Creek..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.0a1128b4d034de0c7a5ee14f566af4b69f315675.003.1",
+      "id": "urn:oid:2.49.0.1.840.0.0a1128b4d034de0c7a5ee14f566af4b69f315675.004.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Amelia, VA; Chesterfield, VA; Powhatan, VA",
+      "area": "Greensville, VA; Sussex, VA",
       "states": [
         "VA"
       ],
-      "headline": "Flood Warning issued December 31 at 7:42PM EST until January 2 at 1:00PM EST by NWS Wakefield VA",
+      "headline": "Flood Warning issued December 31 at 7:42PM EST until January 1 at 8:04PM EST by NWS Wakefield VA",
       "sender": "NWS Wakefield VA",
       "effective": "2026-12-31T19:42:00-05:00",
       "expires": "2027-01-01T08:30:00-05:00",
@@ -1980,70 +2044,6 @@
       "effective": "2026-12-31T14:59:00-09:00",
       "expires": "2027-01-01T03:45:00-09:00",
       "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...NE wind 25 kt. Seas in..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.ac69ae2ea2234c27c3cf87259d643291f0c21aba.003.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Esmeralda and Central Nye County",
-      "states": [
-        "NV"
-      ],
-      "headline": "Winter Storm Warning issued December 31 at 3:50PM PST until January 2 at 4:00AM PST by NWS Las Vegas NV",
-      "sender": "NWS Las Vegas NV",
-      "effective": "2026-12-31T15:50:00-08:00",
-      "expires": "2027-01-01T04:30:00-08:00",
-      "summary": "* WHAT...Heavy snow expected. Total snow accumulations of 3 to 6 inches possible above 6000 feet; 6 to 10 inches above 7000 feet; a foot or greater above 7500 feet. Winds gusting as high as 55 mph.  * WHERE...Esmeralda and Central Nye County.  * WHEN...Until 4 AM PST Saturday.  * IMPACTS...Travel could be very difficult to impossible...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.ac69ae2ea2234c27c3cf87259d643291f0c21aba.004.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Sheep Range; Spring Mountains-Red Rock Canyon",
-      "states": [
-        "NV"
-      ],
-      "headline": "Winter Storm Warning issued December 31 at 3:50PM PST until January 2 at 4:00PM PST by NWS Las Vegas NV",
-      "sender": "NWS Las Vegas NV",
-      "effective": "2026-12-31T15:50:00-08:00",
-      "expires": "2027-01-01T04:30:00-08:00",
-      "summary": "* WHAT...Heavy snow expected. Total snow accumulations of 6 to 12 inches possible above 7000 feet; 12 to 30 inches above 8000 feet; up to 3 feet above 9500 feet. Winds could gust as high as 60 mph.  * WHERE...Sheep Range and Spring Mountains.  * WHEN...Until 4 PM PST Saturday.  * IMPACTS...Travel could be very difficult to impossible...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.ac69ae2ea2234c27c3cf87259d643291f0c21aba.002.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "White Mountains of Inyo County",
-      "states": [
-        "CA"
-      ],
-      "headline": "Winter Storm Warning issued December 31 at 3:50PM PST until January 2 at 4:00AM PST by NWS Las Vegas NV",
-      "sender": "NWS Las Vegas NV",
-      "effective": "2026-12-31T15:50:00-08:00",
-      "expires": "2027-01-01T04:30:00-08:00",
-      "summary": "* WHAT...Heavy snow possible. Total snow accumulations of 12 to 24 inches between 6000 and 8000 feet and 2 to 4 feet above 8000 feet. Winds could gust as high as 55 mph.  * WHERE...White Mountains of Inyo County.  * WHEN...Until 4 AM PST Saturday.  * IMPACTS...Travel could be very difficult to impossible. Strong winds could cause damage..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.fa50587a5b0269265b499f45277ad34c047e5019.001.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Western Shasta County Foothills Between 1000-3000 ft; Shasta Lake Area and Interstate 5 Between 1000-3000 ft; South-Central Shasta County Including Redding Metr...",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flood Watch issued December 31 at 2:49PM PST until January 2 at 4:00AM PST by NWS Sacramento CA",
-      "sender": "NWS Sacramento CA",
-      "effective": "2026-12-31T14:49:00-08:00",
-      "expires": "2027-01-01T16:00:00-08:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...Portions of the Delta, central Valley and foothills.  * WHEN...Through late Friday night.  * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations. Creeks and streams may rise out of..."
     }
   ]
 }
