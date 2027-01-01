@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2027-01-01T15:16:16Z",
+  "fetchedAt": "2027-01-01T15:43:05Z",
   "source": "NOAA National Weather Service API (api.weather.gov)",
-  "totalActive": 299,
+  "totalActive": 300,
   "severityCounts": {
     "Extreme": 3,
-    "Severe": 156,
-    "Moderate": 140
+    "Severe": 155,
+    "Moderate": 142
   },
   "topEvents": [
     {
@@ -21,12 +21,12 @@
       "count": 35
     },
     {
-      "event": "Winter Weather Advisory",
+      "event": "Dense Fog Advisory",
       "count": 24
     },
     {
-      "event": "Dense Fog Advisory",
-      "count": 23
+      "event": "Winter Weather Advisory",
+      "count": 24
     },
     {
       "event": "Flood Watch",
@@ -45,22 +45,22 @@
       "count": 10
     },
     {
+      "event": "Special Weather Statement",
+      "count": 9
+    },
+    {
       "event": "Heavy Freezing Spray Warning",
       "count": 9
     },
     {
-      "event": "Special Weather Statement",
-      "count": 8
-    },
-    {
       "event": "Flash Flood Warning",
-      "count": 6
+      "count": 5
     }
   ],
   "topStates": [
     {
       "state": "CA",
-      "count": 75
+      "count": 74
     },
     {
       "state": "PK",
@@ -91,16 +91,20 @@
       "count": 9
     },
     {
+      "state": "IA",
+      "count": 8
+    },
+    {
       "state": "UT",
       "count": 8
     },
     {
-      "state": "IA",
+      "state": "WY",
       "count": 7
     },
     {
-      "state": "WY",
-      "count": 7
+      "state": "SD",
+      "count": 6
     },
     {
       "state": "GA",
@@ -113,29 +117,9 @@
     {
       "state": "NM",
       "count": 6
-    },
-    {
-      "state": "NC",
-      "count": 5
     }
   ],
   "alerts": [
-    {
-      "id": "urn:oid:2.49.0.1.840.0.1a267fdf85136b9c92f678b8916f9ab368c5d3be.001.1",
-      "event": "Tornado Watch",
-      "severity": "Extreme",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Los Angeles, CA; Santa Barbara, CA; Ventura, CA",
-      "states": [
-        "CA"
-      ],
-      "headline": "Tornado Watch issued January 1 at 2:47AM PST until January 1 at 12:00PM PST by NWS Los Angeles/Oxnard CA",
-      "sender": "NWS Los Angeles/Oxnard CA",
-      "effective": "2027-01-01T02:47:00-08:00",
-      "expires": "2027-01-01T12:00:00-08:00",
-      "summary": "THE NATIONAL WEATHER SERVICE HAS ISSUED TORNADO WATCH 1 IN EFFECT UNTIL NOON PST TODAY FOR THE FOLLOWING AREAS  IN CALIFORNIA THIS WATCH INCLUDES 3 COUNTIES  IN SOUTHWEST CALIFORNIA  LOS ANGELES           SANTA BARBARA         VENTURA  THIS INCLUDES THE CITIES OF CAMARILLO, EAST LOS ANGELES, GLENDALE, GOLETA, LOMPOC, LONG BEACH, OXNARD,..."
-    },
     {
       "id": "urn:oid:2.49.0.1.840.0.1a267fdf85136b9c92f678b8916f9ab368c5d3be.002.1",
       "event": "Tornado Watch",
@@ -151,6 +135,22 @@
       "effective": "2027-01-01T02:47:00-08:00",
       "expires": "2027-01-01T12:00:00-08:00",
       "summary": "THE NATIONAL WEATHER SERVICE HAS ISSUED TORNADO WATCH 1 IN EFFECT UNTIL NOON PST TODAY FOR THE FOLLOWING AREAS  THIS WATCH INCLUDES THE FOLLOWING ADJACENT COASTAL WATERS  EAST SANTA BARBARA CHANNEL FROM PT. CONCEPTION TO PT. MUGU CA INCLUDING SANTA CRUZ ISLAND INNER WATERS FROM POINT MUGU TO SAN MATEO PT. CA INCLUDING SANTA CATALINA AND..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.1a267fdf85136b9c92f678b8916f9ab368c5d3be.001.1",
+      "event": "Tornado Watch",
+      "severity": "Extreme",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Los Angeles, CA; Santa Barbara, CA; Ventura, CA",
+      "states": [
+        "CA"
+      ],
+      "headline": "Tornado Watch issued January 1 at 2:47AM PST until January 1 at 12:00PM PST by NWS Los Angeles/Oxnard CA",
+      "sender": "NWS Los Angeles/Oxnard CA",
+      "effective": "2027-01-01T02:47:00-08:00",
+      "expires": "2027-01-01T12:00:00-08:00",
+      "summary": "THE NATIONAL WEATHER SERVICE HAS ISSUED TORNADO WATCH 1 IN EFFECT UNTIL NOON PST TODAY FOR THE FOLLOWING AREAS  IN CALIFORNIA THIS WATCH INCLUDES 3 COUNTIES  IN SOUTHWEST CALIFORNIA  LOS ANGELES           SANTA BARBARA         VENTURA  THIS INCLUDES THE CITIES OF CAMARILLO, EAST LOS ANGELES, GLENDALE, GOLETA, LOMPOC, LONG BEACH, OXNARD,..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.447c5ec43ffba30cbbad9c28a951e7c9ee9bf219.002.1",
@@ -1001,22 +1001,6 @@
       "summary": "* WHAT...South winds 30 to 40 mph with gusts up to 60 mph.  * WHERE...Eastern San Gabriel Mountains and Northern Ventura County Mountains.  * WHEN...Until 3 PM PST this afternoon.  * IMPACTS...Damaging winds could blow down trees and power lines. Widespread power outages are possible. Travel could be difficult, especially for high..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.c2bfea7bda72d999b96ec09acc060e0948679c9d.001.1",
-      "event": "Flash Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Likely",
-      "area": "Santa Barbara, CA",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flash Flood Warning issued January 1 at 5:47AM PST until January 1 at 9:45AM PST by NWS Los Angeles/Oxnard CA",
-      "sender": "NWS Los Angeles/Oxnard CA",
-      "effective": "2027-01-01T05:47:00-08:00",
-      "expires": "2027-01-01T09:45:00-08:00",
-      "summary": "FFWLOX  The National Weather Service in Los Angeles/Oxnard has issued a  * Flash Flood Warning for... Eastern Santa Barbara County in southwestern California...  * Until 945 AM PST.  * At 547 AM PST, Doppler radar indicated thunderstorms producing heavy rain across the warned area. The expected rainfall rate is 0.5 to 1.25 inches in 1..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.b850ecc3f58bcf0ad97e48b7d9d436a3697c3f2c.001.1",
       "event": "Winter Storm Warning",
       "severity": "Severe",
@@ -1435,22 +1419,6 @@
       "summary": "* WHAT...Heavy snow. Total snow accumulations 1 to 2 feet above 8000 feet, 6 to 12 inches below 8000 feet. Locally higher amounts to up to 30 inches will occur near Brian Head and across the Pine Valley Range. Winds will gust as high as 60 mph along ridgelines, particularly near Brian Head.  * WHERE...Southern Mountains.  * WHEN...From 8..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.8ac3f776ddb6a07d946e8b163258e575ab695c7d.003.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Owens Valley South; Owens Valley North",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flood Watch issued January 1 at 3:57AM PST until January 2 at 4:00AM PST by NWS Las Vegas NV",
-      "sender": "NWS Las Vegas NV",
-      "effective": "2027-01-01T03:57:00-08:00",
-      "expires": "2027-01-01T15:00:00-08:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall is possible.  * WHERE...A portion of southeast California, including the following areas, Owens Valley North and Owens Valley South.  * WHEN...Through late tonight.  * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations...."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.8ac3f776ddb6a07d946e8b163258e575ab695c7d.001.1",
       "event": "Flood Watch",
       "severity": "Severe",
@@ -1465,6 +1433,22 @@
       "effective": "2027-01-01T03:57:00-08:00",
       "expires": "2027-01-01T15:00:00-08:00",
       "summary": "* WHAT...Flash flooding caused by excessive rainfall is possible.  * WHERE...A portion of southern Nevada, including the following area, Western Clark and Southern Nye County.  * WHEN...Through late tonight.  * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.8ac3f776ddb6a07d946e8b163258e575ab695c7d.003.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Owens Valley South; Owens Valley North",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flood Watch issued January 1 at 3:57AM PST until January 2 at 4:00AM PST by NWS Las Vegas NV",
+      "sender": "NWS Las Vegas NV",
+      "effective": "2027-01-01T03:57:00-08:00",
+      "expires": "2027-01-01T15:00:00-08:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall is possible.  * WHERE...A portion of southeast California, including the following areas, Owens Valley North and Owens Valley South.  * WHEN...Through late tonight.  * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations...."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.8ac3f776ddb6a07d946e8b163258e575ab695c7d.005.1",
@@ -1565,22 +1549,6 @@
       "summary": "* WHAT...Heavy snow expected. Total snow accumulations of 6 to 12 inches possible above 7000 feet; 12 to 30 inches above 8000 feet; up to 3 feet above 9500 feet. Winds could gust as high as 60 mph.  * WHERE...Sheep Range and Spring Mountains.  * WHEN...Until 4 PM PST Saturday.  * IMPACTS...Travel could be very difficult to impossible...."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.5b2bafa630779fba2fdb03d565b5bb38211f7a38.001.2",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Eastern Sierra Slopes of Inyo County",
-      "states": [
-        "CA"
-      ],
-      "headline": "Winter Storm Warning issued January 1 at 3:03AM PST until January 2 at 4:00AM PST by NWS Las Vegas NV",
-      "sender": "NWS Las Vegas NV",
-      "effective": "2027-01-01T03:03:00-08:00",
-      "expires": "2027-01-01T15:15:00-08:00",
-      "summary": "* WHAT...Total snow accumulations of 6 to 12 inches between 5000 and 7000 feet; 18 to 36 inches between 7000 and 8000 feet; 3 to 6 feet between 8000 and 9500 feet and locally higher totals over 6 feet along the crest.  * WHERE...Eastern Sierra Slopes.  * WHEN...Until 4 AM PST Saturday.  * IMPACTS...Travel could be very difficult to..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.5b2bafa630779fba2fdb03d565b5bb38211f7a38.003.1",
       "event": "Winter Storm Warning",
       "severity": "Severe",
@@ -1611,6 +1579,22 @@
       "effective": "2027-01-01T03:03:00-08:00",
       "expires": "2027-01-01T15:15:00-08:00",
       "summary": "* WHAT...Heavy snow possible. Total snow accumulations of 12 to 24 inches between 6000 and 8000 feet and 2 to 4 feet above 8000 feet. Winds could gust as high as 55 mph.  * WHERE...White Mountains of Inyo County.  * WHEN...Until 4 AM PST Saturday.  * IMPACTS...Travel could be very difficult to impossible.  * ADDITIONAL DETAILS...Snow..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.5b2bafa630779fba2fdb03d565b5bb38211f7a38.001.2",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Eastern Sierra Slopes of Inyo County",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Warning issued January 1 at 3:03AM PST until January 2 at 4:00AM PST by NWS Las Vegas NV",
+      "sender": "NWS Las Vegas NV",
+      "effective": "2027-01-01T03:03:00-08:00",
+      "expires": "2027-01-01T15:15:00-08:00",
+      "summary": "* WHAT...Total snow accumulations of 6 to 12 inches between 5000 and 7000 feet; 18 to 36 inches between 7000 and 8000 feet; 3 to 6 feet between 8000 and 9500 feet and locally higher totals over 6 feet along the crest.  * WHERE...Eastern Sierra Slopes.  * WHEN...Until 4 AM PST Saturday.  * IMPACTS...Travel could be very difficult to..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.b8fff746b691ae5fe7b173afa05bd7f0a7ca295d.001.1",
@@ -1693,22 +1677,6 @@
       "summary": "...Forecast flooding changed from Unknown to Minor severity for the following rivers in California...  Santa Margarita River At Santa Margarita river at Ysidora affecting San Diego County Coastal Areas zone.  For the Santa Margarita River...including Santa Margarita river at Ysidora...flooding is possible.  * WHAT...Flooding is possible...."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.b2885267b0466bdca1add03636c6b325cfed804b.003.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "San Diego County Coastal Areas; San Diego County Inland Valleys; Riverside County Mountains; San Diego County Mountains; Coachella Valley; San Diego County Dese...",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flood Watch issued January 1 at 12:52AM PST until January 2 at 8:00AM PST by NWS San Diego CA",
-      "sender": "NWS San Diego CA",
-      "effective": "2027-01-01T00:52:00-08:00",
-      "expires": "2027-01-01T14:00:00-08:00",
-      "summary": "* WHAT...Flash flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of Southwest California, including the following areas, Coachella Valley, Riverside County Mountains, San Diego County Coastal Areas, San Diego County Deserts, San Diego County Mountains, San Diego County Valleys and San Gorgonio Pass near..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.b2885267b0466bdca1add03636c6b325cfed804b.002.1",
       "event": "Flood Watch",
       "severity": "Severe",
@@ -1723,6 +1691,22 @@
       "effective": "2027-01-01T00:52:00-08:00",
       "expires": "2027-01-01T14:00:00-08:00",
       "summary": "* WHAT...Flash flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of Southwest California, including the following areas, Orange County Coastal Areas, Orange County Inland Areas, San Bernardino County Mountains, San Bernardino and Riverside County Valleys-The Inland Empire and Santa Ana Mountains and..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.b2885267b0466bdca1add03636c6b325cfed804b.003.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "San Diego County Coastal Areas; San Diego County Inland Valleys; Riverside County Mountains; San Diego County Mountains; Coachella Valley; San Diego County Dese...",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flood Watch issued January 1 at 12:52AM PST until January 2 at 8:00AM PST by NWS San Diego CA",
+      "sender": "NWS San Diego CA",
+      "effective": "2027-01-01T00:52:00-08:00",
+      "expires": "2027-01-01T14:00:00-08:00",
+      "summary": "* WHAT...Flash flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of Southwest California, including the following areas, Coachella Valley, Riverside County Mountains, San Diego County Coastal Areas, San Diego County Deserts, San Diego County Mountains, San Diego County Valleys and San Gorgonio Pass near..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.b2885267b0466bdca1add03636c6b325cfed804b.001.1",
@@ -1773,22 +1757,6 @@
       "summary": "...The Flood Warning continues for the following rivers in Massachusetts...  Assabet River At Maynard affecting Middlesex and Worcester Counties.  Sudbury River At Saxonville affecting Middlesex County.  Concord River At Lowell affecting Middlesex County.  Charles River At Dover affecting Middlesex and Norfolk Counties.  Taunton River..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.919518a7c5b6284c994b1d0346a964aed1d0c0c9.006.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Bristol, MA; Plymouth, MA",
-      "states": [
-        "MA"
-      ],
-      "headline": "Flood Warning issued January 1 at 3:22AM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2027-01-01T03:22:00-05:00",
-      "expires": "2027-01-01T13:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Massachusetts...  Assabet River At Maynard affecting Middlesex and Worcester Counties.  Sudbury River At Saxonville affecting Middlesex County.  Concord River At Lowell affecting Middlesex County.  Charles River At Dover affecting Middlesex and Norfolk Counties.  Taunton River..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.919518a7c5b6284c994b1d0346a964aed1d0c0c9.003.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -1799,6 +1767,22 @@
         "MA"
       ],
       "headline": "Flood Warning issued January 1 at 3:22AM EST until January 1 at 7:00PM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2027-01-01T03:22:00-05:00",
+      "expires": "2027-01-01T13:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Massachusetts...  Assabet River At Maynard affecting Middlesex and Worcester Counties.  Sudbury River At Saxonville affecting Middlesex County.  Concord River At Lowell affecting Middlesex County.  Charles River At Dover affecting Middlesex and Norfolk Counties.  Taunton River..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.919518a7c5b6284c994b1d0346a964aed1d0c0c9.006.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Bristol, MA; Plymouth, MA",
+      "states": [
+        "MA"
+      ],
+      "headline": "Flood Warning issued January 1 at 3:22AM EST by NWS Boston/Norton MA",
       "sender": "NWS Boston/Norton MA",
       "effective": "2027-01-01T03:22:00-05:00",
       "expires": "2027-01-01T13:00:00-05:00",
@@ -2045,6 +2029,22 @@
       "effective": "2026-12-31T23:49:00-08:00",
       "expires": "2027-01-01T11:00:00-08:00",
       "summary": "Showers become more scattered Friday with the flood threat lowered across the Bay Area due to decreasing rain potential. Expect flooding concerns to return late weekend into next week as additional rounds of moderate to heavy rain return to the Bay Area and Central Coast. Flooding concerns next week will be exacerbated by rainfall..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.86c727f4194f066355dabf027eb155b694c576ba.001.1",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Western Pima County Including Ajo/Organ Pipe Cactus National Monument",
+      "states": [
+        "AZ"
+      ],
+      "headline": "High Wind Warning issued January 1 at 12:47AM MST until January 2 at 12:00AM MST by NWS Tucson AZ",
+      "sender": "NWS Tucson AZ",
+      "effective": "2027-01-01T00:47:00-07:00",
+      "expires": "2027-01-01T17:00:00-07:00",
+      "summary": "* WHAT...South winds 20 to 30 mph with gusts up to 60 mph expected.  * WHERE...Western Pima County.  * WHEN...From 4 PM this afternoon to midnight MST tonight.  * IMPACTS...Damaging winds will blow down trees and power lines. Widespread power outages are possible. Travel will be difficult, especially for high profile vehicles.  *..."
     }
   ]
 }
