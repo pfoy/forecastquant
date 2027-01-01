@@ -1,28 +1,28 @@
 {
-  "fetchedAt": "2027-01-01T17:24:27Z",
+  "fetchedAt": "2027-01-01T18:16:16Z",
   "source": "NOAA National Weather Service API (api.weather.gov)",
-  "totalActive": 311,
+  "totalActive": 300,
   "severityCounts": {
-    "Extreme": 2,
-    "Severe": 171,
-    "Moderate": 138
+    "Extreme": 3,
+    "Severe": 157,
+    "Moderate": 140
   },
   "topEvents": [
     {
-      "event": "Flood Warning",
+      "event": "Gale Warning",
       "count": 53
     },
     {
-      "event": "Gale Warning",
-      "count": 49
+      "event": "Flood Warning",
+      "count": 47
     },
     {
       "event": "Winter Storm Warning",
-      "count": 35
+      "count": 30
     },
     {
       "event": "Winter Weather Advisory",
-      "count": 25
+      "count": 24
     },
     {
       "event": "Wind Advisory",
@@ -30,19 +30,23 @@
     },
     {
       "event": "Flood Watch",
-      "count": 22
+      "count": 21
     },
     {
       "event": "Dense Fog Advisory",
-      "count": 17
+      "count": 15
     },
     {
       "event": "Flash Flood Warning",
-      "count": 16
+      "count": 14
     },
     {
       "event": "Winter Storm Watch",
       "count": 13
+    },
+    {
+      "event": "Special Weather Statement",
+      "count": 11
     },
     {
       "event": "High Wind Warning",
@@ -51,16 +55,12 @@
     {
       "event": "Heavy Freezing Spray Warning",
       "count": 9
-    },
-    {
-      "event": "High Wind Watch",
-      "count": 8
     }
   ],
   "topStates": [
     {
       "state": "CA",
-      "count": 88
+      "count": 83
     },
     {
       "state": "PK",
@@ -72,7 +72,7 @@
     },
     {
       "state": "FL",
-      "count": 24
+      "count": 23
     },
     {
       "state": "AZ",
@@ -84,23 +84,19 @@
     },
     {
       "state": "AK",
-      "count": 12
+      "count": 11
     },
     {
       "state": "NM",
-      "count": 8
+      "count": 9
     },
     {
       "state": "UT",
       "count": 8
     },
     {
-      "state": "IA",
-      "count": 7
-    },
-    {
-      "state": "WY",
-      "count": 7
+      "state": "WA",
+      "count": 6
     },
     {
       "state": "GA",
@@ -109,6 +105,10 @@
     {
       "state": "CO",
       "count": 6
+    },
+    {
+      "state": "OR",
+      "count": 5
     },
     {
       "state": "KS",
@@ -120,6 +120,38 @@
     }
   ],
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.f031e75584f13136d8d1563193be9d17ee1e8676.001.1",
+      "event": "Tornado Warning",
+      "severity": "Extreme",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Orange, CA; Riverside, CA",
+      "states": [
+        "CA"
+      ],
+      "headline": "Tornado Warning issued January 1 at 10:10AM PST until January 1 at 10:45AM PST by NWS San Diego CA",
+      "sender": "NWS San Diego CA",
+      "effective": "2027-01-01T10:10:00-08:00",
+      "expires": "2027-01-01T10:45:00-08:00",
+      "summary": "TORSGX  The National Weather Service in San Diego has issued a  * Tornado Warning for... Riverside County in southern California... East Central Orange County in southwestern California...  * Until 1045 AM PST.  * At 1010 AM PST, a severe thunderstorm capable of producing a tornado was located over Foothill Ranch, or near Mission Viejo,..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.680d685f5a4c91d06896213f24e2f9cc17d02241.001.1",
+      "event": "Blizzard Warning",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Pribilof Islands",
+      "states": [
+        "AK"
+      ],
+      "headline": "Blizzard Warning issued January 1 at 8:58AM AKST until January 1 at 4:00PM AKST by NWS Anchorage AK",
+      "sender": "NWS Anchorage AK",
+      "effective": "2027-01-01T08:58:00-09:00",
+      "expires": "2027-01-01T16:00:00-09:00",
+      "summary": "* WHAT...Blizzard conditions occurring. Total snow accumulations between 6 and 10 inches. Winds gusting as high as 75 mph.  * WHERE...Pribilof Islands.  * WHEN...Until 4 PM AKST this afternoon.  * IMPACTS...Travel could be very difficult. Widespread blowing snow could significantly reduce visibility. Near whiteout conditions at times due..."
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.f8c3f8d2a4f544d1d705ebf82bffb467abf9d402.003.1",
       "event": "Tornado Watch",
@@ -137,20 +169,180 @@
       "summary": "TORNADO WATCH 1 REMAINS VALID UNTIL NOON PST TODAY FOR THE FOLLOWING AREAS  THIS WATCH INCLUDES THE FOLLOWING ADJACENT COASTAL WATERS  INNER WATERS FROM POINT MUGU TO SAN MATEO PT. CA INCLUDING SANTA CATALINA AND ANACAPA ISLANDS"
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.447c5ec43ffba30cbbad9c28a951e7c9ee9bf219.002.1",
-      "event": "Blizzard Warning",
-      "severity": "Extreme",
+      "id": "urn:oid:2.49.0.1.840.0.281a45c7bb09f57544b003326127b22e6be8e16c.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "San Bernardino, CA",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flood Warning issued January 1 at 10:12AM PST until January 2 at 10:00PM PST by NWS San Diego CA",
+      "sender": "NWS San Diego CA",
+      "effective": "2027-01-01T10:12:00-08:00",
+      "expires": "2027-01-01T22:15:00-08:00",
+      "summary": "...The Flood Warning continues for the following rivers in California...  Mojave River Near Mojave River at Victorville affecting San Bernardino County.  For the Mojave River...including Mojave River at Victorville...Major flooding is forecast.  * WHAT...Major flooding is forecasted. The river is about to exceed minor flood stage, and is..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.8260d4a465b8b669cfb99649f84d856ad5498c8f.001.1",
+      "event": "Special Marine Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Likely",
+      "area": "East Santa Barbara Channel from Pt. Conception to Pt. Mugu CA including Santa Cruz Island; Inner waters from Point Mugu to San Mateo Pt. CA including Santa Cata...",
+      "states": [
+        "PZ"
+      ],
+      "headline": "Special Marine Warning issued January 1 at 10:04AM PST until January 1 at 12:00PM PST by NWS Los Angeles/Oxnard CA",
+      "sender": "NWS Los Angeles/Oxnard CA",
+      "effective": "2027-01-01T10:04:00-08:00",
+      "expires": "2027-01-01T12:00:00-08:00",
+      "summary": "SMWLOX  The National Weather Service in Los Angeles/Oxnard has issued a  * Special Marine Warning for... East Santa Barbara Channel from Pt. Conception to Pt. Mugu CA including Santa Cruz Island... Inner waters from Point Mugu to San Mateo Pt. CA including Santa Catalina and Anacapa Islands... Outer waters from Santa Cruz Island to San..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.93151a0306e6d82ff63406ea12d8ad0b020f024c.001.1",
+      "event": "Special Marine Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Likely",
+      "area": "Coastal Waters from San Mateo Point to the Mexican Border and out to 10 nm; Waters from San Mateo point to the Mexican Border Extending 10 to 60 nm out includin...",
+      "states": [
+        "PZ"
+      ],
+      "headline": "Special Marine Warning issued January 1 at 10:03AM PST until January 1 at 12:00PM PST by NWS San Diego CA",
+      "sender": "NWS San Diego CA",
+      "effective": "2027-01-01T10:03:00-08:00",
+      "expires": "2027-01-01T12:00:00-08:00",
+      "summary": "SMWSGX  The National Weather Service in San Diego has issued a  * Special Marine Warning for... Coastal Waters from San Mateo Point to the Mexican Border and out to 10 nm... Waters from San Mateo Point to the Mexican Border Extending 10 to 60 nm out including San Clemente Island...  * Until noon PST.  * At 1003 AM PST, severe..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.bcbaf0bbd3b23b8c048b57e85f77daaabd41d42e.001.1",
+      "event": "Flash Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Likely",
+      "area": "Orange, CA; San Bernardino, CA",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flash Flood Warning issued January 1 at 10:01AM PST until January 1 at 11:45AM PST by NWS San Diego CA",
+      "sender": "NWS San Diego CA",
+      "effective": "2027-01-01T10:01:00-08:00",
+      "expires": "2027-01-01T11:45:00-08:00",
+      "summary": "FFWSGX  The National Weather Service in San Diego has extended the  * Flash Flood Warning for... San Bernardino County in southern California... Northwestern Orange County in southwestern California...  * Until 1145 AM PST.  * At 1001 AM PST, Doppler radar and automated rain gauges indicated heavy rain falling across the warned area...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.80bbe2731db53dc595ace6946a7c00c75e92de5f.002.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Pribilof Islands",
+      "area": "Tusas Mountains Including Chama",
       "states": [
-        "AK"
+        "NM"
       ],
-      "headline": "Blizzard Warning issued January 1 at 12:45AM AKST until January 1 at 9:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2027-01-01T00:45:00-09:00",
-      "expires": "2027-01-01T09:00:00-09:00",
-      "summary": "* WHAT...Blizzard conditions occurring. Total snow accumulations between 6 and 10 inches. Winds gusting as high as 75 mph.  * WHERE...Pribilof Islands.  * WHEN...Until 9 AM AKST this morning.  * IMPACTS...Travel could be very difficult. Widespread blowing snow could significantly reduce visibility. Near whiteout conditions at times due..."
+      "headline": "Winter Storm Warning issued January 1 at 10:55AM MST until January 3 at 8:00AM MST by NWS Albuquerque NM",
+      "sender": "NWS Albuquerque NM",
+      "effective": "2027-01-01T10:55:00-07:00",
+      "expires": "2027-01-01T23:00:00-07:00",
+      "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 5 and 10 inches, except up to 14 inches across the highest peaks. Winds gusting as high as 45 mph.  * WHERE...Tusas Mountains Including Chama.  * WHEN...From 5 AM Saturday to 8 AM MST Sunday.  * IMPACTS...Travel could be very difficult to impossible. Some roads may be closed...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.80bbe2731db53dc595ace6946a7c00c75e92de5f.001.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Southwest Mountains",
+      "states": [
+        "NM"
+      ],
+      "headline": "Winter Storm Warning issued January 1 at 10:55AM MST until January 3 at 8:00AM MST by NWS Albuquerque NM",
+      "sender": "NWS Albuquerque NM",
+      "effective": "2027-01-01T10:55:00-07:00",
+      "expires": "2027-01-01T23:00:00-07:00",
+      "summary": "* WHAT...Heavy snow expected. Total snow accumulations up to 6 inches, except for higher amounts exceeding 1 foot above 9,000 feet. Winds gusting as high as 50 mph.  * WHERE...Southwest Mountains.  * WHEN...From 5 AM Saturday to 8 AM MST Sunday.  * IMPACTS...Travel could be very difficult. Tire traction will be reduced. Extend the..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.7f8953939ca555f14684c06ae113ccce950d01b1.001.1",
+      "event": "Flash Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Likely",
+      "area": "San Bernardino, CA",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flash Flood Warning issued January 1 at 9:50AM PST until January 1 at 12:45PM PST by NWS San Diego CA",
+      "sender": "NWS San Diego CA",
+      "effective": "2027-01-01T09:50:00-08:00",
+      "expires": "2027-01-01T12:45:00-08:00",
+      "summary": "FFWSGX  The National Weather Service in San Diego has issued a  * Flash Flood Warning for... San Bernardino County in southern California...  * Until 1245 PM PST.  * At 950 AM PST, Doppler radar and automated rain gauges indicated heavy rain falling across the warned area. Between 0.5 and 1.25 inches of rain have fallen. The expected..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.f70be38ec7bf75b1a65c805ca952f7d1e4e9479c.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "San Diego, CA",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flood Warning issued January 1 at 9:46AM PST until January 3 at 9:00AM PST by NWS San Diego CA",
+      "sender": "NWS San Diego CA",
+      "effective": "2027-01-01T09:46:00-08:00",
+      "expires": "2027-01-02T04:00:00-08:00",
+      "summary": "...The National Weather Service in San Diego has issued a Flood Warning for the following rivers in California...  San Diego River At Fashion Valley affecting San Diego County.  For the San Diego River...including Fashion Valley...Moderate flooding is forecast.  * WHAT...Moderate flooding is forecast. The river is expected to exceed..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.916096e3f96b9ca8fa6624d19ff39d8c74ab9e76.001.1",
+      "event": "Flash Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Likely",
+      "area": "Los Angeles, CA",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flash Flood Warning issued January 1 at 9:36AM PST until January 1 at 12:00PM PST by NWS Los Angeles/Oxnard CA",
+      "sender": "NWS Los Angeles/Oxnard CA",
+      "effective": "2027-01-01T09:36:00-08:00",
+      "expires": "2027-01-01T12:00:00-08:00",
+      "summary": "FFWLOX  The National Weather Service in Los Angeles/Oxnard has extended the  * Flash Flood Warning for... Southern and Central Los Angeles County in southwestern California...  * Until noon PST.  * At 936 AM PST, Doppler radar and automated rain gauges indicated heavy rain falling across the warned area. The expected rainfall rate is..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.cb1e639bcd9a6ca754b36a5926476d8b68cd9676.001.1",
+      "event": "Severe Thunderstorm Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Orange, CA; Riverside, CA",
+      "states": [
+        "CA"
+      ],
+      "headline": "Severe Thunderstorm Warning issued January 1 at 9:32AM PST until January 1 at 10:45AM PST by NWS San Diego CA",
+      "sender": "NWS San Diego CA",
+      "effective": "2027-01-01T09:32:00-08:00",
+      "expires": "2027-01-01T10:45:00-08:00",
+      "summary": "SVRSGX  The National Weather Service in San Diego has issued a  * Severe Thunderstorm Warning for... Riverside County in southern California... Eastern Orange County in southwestern California...  * Until 1045 AM PST.  * At 932 AM PST, severe thunderstorms were located along a line from over Newport Coast to 32 miles southwest of Dana..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.60cff9035c862f95462692d2072c333186727e0b.001.1",
+      "event": "Flash Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Likely",
+      "area": "Inyo, CA",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flash Flood Warning issued January 1 at 9:29AM PST until January 1 at 12:30PM PST by NWS Las Vegas NV",
+      "sender": "NWS Las Vegas NV",
+      "effective": "2027-01-01T09:29:00-08:00",
+      "expires": "2027-01-01T12:30:00-08:00",
+      "summary": "FFWVEF  The National Weather Service in Las Vegas has issued a  * Flash Flood Warning for... Eastern Inyo County in south central California...  * Until 1230 PM PST.  * At 929 AM PST, Doppler radar indicated heavy rain across Death Valley National Park and much of eastern Inyo County. Between 0.25 and 0.75 inches of rain have fallen...."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.c42b4e41a2b0a1f788a09acad5b1c4ebf4251329.001.1",
@@ -297,22 +489,6 @@
       "summary": "SVRSGX  The National Weather Service in San Diego has issued a  * Severe Thunderstorm Warning for... Riverside County in southern California... San Bernardino County in southern California... North Central Orange County in southwestern California...  * Until 1030 AM PST.  * At 912 AM PST, severe thunderstorms were located along a line..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.ad52ee02e704ca4a67000eddb39500696c7dc51b.001.1",
-      "event": "Severe Thunderstorm Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Orange, CA",
-      "states": [
-        "CA"
-      ],
-      "headline": "Severe Thunderstorm Warning issued January 1 at 9:01AM PST until January 1 at 10:00AM PST by NWS San Diego CA",
-      "sender": "NWS San Diego CA",
-      "effective": "2027-01-01T09:01:00-08:00",
-      "expires": "2027-01-01T10:00:00-08:00",
-      "summary": "SVRSGX  The National Weather Service in San Diego has issued a  * Severe Thunderstorm Warning for... Northwestern Orange County in southwestern California...  * Until 1000 AM PST.  * At 901 AM PST, a severe thunderstorm was located 14 miles south of Huntington Beach, moving northeast at 25 mph.  HAZARD...60 mph wind gusts. An isolated..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.439124407ccd85a62173b4f41fe060691519cefb.001.1",
       "event": "Flash Flood Warning",
       "severity": "Severe",
@@ -393,38 +569,6 @@
       "summary": "* WHAT...South winds 25 to 35 mph with gusts up to 65 mph. The strongest wind gusts will occur along the cold front and will be enhanced from any heavier showers or isolated thunderstorms. Blowing dust is possible ahead of the cold front and rainfall, especially for dust prone areas near the Willcox Playa.  * WHERE...Chiricahua..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.4f343a214b58640a8a02479c2d6944701ddd688c.001.1",
-      "event": "Special Marine Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Likely",
-      "area": "Inner waters from Point Mugu to San Mateo Pt. CA including Santa Catalina and Anacapa Islands",
-      "states": [
-        "PZ"
-      ],
-      "headline": "Special Marine Warning issued January 1 at 8:45AM PST until January 1 at 10:15AM PST by NWS Los Angeles/Oxnard CA",
-      "sender": "NWS Los Angeles/Oxnard CA",
-      "effective": "2027-01-01T08:45:00-08:00",
-      "expires": "2027-01-01T10:15:00-08:00",
-      "summary": "SMWLOX  The National Weather Service in Los Angeles/Oxnard has issued a  * Special Marine Warning for... Inner waters from Point Mugu to San Mateo Pt. CA including Santa Catalina and Anacapa Islands...  * Until 1015 AM PST.  * At 845 AM PST, severe thunderstorms capable of producing waterspouts were located along a line from 12 NM..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.b7ef25a1a5953a0a054ddc3975650b591fd1a430.001.1",
-      "event": "Flash Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Likely",
-      "area": "Ventura, CA",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flash Flood Warning issued January 1 at 8:39AM PST until January 1 at 10:00AM PST by NWS Los Angeles/Oxnard CA",
-      "sender": "NWS Los Angeles/Oxnard CA",
-      "effective": "2027-01-01T08:39:00-08:00",
-      "expires": "2027-01-01T10:00:00-08:00",
-      "summary": "At 839 AM PST, Doppler radar indicated heavy rain during the warned period. As of 830am PST, rain has weakened, but additional heavy rainfall through the day is possible. Flash flooding is ongoing or expected to begin shortly.  HAZARD...Flash flooding caused by thunderstorms. Rock slides, mud slides, and minor debris flows. ..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.4bded82d7cc1074d57cf9d1f01a734b3f804654d.001.1",
       "event": "Flash Flood Warning",
       "severity": "Severe",
@@ -473,22 +617,6 @@
       "summary": "At 831 AM PST, Doppler radar and automated rain gauges indicated heavy rain falling across the warned area. The expected rainfall rate is 0.50 to 1.25 inch in 1 hour. Flash flooding is ongoing or expected to begin shortly.  HAZARD...Life threatening flash flooding due to heavy rain and thunderstorms. Rock slides, mud slides, and debris..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.24f7db0f8bf51828869b5e63bac1bc1cfa23c98b.002.1",
-      "event": "High Wind Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Eastern Culberson County; Davis Mountains",
-      "states": [
-        "TX"
-      ],
-      "headline": "High Wind Warning issued January 1 at 9:26AM MST until January 3 at 5:00PM MST by NWS Midland/Odessa TX",
-      "sender": "NWS Midland/Odessa TX",
-      "effective": "2027-01-01T09:26:00-07:00",
-      "expires": "2027-01-03T17:00:00-07:00",
-      "summary": "* WHAT...West winds 30 to 40 mph with gusts up to 65 mph expected.  * WHERE...Davis Mountains, and Eastern Culberson County.  * WHEN...From noon Saturday to 6 PM CST Sunday.  * IMPACTS...Travel will be difficult, especially for high profile vehicles like campers, vans, and tractor trailers. Blowing dust can reduce visibility suddenly to..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.24f7db0f8bf51828869b5e63bac1bc1cfa23c98b.001.1",
       "event": "High Wind Warning",
       "severity": "Severe",
@@ -504,6 +632,22 @@
       "effective": "2027-01-01T09:26:00-07:00",
       "expires": "2027-01-03T17:00:00-07:00",
       "summary": "* WHAT...West winds 40 to 60 mph with gusts up to 85 mph expected.  * WHERE...Guadalupe and Delaware Mountains, as well as Carlsbad Caverns National Park.  * WHEN...From 9 AM MST /10 AM CST/ Saturday to 9 PM MST /10 PM CST/ Sunday.  * IMPACTS...Travel will be difficult, especially for high profile vehicles like campers, vans, and tractor..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.24f7db0f8bf51828869b5e63bac1bc1cfa23c98b.002.1",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Eastern Culberson County; Davis Mountains",
+      "states": [
+        "TX"
+      ],
+      "headline": "High Wind Warning issued January 1 at 9:26AM MST until January 3 at 5:00PM MST by NWS Midland/Odessa TX",
+      "sender": "NWS Midland/Odessa TX",
+      "effective": "2027-01-01T09:26:00-07:00",
+      "expires": "2027-01-03T17:00:00-07:00",
+      "summary": "* WHAT...West winds 30 to 40 mph with gusts up to 65 mph expected.  * WHERE...Davis Mountains, and Eastern Culberson County.  * WHEN...From noon Saturday to 6 PM CST Sunday.  * IMPACTS...Travel will be difficult, especially for high profile vehicles like campers, vans, and tractor trailers. Blowing dust can reduce visibility suddenly to..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.d9f2e3d2f1b8a53ab8fa5b9d80df150748ef14e0.001.1",
@@ -536,22 +680,6 @@
       "effective": "2027-01-01T08:17:00-08:00",
       "expires": "2027-01-01T11:15:00-08:00",
       "summary": "FFWSGX  The National Weather Service in San Diego has issued a  * Flash Flood Warning for... Riverside County in southern California... San Bernardino County in southern California... Central Orange County in southwestern California...  * Until 1115 AM PST.  * At 817 AM PST, Doppler radar and automated rain gauges indicated heavy rain..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.d785de68f504c314b79b6ceb17cd37431ec4309e.001.1",
-      "event": "Special Marine Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Likely",
-      "area": "Coastal Waters from San Mateo Point to the Mexican Border and out to 10 nm; Waters from San Mateo point to the Mexican Border Extending 10 to 60 nm out includin...",
-      "states": [
-        "PZ"
-      ],
-      "headline": "Special Marine Warning issued January 1 at 8:14AM PST until January 1 at 10:15AM PST by NWS San Diego CA",
-      "sender": "NWS San Diego CA",
-      "effective": "2027-01-01T08:14:00-08:00",
-      "expires": "2027-01-01T10:15:00-08:00",
-      "summary": "SMWSGX  The National Weather Service in San Diego has issued a  * Special Marine Warning for... Coastal Waters from San Mateo Point to the Mexican Border and out to 10 nm... Waters from San Mateo Point to the Mexican Border Extending 10 to 60 nm out including San Clemente Island...  * Until 1015 AM PST.  * At 814 AM PST, severe..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.7e50119dc10c7b8cd9fb0c999c5ce4dc01ad82d6.001.1",
@@ -600,54 +728,6 @@
       "effective": "2027-01-01T07:54:00-08:00",
       "expires": "2027-01-01T11:00:00-08:00",
       "summary": "FFWLOX  The National Weather Service in Los Angeles/Oxnard has issued a  * Flash Flood Warning for... Southeastern Los Angeles County in southwestern California...  * Until 1100 AM PST.  * At 754 AM PST, Doppler radar and automated rain gauges indicated thunderstorms producing heavy rain across the warned area. The expected rainfall rate..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.9c7bcc82ce9096349c6dde4d70e402e561be05bb.001.1",
-      "event": "Flash Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Likely",
-      "area": "Orange, CA; San Bernardino, CA",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flash Flood Warning issued January 1 at 7:51AM PST until January 1 at 10:45AM PST by NWS San Diego CA",
-      "sender": "NWS San Diego CA",
-      "effective": "2027-01-01T07:51:00-08:00",
-      "expires": "2027-01-01T10:45:00-08:00",
-      "summary": "FFWSGX  The National Weather Service in San Diego has issued a  * Flash Flood Warning for... San Bernardino County in southern California... Northwestern Orange County in southwestern California...  * Until 1045 AM PST.  * At 751 AM PST, Doppler radar and automated rain gauges indicated heavy rain falling across the warned area. Between..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.00dedbf63a9edf20c4ddd14e8c8e3f9297c7700a.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Kern, CA",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flood Warning issued January 1 at 7:10AM PST until January 1 at 10:15AM PST by NWS Hanford CA",
-      "sender": "NWS Hanford CA",
-      "effective": "2027-01-01T07:10:00-08:00",
-      "expires": "2027-01-01T10:15:00-08:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall is expected.  * WHERE...Northeastern Kern County in central California...  * WHEN...Until 1015 AM PST.  * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring.  * ADDITIONAL DETAILS... - At 710 AM PST, Doppler radar indicated..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.16733bfe2f6880f00f4e463e3fd29dbea4a8b676.001.1",
-      "event": "Flash Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Likely",
-      "area": "Los Angeles, CA",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flash Flood Warning issued January 1 at 7:09AM PST until January 1 at 10:15AM PST by NWS Los Angeles/Oxnard CA",
-      "sender": "NWS Los Angeles/Oxnard CA",
-      "effective": "2027-01-01T07:09:00-08:00",
-      "expires": "2027-01-01T10:15:00-08:00",
-      "summary": "FFWLOX  The National Weather Service in Los Angeles/Oxnard has issued a  * Flash Flood Warning for... West Central Los Angeles County in southwestern California...  * Until 1015 AM PST.  * At 709 AM PST, Doppler radar indicated thunderstorms producing heavy rain across the warned area. The expected rainfall rate is 1 to 1.5 inches in 1..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.e5a03b3e363a435b74270121cd2f63c232ba4965.001.1",
@@ -744,22 +824,6 @@
       "effective": "2027-01-01T09:58:00-05:00",
       "expires": "2027-01-02T01:00:00-05:00",
       "summary": "...The Flood Warning continues for the following rivers in Florida...  Suwannee River at Branford (US 27) affecting Lafayette and Suwannee Counties.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Suwannee River at Branford (US 27).  * WHEN...Until further notice.  * IMPACTS...At 31.0 feet, Flood waters..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.c10c14747995341de825002e89a3fbbf02e64fbc.001.1",
-      "event": "Flash Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Likely",
-      "area": "Los Angeles, CA",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flash Flood Warning issued January 1 at 6:57AM PST until January 1 at 10:00AM PST by NWS Los Angeles/Oxnard CA",
-      "sender": "NWS Los Angeles/Oxnard CA",
-      "effective": "2027-01-01T06:57:00-08:00",
-      "expires": "2027-01-01T10:00:00-08:00",
-      "summary": "FFWLOX  The National Weather Service in Los Angeles/Oxnard has issued a  * Flash Flood Warning for... East Central Los Angeles County in southwestern California...  * Until 1000 AM PST.  * At 657 AM PST, Doppler radar indicated thunderstorms producing heavy rain across the warned area. The expected rainfall rate is 1 to 1.5 inches in 1..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.005bd8c9e038105042917d3fc74bc7cd185a1721.001.1",
@@ -922,38 +986,6 @@
       "summary": "...The Flood Warning continues for the following rivers in Florida...  Chipola River near Altha (CR 274) affecting Calhoun County.  * WHAT...Moderate flooding is occurring and moderate flooding is forecast.  * WHERE...Chipola River near Altha (CR 274).  * WHEN...Until Saturday morning.  * IMPACTS...At 23.0 feet, Water will start to..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.bf87b31fb3b88286d4c4ef5c39071f92020c16ca.001.1",
-      "event": "Flash Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Likely",
-      "area": "Los Angeles, CA",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flash Flood Warning issued January 1 at 6:49AM PST until January 1 at 9:45AM PST by NWS Los Angeles/Oxnard CA",
-      "sender": "NWS Los Angeles/Oxnard CA",
-      "effective": "2027-01-01T06:49:00-08:00",
-      "expires": "2027-01-01T09:45:00-08:00",
-      "summary": "FFWLOX  The National Weather Service in Los Angeles/Oxnard has issued a  * Flash Flood Warning for... Southwestern and West-Central Los Angeles County in southwestern California...  * Until 945 AM PST.  * At 649 AM PST, Doppler radar indicated thunderstorms producing heavy rain across the warned area. Flash flooding is ongoing or..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2948d48e557bc7ed0b61cee88a57ce594388bb53.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Kern, CA",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flood Warning issued January 1 at 6:44AM PST until January 1 at 9:45AM PST by NWS Hanford CA",
-      "sender": "NWS Hanford CA",
-      "effective": "2027-01-01T06:44:00-08:00",
-      "expires": "2027-01-01T09:45:00-08:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall is expected.  * WHERE...Southeastern Kern County in central California...  * WHEN...Until 945 AM PST.  * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. Low-water crossings are inundated with water and may not be..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.ea5a74e2c7cb134fcd0a653290428064d195b601.004.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -986,22 +1018,6 @@
       "summary": "...The Flood Warning is extended for the following rivers in Virginia...  Appomattox River At Mattoax affecting Chesterfield, Powhatan and Amelia Counties.  ...The Flood Warning continues for the following rivers in Virginia...  Nottoway River At Sebrell affecting Sussex and Southampton Counties.  Nottoway River Near Stony Creek..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.ea5a74e2c7cb134fcd0a653290428064d195b601.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Southampton, VA; Sussex, VA",
-      "states": [
-        "VA"
-      ],
-      "headline": "Flood Warning issued January 1 at 9:43AM EST until January 5 at 2:00AM EST by NWS Wakefield VA",
-      "sender": "NWS Wakefield VA",
-      "effective": "2027-01-01T09:43:00-05:00",
-      "expires": "2027-01-01T22:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Virginia...  Appomattox River At Mattoax affecting Chesterfield, Powhatan and Amelia Counties.  ...The Flood Warning continues for the following rivers in Virginia...  Nottoway River At Sebrell affecting Sussex and Southampton Counties.  Nottoway River Near Stony Creek..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.ea5a74e2c7cb134fcd0a653290428064d195b601.003.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -1015,6 +1031,22 @@
       "sender": "NWS Wakefield VA",
       "effective": "2027-01-01T09:43:00-05:00",
       "expires": "2027-01-01T18:00:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Virginia...  Appomattox River At Mattoax affecting Chesterfield, Powhatan and Amelia Counties.  ...The Flood Warning continues for the following rivers in Virginia...  Nottoway River At Sebrell affecting Sussex and Southampton Counties.  Nottoway River Near Stony Creek..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ea5a74e2c7cb134fcd0a653290428064d195b601.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Southampton, VA; Sussex, VA",
+      "states": [
+        "VA"
+      ],
+      "headline": "Flood Warning issued January 1 at 9:43AM EST until January 5 at 2:00AM EST by NWS Wakefield VA",
+      "sender": "NWS Wakefield VA",
+      "effective": "2027-01-01T09:43:00-05:00",
+      "expires": "2027-01-01T22:00:00-05:00",
       "summary": "...The Flood Warning is extended for the following rivers in Virginia...  Appomattox River At Mattoax affecting Chesterfield, Powhatan and Amelia Counties.  ...The Flood Warning continues for the following rivers in Virginia...  Nottoway River At Sebrell affecting Sussex and Southampton Counties.  Nottoway River Near Stony Creek..."
     },
     {
@@ -1128,22 +1160,6 @@
       "effective": "2027-01-01T09:18:00-05:00",
       "expires": "2027-01-02T09:30:00-05:00",
       "summary": "* WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Santee River near Jamestown.  * WHEN...Until further notice.  * IMPACTS...At 12.0 feet, several dirt logging roads are impassable.  * ADDITIONAL DETAILS... - At 830 AM EST Friday, the stage was 13.1 feet. - Forecast...The river is expected to remain steady..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.45d0aff4f5a9927e9cbf5a7a7310973e75958d46.001.1",
-      "event": "Flash Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Likely",
-      "area": "Los Angeles, CA",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flash Flood Warning issued January 1 at 6:10AM PST until January 1 at 10:00AM PST by NWS Los Angeles/Oxnard CA",
-      "sender": "NWS Los Angeles/Oxnard CA",
-      "effective": "2027-01-01T06:10:00-08:00",
-      "expires": "2027-01-01T10:00:00-08:00",
-      "summary": "FFWLOX  The National Weather Service in Los Angeles/Oxnard has issued a  * Flash Flood Warning for... Southern and Central Los Angeles County in southwestern California...  * Until 1000 AM PST.  * At 610 AM PST, Doppler radar indicated thunderstorms producing heavy rain across the warned area. The expected rainfall rate is 0.75 to 1.5..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.10a2918e49ce74d2e5618b815d6b88185f15d7bf.003.1",
@@ -1755,22 +1771,6 @@
       "summary": "* WHAT...Heavy snow. Total snow accumulations 1 to 2 feet above 8000 feet, 6 to 12 inches below 8000 feet. Locally higher amounts to up to 30 inches will occur near Brian Head and across the Pine Valley Range. Winds will gust as high as 60 mph along ridgelines, particularly near Brian Head.  * WHERE...Southern Mountains.  * WHEN...From 8..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.8ac3f776ddb6a07d946e8b163258e575ab695c7d.001.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Western Clark and Southern Nye County",
-      "states": [
-        "NV"
-      ],
-      "headline": "Flood Watch issued January 1 at 3:57AM PST until January 2 at 4:00AM PST by NWS Las Vegas NV",
-      "sender": "NWS Las Vegas NV",
-      "effective": "2027-01-01T03:57:00-08:00",
-      "expires": "2027-01-01T15:00:00-08:00",
-      "summary": "* WHAT...Flash flooding caused by excessive rainfall is possible.  * WHERE...A portion of southern Nevada, including the following area, Western Clark and Southern Nye County.  * WHEN...Through late tonight.  * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations...."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.8ac3f776ddb6a07d946e8b163258e575ab695c7d.003.1",
       "event": "Flood Watch",
       "severity": "Severe",
@@ -1785,6 +1785,22 @@
       "effective": "2027-01-01T03:57:00-08:00",
       "expires": "2027-01-01T15:00:00-08:00",
       "summary": "* WHAT...Flooding caused by excessive rainfall is possible.  * WHERE...A portion of southeast California, including the following areas, Owens Valley North and Owens Valley South.  * WHEN...Through late tonight.  * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.8ac3f776ddb6a07d946e8b163258e575ab695c7d.001.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Western Clark and Southern Nye County",
+      "states": [
+        "NV"
+      ],
+      "headline": "Flood Watch issued January 1 at 3:57AM PST until January 2 at 4:00AM PST by NWS Las Vegas NV",
+      "sender": "NWS Las Vegas NV",
+      "effective": "2027-01-01T03:57:00-08:00",
+      "expires": "2027-01-01T15:00:00-08:00",
+      "summary": "* WHAT...Flash flooding caused by excessive rainfall is possible.  * WHERE...A portion of southern Nevada, including the following area, Western Clark and Southern Nye County.  * WHEN...Through late tonight.  * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations...."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.8ac3f776ddb6a07d946e8b163258e575ab695c7d.005.1",
@@ -1803,6 +1819,22 @@
       "summary": "* WHAT...Flooding caused by excessive rainfall is possible.  * WHERE...A portion of southeast California, including the following area, Western Mojave Desert.  * WHEN...Through late tonight.  * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations. Creeks and streams..."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.8ac3f776ddb6a07d946e8b163258e575ab695c7d.002.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Esmeralda and Central Nye County",
+      "states": [
+        "NV"
+      ],
+      "headline": "Flood Watch issued January 1 at 3:57AM PST until January 2 at 4:00AM PST by NWS Las Vegas NV",
+      "sender": "NWS Las Vegas NV",
+      "effective": "2027-01-01T03:57:00-08:00",
+      "expires": "2027-01-01T15:00:00-08:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall is possible.  * WHERE...A portion of south central Nevada, including the following area, Esmeralda and Central Nye County.  * WHEN...Through late tonight.  * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations. Creeks..."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.8ac3f776ddb6a07d946e8b163258e575ab695c7d.006.1",
       "event": "Flood Watch",
       "severity": "Severe",
@@ -1819,22 +1851,6 @@
       "effective": "2027-01-01T03:57:00-08:00",
       "expires": "2027-01-01T15:00:00-08:00",
       "summary": "* WHAT...Flooding caused by excessive rainfall is possible.  * WHERE...Portions of northwest Arizona, including the following areas, Hualapai Mountains, Lake Havasu and Fort Mohave, Lake Mead - AZ side, Lake Mohave - AZ side, Northwest Deserts and Northwest Plateau, southeast California, including the following areas, Cadiz Basin,..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.8ac3f776ddb6a07d946e8b163258e575ab695c7d.002.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Esmeralda and Central Nye County",
-      "states": [
-        "NV"
-      ],
-      "headline": "Flood Watch issued January 1 at 3:57AM PST until January 2 at 4:00AM PST by NWS Las Vegas NV",
-      "sender": "NWS Las Vegas NV",
-      "effective": "2027-01-01T03:57:00-08:00",
-      "expires": "2027-01-01T15:00:00-08:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall is possible.  * WHERE...A portion of south central Nevada, including the following area, Esmeralda and Central Nye County.  * WHEN...Through late tonight.  * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations. Creeks..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.8ac3f776ddb6a07d946e8b163258e575ab695c7d.004.1",
@@ -1901,38 +1917,6 @@
       "summary": "* WHAT...Heavy snow possible. Total snow accumulations between 8 and 16 inches, locally higher amounts possible. Winds could gust as high as 45 to 60 mph briefly right along the cold front with blowing snow possible.  * WHERE...White Mountains of Graham and Greenlee Counties above 7000 feet.  * WHEN...From midnight tonight to 5 AM MST..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.c451ea218693126867f7b78e0a05a96c3fe9dd67.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "San Bernardino, CA",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flood Warning issued January 1 at 1:09AM PST until January 3 at 5:00AM PST by NWS San Diego CA",
-      "sender": "NWS San Diego CA",
-      "effective": "2027-01-01T01:09:00-08:00",
-      "expires": "2027-01-01T13:15:00-08:00",
-      "summary": "...The Flood Warning continues for the following rivers in California...  Mojave River Near Mojave River at Victorville affecting San Bernardino County.  For the Mojave River...including Mojave River at Victorville...Major flooding is forecast.  * WHAT...Major flooding is forecasted. The river is expected to exceed minor flood stage by 9..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.14ee165e21bcf75c785b166b2dfecde6fe8da194.001.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "San Diego County Coastal Areas; San Diego County Inland Valleys",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flood Watch issued January 1 at 1:05AM PST until January 3 at 7:00AM PST by NWS San Diego CA",
-      "sender": "NWS San Diego CA",
-      "effective": "2027-01-01T01:05:00-08:00",
-      "expires": "2027-01-01T11:00:00-08:00",
-      "summary": "...Forecast flooding changed from Unknown to Minor severity and increased in duration for the following rivers in California...  San Diego River At Fashion Valley affecting San Diego County Valleys and San Diego County Coastal Areas zones.  For the San Diego River...including Fashion Valley...flooding is possible.  * WHAT...Flooding is..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.3108be53c137803d0efa8c723c92a9f3e785e81e.001.1",
       "event": "Flood Watch",
       "severity": "Severe",
@@ -1949,22 +1933,6 @@
       "summary": "...Forecast flooding changed from Unknown to Minor severity for the following rivers in California...  Santa Margarita River At Santa Margarita river at Ysidora affecting San Diego County Coastal Areas zone.  For the Santa Margarita River...including Santa Margarita river at Ysidora...flooding is possible.  * WHAT...Flooding is possible...."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.b2885267b0466bdca1add03636c6b325cfed804b.002.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "San Bernardino and Riverside County Valleys-The Inland Empire; San Bernardino County Mountains; Santa Ana Mountains and Foothills; Orange County Coastal; Orange...",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flood Watch issued January 1 at 12:52AM PST until January 2 at 8:00AM PST by NWS San Diego CA",
-      "sender": "NWS San Diego CA",
-      "effective": "2027-01-01T00:52:00-08:00",
-      "expires": "2027-01-01T14:00:00-08:00",
-      "summary": "* WHAT...Flash flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of Southwest California, including the following areas, Orange County Coastal Areas, Orange County Inland Areas, San Bernardino County Mountains, San Bernardino and Riverside County Valleys-The Inland Empire and Santa Ana Mountains and..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.b2885267b0466bdca1add03636c6b325cfed804b.003.1",
       "event": "Flood Watch",
       "severity": "Severe",
@@ -1979,6 +1947,22 @@
       "effective": "2027-01-01T00:52:00-08:00",
       "expires": "2027-01-01T14:00:00-08:00",
       "summary": "* WHAT...Flash flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of Southwest California, including the following areas, Coachella Valley, Riverside County Mountains, San Diego County Coastal Areas, San Diego County Deserts, San Diego County Mountains, San Diego County Valleys and San Gorgonio Pass near..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.b2885267b0466bdca1add03636c6b325cfed804b.002.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "San Bernardino and Riverside County Valleys-The Inland Empire; San Bernardino County Mountains; Santa Ana Mountains and Foothills; Orange County Coastal; Orange...",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flood Watch issued January 1 at 12:52AM PST until January 2 at 8:00AM PST by NWS San Diego CA",
+      "sender": "NWS San Diego CA",
+      "effective": "2027-01-01T00:52:00-08:00",
+      "expires": "2027-01-01T14:00:00-08:00",
+      "summary": "* WHAT...Flash flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of Southwest California, including the following areas, Orange County Coastal Areas, Orange County Inland Areas, San Bernardino County Mountains, San Bernardino and Riverside County Valleys-The Inland Empire and Santa Ana Mountains and..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.b2885267b0466bdca1add03636c6b325cfed804b.001.1",
@@ -2013,7 +1997,23 @@
       "summary": "* WHAT...West winds 30 to 40 mph with gusts up to 65 mph possible.  * WHERE...South Laramie Range and Foothills including the Interstate 80 Summit between Cheyenne and Laramie, and North Snowy Range Foothills including Arlington and Elk Mountain along Interstate 80.  * WHEN...From Saturday evening through late Sunday night.  *..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.919518a7c5b6284c994b1d0346a964aed1d0c0c9.002.1",
+      "id": "urn:oid:2.49.0.1.840.0.919518a7c5b6284c994b1d0346a964aed1d0c0c9.003.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Middlesex, MA; Worcester, MA",
+      "states": [
+        "MA"
+      ],
+      "headline": "Flood Warning issued January 1 at 3:22AM EST until January 1 at 7:00PM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2027-01-01T03:22:00-05:00",
+      "expires": "2027-01-01T13:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Massachusetts...  Assabet River At Maynard affecting Middlesex and Worcester Counties.  Sudbury River At Saxonville affecting Middlesex County.  Concord River At Lowell affecting Middlesex County.  Charles River At Dover affecting Middlesex and Norfolk Counties.  Taunton River..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.919518a7c5b6284c994b1d0346a964aed1d0c0c9.004.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
@@ -2022,27 +2022,27 @@
       "states": [
         "MA"
       ],
-      "headline": "Flood Warning issued January 1 at 3:22AM EST by NWS Boston/Norton MA",
+      "headline": "Flood Warning issued January 1 at 3:22AM EST until January 2 at 7:00PM EST by NWS Boston/Norton MA",
       "sender": "NWS Boston/Norton MA",
       "effective": "2027-01-01T03:22:00-05:00",
       "expires": "2027-01-01T13:00:00-05:00",
       "summary": "...The Flood Warning continues for the following rivers in Massachusetts...  Assabet River At Maynard affecting Middlesex and Worcester Counties.  Sudbury River At Saxonville affecting Middlesex County.  Concord River At Lowell affecting Middlesex County.  Charles River At Dover affecting Middlesex and Norfolk Counties.  Taunton River..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.919518a7c5b6284c994b1d0346a964aed1d0c0c9.005.1",
+      "id": "urn:oid:2.49.0.1.840.0.9d3767654482b01b97f38262356f8efe9d05b483.004.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Middlesex, MA; Norfolk, MA",
+      "area": "Kent, RI; Providence, RI",
       "states": [
-        "MA"
+        "RI"
       ],
-      "headline": "Flood Warning issued January 1 at 3:22AM EST by NWS Boston/Norton MA",
+      "headline": "Flood Warning issued January 1 at 3:21AM EST until January 1 at 11:00PM EST by NWS Boston/Norton MA",
       "sender": "NWS Boston/Norton MA",
-      "effective": "2027-01-01T03:22:00-05:00",
+      "effective": "2027-01-01T03:21:00-05:00",
       "expires": "2027-01-01T13:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Massachusetts...  Assabet River At Maynard affecting Middlesex and Worcester Counties.  Sudbury River At Saxonville affecting Middlesex County.  Concord River At Lowell affecting Middlesex County.  Charles River At Dover affecting Middlesex and Norfolk Counties.  Taunton River..."
+      "summary": "...The Flood Warning is extended for the following rivers in Rhode Island...  Wood River At Hope Valley affecting Washington County.  ...The Flood Warning continues for the following rivers in Rhode Island...Connecticut...  Pawtuxet River At Cranston affecting Providence and Kent Counties.  Pawcatuck River At Wood River Junction..."
     }
   ]
 }
