@@ -1,28 +1,28 @@
 {
-  "fetchedAt": "2027-01-02T06:22:06Z",
+  "fetchedAt": "2027-01-02T09:13:31Z",
   "source": "NOAA National Weather Service API (api.weather.gov)",
-  "totalActive": 336,
+  "totalActive": 327,
   "severityCounts": {
-    "Extreme": 2,
-    "Severe": 151,
-    "Moderate": 183
+    "Extreme": 1,
+    "Severe": 137,
+    "Moderate": 189
   },
   "topEvents": [
     {
       "event": "Gale Warning",
-      "count": 68
+      "count": 73
     },
     {
       "event": "Flood Warning",
-      "count": 52
+      "count": 51
     },
     {
       "event": "Winter Weather Advisory",
-      "count": 41
+      "count": 40
     },
     {
       "event": "Winter Storm Warning",
-      "count": 33
+      "count": 26
     },
     {
       "event": "Wind Advisory",
@@ -30,49 +30,49 @@
     },
     {
       "event": "Dense Fog Advisory",
-      "count": 25
+      "count": 26
     },
     {
       "event": "Flood Watch",
-      "count": 18
+      "count": 16
     },
     {
       "event": "Winter Storm Watch",
-      "count": 15
+      "count": 14
     },
     {
       "event": "High Wind Warning",
       "count": 12
     },
     {
-      "event": "High Wind Watch",
-      "count": 8
-    },
-    {
       "event": "Heavy Freezing Spray Warning",
       "count": 8
     },
     {
-      "event": "Gale Watch",
-      "count": 6
+      "event": "Special Weather Statement",
+      "count": 7
+    },
+    {
+      "event": "High Wind Watch",
+      "count": 7
     }
   ],
   "topStates": [
     {
       "state": "CA",
-      "count": 73
+      "count": 61
     },
     {
       "state": "PK",
       "count": 47
     },
     {
-      "state": "AZ",
-      "count": 27
-    },
-    {
       "state": "PZ",
       "count": 26
+    },
+    {
+      "state": "AZ",
+      "count": 22
     },
     {
       "state": "FL",
@@ -84,7 +84,11 @@
     },
     {
       "state": "NM",
-      "count": 13
+      "count": 14
+    },
+    {
+      "state": "CO",
+      "count": 11
     },
     {
       "state": "OR",
@@ -92,14 +96,14 @@
     },
     {
       "state": "AK",
-      "count": 11
-    },
-    {
-      "state": "CO",
       "count": 10
     },
     {
       "state": "UT",
+      "count": 9
+    },
+    {
+      "state": "AN",
       "count": 9
     },
     {
@@ -111,11 +115,7 @@
       "count": 7
     },
     {
-      "state": "NC",
-      "count": 7
-    },
-    {
-      "state": "ID",
+      "state": "MT",
       "count": 7
     }
   ],
@@ -137,37 +137,486 @@
       "summary": "* WHAT...Heavy snow and blowing snow. Total snow accumulations of 2 to 5 inches. North winds gusting as high as 40 mph leading to blowing snow conditions.  * WHERE...Yukon Delta Coast, particularly Chevak  * WHEN...Until 9 AM AKST Sunday.  * IMPACTS...Travel could be very difficult. Areas of falling and blowing snow could reduce..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.d8019cf9d31da4bccfaeb41e17964a35a4ffe1f6.001.1",
-      "event": "Blizzard Warning",
-      "severity": "Extreme",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Pribilof Islands",
-      "states": [
-        "AK"
-      ],
-      "headline": "Blizzard Warning issued January 1 at 3:05PM AKST until January 2 at 12:00AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2027-01-01T15:05:00-09:00",
-      "expires": "2027-01-02T00:00:00-09:00",
-      "summary": "* WHAT...Blizzard conditions occurring. Winds gusting as high as 75 mph. Visibility less than a half-mile at times.  * WHERE...Pribilof Islands.  * WHEN...Until midnight AKST tonight.  * IMPACTS...Travel could be very difficult. Widespread blowing snow could significantly reduce visibility. Near whiteout conditions at times due to..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.53e51628a0711532d1e8522de3a386b5c7c6ec5e.001.1",
-      "event": "Flash Flood Warning",
+      "id": "urn:oid:2.49.0.1.840.0.25b898eeb435be76ade78660d933736ad301ace2.001.1",
+      "event": "Special Marine Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Likely",
-      "area": "La Paz, AZ; Yuma, AZ; Imperial, CA",
+      "area": "Inner waters from Point Mugu to San Mateo Pt. CA including Santa Catalina and Anacapa Islands",
       "states": [
-        "AZ",
+        "PZ"
+      ],
+      "headline": "Special Marine Warning issued January 2 at 12:58AM PST until January 2 at 1:45AM PST by NWS Los Angeles/Oxnard CA",
+      "sender": "NWS Los Angeles/Oxnard CA",
+      "effective": "2027-01-02T00:58:00-08:00",
+      "expires": "2027-01-02T01:45:00-08:00",
+      "summary": "SMWLOX  The National Weather Service in OXNARD has issued a  * Special Marine Warning for... Inner waters from Point Mugu to San Mateo Pt. CA including Santa Catalina and Anacapa Islands...  * Until 145 AM PST.  * At 1258 AM PST, a shower was located 11 nm southwest of Newport Harbor, or 13 nm southwest of Newport Beach, moving southeast..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.3f272fd77c3d0d6db99e1a05ffa80cbcf952e3c5.003.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "White Pine County; Northwestern Nye County; Northeastern Nye County",
+      "states": [
+        "NV"
+      ],
+      "headline": "Winter Storm Warning issued January 2 at 12:51AM PST until January 2 at 10:00PM PST by NWS Elko NV",
+      "sender": "NWS Elko NV",
+      "effective": "2027-01-02T00:51:00-08:00",
+      "expires": "2027-01-02T16:00:00-08:00",
+      "summary": "...PROLONGED ATMOSPHERIC RIVER EVENT BRINGS MODERATE TO HEAVY SNOWFALL TO NORTHERN AND CENTRAL NEVADA...  .Snow levels will remain at valley floors across Northern Nevada through tonight before rising to 6,000 feet on Friday afternoon introducing a mix of rain and snow. Heavy rounds of rain and snow will last through Saturday as the..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.3f272fd77c3d0d6db99e1a05ffa80cbcf952e3c5.001.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Northern Elko County; Southwest Elko County; South Central Elko County",
+      "states": [
+        "NV"
+      ],
+      "headline": "Winter Storm Warning issued January 2 at 12:51AM PST until January 2 at 10:00PM PST by NWS Elko NV",
+      "sender": "NWS Elko NV",
+      "effective": "2027-01-02T00:51:00-08:00",
+      "expires": "2027-01-02T16:00:00-08:00",
+      "summary": "...PROLONGED ATMOSPHERIC RIVER EVENT BRINGS MODERATE TO HEAVY SNOWFALL TO NORTHERN AND CENTRAL NEVADA...  .Snow levels will remain at valley floors across Northern Nevada through tonight before rising to 6,000 feet on Friday afternoon introducing a mix of rain and snow. Heavy rounds of rain and snow will last through Saturday as the..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.3f272fd77c3d0d6db99e1a05ffa80cbcf952e3c5.004.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Southern Lander County and Southern Eureka County",
+      "states": [
+        "NV"
+      ],
+      "headline": "Winter Storm Warning issued January 2 at 12:51AM PST until January 2 at 4:00PM PST by NWS Elko NV",
+      "sender": "NWS Elko NV",
+      "effective": "2027-01-02T00:51:00-08:00",
+      "expires": "2027-01-02T16:00:00-08:00",
+      "summary": "...PROLONGED ATMOSPHERIC RIVER EVENT BRINGS MODERATE TO HEAVY SNOWFALL TO NORTHERN AND CENTRAL NEVADA...  .Snow levels will remain at valley floors across Northern Nevada through tonight before rising to 6,000 feet on Friday afternoon introducing a mix of rain and snow. Heavy rounds of rain and snow will last through Saturday as the..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.3f272fd77c3d0d6db99e1a05ffa80cbcf952e3c5.002.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Ruby Mountains and East Humboldt Range",
+      "states": [
+        "NV"
+      ],
+      "headline": "Winter Storm Warning issued January 2 at 12:51AM PST until January 2 at 10:00PM PST by NWS Elko NV",
+      "sender": "NWS Elko NV",
+      "effective": "2027-01-02T00:51:00-08:00",
+      "expires": "2027-01-02T16:00:00-08:00",
+      "summary": "...PROLONGED ATMOSPHERIC RIVER EVENT BRINGS MODERATE TO HEAVY SNOWFALL TO NORTHERN AND CENTRAL NEVADA...  .Snow levels will remain at valley floors across Northern Nevada through tonight before rising to 6,000 feet on Friday afternoon introducing a mix of rain and snow. Heavy rounds of rain and snow will last through Saturday as the..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.baf4b35d484cb6899652099adda6f142a41f08e2.002.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Eastern Sierra Slopes of Inyo County",
+      "states": [
         "CA"
       ],
-      "headline": "Flash Flood Warning issued January 1 at 11:09PM MST until January 2 at 1:15AM MST by NWS Phoenix AZ",
+      "headline": "Winter Storm Warning issued January 2 at 12:46AM PST until January 2 at 4:00AM PST by NWS Las Vegas NV",
+      "sender": "NWS Las Vegas NV",
+      "effective": "2027-01-02T00:46:00-08:00",
+      "expires": "2027-01-02T04:00:00-08:00",
+      "summary": "* WHAT...Heavy snow. Additional snow accumulations up to one inch. Winds gusting as high as 50 mph.  * WHERE...Eastern Sierra Slopes.  * WHEN...Until 4 AM PST early this morning.  * IMPACTS...Travel could be very difficult to impossible.  Very strong winds could cause extensive damage to trees and power lines."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.baf4b35d484cb6899652099adda6f142a41f08e2.004.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Sheep Range; Spring Mountains-Red Rock Canyon",
+      "states": [
+        "NV"
+      ],
+      "headline": "Winter Storm Warning issued January 2 at 12:46AM PST until January 2 at 4:00PM PST by NWS Las Vegas NV",
+      "sender": "NWS Las Vegas NV",
+      "effective": "2027-01-02T00:46:00-08:00",
+      "expires": "2027-01-02T13:00:00-08:00",
+      "summary": "* WHAT...Heavy snow expected. Total snow accumulations of 6 to 12 inches possible above 7000 feet; 12 to 30 inches above 8000 feet; up to 3 feet above 9500 feet. Winds could gust as high as 60 mph.  * WHERE...Sheep Range and Spring Mountains-Red Rock Canyon.  * WHEN...Until 4 PM PST this afternoon.  * IMPACTS...Travel could be very..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.baf4b35d484cb6899652099adda6f142a41f08e2.003.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Esmeralda and Central Nye County",
+      "states": [
+        "NV"
+      ],
+      "headline": "Winter Storm Warning issued January 2 at 12:46AM PST until January 2 at 4:00AM PST by NWS Las Vegas NV",
+      "sender": "NWS Las Vegas NV",
+      "effective": "2027-01-02T00:46:00-08:00",
+      "expires": "2027-01-02T04:00:00-08:00",
+      "summary": "* WHAT...Heavy snow expected. Total snow accumulations of 3 to 6 inches possible above 6000 feet; 6 to 10 inches above 7000 feet; a foot or greater above 7500 feet. Winds gusting as high as 55 mph.  * WHERE...Esmeralda and Central Nye County.  * WHEN...Until 4 AM PST early this morning.  * IMPACTS...Plan on slippery road conditions."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.6a8d4bda61db34e845a22eac07a8ad96aea7eb8d.004.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Aguila Valley; Northwest Valley; Deer Valley",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Flood Watch issued January 2 at 1:26AM MST until January 2 at 8:00AM MST by NWS Phoenix AZ",
       "sender": "NWS Phoenix AZ",
-      "effective": "2027-01-01T23:09:00-07:00",
-      "expires": "2027-01-02T01:15:00-07:00",
-      "summary": "FFWPSR  The National Weather Service in Phoenix has extended the  * Flash Flood Warning for... Northwestern Yuma County in southwestern Arizona... Southwestern La Paz County in west central Arizona... Eastern Imperial County in southeastern California...  * Until 115 AM MST /1215 AM PST/.  * At 1109 PM MST /1009 PM PST/, Doppler radar..."
+      "effective": "2027-01-02T01:26:00-07:00",
+      "expires": "2027-01-02T08:00:00-07:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of south central Arizona, including the following areas, Aguila Valley, Deer Valley and Northwest Valley.  * WHEN...Until 8 AM MST this morning.  * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.6a8d4bda61db34e845a22eac07a8ad96aea7eb8d.003.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Cave Creek/New River; New River Mesa; Rio Verde/Salt River; Tonto Basin; Mazatzal Mountains; Pinal/Superstition Mountains; San Carlos; Dripping Springs; Globe/M...",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Flood Watch issued January 2 at 1:26AM MST until January 2 at 5:00PM MST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2027-01-02T01:26:00-07:00",
+      "expires": "2027-01-02T08:00:00-07:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of south central Arizona, including the following areas, Cave Creek/New River, Dripping Springs, Globe/Miami, Mazatzal Mountains, New River Mesa, Pinal/Superstition Mountains, Rio Verde/Salt River, San Carlos, Southeast Gila County and Tonto..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.adfc417a49583c880503bf94259e7b47cd25ff03.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "San Bernardino, CA",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flood Warning issued January 2 at 12:19AM PST until January 3 at 3:48PM PST by NWS Las Vegas NV",
+      "sender": "NWS Las Vegas NV",
+      "effective": "2027-01-02T00:19:00-08:00",
+      "expires": "2027-01-02T12:30:00-08:00",
+      "summary": "...The Flood Warning is extended for the following rivers in California...  Mojave River at Barstow affecting San Bernardino County.  For the Mojave River...including Barstow...Moderate flooding is forecast.  * WHAT...Moderate flooding is forecast.  * WHERE...Mojave River at Barstow.  * WHEN...Until Sunday afternoon.  * IMPACTS...At 6.0..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.eb70133b75b1b973fa211f1b23b02068dc9afc24.001.2",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Greater Lake Tahoe Area; Greater Lake Tahoe Area",
+      "states": [
+        "CA",
+        "NV"
+      ],
+      "headline": "Winter Storm Watch issued January 2 at 12:03AM PST until January 3 at 10:00PM PST by NWS Reno NV",
+      "sender": "NWS Reno NV",
+      "effective": "2027-01-02T00:03:00-08:00",
+      "expires": "2027-01-03T22:00:00-08:00",
+      "summary": "* CHANGES...The snow showers have moved out, thus, the Winter Storm Warning has been cancelled. No changes to the Winter Storm Watch.  * WHAT...For the Winter Storm Watch, heavy snow. Snow accumulations between 3 to 12 inches below 7000 feet. Snow accumulations between 8 and 16 inches with locally up to 2 feet at the highest mountain..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.eb70133b75b1b973fa211f1b23b02068dc9afc24.003.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Lassen-Eastern Plumas-Eastern Sierra Counties",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Watch issued January 2 at 12:03AM PST until January 3 at 10:00PM PST by NWS Reno NV",
+      "sender": "NWS Reno NV",
+      "effective": "2027-01-02T00:03:00-08:00",
+      "expires": "2027-01-03T22:00:00-08:00",
+      "summary": "* CHANGES...None.  * WHAT...For the Winter Storm Watch for areas above 5500 feet and west of US-395 in Lassen, Plumas, and Sierra Counties: heavy snow. Snow accumulations between 4 and 12 inches with locally up to 18 inches in the highest mountain peaks. Winds gusting as high as 45 mph.  * WHERE...Lassen-Eastern Plumas-Eastern Sierra..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.eb70133b75b1b973fa211f1b23b02068dc9afc24.002.2",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Mono",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Watch issued January 2 at 12:03AM PST until January 3 at 10:00PM PST by NWS Reno NV",
+      "sender": "NWS Reno NV",
+      "effective": "2027-01-02T00:03:00-08:00",
+      "expires": "2027-01-03T22:00:00-08:00",
+      "summary": "* CHANGES...The snow showers have moved out, thus, the Winter Storm Warning has been cancelled. No changes to the Winter Storm Watch.  * WHAT...For the Winter Storm Watch for Mono County above 8000 feet, heavy snow. Snow accumulations between 4 and 12 inches with locally up to 18 inches at the highest mountain peaks. Ridge winds gusting..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.496136f5453b3b6b04defde36e7257e52e849557.001.2",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "North Snowy Range Foothills; South Laramie Range; South Laramie Range Foothills",
+      "states": [
+        "WY"
+      ],
+      "headline": "High Wind Warning issued January 2 at 1:02AM MST until January 4 at 5:00AM MST by NWS Cheyenne WY",
+      "sender": "NWS Cheyenne WY",
+      "effective": "2027-01-02T01:02:00-07:00",
+      "expires": "2027-01-02T17:00:00-07:00",
+      "summary": "* WHAT...West winds 35 to 45 mph with gusts up to 70 mph expected.  * WHERE...South Laramie Range and Foothills including the Interstate 80 Summit between Cheyenne and Laramie, and North Snowy Range Foothills including Arlington and Elk Mountain along Interstate 80.  * WHEN...From 11 PM this evening to 5 AM MST Monday.  *..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ac2e8d8217ddf5f80a741bb6c77201f97227fb62.002.2",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Lassen Volcanic National Park; Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft; Sierra Nevada of Sierra-Nevada-Placer Counties Above 5000 ft Includi...",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Watch issued January 2 at 12:00AM PST until January 3 at 10:00PM PST by NWS Sacramento CA",
+      "sender": "NWS Sacramento CA",
+      "effective": "2027-01-02T00:00:00-08:00",
+      "expires": "2027-01-02T16:45:00-08:00",
+      "summary": "* WHAT...Heavy snow possible. Total snow accumulations between 1 and 2 feet above 4000 feet, 6 to 12 inches above 3500 feet, and nearly 3 feet at the highest peaks. Winds could gust as high as 60 mph.  * WHERE...Lassen Volcanic National Park and Sierra above 3000 ft.  * WHEN...From Saturday evening through Sunday evening.  *..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ac2e8d8217ddf5f80a741bb6c77201f97227fb62.001.2",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Eastern Shasta County Mountains and Southern Cascades Above 3000 ft; Burney Basin",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Watch issued January 2 at 12:00AM PST until January 3 at 10:00PM PST by NWS Sacramento CA",
+      "sender": "NWS Sacramento CA",
+      "effective": "2027-01-02T00:00:00-08:00",
+      "expires": "2027-01-02T16:45:00-08:00",
+      "summary": "* WHAT...Heavy snow possible. Total snow accumulations between 8 to 18 inches, with locally higher amounts up to 2 feet at higher peaks. Winds could gust as high as 55 mph.  * WHERE...Burney Basin, eastern Shasta County mountains and southern Cascades above 3000 feet.  * WHEN...From Saturday evening through Sunday evening.  *..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ac2e8d8217ddf5f80a741bb6c77201f97227fb62.004.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Sierra Nevada of Yuba-Sierra-Nevada-Placer Counties Between 3000-5000 ft Including Interstate 80; Sierra Nevada of El Dorado and Amador Counties Between 3000-50...",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Watch issued January 2 at 12:00AM PST until January 3 at 10:00PM PST by NWS Sacramento CA",
+      "sender": "NWS Sacramento CA",
+      "effective": "2027-01-02T00:00:00-08:00",
+      "expires": "2027-01-02T16:45:00-08:00",
+      "summary": "* WHAT...Heavy snow possible. Total snow accumulations between 8 and 16 inches between 3000-5000 feet. Winds could gust as high as 45 mph.  * WHERE...Sierra Nevada between 3000-5000 ft.  * WHEN...From Saturday evening through Sunday evening.  * IMPACTS...Travel could be very difficult.  Gusty winds could bring down tree branches and may..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ac2e8d8217ddf5f80a741bb6c77201f97227fb62.003.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Western Shasta County Mountains Above 3000 ft",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Watch issued January 2 at 12:00AM PST until January 3 at 10:00PM PST by NWS Sacramento CA",
+      "sender": "NWS Sacramento CA",
+      "effective": "2027-01-02T00:00:00-08:00",
+      "expires": "2027-01-02T16:45:00-08:00",
+      "summary": "* WHAT...Heavy snow possible. Total snow accumulations between 8 to 18 inches possible, with locally up to 2 feet at peaks. Winds could gust as high as 45 mph.  * WHERE...Western Shasta County Above 3000 ft.  * WHEN...From Saturday evening through Sunday evening.  * IMPACTS...Travel could be very difficult. Gusty winds could bring down..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ac2e8d8217ddf5f80a741bb6c77201f97227fb62.005.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Tehama County Coast Range Above 3000 ft; Glenn and Colusa County Coast Range Above 3000 ft",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Watch issued January 2 at 12:00AM PST until January 3 at 10:00PM PST by NWS Sacramento CA",
+      "sender": "NWS Sacramento CA",
+      "effective": "2027-01-02T00:00:00-08:00",
+      "expires": "2027-01-02T16:45:00-08:00",
+      "summary": "* WHAT...Heavy snow possible. Total snow accumulations 8 to 18 inches possible, with locally higher amounts up to 2 feet at peaks. Winds could gust as high as 50 mph.  * WHERE...Coast Range above 3000 ft.  * WHEN...From Saturday evening through Sunday evening.  * IMPACTS...Travel could be very difficult. Gusty winds could bring down tree..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.c8a5ea3203c4e3aa1720d18b913d4e579ed7b10e.004.1",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Upper San Pedro River Valley including Sierra Vista/Benson; Eastern Cochise County Below 5000 Feet including Douglas/Willcox; Chiricahua Mountains including Chi...",
+      "states": [
+        "AZ"
+      ],
+      "headline": "High Wind Warning issued January 2 at 12:17AM MST until January 2 at 7:00AM MST by NWS Tucson AZ",
+      "sender": "NWS Tucson AZ",
+      "effective": "2027-01-02T00:17:00-07:00",
+      "expires": "2027-01-02T07:00:00-07:00",
+      "summary": "* WHAT...South winds 25 to 35 mph with gusts up to 65 mph. The strongest wind gusts will occur along the cold front and will be enhanced from any heavier showers or isolated thunderstorms. Blowing dust is possible ahead of the cold front and rainfall, especially for dust prone areas near the Willcox Playa.  * WHERE...Chiricahua..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.c8a5ea3203c4e3aa1720d18b913d4e579ed7b10e.002.1",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Tohono O'odham Nation including Sells; Baboquivari Mountains including Kitt Peak",
+      "states": [
+        "AZ"
+      ],
+      "headline": "High Wind Warning issued January 2 at 12:17AM MST until January 2 at 4:00AM MST by NWS Tucson AZ",
+      "sender": "NWS Tucson AZ",
+      "effective": "2027-01-02T00:17:00-07:00",
+      "expires": "2027-01-02T04:00:00-07:00",
+      "summary": "* WHAT...South winds 25 to 35 mph with gusts up to 65 mph. The strongest wind gusts will occur along the cold front and will be enhanced from any heavier showers or isolated thunderstorms. Blowing dust is possible ahead of the cold front and rainfall, especially for dust prone areas.  * WHERE...Baboquivari Mountains and Tohono O'odham..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.c8a5ea3203c4e3aa1720d18b913d4e579ed7b10e.003.1",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Upper Santa Cruz River and Altar Valleys including Nogales; Tucson Metro Area including Tucson/Green Valley/Marana/Vail; Dragoon/Mule/Huachuca and Santa Rita Mo...",
+      "states": [
+        "AZ"
+      ],
+      "headline": "High Wind Warning issued January 2 at 12:17AM MST until January 2 at 5:00AM MST by NWS Tucson AZ",
+      "sender": "NWS Tucson AZ",
+      "effective": "2027-01-02T00:17:00-07:00",
+      "expires": "2027-01-02T05:00:00-07:00",
+      "summary": "* WHAT...South winds 25 to 35 mph with gusts up to 65 mph. The strongest wind gusts will occur along the cold front and will be enhanced from any heavier showers or isolated thunderstorms. Blowing dust is possible ahead of the cold front and rainfall, especially for dust prone areas.  * WHERE...Catalina and Rincon Mountains, Dragoon and..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.0a9557828eb20201dff880c467ed2fc0feab1ca4.002.1",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Eastern Culberson County; Davis Mountains",
+      "states": [
+        "TX"
+      ],
+      "headline": "High Wind Warning issued January 2 at 12:13AM MST until January 3 at 5:00PM MST by NWS Midland/Odessa TX",
+      "sender": "NWS Midland/Odessa TX",
+      "effective": "2027-01-02T00:13:00-07:00",
+      "expires": "2027-01-02T14:00:00-07:00",
+      "summary": "* WHAT...West winds 35 to 45 mph with gusts up to 65 mph expected.  * WHERE...Davis Mountains, and Eastern Culberson County.  * WHEN...From noon today to 6 PM CST Sunday.  * IMPACTS...Travel will be difficult, especially for high profile vehicles like campers, vans, and tractor trailers. Blowing dust can reduce visibility suddenly to..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.0a9557828eb20201dff880c467ed2fc0feab1ca4.001.1",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Guadalupe Mountains of Eddy County; Guadalupe Mountains Above 7000 Feet; Guadalupe and Delaware Mountains",
+      "states": [
+        "NM",
+        "TX"
+      ],
+      "headline": "High Wind Warning issued January 2 at 12:13AM MST until January 3 at 9:00PM MST by NWS Midland/Odessa TX",
+      "sender": "NWS Midland/Odessa TX",
+      "effective": "2027-01-02T00:13:00-07:00",
+      "expires": "2027-01-02T14:00:00-07:00",
+      "summary": "* WHAT...West winds 40 to 60 mph with gusts up to 75 mph expected.  * WHERE...Guadalupe and Delaware Mountains, as well as Carlsbad Caverns National Park.  * WHEN...From 9 AM MST /10 AM CST/ this morning to 9 PM MST /10 PM CST/ Sunday.  * IMPACTS...Travel will be difficult, especially for high profile vehicles like campers, vans, and..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.e48a190aab85341effe64c2313ba5834c9c047c5.001.1",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Wet Mountain Valley Below 8500 Ft; Walsenburg Vicinity/Upper Huerfano River Basin Below 7500 Ft; Trinidad Vicinity/Western Las Animas County Below 7500 Ft; East...",
+      "states": [
+        "CO"
+      ],
+      "headline": "High Wind Warning issued January 1 at 11:55PM MST until January 2 at 8:00PM MST by NWS Pueblo CO",
+      "sender": "NWS Pueblo CO",
+      "effective": "2027-01-01T23:55:00-07:00",
+      "expires": "2027-01-02T08:00:00-07:00",
+      "summary": "* WHAT...Southwest winds 20 to 40 mph with gusts to around 60 mph.  * WHERE...Las Animas and Huerfano counties including Walsenburg and Trinidad, and the Wet Mountain Valley Below 8500 Feet.  * WHEN...From 8 AM to 8 PM MST Saturday.  * IMPACTS...Damaging winds may blow down trees and power lines. Power outages are possible. Travel will..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.2a984225797103cdde3adad11cb1f56eccc2a2be.001.2",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Yosemite NP outside of the valley; Upper San Joaquin River; Kaiser to Rodgers Ridge; Kings Canyon NP; Grant Grove Area; Sequoia NP; South End of the Upper Sierr...",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Watch issued January 1 at 10:28PM PST until January 4 at 4:00AM PST by NWS Hanford CA",
+      "sender": "NWS Hanford CA",
+      "effective": "2027-01-01T22:28:00-08:00",
+      "expires": "2027-01-02T16:15:00-08:00",
+      "summary": "* WHAT...Heavy snow possible. Total snow accumulations 12-18 inches above 6,000 feet possible. Winds could gust as high as 50 mph.  * WHERE...Sierra Nevada above 6,000 feet from Yosemite National Park to Tulare County.  * WHEN...From late Saturday night through late Sunday night.  * IMPACTS...Travel could be very difficult to impossible...."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.2a984225797103cdde3adad11cb1f56eccc2a2be.002.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Mariposa-Madera Lower Sierra; Fresno-Tulare Lower Sierra; Yosemite Valley; San Joaquin River Canyon",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Watch issued January 1 at 10:28PM PST until January 4 at 4:00AM PST by NWS Hanford CA",
+      "sender": "NWS Hanford CA",
+      "effective": "2027-01-01T22:28:00-08:00",
+      "expires": "2027-01-02T16:15:00-08:00",
+      "summary": "* WHAT...Heavy wet snow possible. Total snow accumulations of 3-6 inches above 4,000 feet possible.  * WHERE...Fresno-Tulare Lower Sierra, Mariposa-Madera Lower Sierra, San Joaquin River Canyon, and Yosemite Valley.  * WHEN...From late Saturday night through late Sunday night.  * IMPACTS...Hazardous travel conditions due to slick, snow..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.4632e40b0ab7d447a351e95b80ff1e04ae6ea39c.001.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "San Diego County Coastal Areas; San Diego County Inland Valleys; Riverside County Mountains; San Diego County Mountains; Apple and Lucerne Valleys; Coachella Va...",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flood Watch issued January 1 at 10:23PM PST until January 2 at 8:00AM PST by NWS San Diego CA",
+      "sender": "NWS San Diego CA",
+      "effective": "2027-01-01T22:23:00-08:00",
+      "expires": "2027-01-02T08:00:00-08:00",
+      "summary": "* WHAT...Flash flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of Southwest California, including the following areas, Apple and Lucerne Valleys, Coachella Valley, Riverside County Mountains, San Diego County Coastal Areas, San Diego County Deserts, San Diego County Mountains, San Diego County Valleys..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.4632e40b0ab7d447a351e95b80ff1e04ae6ea39c.002.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "San Bernardino and Riverside County Valleys-The Inland Empire; San Bernardino County Mountains; Santa Ana Mountains and Foothills; Orange County Coastal; Orange...",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flood Watch issued January 1 at 10:23PM PST until January 2 at 8:00AM PST by NWS San Diego CA",
+      "sender": "NWS San Diego CA",
+      "effective": "2027-01-01T22:23:00-08:00",
+      "expires": "2027-01-02T08:00:00-08:00",
+      "summary": "* WHAT...Flash flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of Southwest California, including the following areas, Orange County Coastal Areas, Orange County Inland Areas, San Bernardino County Mountains, San Bernardino and Riverside County Valleys-The Inland Empire and Santa Ana Mountains and..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.3e4d9f0419027c5b4ff7f53f777d92cec969874b.001.1",
@@ -184,70 +633,6 @@
       "effective": "2027-01-01T22:01:00-08:00",
       "expires": "2027-01-02T04:00:00-08:00",
       "summary": "* WHAT...Heavy snow. Additional snow accumulations up to 7 inches. Winds gusting as high as 50 mph, and locally higher up to 60 mph along the desert slopes.  * WHERE...Riverside County Mountains and San Bernardino County Mountains.  * WHEN...Until 4 AM PST Saturday.  * IMPACTS...Travel could be very difficult. Gusty winds could bring..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.039b3b5e5cb9569f7c5e203cd261aaef738b9bf6.002.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Eastern Sierra Slopes of Inyo County",
-      "states": [
-        "CA"
-      ],
-      "headline": "Winter Storm Warning issued January 1 at 9:59PM PST until January 2 at 4:00AM PST by NWS Las Vegas NV",
-      "sender": "NWS Las Vegas NV",
-      "effective": "2027-01-01T21:59:00-08:00",
-      "expires": "2027-01-02T04:00:00-08:00",
-      "summary": "* WHAT...Blowing snow. Additional snow accumulations up to one inch. Winds gusting as high as 45 mph.  * WHERE...Eastern Sierra Slopes.  * WHEN...Until 4 AM PST Saturday.  * IMPACTS...Travel could be very difficult to impossible.  Very strong winds could cause extensive damage to trees and power lines."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.039b3b5e5cb9569f7c5e203cd261aaef738b9bf6.005.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Sheep Range; Spring Mountains-Red Rock Canyon",
-      "states": [
-        "NV"
-      ],
-      "headline": "Winter Storm Warning issued January 1 at 9:59PM PST until January 2 at 4:00PM PST by NWS Las Vegas NV",
-      "sender": "NWS Las Vegas NV",
-      "effective": "2027-01-01T21:59:00-08:00",
-      "expires": "2027-01-02T04:00:00-08:00",
-      "summary": "* WHAT...Heavy snow. Additional snow accumulations up to 5 inches. Winds gusting as high as 40 mph.  * WHERE...Sheep Range and Spring Mountains-Red Rock Canyon.  * WHEN...Until 4 PM PST Saturday.  * IMPACTS...Travel could be very difficult to impossible. The hazardous conditions will impact holiday travel. Strong winds could cause..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.039b3b5e5cb9569f7c5e203cd261aaef738b9bf6.003.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "White Mountains of Inyo County",
-      "states": [
-        "CA"
-      ],
-      "headline": "Winter Storm Warning issued January 1 at 9:59PM PST until January 2 at 4:00AM PST by NWS Las Vegas NV",
-      "sender": "NWS Las Vegas NV",
-      "effective": "2027-01-01T21:59:00-08:00",
-      "expires": "2027-01-02T04:00:00-08:00",
-      "summary": "* WHAT...Heavy snow possible. Total snow accumulations of 12 to 24 inches between 6000 and 8000 feet and 2 to 4 feet above 8000 feet. Winds could gust as high as 55 mph.  * WHERE...White Mountains of Inyo County.  * WHEN...Until 4 AM PST Saturday.  * IMPACTS...Travel could be very difficult to impossible."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.039b3b5e5cb9569f7c5e203cd261aaef738b9bf6.004.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Esmeralda and Central Nye County",
-      "states": [
-        "NV"
-      ],
-      "headline": "Winter Storm Warning issued January 1 at 9:59PM PST until January 2 at 4:00AM PST by NWS Las Vegas NV",
-      "sender": "NWS Las Vegas NV",
-      "effective": "2027-01-01T21:59:00-08:00",
-      "expires": "2027-01-02T04:00:00-08:00",
-      "summary": "* WHAT...Heavy snow expected. Total snow accumulations of 3 to 6 inches possible above 6000 feet; 6 to 10 inches above 7000 feet; a foot or greater above 7500 feet. Winds gusting as high as 55 mph.  * WHERE...Esmeralda and Central Nye County.  * WHEN...Until 4 AM PST Saturday.  * IMPACTS...Plan on slippery road conditions."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.f3de772c277148b64bc49a6acc1f78a5f1793a40.003.1",
@@ -650,22 +1035,6 @@
       "summary": "...The Flood Warning continues for the following rivers in Georgia...  Withlacoochee River near Quitman (US 84) affecting Lowndes and Brooks Counties.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Withlacoochee River near Quitman (US 84).  * WHEN...Until Saturday morning.  * IMPACTS...At 104.0 feet, In..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.7fbf5bf46a3267b57c191270be4e9d8bf659fac0.001.1",
-      "event": "Flash Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Likely",
-      "area": "Mohave, AZ",
-      "states": [
-        "AZ"
-      ],
-      "headline": "Flash Flood Warning issued January 1 at 7:49PM PST until January 1 at 10:45PM PST by NWS Las Vegas NV",
-      "sender": "NWS Las Vegas NV",
-      "effective": "2027-01-01T19:49:00-08:00",
-      "expires": "2027-01-01T22:45:00-08:00",
-      "summary": "FFWVEF  The National Weather Service in Las Vegas has issued a  * Flash Flood Warning for... Southwestern Mohave County in northwestern Arizona...  * Until 1145 PM MST.  * At 849 PM MST, Doppler radar and automated rain gauges indicated heavy rain falling across the warned area. Up to 1.25 inches of rain have fallen. The expected..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.0298f5b7e9eba3881573abe493f60aaa087d6790.001.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -682,22 +1051,6 @@
       "summary": "...The Flood Warning continues for the following rivers in Florida...  Choctawhatchee River near Bruce (SR 20) affecting Washington and Walton Counties.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Choctawhatchee River near Bruce (SR 20).  * WHEN...Until Saturday morning.  * IMPACTS...At 14.0 feet, Big..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.f75ccbd08afc566eec59e979a5813eeb425f4438.001.2",
-      "event": "High Wind Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Southwest Utah",
-      "states": [
-        "UT"
-      ],
-      "headline": "High Wind Warning issued January 1 at 8:39PM MST until January 2 at 2:00AM MST by NWS Salt Lake City UT",
-      "sender": "NWS Salt Lake City UT",
-      "effective": "2027-01-01T20:39:00-07:00",
-      "expires": "2027-01-02T02:00:00-07:00",
-      "summary": "* WHAT...South to southeast winds 35 to 50 mph with gusts up to 60 mph expected. Periods of localized gusts 60 to 70 mph are possible immediately downwind of higher terrain, particularly along the Kanarraville to Paragonah corridor of I-15.  * WHERE...Southwest Utah, primarily the I-15 corridor from La Verkin to Beaver downwind of higher..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.4c613ba54103f47b859847457a0a9d2172c0391f.001.1",
       "event": "Winter Storm Warning",
       "severity": "Severe",
@@ -712,56 +1065,6 @@
       "effective": "2027-01-01T20:36:00-07:00",
       "expires": "2027-01-02T14:15:00-07:00",
       "summary": "* WHAT...Heavy snow and blowing snow expected. Total snow accumulations between 6 and 16 inches with winds gusting as high as 55 mph.  * WHERE...Southwest San Juan Mountains.  * WHEN...From 5 AM Saturday to 8 AM MST Sunday.  * IMPACTS...Travel could be very difficult to impossible. Roads, and especially bridges and overpasses, will..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2980d115949f4c2c30bd4b72f68b23b298ddc9cd.002.1",
-      "event": "High Wind Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Eastern Culberson County; Davis Mountains",
-      "states": [
-        "TX"
-      ],
-      "headline": "High Wind Warning issued January 1 at 8:33PM MST until January 3 at 5:00PM MST by NWS Midland/Odessa TX",
-      "sender": "NWS Midland/Odessa TX",
-      "effective": "2027-01-01T20:33:00-07:00",
-      "expires": "2027-01-02T13:00:00-07:00",
-      "summary": "* WHAT...West winds 35 to 45 mph with gusts up to 65 mph expected.  * WHERE...Davis Mountains, and Eastern Culberson County.  * WHEN...From noon Saturday to 6 PM CST Sunday.  * IMPACTS...Travel will be difficult, especially for high profile vehicles like campers, vans, and tractor trailers. Blowing dust can reduce visibility suddenly to..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2980d115949f4c2c30bd4b72f68b23b298ddc9cd.001.1",
-      "event": "High Wind Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Guadalupe Mountains of Eddy County; Guadalupe Mountains Above 7000 Feet; Guadalupe and Delaware Mountains",
-      "states": [
-        "NM",
-        "TX"
-      ],
-      "headline": "High Wind Warning issued January 1 at 8:33PM MST until January 3 at 9:00PM MST by NWS Midland/Odessa TX",
-      "sender": "NWS Midland/Odessa TX",
-      "effective": "2027-01-01T20:33:00-07:00",
-      "expires": "2027-01-02T13:00:00-07:00",
-      "summary": "* WHAT...West winds 40 to 60 mph with gusts up to 75 mph expected.  * WHERE...Guadalupe and Delaware Mountains, as well as Carlsbad Caverns National Park.  * WHEN...From 9 AM MST /10 AM CST/ Saturday to 9 PM MST /10 PM CST/ Sunday.  * IMPACTS...Travel will be difficult, especially for high profile vehicles like campers, vans, and tractor..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.18f1f358bc5651d818ab31fe55d8d61beaaf2fe6.001.1",
-      "event": "Flash Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Likely",
-      "area": "La Paz, AZ; Yuma, AZ; Imperial, CA; Riverside, CA",
-      "states": [
-        "AZ",
-        "CA"
-      ],
-      "headline": "Flash Flood Warning issued January 1 at 8:27PM MST until January 2 at 12:30AM MST by NWS Phoenix AZ",
-      "sender": "NWS Phoenix AZ",
-      "effective": "2027-01-01T20:27:00-07:00",
-      "expires": "2027-01-02T00:30:00-07:00",
-      "summary": "FFWPSR  The National Weather Service in Phoenix has issued a  * Flash Flood Warning for... Northwestern Yuma County in southwestern Arizona... Southwestern La Paz County in west central Arizona... Northeastern Imperial County in southeastern California... Riverside County in southern California...  * Until 1230 AM MST /1130 PM PST/.  *..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.64dbba59c18598e7a40ce672acb04642ec18f8b8.001.1",
@@ -1019,22 +1322,6 @@
       "effective": "2027-01-01T19:21:00-07:00",
       "expires": "2027-01-02T14:15:00-07:00",
       "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 6 and 12 inches.  * WHERE...Bryce Canyon Country.  * WHEN...From 11 PM this evening to 11 PM MST Saturday.  * IMPACTS...Winter driving conditions can be expected. Check ahead for potential closures to the scenic drive in Bryce Canyon National Park.  * ADDITIONAL DETAILS...The..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.5d3f6a95c7f3ff5bdf773f9f6d1c2fd75dabc4fa.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Pierce, GA; Ware, GA",
-      "states": [
-        "GA"
-      ],
-      "headline": "Flood Warning issued January 1 at 9:19PM EST until January 2 at 7:00AM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2027-01-01T21:19:00-05:00",
-      "expires": "2027-01-02T07:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Georgia...  Satilla River At Waycross affecting Pierce and Ware Counties.  ...The Flood Warning continues for the following rivers in Georgia...  Satilla River At Atkinson affecting Brantley County.  Additional information is available at https://water.weather.gov/wfo/JAX  The..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.5d3f6a95c7f3ff5bdf773f9f6d1c2fd75dabc4fa.002.1",
@@ -1389,88 +1676,6 @@
       "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...N wind 30 kt. Seas 12 ft...."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.0bf0fadb1b1fa34e5de4a915e9c7e8fbfb7bab92.007.2",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Lassen-Eastern Plumas-Eastern Sierra Counties",
-      "states": [
-        "CA"
-      ],
-      "headline": "Winter Storm Watch issued January 1 at 3:58PM PST until January 3 at 10:00PM PST by NWS Reno NV",
-      "sender": "NWS Reno NV",
-      "effective": "2027-01-01T15:58:00-08:00",
-      "expires": "2027-01-02T16:00:00-08:00",
-      "summary": "* CHANGES...None  * WHAT...For the Winter Weather Advisory, snow. Additional snow accumulations up to 2 inches below 5500 feet, with 1 to 3 inches above 5500 feet. For the Winter Storm Watch for areas above 5500 feet and west of US-395 in Lassen, Plumas, and Sierra Counties: heavy snow. Snow accumulations between 4 and 12 inches with..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.0bf0fadb1b1fa34e5de4a915e9c7e8fbfb7bab92.003.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Greater Lake Tahoe Area; Greater Lake Tahoe Area",
-      "states": [
-        "CA",
-        "NV"
-      ],
-      "headline": "Winter Storm Warning issued January 1 at 3:58PM PST until January 2 at 4:00AM PST by NWS Reno NV",
-      "sender": "NWS Reno NV",
-      "effective": "2027-01-01T15:58:00-08:00",
-      "expires": "2027-01-02T16:00:00-08:00",
-      "summary": "* CHANGES...None  * WHAT...For the Winter Storm Warning, heavy snow. Additional snow accumulations between 2 to 6 inches below 7000 feet and 6 to 10 inches above 7000 feet. Wind gusts up to 35 mph along Sierra crest ridges. For the Winter Storm Watch, heavy snow. Snow accumulations between 3 to 12 inches below 7000 feet. Snow..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.0bf0fadb1b1fa34e5de4a915e9c7e8fbfb7bab92.004.2",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Mono",
-      "states": [
-        "CA"
-      ],
-      "headline": "Winter Storm Watch issued January 1 at 3:58PM PST until January 3 at 10:00PM PST by NWS Reno NV",
-      "sender": "NWS Reno NV",
-      "effective": "2027-01-01T15:58:00-08:00",
-      "expires": "2027-01-02T16:00:00-08:00",
-      "summary": "* CHANGES...None  * WHAT...For the Winter Storm Warning, Heavy snow. Additional snow accumulations of 8 to 12 inches above 6000 feet, locally up to 18 inches between June Lake and Mammoth Lakes. Additional snow accumulations of 1 to 2 feet above 8000 ft. Wind gusts up to 40 mph along Sierra crest ridges. For the Winter Storm Watch for..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.0bf0fadb1b1fa34e5de4a915e9c7e8fbfb7bab92.003.2",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Greater Lake Tahoe Area; Greater Lake Tahoe Area",
-      "states": [
-        "CA",
-        "NV"
-      ],
-      "headline": "Winter Storm Watch issued January 1 at 3:58PM PST until January 3 at 10:00PM PST by NWS Reno NV",
-      "sender": "NWS Reno NV",
-      "effective": "2027-01-01T15:58:00-08:00",
-      "expires": "2027-01-02T16:00:00-08:00",
-      "summary": "* CHANGES...None  * WHAT...For the Winter Storm Warning, heavy snow. Additional snow accumulations between 2 to 6 inches below 7000 feet and 6 to 10 inches above 7000 feet. Wind gusts up to 35 mph along Sierra crest ridges. For the Winter Storm Watch, heavy snow. Snow accumulations between 3 to 12 inches below 7000 feet. Snow..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.0bf0fadb1b1fa34e5de4a915e9c7e8fbfb7bab92.004.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Mono",
-      "states": [
-        "CA"
-      ],
-      "headline": "Winter Storm Warning issued January 1 at 3:58PM PST until January 2 at 4:00AM PST by NWS Reno NV",
-      "sender": "NWS Reno NV",
-      "effective": "2027-01-01T15:58:00-08:00",
-      "expires": "2027-01-02T16:00:00-08:00",
-      "summary": "* CHANGES...None  * WHAT...For the Winter Storm Warning, Heavy snow. Additional snow accumulations of 8 to 12 inches above 6000 feet, locally up to 18 inches between June Lake and Mammoth Lakes. Additional snow accumulations of 1 to 2 feet above 8000 ft. Wind gusts up to 40 mph along Sierra crest ridges. For the Winter Storm Watch for..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.fbb45d57f6af1d9b3aad7e27ab48d6f33b8cf6a8.001.1",
       "event": "Winter Storm Warning",
       "severity": "Severe",
@@ -1485,86 +1690,6 @@
       "effective": "2027-01-01T15:55:00-07:00",
       "expires": "2027-01-02T05:00:00-07:00",
       "summary": "* WHAT...Heavy snow possible. Total snow accumulations 12 to 24 inches possible above 6500 feet. Elevations above 8500 feet may see over 2 feet of accumulation during this time.  * WHERE...Big Lost Highlands/Copper Basin and Sun Valley Region.  * WHEN...From 8 PM this evening to 8 PM MST Saturday.  * IMPACTS...Travel could be very..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2445a02941169509d4d736694d1f1f7ad3e40931.001.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "San Diego County Coastal Areas; San Diego County Inland Valleys; Riverside County Mountains; San Diego County Mountains; Apple and Lucerne Valleys; Coachella Va...",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flood Watch issued January 1 at 2:33PM PST until January 2 at 8:00AM PST by NWS San Diego CA",
-      "sender": "NWS San Diego CA",
-      "effective": "2027-01-01T14:33:00-08:00",
-      "expires": "2027-01-01T22:45:00-08:00",
-      "summary": "* WHAT...Flash flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of Southwest California, including the following areas, Apple and Lucerne Valleys, Coachella Valley, Riverside County Mountains, San Diego County Coastal Areas, San Diego County Deserts, San Diego County Mountains, San Diego County Valleys..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2445a02941169509d4d736694d1f1f7ad3e40931.002.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "San Bernardino and Riverside County Valleys-The Inland Empire; San Bernardino County Mountains; Santa Ana Mountains and Foothills; Orange County Coastal; Orange...",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flood Watch issued January 1 at 2:33PM PST until January 2 at 8:00AM PST by NWS San Diego CA",
-      "sender": "NWS San Diego CA",
-      "effective": "2027-01-01T14:33:00-08:00",
-      "expires": "2027-01-01T22:45:00-08:00",
-      "summary": "* WHAT...Flash flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of Southwest California, including the following areas, Orange County Coastal Areas, Orange County Inland Areas, San Bernardino County Mountains, San Bernardino and Riverside County Valleys-The Inland Empire and Santa Ana Mountains and..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.43b61b978fbe08762e8a071ea1e0997efda3c426.002.1",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Mariposa-Madera Lower Sierra; Fresno-Tulare Lower Sierra; Yosemite Valley; San Joaquin River Canyon",
-      "states": [
-        "CA"
-      ],
-      "headline": "Winter Storm Watch issued January 1 at 2:25PM PST until January 4 at 4:00AM PST by NWS Hanford CA",
-      "sender": "NWS Hanford CA",
-      "effective": "2027-01-01T14:25:00-08:00",
-      "expires": "2027-01-01T22:30:00-08:00",
-      "summary": "* WHAT...Heavy wet snow possible. Total snow accumulations of 3-6 inches above 4,000 feet possible.  * WHERE...Fresno-Tulare Lower Sierra, Mariposa-Madera Lower Sierra, San Joaquin River Canyon, and Yosemite Valley.  * WHEN...From late Saturday night through late Sunday night.  * IMPACTS...Hazardous travel conditions due to slick, snow..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.43b61b978fbe08762e8a071ea1e0997efda3c426.001.1",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Yosemite NP outside of the valley; Upper San Joaquin River; Kaiser to Rodgers Ridge; Kings Canyon NP; Grant Grove Area; Sequoia NP; South End of the Upper Sierr...",
-      "states": [
-        "CA"
-      ],
-      "headline": "Winter Storm Watch issued January 1 at 2:25PM PST until January 4 at 4:00AM PST by NWS Hanford CA",
-      "sender": "NWS Hanford CA",
-      "effective": "2027-01-01T14:25:00-08:00",
-      "expires": "2027-01-01T22:30:00-08:00",
-      "summary": "* WHAT...For the current Winter Storm Warning, heavy snow. Additional snow accumulations 12-18 inches, mainly above 8,000 feet. Winds gusting as high as 45 mph. For the Winter Storm Watch, heavy snow possible. Total snow accumulations 12-18 inches above 6,000 feet possible. Winds could gust as high as 50 mph.  * WHERE...Sierra Nevada..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.43b61b978fbe08762e8a071ea1e0997efda3c426.001.2",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Yosemite NP outside of the valley; Upper San Joaquin River; Kaiser to Rodgers Ridge; Kings Canyon NP; Grant Grove Area; Sequoia NP; South End of the Upper Sierr...",
-      "states": [
-        "CA"
-      ],
-      "headline": "Winter Storm Warning issued January 1 at 2:25PM PST until January 2 at 4:00AM PST by NWS Hanford CA",
-      "sender": "NWS Hanford CA",
-      "effective": "2027-01-01T14:25:00-08:00",
-      "expires": "2027-01-01T22:30:00-08:00",
-      "summary": "* WHAT...For the current Winter Storm Warning, heavy snow. Additional snow accumulations 12-18 inches, mainly above 8,000 feet. Winds gusting as high as 45 mph. For the Winter Storm Watch, heavy snow possible. Total snow accumulations 12-18 inches above 6,000 feet possible. Winds could gust as high as 50 mph.  * WHERE...Sierra Nevada..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.bd5eb848ee97b7859ca2b1247d1b5fb6089d095e.001.1",
@@ -1629,38 +1754,6 @@
       "effective": "2027-01-01T13:46:00-08:00",
       "expires": "2027-01-02T04:00:00-08:00",
       "summary": "* WHAT...South winds 25 to 40 mph with gusts up to 65 mph expected. Gusts to 70 mph are possible at the headlands.  * WHERE...Curry County Coast and South Central Oregon Coast Counties, including Highway 101 from Coos Bay and Cape Arago south to Cape Blanco, Port Orford, Gold Beach and Brookings.  * WHEN...From 4 PM Saturday to 4 AM PST..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.f9f2f7ca170dee284d589ebde5fc5fccef2a0f89.001.1",
-      "event": "High Wind Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "North Snowy Range Foothills; South Laramie Range; South Laramie Range Foothills",
-      "states": [
-        "WY"
-      ],
-      "headline": "High Wind Watch issued January 1 at 2:25PM MST until January 4 at 5:00AM MST by NWS Cheyenne WY",
-      "sender": "NWS Cheyenne WY",
-      "effective": "2027-01-01T14:25:00-07:00",
-      "expires": "2027-01-02T05:00:00-07:00",
-      "summary": "* WHAT...West winds 30 to 40 mph with gusts up to 65 mph possible.  * WHERE...South Laramie Range and Foothills including the Interstate 80 Summit between Cheyenne and Laramie, and North Snowy Range Foothills including Arlington and Elk Mountain along Interstate 80.  * WHEN...From Saturday evening through late Sunday night.  *..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.3d232f6699795123db7ba586018d3a9f20a1dd16.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "San Bernardino, CA",
-      "states": [
-        "CA"
-      ],
-      "headline": "Flood Warning issued January 1 at 12:47PM PST until January 3 at 11:30AM PST by NWS Las Vegas NV",
-      "sender": "NWS Las Vegas NV",
-      "effective": "2027-01-01T12:47:00-08:00",
-      "expires": "2027-01-02T04:30:00-08:00",
-      "summary": "...The Flood Warning continues for the following rivers in California...  Mojave River at Barstow affecting San Bernardino County.  For the Mojave River...including Barstow...Moderate flooding is forecast.  * WHAT...Moderate flooding is forecast.  * WHERE...Mojave River at Barstow.  * WHEN...From this evening to Sunday morning.  *..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.381ccfdc8f0d5a4676fc6ff33d6493417ac0f369.002.1",
@@ -1761,214 +1854,6 @@
       "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...Portions of northwest Arizona, including the following areas, Hualapai Mountains, Lake Havasu and Fort Mohave, Lake Mead - AZ side, Lake Mohave - AZ side, Northwest Deserts and Northwest Plateau, southeast California, including the following areas, Cadiz..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.6f51c5d4eded37c5f1bd09d7474015176a7130ad.003.2",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Lassen Volcanic National Park; Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft",
-      "states": [
-        "CA"
-      ],
-      "headline": "Winter Storm Warning issued January 1 at 12:08PM PST until January 2 at 4:00AM PST by NWS Sacramento CA",
-      "sender": "NWS Sacramento CA",
-      "effective": "2027-01-01T12:08:00-08:00",
-      "expires": "2027-01-02T16:30:00-08:00",
-      "summary": "* WHAT...For the Winter Storm Warning, heavy snow. Additional snow accumulations up to 8 inches. For the Winter Storm Watch, heavy snow possible. Total snow accumulations between 1 to 2 feet, with locally up to 3 feet at higher peaks. Winds could gust as high as 60 mph.  * WHERE...Lassen Volcanic NP and Sierra (Tehama-Plumas) Above 3000..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.6f51c5d4eded37c5f1bd09d7474015176a7130ad.005.2",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Eastern Shasta County Mountains and Southern Cascades Above 3000 ft; Burney Basin",
-      "states": [
-        "CA"
-      ],
-      "headline": "Winter Storm Watch issued January 1 at 12:08PM PST until January 3 at 10:00PM PST by NWS Sacramento CA",
-      "sender": "NWS Sacramento CA",
-      "effective": "2027-01-01T12:08:00-08:00",
-      "expires": "2027-01-02T16:30:00-08:00",
-      "summary": "* WHAT...For the Winter Storm Warning, heavy snow. Additional snow accumulations up to 6 inches. For the Winter Storm Watch, heavy snow possible. Total snow accumulations between 1 to 2 feet, with locally higher amounts up to 3 feet at higher peaks. Winds could gust as high as 60 mph.  * WHERE...Burney Basin and E. Shasta /S. Cascades..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.6f51c5d4eded37c5f1bd09d7474015176a7130ad.002.2",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Tehama County Coast Range Above 3000 ft; Glenn and Colusa County Coast Range Above 3000 ft",
-      "states": [
-        "CA"
-      ],
-      "headline": "Winter Storm Watch issued January 1 at 12:08PM PST until January 3 at 10:00PM PST by NWS Sacramento CA",
-      "sender": "NWS Sacramento CA",
-      "effective": "2027-01-01T12:08:00-08:00",
-      "expires": "2027-01-02T16:30:00-08:00",
-      "summary": "* WHAT...Heavy snow possible. Total snow accumulations of 1 to 2 feet possible, with locally higher amounts at higher peaks. Winds could gust as high as 40 mph.  * WHERE...Coast Range above 3000 ft.  * WHEN...From Saturday evening through Sunday evening.  * IMPACTS...Travel could be very difficult late Saturday into Sunday. Gusty winds..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.6f51c5d4eded37c5f1bd09d7474015176a7130ad.004.2",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Sierra Nevada of Sierra-Nevada-Placer Counties Above 5000 ft Including Interstate 80; Sierra Nevada of El Dorado-Amador-Northern Alpine Counties Above 5000 ft I...",
-      "states": [
-        "CA"
-      ],
-      "headline": "Winter Storm Warning issued January 1 at 12:08PM PST until January 2 at 4:00AM PST by NWS Sacramento CA",
-      "sender": "NWS Sacramento CA",
-      "effective": "2027-01-01T12:08:00-08:00",
-      "expires": "2027-01-02T16:30:00-08:00",
-      "summary": "* WHAT...For the Winter Storm Warning, heavy snow. Additional snow accumulations up to 6 inches. For the Winter Storm Watch, heavy snow possible. Total snow accumulations between 1 to 2 feet, with locally higher amounts up to 3 feet at higher peaks. Winds could gust as high as 60 mph.  * WHERE...Northern Sierra above 5000 feet.  *..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.6f51c5d4eded37c5f1bd09d7474015176a7130ad.005.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Eastern Shasta County Mountains and Southern Cascades Above 3000 ft; Burney Basin",
-      "states": [
-        "CA"
-      ],
-      "headline": "Winter Storm Warning issued January 1 at 12:08PM PST until January 2 at 4:00AM PST by NWS Sacramento CA",
-      "sender": "NWS Sacramento CA",
-      "effective": "2027-01-01T12:08:00-08:00",
-      "expires": "2027-01-02T16:30:00-08:00",
-      "summary": "* WHAT...For the Winter Storm Warning, heavy snow. Additional snow accumulations up to 6 inches. For the Winter Storm Watch, heavy snow possible. Total snow accumulations between 1 to 2 feet, with locally higher amounts up to 3 feet at higher peaks. Winds could gust as high as 60 mph.  * WHERE...Burney Basin and E. Shasta /S. Cascades..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.6f51c5d4eded37c5f1bd09d7474015176a7130ad.004.1",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Sierra Nevada of Sierra-Nevada-Placer Counties Above 5000 ft Including Interstate 80; Sierra Nevada of El Dorado-Amador-Northern Alpine Counties Above 5000 ft I...",
-      "states": [
-        "CA"
-      ],
-      "headline": "Winter Storm Watch issued January 1 at 12:08PM PST until January 3 at 10:00PM PST by NWS Sacramento CA",
-      "sender": "NWS Sacramento CA",
-      "effective": "2027-01-01T12:08:00-08:00",
-      "expires": "2027-01-02T16:30:00-08:00",
-      "summary": "* WHAT...For the Winter Storm Warning, heavy snow. Additional snow accumulations up to 6 inches. For the Winter Storm Watch, heavy snow possible. Total snow accumulations between 1 to 2 feet, with locally higher amounts up to 3 feet at higher peaks. Winds could gust as high as 60 mph.  * WHERE...Northern Sierra above 5000 feet.  *..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.6f51c5d4eded37c5f1bd09d7474015176a7130ad.006.1",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Sierra Nevada of Yuba-Sierra-Nevada-Placer Counties Between 3000-5000 ft Including Interstate 80; Sierra Nevada of El Dorado and Amador Counties Between 3000-50...",
-      "states": [
-        "CA"
-      ],
-      "headline": "Winter Storm Watch issued January 1 at 12:08PM PST until January 3 at 10:00PM PST by NWS Sacramento CA",
-      "sender": "NWS Sacramento CA",
-      "effective": "2027-01-01T12:08:00-08:00",
-      "expires": "2027-01-02T16:30:00-08:00",
-      "summary": "* WHAT...Heavy wet snow possible. Total snow accumulations of 1 to 2 feet, with locally higher up to 3 feet at the highest peaks are possible. Winds could gust as high as 60 mph.  * WHERE...Sierra (Cal-Tuo) 3000-5000 ft, Sierra 3000-5000 ft, and Sierra (Yuba-Placer) 3000-5000 ft.  * WHEN...From Saturday evening through Sunday evening.  *..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.6f51c5d4eded37c5f1bd09d7474015176a7130ad.003.1",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Lassen Volcanic National Park; Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft",
-      "states": [
-        "CA"
-      ],
-      "headline": "Winter Storm Watch issued January 1 at 12:08PM PST until January 3 at 10:00PM PST by NWS Sacramento CA",
-      "sender": "NWS Sacramento CA",
-      "effective": "2027-01-01T12:08:00-08:00",
-      "expires": "2027-01-02T16:30:00-08:00",
-      "summary": "* WHAT...For the Winter Storm Warning, heavy snow. Additional snow accumulations up to 8 inches. For the Winter Storm Watch, heavy snow possible. Total snow accumulations between 1 to 2 feet, with locally up to 3 feet at higher peaks. Winds could gust as high as 60 mph.  * WHERE...Lassen Volcanic NP and Sierra (Tehama-Plumas) Above 3000..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.6f51c5d4eded37c5f1bd09d7474015176a7130ad.001.2",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Western Shasta County Mountains Above 3000 ft",
-      "states": [
-        "CA"
-      ],
-      "headline": "Winter Storm Watch issued January 1 at 12:08PM PST until January 3 at 10:00PM PST by NWS Sacramento CA",
-      "sender": "NWS Sacramento CA",
-      "effective": "2027-01-01T12:08:00-08:00",
-      "expires": "2027-01-02T16:30:00-08:00",
-      "summary": "* WHAT...Heavy snow possible. Total snow accumulations of 1 to 2 feet possible, with locally higher amounts at higher peaks. Winds could gust as high as 40 mph.  * WHERE...W. Shasta County Above 3000 ft.  * WHEN...From Saturday evening through Sunday evening.  * IMPACTS...Travel could be very difficult late Saturday into Sunday. Gusty..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.0301289434c0c7d33c549bc1deb5984c167fda73.003.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "White Pine County; Northwestern Nye County; Northeastern Nye County",
-      "states": [
-        "NV"
-      ],
-      "headline": "Winter Storm Warning issued January 1 at 12:07PM PST until January 2 at 10:00PM PST by NWS Elko NV",
-      "sender": "NWS Elko NV",
-      "effective": "2027-01-01T12:07:00-08:00",
-      "expires": "2027-01-02T04:30:00-08:00",
-      "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 1 and 10 inches below 7,000 feet, with the highest amounts on high passes and summits. Total snow accumulations between 10 and 40 inches above 7,000 feet, with the highest amounts on area summits. Winds gusting as high as 45 mph.  * WHERE...White Pine, Northeastern Nye, and..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.0301289434c0c7d33c549bc1deb5984c167fda73.001.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Northern Elko County; Southwest Elko County; South Central Elko County",
-      "states": [
-        "NV"
-      ],
-      "headline": "Winter Storm Warning issued January 1 at 12:07PM PST until January 2 at 10:00PM PST by NWS Elko NV",
-      "sender": "NWS Elko NV",
-      "effective": "2027-01-01T12:07:00-08:00",
-      "expires": "2027-01-02T04:30:00-08:00",
-      "summary": "* WHAT...Heavy snow. Additional snow accumulations between 1 and 10 inches. Winds gusting as high as 40 mph.  * WHERE...Northern Elko, South Central Elko, and Southwest Elko Counties.  * WHEN...Until 10 PM PST Saturday.  * IMPACTS...Travel could be very difficult to impossible. Widespread blowing snow will significantly reduce..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.0301289434c0c7d33c549bc1deb5984c167fda73.002.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Ruby Mountains and East Humboldt Range",
-      "states": [
-        "NV"
-      ],
-      "headline": "Winter Storm Warning issued January 1 at 12:07PM PST until January 2 at 10:00PM PST by NWS Elko NV",
-      "sender": "NWS Elko NV",
-      "effective": "2027-01-01T12:07:00-08:00",
-      "expires": "2027-01-02T04:30:00-08:00",
-      "summary": "* WHAT...Heavy snow. Additional snow accumulations between 18 and 36 inches. Winds gusting as high as 45 mph.  * WHERE...Ruby Mountains and East Humboldt Range in Elko County.  * WHEN...Until 10 PM PST Saturday.  * IMPACTS...Travel could be very difficult to impossible. Widespread blowing snow will significantly reduce visibility. The..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.0301289434c0c7d33c549bc1deb5984c167fda73.004.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Southern Lander County and Southern Eureka County",
-      "states": [
-        "NV"
-      ],
-      "headline": "Winter Storm Warning issued January 1 at 12:07PM PST until January 2 at 4:00PM PST by NWS Elko NV",
-      "sender": "NWS Elko NV",
-      "effective": "2027-01-01T12:07:00-08:00",
-      "expires": "2027-01-02T04:30:00-08:00",
-      "summary": "* WHAT...Heavy snow. Additional snow accumulations between 3 and 25 inches, with the heaviest amounts on high passes and summits. Winds gusting as high as 40 mph.  * WHERE...Southern Lander and Southern Eureka County.  * WHEN...Until 4 PM PST Saturday.  * IMPACTS...Travel could be very difficult to impossible. Widespread blowing snow..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.4e5295420f05c3ded55943d7c1e644b2b9b5d7ce.001.1",
       "event": "Winter Storm Watch",
       "severity": "Severe",
@@ -2048,6 +1933,118 @@
       "effective": "2027-01-01T14:25:00-05:00",
       "expires": "2027-01-02T06:00:00-05:00",
       "summary": "...The Flood Warning is extended for the following rivers in Massachusetts...  Assabet River At Maynard affecting Middlesex and Worcester Counties.  ...The Flood Warning continues for the following rivers in Massachusetts...Rhode Island...Connecticut...  Concord River At Lowell affecting Middlesex County.  Pawtuxet River At Cranston..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.186bcec1981f681b89bb9c8687283715726ce388.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Middlesex, MA",
+      "states": [
+        "MA"
+      ],
+      "headline": "Flood Warning issued January 1 at 2:25PM EST until January 4 at 7:00AM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2027-01-01T14:25:00-05:00",
+      "expires": "2027-01-02T06:00:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Massachusetts...  Assabet River At Maynard affecting Middlesex and Worcester Counties.  ...The Flood Warning continues for the following rivers in Massachusetts...Rhode Island...Connecticut...  Concord River At Lowell affecting Middlesex County.  Pawtuxet River At Cranston..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.186bcec1981f681b89bb9c8687283715726ce388.005.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Middlesex, MA; Norfolk, MA",
+      "states": [
+        "MA"
+      ],
+      "headline": "Flood Warning issued January 1 at 2:25PM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2027-01-01T14:25:00-05:00",
+      "expires": "2027-01-02T06:00:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Massachusetts...  Assabet River At Maynard affecting Middlesex and Worcester Counties.  ...The Flood Warning continues for the following rivers in Massachusetts...Rhode Island...Connecticut...  Concord River At Lowell affecting Middlesex County.  Pawtuxet River At Cranston..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.af334fe382deed2e61fb9e76d88f9017ef4bb681.001.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Northern Gila County; Yavapai County Valleys and Basins; Oak Creek and Sycamore Canyons",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Flood Watch issued January 1 at 12:18PM MST until January 2 at 5:00PM MST by NWS Flagstaff AZ",
+      "sender": "NWS Flagstaff AZ",
+      "effective": "2027-01-01T12:18:00-07:00",
+      "expires": "2027-01-02T17:00:00-07:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...Lower elevations of Yavapai County, Oak Creek and Sycamore Canyons and northern Gila County.  * WHEN...From Midnight MST tonight through 5 PM MST Saturday afternoon.  * IMPACTS...Flooding will be possible in creeks and normally dry washes. Low-water..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.11d5fb7c33ca628042369611b2092aaf9299ff45.001.1",
+      "event": "High Wind Watch",
+      "severity": "Severe",
+      "urgency": "Past",
+      "certainty": "Observed",
+      "area": "Sacramento Mountains Above 7500 Feet",
+      "states": [
+        "NM"
+      ],
+      "headline": "The High Wind Watch has been replaced. Please see the latest information from NWS El Paso Tx/Santa Teresa NM on this developing situation.",
+      "sender": "NWS El Paso Tx/Santa Teresa NM",
+      "effective": "2027-01-01T12:07:00-07:00",
+      "expires": "2027-01-01T12:23:09-07:00",
+      "summary": "The High Wind Watch has been replaced. Please see the latest information from NWS El Paso Tx/Santa Teresa NM on this developing situation."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.11d5fb7c33ca628042369611b2092aaf9299ff45.002.1",
+      "event": "High Wind Watch",
+      "severity": "Severe",
+      "urgency": "Past",
+      "certainty": "Observed",
+      "area": "East Slopes Sacramento Mountains Below 7500 Feet",
+      "states": [
+        "NM"
+      ],
+      "headline": "The High Wind Watch has been replaced. Please see the latest information from NWS El Paso Tx/Santa Teresa NM on this developing situation.",
+      "sender": "NWS El Paso Tx/Santa Teresa NM",
+      "effective": "2027-01-01T12:07:00-07:00",
+      "expires": "2027-01-01T12:23:09-07:00",
+      "summary": "The High Wind Watch has been replaced. Please see the latest information from NWS El Paso Tx/Santa Teresa NM on this developing situation."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.a3fe79230f8d7bd7e55d00fcd9145b5e2425e701.001.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Southern Salinas Valley/Arroyo Seco and Lake San Antonio; Santa Lucia Mountains and Los Padres National Forest; Mountains Of San Benito County And Interior Mont...",
+      "states": [
+        "CA"
+      ],
+      "headline": "Flood Watch issued January 1 at 10:49AM PST until January 2 at 4:00AM PST by NWS San Francisco CA",
+      "sender": "NWS San Francisco CA",
+      "effective": "2027-01-01T10:49:00-08:00",
+      "expires": "2027-01-02T04:00:00-08:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall remains possible with the highest risk across the Timber and Plaskett burn scars.  * WHERE...Monterey and San Benito Counties.  * WHEN...Through 4 AM Saturday morning.  * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.fc831abfcd6ac44ba58bf9a98ab3c736594d0509.001.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "White Mountains of Graham and Greenlee Counties including Hannagan Meadow",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Winter Storm Warning issued January 1 at 11:43AM MST until January 3 at 5:00AM MST by NWS Tucson AZ",
+      "sender": "NWS Tucson AZ",
+      "effective": "2027-01-01T11:43:00-07:00",
+      "expires": "2027-01-02T07:00:00-07:00",
+      "summary": "* WHAT...Heavy snow possible. Total snow accumulations between 8 and 16 inches with locally higher amounts possible. Winds gusting between 45 and 55 mph will result in reduced visibilities in blowing snow, especially during the cold front passage.  * WHERE...White Mountains of Graham and Greenlee Counties above 7000 feet.  * WHEN...From..."
     }
   ]
 }
