@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2027-01-02T14:31:56Z",
+  "fetchedAt": "2027-01-02T15:16:06Z",
   "source": "NOAA National Weather Service API (api.weather.gov)",
-  "totalActive": 304,
+  "totalActive": 293,
   "severityCounts": {
-    "Extreme": 1,
-    "Severe": 115,
-    "Moderate": 188
+    "Extreme": 0,
+    "Severe": 113,
+    "Moderate": 180
   },
   "topEvents": [
     {
@@ -14,15 +14,15 @@
     },
     {
       "event": "Flood Warning",
-      "count": 46
+      "count": 45
     },
     {
       "event": "Winter Weather Advisory",
-      "count": 43
+      "count": 42
     },
     {
       "event": "Dense Fog Advisory",
-      "count": 27
+      "count": 25
     },
     {
       "event": "Winter Storm Warning",
@@ -50,10 +50,10 @@
     },
     {
       "event": "Flood Watch",
-      "count": 6
+      "count": 5
     },
     {
-      "event": "Special Weather Statement",
+      "event": "Storm Warning",
       "count": 4
     }
   ],
@@ -72,18 +72,18 @@
     },
     {
       "state": "FL",
-      "count": 20
+      "count": 19
     },
     {
       "state": "NM",
       "count": 15
     },
     {
-      "state": "AZ",
+      "state": "TX",
       "count": 13
     },
     {
-      "state": "AK",
+      "state": "AZ",
       "count": 12
     },
     {
@@ -91,16 +91,16 @@
       "count": 12
     },
     {
-      "state": "OR",
-      "count": 12
-    },
-    {
-      "state": "TX",
-      "count": 12
+      "state": "AK",
+      "count": 11
     },
     {
       "state": "NV",
       "count": 11
+    },
+    {
+      "state": "OR",
+      "count": 10
     },
     {
       "state": "AN",
@@ -121,36 +121,340 @@
   ],
   "alerts": [
     {
-      "id": "urn:oid:2.49.0.1.840.0.8c9e7265567c5d17cc67c275e4740904fbbc61ff.001.2",
-      "event": "Blizzard Warning",
-      "severity": "Extreme",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Yukon Delta Coast",
-      "states": [
-        "AK"
-      ],
-      "headline": "Blizzard Warning issued January 1 at 3:42PM AKST until January 3 at 9:00AM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2027-01-01T15:42:00-09:00",
-      "expires": "2027-01-02T07:00:00-09:00",
-      "summary": "* WHAT...Heavy snow and blowing snow. Total snow accumulations of 2 to 5 inches. North winds gusting as high as 40 mph leading to blowing snow conditions.  * WHERE...Yukon Delta Coast, particularly Chevak  * WHEN...Until 9 AM AKST Sunday.  * IMPACTS...Travel could be very difficult. Areas of falling and blowing snow could reduce..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.64f52b136f2f86d5cdb4e8af92396e9db6111133.002.1",
+      "id": "urn:oid:2.49.0.1.840.0.9c63eeebdae5c2878f76fb747cf194820c3ba3e9.001.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Pender, NC",
+      "area": "Dixie, FL; Gilchrist, FL; Levy, FL",
       "states": [
-        "NC"
+        "FL"
       ],
-      "headline": "Flood Warning issued January 2 at 9:27AM EST until January 3 at 1:00PM EST by NWS Wilmington NC",
-      "sender": "NWS Wilmington NC",
-      "effective": "2027-01-02T09:27:00-05:00",
-      "expires": "2027-01-03T00:30:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in North Carolina...South Carolina...  Northeast Cape Fear River Near Burgaw affecting Pender County.  Lumber River Near Lumberton affecting Robeson County.  Great Pee Dee River At Pee Dee affecting Marion and Florence Counties.  * WHAT...Minor flooding is occurring and minor..."
+      "headline": "Flood Warning issued January 2 at 10:01AM EST by NWS Tallahassee FL",
+      "sender": "NWS Tallahassee FL",
+      "effective": "2027-01-02T10:01:00-05:00",
+      "expires": "2027-01-03T01:15:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Suwannee River near Wilcox (US 19) affecting Gilchrist, Levy and Dixie Counties.  * WHAT...Minor flooding is forecast.  * WHERE...Suwannee River near Wilcox (US 19).  * WHEN...From Tuesday afternoon until further notice.  * IMPACTS...At 12.0 feet, In Dixie county,..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.c6a24f2494c329d01607517f859f3bc467f316c1.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Dixie, FL; Levy, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued January 2 at 10:01AM EST by NWS Tallahassee FL",
+      "sender": "NWS Tallahassee FL",
+      "effective": "2027-01-02T10:01:00-05:00",
+      "expires": "2027-01-03T01:15:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Florida...  Suwannee River near Manatee Springs affecting Levy and Dixie Counties.  * WHAT...Minor flooding is forecast.  * WHERE...Suwannee River near Manatee Springs.  * WHEN...From Sunday afternoon until further notice.  * IMPACTS...At 9.0 feet, In Dixie County, flooding..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.4a594aeca0dc79aa846a64cc2243b55c3b1c8008.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Dixie, FL; Gilchrist, FL; Lafayette, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued January 2 at 9:59AM EST by NWS Tallahassee FL",
+      "sender": "NWS Tallahassee FL",
+      "effective": "2027-01-02T09:59:00-05:00",
+      "expires": "2027-01-03T01:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Florida...  Suwannee River at Rock Bluff near Bell (CR 340) affecting Gilchrist, Lafayette and Dixie Counties.  * WHAT...Minor flooding is occurring and moderate flooding is forecast.  * WHERE...Suwannee River at Rock Bluff near Bell (CR 340).  * WHEN...Until further notice.  *..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.9dd0728db6c01243d0c4530e9c17fe69571d4cf2.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Lafayette, FL; Suwannee, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued January 2 at 9:58AM EST by NWS Tallahassee FL",
+      "sender": "NWS Tallahassee FL",
+      "effective": "2027-01-02T09:58:00-05:00",
+      "expires": "2027-01-03T01:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Florida...  Suwannee River at Branford (US 27) affecting Suwannee and Lafayette Counties.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Suwannee River at Branford (US 27).  * WHEN...Until further notice.  * IMPACTS...At 30.0 feet, Flooding..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.b8e01d9dc119a5d9bb18cfef178bcb4b1ad69a1a.002.1",
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Cave Creek/New River; New River Mesa; Rio Verde/Salt River; Tonto Basin; Mazatzal Mountains; Pinal/Superstition Mountains; San Carlos; Dripping Springs; Globe/M...",
+      "states": [
+        "AZ"
+      ],
+      "headline": "Flood Watch issued January 2 at 7:56AM MST until January 2 at 5:00PM MST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2027-01-02T07:56:00-07:00",
+      "expires": "2027-01-02T17:00:00-07:00",
+      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of south central Arizona, including the following areas, Cave Creek/New River, Dripping Springs, Globe/Miami, Mazatzal Mountains, New River Mesa, Pinal/Superstition Mountains, Rio Verde/Salt River, San Carlos, Southeast Gila County and Tonto..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.65dba97aa522974889db5a7788aa3a4343051c1c.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Lafayette, FL; Suwannee, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued January 2 at 9:55AM EST by NWS Tallahassee FL",
+      "sender": "NWS Tallahassee FL",
+      "effective": "2027-01-02T09:55:00-05:00",
+      "expires": "2027-01-03T01:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Florida...  Suwannee River at Luraville (SR 51) affecting Suwannee and Lafayette Counties.  * WHAT...Minor flooding is occurring and moderate flooding is forecast.  * WHERE...Suwannee River at Luraville (SR 51).  * WHEN...Until further notice.  * IMPACTS...At 42.0 feet, Water..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.54c453e9e92ef041f947b23ce6d633e9cef0efec.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Lake, FL; Volusia, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued January 2 at 9:54AM EST by NWS Melbourne FL",
+      "sender": "NWS Melbourne FL",
+      "effective": "2027-01-02T09:54:00-05:00",
+      "expires": "2027-01-03T00:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Deland affecting Volusia and Lake Counties.  .Water levels on the St Johns River near DeLand remain in Major Flood Stage and will continue a slow decline as past upstream heavy rainfall drains through the basin. It will be weeks to months before..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.df90b2891ff97c1d58e256d7dc36189e37703c7b.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Lafayette, FL; Madison, FL; Suwannee, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued January 2 at 9:52AM EST by NWS Tallahassee FL",
+      "sender": "NWS Tallahassee FL",
+      "effective": "2027-01-02T09:52:00-05:00",
+      "expires": "2027-01-03T01:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Florida...  Suwannee River at Dowling Park (CR 250) affecting Suwannee, Lafayette and Madison Counties.  * WHAT...Minor flooding is forecast.  * WHERE...Suwannee River at Dowling Park (CR 250).  * WHEN...Until further notice.  * IMPACTS...At 48.0 feet, Homes not elevated on SE..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.26711cff78f351f7c15297ef0d97dd57b48092e2.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Hamilton, FL; Madison, FL; Suwannee, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued January 2 at 9:51AM EST by NWS Tallahassee FL",
+      "sender": "NWS Tallahassee FL",
+      "effective": "2027-01-02T09:51:00-05:00",
+      "expires": "2027-01-03T01:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Florida...  Suwannee River at Ellaville (US 90) affecting Suwannee, Hamilton and Madison Counties.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Suwannee River at Ellaville (US 90).  * WHEN...Until further notice.  * IMPACTS...At 57.0 feet,..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.decc4fbc96adc290cd580439324473b552ac7024.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Seminole, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued January 2 at 9:51AM EST by NWS Melbourne FL",
+      "sender": "NWS Melbourne FL",
+      "effective": "2027-01-02T09:51:00-05:00",
+      "expires": "2027-01-03T00:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Sanford affecting Seminole County.  .Water levels on the St Johns River near Sanford will continue a gradual decline through Moderate Flood stage, as past upstream heavy rainfall drains through the basin. It will still be a number of weeks before..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.7f8c068db823e1d7207df7c15b91c4186be90bf6.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Seminole, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued January 2 at 9:50AM EST by NWS Melbourne FL",
+      "sender": "NWS Melbourne FL",
+      "effective": "2027-01-02T09:50:00-05:00",
+      "expires": "2027-01-03T00:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Above Lake Harney affecting Seminole County.  .Water levels on the St Johns River near Geneva above Lake Harney remain in Major Flood Stage and will continue a very slow decline as past heavy rainfall drains through the basin. It will be a number..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.a7f1e06f27c7a999d1412655307b4dab62ff211e.001.1",
+      "event": "High Wind Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Wet Mountain Valley Below 8500 Ft; Walsenburg Vicinity/Upper Huerfano River Basin Below 7500 Ft; Trinidad Vicinity/Western Las Animas County Below 7500 Ft; East...",
+      "states": [
+        "CO"
+      ],
+      "headline": "High Wind Warning issued January 2 at 7:48AM MST until January 2 at 8:00PM MST by NWS Pueblo CO",
+      "sender": "NWS Pueblo CO",
+      "effective": "2027-01-02T07:48:00-07:00",
+      "expires": "2027-01-02T16:00:00-07:00",
+      "summary": "* WHAT...Southwest winds 20 to 40 mph with gusts to around 60 mph.  * WHERE...Las Animas and Huerfano counties including Walsenburg and Trinidad, and the Wet Mountain Valley Below 8500 Feet.  * WHEN...Until 8 PM MST this evening.  * IMPACTS...Damaging winds may blow down trees and power lines. Power outages are possible. Travel will be..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.9cb9e33006bb78b206178d57989186d7ea256afe.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Brevard, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued January 2 at 9:47AM EST until January 6 at 7:00PM EST by NWS Melbourne FL",
+      "sender": "NWS Melbourne FL",
+      "effective": "2027-01-02T09:47:00-05:00",
+      "expires": "2027-01-03T00:00:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Florida...  St Johns River Near Cocoa 9w affecting Brevard County.  .Water levels on the St Johns River near Cocoa are on a slow decline through Minor Flood Stage. The river is forecast to reach Action Stage  early next week. Any additional rainfall could slow the decline or..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.91b167fd4a168b9940a29fc88ed0a5b8eee3b1e8.001.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Western Arctic Coast; Northwest Arctic Coast",
+      "states": [
+        "AK"
+      ],
+      "headline": "Winter Storm Watch issued January 2 at 5:46AM AKST until January 4 at 3:00PM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2027-01-02T05:46:00-09:00",
+      "expires": "2027-01-02T16:00:00-09:00",
+      "summary": "* WHAT...Snow and blowing snow possible. Total snow accumulations up to 4 inches possible. Winds could gust as high as 45 mph.  * WHERE...Northwest and Western Arctic Coast.  * WHEN...From 3 PM AKST this afternoon through Monday afternoon.  * IMPACTS...Travel could be very difficult. Areas of falling and blowing snow could reduce..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.fac30259396c104f72814445a4f1f8c14a2e2227.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Jefferson, FL; Madison, FL; Taylor, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued January 2 at 9:46AM EST until January 4 at 1:00AM EST by NWS Tallahassee FL",
+      "sender": "NWS Tallahassee FL",
+      "effective": "2027-01-02T09:46:00-05:00",
+      "expires": "2027-01-03T01:00:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Aucilla River at Lamont (US 27) affecting Jefferson, Madison and Taylor Counties.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Aucilla River at Lamont (US 27).  * WHEN...Until late Sunday night.  * IMPACTS...At 53.0 feet, Minor..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.2a4e8012e0e0d7930e28cec39fdfd223a0183791.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Hamilton, FL; Madison, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued January 2 at 9:44AM EST until January 4 at 8:20PM EST by NWS Tallahassee FL",
+      "sender": "NWS Tallahassee FL",
+      "effective": "2027-01-02T09:44:00-05:00",
+      "expires": "2027-01-03T00:45:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Florida...  Withlacoochee River near Pinetta (CR 150) affecting Hamilton and Madison Counties.  * WHAT...Moderate flooding is occurring and minor flooding is forecast.  * WHERE...Withlacoochee River near Pinetta (CR 150).  * WHEN...Until Monday evening.  * IMPACTS...At 79.5 feet,..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.88c9ced8b0277c53f288ef063b3c9a46f8026e91.002.2",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Middle Yukon Valley",
+      "states": [
+        "AK"
+      ],
+      "headline": "Winter Storm Warning issued January 2 at 5:42AM AKST until January 4 at 3:00AM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2027-01-02T05:42:00-09:00",
+      "expires": "2027-01-02T16:00:00-09:00",
+      "summary": "* WHAT...Heavy snow expected in Kaltag. Total snow accumulations of 4 to 8 inches, with lesser amounts farther east.  * WHERE...Middle Yukon Valley.  * WHEN...From 3 PM this afternoon to 3 AM AKST Monday.  * IMPACTS...Travel could be very difficult. Falling snow could reduce visibility below 1/2 mile at times."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.88c9ced8b0277c53f288ef063b3c9a46f8026e91.008.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Shishmaref; Bering Strait Coast",
+      "states": [
+        "AK"
+      ],
+      "headline": "Winter Storm Watch issued January 2 at 5:42AM AKST until January 4 at 3:00AM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2027-01-02T05:42:00-09:00",
+      "expires": "2027-01-02T16:00:00-09:00",
+      "summary": "* WHAT...Snow and blowing snow possible. Total snow accumulations of 3 and 6 inches possible. Northeast winds could gust as high as 45 mph.  * WHERE...Bering Strait Coast, Diomede, and Shishmaref.  * WHEN...From 3 PM AKST this afternoon through late Sunday night.  * IMPACTS...Travel could be very difficult. Areas of falling and blowing..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.88c9ced8b0277c53f288ef063b3c9a46f8026e91.004.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Lower Yukon and Innoko Valleys",
+      "states": [
+        "AK"
+      ],
+      "headline": "Winter Storm Warning issued January 2 at 5:42AM AKST until January 4 at 3:00AM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2027-01-02T05:42:00-09:00",
+      "expires": "2027-01-02T16:00:00-09:00",
+      "summary": "* WHAT...Heavy snow. Additional snow accumulations of 5 to 10 inches.  * WHERE...Lower Yukon and Innoko Valleys.  * WHEN...Until 3 AM AKST Monday.  * IMPACTS...Travel could be very difficult. Areas of falling and blowing snow could reduce visibility below 1/2 mile at times."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.88c9ced8b0277c53f288ef063b3c9a46f8026e91.003.1",
+      "event": "Winter Storm Warning",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Noatak Valley; Kivalina and Red Dog Dock; Lower Kobuk Valley; Baldwin Peninsula; Northern Seward Peninsula",
+      "states": [
+        "AK"
+      ],
+      "headline": "Winter Storm Warning issued January 2 at 5:42AM AKST until January 4 at 3:00AM AKST by NWS Fairbanks AK",
+      "sender": "NWS Fairbanks AK",
+      "effective": "2027-01-02T05:42:00-09:00",
+      "expires": "2027-01-02T16:00:00-09:00",
+      "summary": "* WHAT...Heavy snow and blowing snow. Total snow accumulations of 5 to 10 inches. Winds gusting as high as 30 mph.  * WHERE...Baldwin Peninsula, Kivalina and Red Dog Dock, Lower Kobuk Valley, Noatak Valley, and Northern Seward Peninsula.  * WHEN...Until 3 AM AKST Monday.  * IMPACTS...Travel could be very difficult. Falling and blowing..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.1484610eda58a36389754f375c50c7cbaee84100.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Lake, FL; Volusia, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued January 2 at 9:41AM EST by NWS Melbourne FL",
+      "sender": "NWS Melbourne FL",
+      "effective": "2027-01-02T09:41:00-05:00",
+      "expires": "2027-01-03T00:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Astor affecting Volusia and Lake Counties.  .Water levels on the St Johns River at Astor are forecast to continue a very slow decline. However, it will be weeks to months before levels drop below flood stage. Downstream wind, tidal effects, and any..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.64f52b136f2f86d5cdb4e8af92396e9db6111133.001.1",
@@ -163,6 +467,22 @@
         "SC"
       ],
       "headline": "Flood Warning issued January 2 at 9:27AM EST until January 4 at 4:00PM EST by NWS Wilmington NC",
+      "sender": "NWS Wilmington NC",
+      "effective": "2027-01-02T09:27:00-05:00",
+      "expires": "2027-01-03T00:30:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in North Carolina...South Carolina...  Northeast Cape Fear River Near Burgaw affecting Pender County.  Lumber River Near Lumberton affecting Robeson County.  Great Pee Dee River At Pee Dee affecting Marion and Florence Counties.  * WHAT...Minor flooding is occurring and minor..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.64f52b136f2f86d5cdb4e8af92396e9db6111133.002.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Pender, NC",
+      "states": [
+        "NC"
+      ],
+      "headline": "Flood Warning issued January 2 at 9:27AM EST until January 3 at 1:00PM EST by NWS Wilmington NC",
       "sender": "NWS Wilmington NC",
       "effective": "2027-01-02T09:27:00-05:00",
       "expires": "2027-01-03T00:30:00-05:00",
@@ -185,22 +505,6 @@
       "summary": "...The Flood Warning continues for the following rivers in North Carolina...South Carolina...  Northeast Cape Fear River Near Burgaw affecting Pender County.  Lumber River Near Lumberton affecting Robeson County.  Great Pee Dee River At Pee Dee affecting Marion and Florence Counties.  * WHAT...Minor flooding is occurring and minor..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.5fc064a00aaf5e386b0aea798189b8722b6320d7.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Hamilton, FL; Suwannee, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued January 2 at 9:19AM EST until January 8 at 11:00AM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
-      "effective": "2027-01-02T09:19:00-05:00",
-      "expires": "2027-01-03T09:30:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Suwannee River At Suwannee Springs affecting Suwannee and Hamilton Counties.  ...The Flood Warning continues for the following rivers in Georgia... Florida...  Alapaha River At Statenville affecting Echols County.  Santa Fe River At Hildreth On U.S. 129 Bridge..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.5fc064a00aaf5e386b0aea798189b8722b6320d7.004.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -211,6 +515,22 @@
         "FL"
       ],
       "headline": "Flood Warning issued January 2 at 9:19AM EST by NWS Jacksonville FL",
+      "sender": "NWS Jacksonville FL",
+      "effective": "2027-01-02T09:19:00-05:00",
+      "expires": "2027-01-03T09:30:00-05:00",
+      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Suwannee River At Suwannee Springs affecting Suwannee and Hamilton Counties.  ...The Flood Warning continues for the following rivers in Georgia... Florida...  Alapaha River At Statenville affecting Echols County.  Santa Fe River At Hildreth On U.S. 129 Bridge..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.5fc064a00aaf5e386b0aea798189b8722b6320d7.001.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Hamilton, FL; Suwannee, FL",
+      "states": [
+        "FL"
+      ],
+      "headline": "Flood Warning issued January 2 at 9:19AM EST until January 8 at 11:00AM EST by NWS Jacksonville FL",
       "sender": "NWS Jacksonville FL",
       "effective": "2027-01-02T09:19:00-05:00",
       "expires": "2027-01-03T09:30:00-05:00",
@@ -249,20 +569,20 @@
       "summary": "...The Flood Warning is extended for the following rivers in Florida...  Suwannee River At Suwannee Springs affecting Suwannee and Hamilton Counties.  ...The Flood Warning continues for the following rivers in Georgia... Florida...  Alapaha River At Statenville affecting Echols County.  Santa Fe River At Hildreth On U.S. 129 Bridge..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.3b866e0f67452005608905eed8a05ab00adb8cd4.001.1",
+      "id": "urn:oid:2.49.0.1.840.0.5fc064a00aaf5e386b0aea798189b8722b6320d7.006.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Tattnall, GA; Toombs, GA",
+      "area": "Brantley, GA",
       "states": [
         "GA"
       ],
-      "headline": "Flood Warning issued January 2 at 9:19AM EST until January 4 at 7:00AM EST by NWS Charleston SC",
-      "sender": "NWS Charleston SC",
+      "headline": "Flood Warning issued January 2 at 9:19AM EST by NWS Jacksonville FL",
+      "sender": "NWS Jacksonville FL",
       "effective": "2027-01-02T09:19:00-05:00",
       "expires": "2027-01-03T09:30:00-05:00",
-      "summary": "* WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Ohoopee River near Reidsville.  * WHEN...Until Monday morning.  * IMPACTS...At 11.0 feet, water enters the back yards of some homes in the Joy Bluff community.  * ADDITIONAL DETAILS... - At 900 AM EST Saturday, the stage was 11.7 feet. - Forecast...The river..."
+      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Suwannee River At Suwannee Springs affecting Suwannee and Hamilton Counties.  ...The Flood Warning continues for the following rivers in Georgia... Florida...  Alapaha River At Statenville affecting Echols County.  Santa Fe River At Hildreth On U.S. 129 Bridge..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.5fc064a00aaf5e386b0aea798189b8722b6320d7.005.1",
@@ -297,20 +617,20 @@
       "summary": "* WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Santee River near Jamestown.  * WHEN...Until further notice.  * IMPACTS...At 12.0 feet, several dirt logging roads are impassable.  * ADDITIONAL DETAILS... - At 830 AM EST Saturday, the stage was 13.1 feet. - Forecast...The river is expected to remain nearly..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.5fc064a00aaf5e386b0aea798189b8722b6320d7.006.1",
+      "id": "urn:oid:2.49.0.1.840.0.3b866e0f67452005608905eed8a05ab00adb8cd4.001.1",
       "event": "Flood Warning",
       "severity": "Severe",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "area": "Brantley, GA",
+      "area": "Tattnall, GA; Toombs, GA",
       "states": [
         "GA"
       ],
-      "headline": "Flood Warning issued January 2 at 9:19AM EST by NWS Jacksonville FL",
-      "sender": "NWS Jacksonville FL",
+      "headline": "Flood Warning issued January 2 at 9:19AM EST until January 4 at 7:00AM EST by NWS Charleston SC",
+      "sender": "NWS Charleston SC",
       "effective": "2027-01-02T09:19:00-05:00",
       "expires": "2027-01-03T09:30:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Suwannee River At Suwannee Springs affecting Suwannee and Hamilton Counties.  ...The Flood Warning continues for the following rivers in Georgia... Florida...  Alapaha River At Statenville affecting Echols County.  Santa Fe River At Hildreth On U.S. 129 Bridge..."
+      "summary": "* WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Ohoopee River near Reidsville.  * WHEN...Until Monday morning.  * IMPACTS...At 11.0 feet, water enters the back yards of some homes in the Joy Bluff community.  * ADDITIONAL DETAILS... - At 900 AM EST Saturday, the stage was 11.7 feet. - Forecast...The river..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.51de153f40faafaac11d3a56f1412c9c9595a500.003.1",
@@ -844,6 +1164,22 @@
       "summary": "...The Flood Warning continues for the following rivers in Massachusetts...Rhode Island...Connecticut...  Sudbury River At Saxonville affecting Middlesex County.  Concord River At Lowell affecting Middlesex County.  Charles River At Dover affecting Middlesex and Norfolk Counties.  Pawcatuck River At Wood River Junction affecting..."
     },
     {
+      "id": "urn:oid:2.49.0.1.840.0.6799d7f3db8ad8b73423660f04cb37a759a1771b.003.1",
+      "event": "Flood Warning",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "area": "Middlesex, MA; Norfolk, MA",
+      "states": [
+        "MA"
+      ],
+      "headline": "Flood Warning issued January 2 at 4:57AM EST by NWS Boston/Norton MA",
+      "sender": "NWS Boston/Norton MA",
+      "effective": "2027-01-02T04:57:00-05:00",
+      "expires": "2027-01-02T13:00:00-05:00",
+      "summary": "...The Flood Warning continues for the following rivers in Massachusetts...Rhode Island...Connecticut...  Sudbury River At Saxonville affecting Middlesex County.  Concord River At Lowell affecting Middlesex County.  Charles River At Dover affecting Middlesex and Norfolk Counties.  Pawcatuck River At Wood River Junction affecting..."
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.6799d7f3db8ad8b73423660f04cb37a759a1771b.005.1",
       "event": "Flood Warning",
       "severity": "Severe",
@@ -870,22 +1206,6 @@
         "MA"
       ],
       "headline": "Flood Warning issued January 2 at 4:57AM EST until January 2 at 7:00PM EST by NWS Boston/Norton MA",
-      "sender": "NWS Boston/Norton MA",
-      "effective": "2027-01-02T04:57:00-05:00",
-      "expires": "2027-01-02T13:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Massachusetts...Rhode Island...Connecticut...  Sudbury River At Saxonville affecting Middlesex County.  Concord River At Lowell affecting Middlesex County.  Charles River At Dover affecting Middlesex and Norfolk Counties.  Pawcatuck River At Wood River Junction affecting..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.6799d7f3db8ad8b73423660f04cb37a759a1771b.003.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Middlesex, MA; Norfolk, MA",
-      "states": [
-        "MA"
-      ],
-      "headline": "Flood Warning issued January 2 at 4:57AM EST by NWS Boston/Norton MA",
       "sender": "NWS Boston/Norton MA",
       "effective": "2027-01-02T04:57:00-05:00",
       "expires": "2027-01-02T13:00:00-05:00",
@@ -1053,38 +1373,6 @@
       "summary": "...PROLONGED ATMOSPHERIC RIVER EVENT BRINGS MODERATE TO HEAVY SNOWFALL TO NORTHERN AND CENTRAL NEVADA...  .Snow levels will remain at valley floors across Northern Nevada through tonight before rising to 6,000 feet on Friday afternoon introducing a mix of rain and snow. Heavy rounds of rain and snow will last through Saturday as the..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.6a8d4bda61db34e845a22eac07a8ad96aea7eb8d.004.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Aguila Valley; Northwest Valley; Deer Valley",
-      "states": [
-        "AZ"
-      ],
-      "headline": "Flood Watch issued January 2 at 1:26AM MST until January 2 at 8:00AM MST by NWS Phoenix AZ",
-      "sender": "NWS Phoenix AZ",
-      "effective": "2027-01-02T01:26:00-07:00",
-      "expires": "2027-01-02T08:00:00-07:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of south central Arizona, including the following areas, Aguila Valley, Deer Valley and Northwest Valley.  * WHEN...Until 8 AM MST this morning.  * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.6a8d4bda61db34e845a22eac07a8ad96aea7eb8d.003.1",
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Cave Creek/New River; New River Mesa; Rio Verde/Salt River; Tonto Basin; Mazatzal Mountains; Pinal/Superstition Mountains; San Carlos; Dripping Springs; Globe/M...",
-      "states": [
-        "AZ"
-      ],
-      "headline": "Flood Watch issued January 2 at 1:26AM MST until January 2 at 5:00PM MST by NWS Phoenix AZ",
-      "sender": "NWS Phoenix AZ",
-      "effective": "2027-01-02T01:26:00-07:00",
-      "expires": "2027-01-02T08:00:00-07:00",
-      "summary": "* WHAT...Flooding caused by excessive rainfall continues to be possible.  * WHERE...A portion of south central Arizona, including the following areas, Cave Creek/New River, Dripping Springs, Globe/Miami, Mazatzal Mountains, New River Mesa, Pinal/Superstition Mountains, Rio Verde/Salt River, San Carlos, Southeast Gila County and Tonto..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.eb70133b75b1b973fa211f1b23b02068dc9afc24.001.2",
       "event": "Winter Storm Watch",
       "severity": "Severe",
@@ -1182,22 +1470,6 @@
       "summary": "* WHAT...Heavy snow possible. Total snow accumulations between 1 and 2 feet above 4000 feet, 6 to 12 inches above 3500 feet, and nearly 3 feet at the highest peaks. Winds could gust as high as 60 mph.  * WHERE...Lassen Volcanic National Park and Sierra above 3000 ft.  * WHEN...From Saturday evening through Sunday evening.  *..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.ac2e8d8217ddf5f80a741bb6c77201f97227fb62.003.1",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Western Shasta County Mountains Above 3000 ft",
-      "states": [
-        "CA"
-      ],
-      "headline": "Winter Storm Watch issued January 2 at 12:00AM PST until January 3 at 10:00PM PST by NWS Sacramento CA",
-      "sender": "NWS Sacramento CA",
-      "effective": "2027-01-02T00:00:00-08:00",
-      "expires": "2027-01-02T16:45:00-08:00",
-      "summary": "* WHAT...Heavy snow possible. Total snow accumulations between 8 to 18 inches possible, with locally up to 2 feet at peaks. Winds could gust as high as 45 mph.  * WHERE...Western Shasta County Above 3000 ft.  * WHEN...From Saturday evening through Sunday evening.  * IMPACTS...Travel could be very difficult. Gusty winds could bring down..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.ac2e8d8217ddf5f80a741bb6c77201f97227fb62.004.1",
       "event": "Winter Storm Watch",
       "severity": "Severe",
@@ -1212,6 +1484,22 @@
       "effective": "2027-01-02T00:00:00-08:00",
       "expires": "2027-01-02T16:45:00-08:00",
       "summary": "* WHAT...Heavy snow possible. Total snow accumulations between 8 and 16 inches between 3000-5000 feet. Winds could gust as high as 45 mph.  * WHERE...Sierra Nevada between 3000-5000 ft.  * WHEN...From Saturday evening through Sunday evening.  * IMPACTS...Travel could be very difficult.  Gusty winds could bring down tree branches and may..."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ac2e8d8217ddf5f80a741bb6c77201f97227fb62.003.1",
+      "event": "Winter Storm Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Western Shasta County Mountains Above 3000 ft",
+      "states": [
+        "CA"
+      ],
+      "headline": "Winter Storm Watch issued January 2 at 12:00AM PST until January 3 at 10:00PM PST by NWS Sacramento CA",
+      "sender": "NWS Sacramento CA",
+      "effective": "2027-01-02T00:00:00-08:00",
+      "expires": "2027-01-02T16:45:00-08:00",
+      "summary": "* WHAT...Heavy snow possible. Total snow accumulations between 8 to 18 inches possible, with locally up to 2 feet at peaks. Winds could gust as high as 45 mph.  * WHERE...Western Shasta County Above 3000 ft.  * WHEN...From Saturday evening through Sunday evening.  * IMPACTS...Travel could be very difficult. Gusty winds could bring down..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.ac2e8d8217ddf5f80a741bb6c77201f97227fb62.005.1",
@@ -1230,20 +1518,20 @@
       "summary": "* WHAT...Heavy snow possible. Total snow accumulations 8 to 18 inches possible, with locally higher amounts up to 2 feet at peaks. Winds could gust as high as 50 mph.  * WHERE...Coast Range above 3000 ft.  * WHEN...From Saturday evening through Sunday evening.  * IMPACTS...Travel could be very difficult. Gusty winds could bring down tree..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.e48a190aab85341effe64c2313ba5834c9c047c5.001.1",
-      "event": "High Wind Warning",
+      "id": "urn:oid:2.49.0.1.840.0.2a984225797103cdde3adad11cb1f56eccc2a2be.002.1",
+      "event": "Winter Storm Watch",
       "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Wet Mountain Valley Below 8500 Ft; Walsenburg Vicinity/Upper Huerfano River Basin Below 7500 Ft; Trinidad Vicinity/Western Las Animas County Below 7500 Ft; East...",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "area": "Mariposa-Madera Lower Sierra; Fresno-Tulare Lower Sierra; Yosemite Valley; San Joaquin River Canyon",
       "states": [
-        "CO"
+        "CA"
       ],
-      "headline": "High Wind Warning issued January 1 at 11:55PM MST until January 2 at 8:00PM MST by NWS Pueblo CO",
-      "sender": "NWS Pueblo CO",
-      "effective": "2027-01-01T23:55:00-07:00",
-      "expires": "2027-01-02T08:00:00-07:00",
-      "summary": "* WHAT...Southwest winds 20 to 40 mph with gusts to around 60 mph.  * WHERE...Las Animas and Huerfano counties including Walsenburg and Trinidad, and the Wet Mountain Valley Below 8500 Feet.  * WHEN...From 8 AM to 8 PM MST Saturday.  * IMPACTS...Damaging winds may blow down trees and power lines. Power outages are possible. Travel will..."
+      "headline": "Winter Storm Watch issued January 1 at 10:28PM PST until January 4 at 4:00AM PST by NWS Hanford CA",
+      "sender": "NWS Hanford CA",
+      "effective": "2027-01-01T22:28:00-08:00",
+      "expires": "2027-01-02T16:15:00-08:00",
+      "summary": "* WHAT...Heavy wet snow possible. Total snow accumulations of 3-6 inches above 4,000 feet possible.  * WHERE...Fresno-Tulare Lower Sierra, Mariposa-Madera Lower Sierra, San Joaquin River Canyon, and Yosemite Valley.  * WHEN...From late Saturday night through late Sunday night.  * IMPACTS...Hazardous travel conditions due to slick, snow..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.2a984225797103cdde3adad11cb1f56eccc2a2be.001.2",
@@ -1260,22 +1548,6 @@
       "effective": "2027-01-01T22:28:00-08:00",
       "expires": "2027-01-02T16:15:00-08:00",
       "summary": "* WHAT...Heavy snow possible. Total snow accumulations 12-18 inches above 6,000 feet possible. Winds could gust as high as 50 mph.  * WHERE...Sierra Nevada above 6,000 feet from Yosemite National Park to Tulare County.  * WHEN...From late Saturday night through late Sunday night.  * IMPACTS...Travel could be very difficult to impossible...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2a984225797103cdde3adad11cb1f56eccc2a2be.002.1",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Mariposa-Madera Lower Sierra; Fresno-Tulare Lower Sierra; Yosemite Valley; San Joaquin River Canyon",
-      "states": [
-        "CA"
-      ],
-      "headline": "Winter Storm Watch issued January 1 at 10:28PM PST until January 4 at 4:00AM PST by NWS Hanford CA",
-      "sender": "NWS Hanford CA",
-      "effective": "2027-01-01T22:28:00-08:00",
-      "expires": "2027-01-02T16:15:00-08:00",
-      "summary": "* WHAT...Heavy wet snow possible. Total snow accumulations of 3-6 inches above 4,000 feet possible.  * WHERE...Fresno-Tulare Lower Sierra, Mariposa-Madera Lower Sierra, San Joaquin River Canyon, and Yosemite Valley.  * WHEN...From late Saturday night through late Sunday night.  * IMPACTS...Hazardous travel conditions due to slick, snow..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.4632e40b0ab7d447a351e95b80ff1e04ae6ea39c.002.1",
@@ -1374,166 +1646,6 @@
       "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 5 and 10 inches, except up to 14 inches across the highest peaks. Winds gusting as high as 45 mph.  * WHERE...Tusas Mountains Including Chama.  * WHEN...From 5 AM Saturday to 8 AM MST Sunday.  * IMPACTS...Travel could be very difficult to impossible. Check road conditions..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.6f5eeeed1ddc601df6d9158b941f4500813d64bd.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Jefferson, FL; Madison, FL; Taylor, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued January 1 at 11:03PM EST until January 3 at 7:00AM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2027-01-01T23:03:00-05:00",
-      "expires": "2027-01-03T01:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  Aucilla River at Lamont (US 27) affecting Taylor, Jefferson and Madison Counties.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Aucilla River at Lamont (US 27).  * WHEN...Until Sunday morning.  * IMPACTS...At 53.0 feet, Minor lowland..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.112d7e321471e83aa1ed08b9c87b2b2df45b3a83.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Dixie, FL; Gilchrist, FL; Levy, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued January 1 at 10:59PM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2027-01-01T22:59:00-05:00",
-      "expires": "2027-01-03T01:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Suwannee River near Wilcox (US 19) affecting Gilchrist, Dixie and Levy Counties.  * WHAT...Minor flooding is forecast.  * WHERE...Suwannee River near Wilcox (US 19).  * WHEN...From Tuesday afternoon until further notice.  * IMPACTS...At 12.0 feet, In Dixie county,..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.4cfc58dbff6fe70833f07975420f7e494ae019a4.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Dixie, FL; Levy, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued January 1 at 10:58PM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2027-01-01T22:58:00-05:00",
-      "expires": "2027-01-03T01:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Suwannee River near Manatee Springs affecting Dixie and Levy Counties.  * WHAT...Minor flooding is forecast.  * WHERE...Suwannee River near Manatee Springs.  * WHEN...From Sunday afternoon until further notice.  * IMPACTS...At 9.0 feet, In Dixie County, flooding..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.1b6245693073f7e7512fa7c80b5d2fddbbd9053a.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Dixie, FL; Gilchrist, FL; Lafayette, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued January 1 at 10:57PM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2027-01-01T22:57:00-05:00",
-      "expires": "2027-01-03T01:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  Suwannee River at Rock Bluff near Bell (CR 340) affecting Gilchrist, Dixie and Lafayette Counties.  * WHAT...Minor flooding is occurring and moderate flooding is forecast.  * WHERE...Suwannee River at Rock Bluff near Bell (CR 340).  * WHEN...Until further notice.  *..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.68ff9919c2a7558f940947aa4926f4a0473956a6.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Lafayette, FL; Suwannee, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued January 1 at 10:56PM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2027-01-01T22:56:00-05:00",
-      "expires": "2027-01-03T01:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  Suwannee River at Luraville (SR 51) affecting Lafayette and Suwannee Counties.  * WHAT...Minor flooding is occurring and moderate flooding is forecast.  * WHERE...Suwannee River at Luraville (SR 51).  * WHEN...Until further notice.  * IMPACTS...At 44.0 feet, Water..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.bf337536eb672ca8f73c4ebf755bdc15ad834e27.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Lafayette, FL; Madison, FL; Suwannee, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued January 1 at 10:55PM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2027-01-01T22:55:00-05:00",
-      "expires": "2027-01-03T01:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Suwannee River at Dowling Park (CR 250) affecting Lafayette, Suwannee and Madison Counties.  * WHAT...Minor flooding is forecast.  * WHERE...Suwannee River at Dowling Park (CR 250).  * WHEN...From Saturday morning until further notice.  * IMPACTS...At 49.0 feet,..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.adc3e145127f45c6b3b1c530f822b6e84ba22083.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Lafayette, FL; Suwannee, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued January 1 at 10:54PM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2027-01-01T22:54:00-05:00",
-      "expires": "2027-01-03T01:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  Suwannee River at Branford (US 27) affecting Lafayette and Suwannee Counties.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Suwannee River at Branford (US 27).  * WHEN...Until further notice.  * IMPACTS...At 30.0 feet, Flooding..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.5b01e6ff36dd4fdd6162881bc7d52cf9a3b6f0f9.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Hamilton, FL; Madison, FL; Suwannee, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued January 1 at 10:53PM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2027-01-01T22:53:00-05:00",
-      "expires": "2027-01-02T11:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  Suwannee River at Ellaville (US 90) affecting Hamilton, Suwannee and Madison Counties.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Suwannee River at Ellaville (US 90).  * WHEN...Until further notice.  * IMPACTS...At 57.0 feet,..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.dbd73e64e21a3bd03da70809eba71e53b23b9370.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Hamilton, FL; Madison, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued January 1 at 10:51PM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2027-01-01T22:51:00-05:00",
-      "expires": "2027-01-03T01:00:00-05:00",
-      "summary": "...The Flood Warning is extended for the following rivers in Florida...  Withlacoochee River near Pinetta (CR 150) affecting Hamilton and Madison Counties.  * WHAT...Moderate flooding is occurring and moderate flooding is forecast.  * WHERE...Withlacoochee River near Pinetta (CR 150).  * WHEN...Until further notice.  * IMPACTS...At 80.0..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.0298f5b7e9eba3881573abe493f60aaa087d6790.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Walton, FL; Washington, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued January 1 at 10:46PM EST until January 2 at 4:00PM EST by NWS Tallahassee FL",
-      "sender": "NWS Tallahassee FL",
-      "effective": "2027-01-01T22:46:00-05:00",
-      "expires": "2027-01-02T09:45:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  Choctawhatchee River near Bruce (SR 20) affecting Washington and Walton Counties.  * WHAT...Minor flooding is occurring and minor flooding is forecast.  * WHERE...Choctawhatchee River near Bruce (SR 20).  * WHEN...Until Saturday morning.  * IMPACTS...At 14.0 feet, Big..."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.4c613ba54103f47b859847457a0a9d2172c0391f.001.1",
       "event": "Winter Storm Warning",
       "severity": "Severe",
@@ -1548,86 +1660,6 @@
       "effective": "2027-01-01T20:36:00-07:00",
       "expires": "2027-01-02T14:15:00-07:00",
       "summary": "* WHAT...Heavy snow and blowing snow expected. Total snow accumulations between 6 and 16 inches with winds gusting as high as 55 mph.  * WHERE...Southwest San Juan Mountains.  * WHEN...From 5 AM Saturday to 8 AM MST Sunday.  * IMPACTS...Travel could be very difficult to impossible. Roads, and especially bridges and overpasses, will..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.8a16807b7b7bd5fbf7a1802c6a7fc0d794f4fcc3.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Seminole, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued January 1 at 9:31PM EST by NWS Melbourne FL",
-      "sender": "NWS Melbourne FL",
-      "effective": "2027-01-01T21:31:00-05:00",
-      "expires": "2027-01-02T11:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Above Lake Harney affecting Seminole County.  .Water levels on the St Johns River near Geneva above Lake Harney remain in Major Flood Stage and will continue a very slow decline as past heavy rainfall drains through the basin. It will be a number..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.de4f7051c71593163b5e8434ef2947eb1c86fab1.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Brevard, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued January 1 at 9:30PM EST until January 5 at 1:00AM EST by NWS Melbourne FL",
-      "sender": "NWS Melbourne FL",
-      "effective": "2027-01-01T21:30:00-05:00",
-      "expires": "2027-01-02T11:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Cocoa 9w affecting Brevard County.  .Water levels on the St Johns River near Cocoa are on a slow decline through Minor Flood Stage. The river is forecast to reach Action Stage late this weekend or early next week. Any additional rainfall could slow..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.b8e9864c14bb7140df9b09b0abd22cb5986679c5.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Lake, FL; Volusia, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued January 1 at 9:28PM EST by NWS Melbourne FL",
-      "sender": "NWS Melbourne FL",
-      "effective": "2027-01-01T21:28:00-05:00",
-      "expires": "2027-01-02T11:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Deland affecting Lake and Volusia Counties.  .Water levels on the St Johns River near DeLand remain in Major Flood Stage and will continue a slow decline as past upstream heavy rainfall drains through the basin. It will be weeks to months before..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.957d1b521c5406480c9c4455c42b23e7c7291db6.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Seminole, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued January 1 at 9:27PM EST by NWS Melbourne FL",
-      "sender": "NWS Melbourne FL",
-      "effective": "2027-01-01T21:27:00-05:00",
-      "expires": "2027-01-02T11:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Sanford affecting Seminole County.  .Water levels on the St Johns River near Sanford will continue a gradual decline through Moderate Flood stage, as past upstream heavy rainfall drains through the basin. It will still be a number of weeks before..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.11c34718ff1b33116e9cfa405bd8359f23f9d36d.001.1",
-      "event": "Flood Warning",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "area": "Lake, FL; Volusia, FL",
-      "states": [
-        "FL"
-      ],
-      "headline": "Flood Warning issued January 1 at 9:25PM EST by NWS Melbourne FL",
-      "sender": "NWS Melbourne FL",
-      "effective": "2027-01-01T21:25:00-05:00",
-      "expires": "2027-01-02T11:00:00-05:00",
-      "summary": "...The Flood Warning continues for the following rivers in Florida...  St Johns River Near Astor affecting Lake and Volusia Counties.  .Water levels on the St Johns River at Astor are forecast to continue a very slow decline. However, it will be weeks to months before levels drop below flood stage. Downstream wind, tidal effects, and any..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.81206f3dc29d26f0dedaed4227dee43bd4605248.001.1",
@@ -1662,70 +1694,6 @@
       "summary": "* WHAT...Heavy snow expected. Total snow accumulations between 6 and 12 inches.  * WHERE...Bryce Canyon Country.  * WHEN...From 11 PM this evening to 11 PM MST Saturday.  * IMPACTS...Winter driving conditions can be expected. Check ahead for potential closures to the scenic drive in Bryce Canyon National Park.  * ADDITIONAL DETAILS...The..."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.8c9e7265567c5d17cc67c275e4740904fbbc61ff.004.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Noatak Valley; Kivalina and Red Dog Dock; Lower Kobuk Valley; Baldwin Peninsula; Northern Seward Peninsula",
-      "states": [
-        "AK"
-      ],
-      "headline": "Winter Storm Warning issued January 1 at 3:42PM AKST until January 4 at 3:00AM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2027-01-01T15:42:00-09:00",
-      "expires": "2027-01-02T07:00:00-09:00",
-      "summary": "* WHAT...Heavy snow and blowing snow expected. Total snow accumulations of 6 to 12 inches. Wind gusts up to 30 mph could cause visibility restrictions down to 1/4 mile or less at times.  * WHERE...Bering Strait Coast, Diomede, and Shishmaref.  * WHEN...From 3 AM Saturday to 3 AM AKST Monday.  * IMPACTS...Travel could be very difficult...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.8c9e7265567c5d17cc67c275e4740904fbbc61ff.002.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Lower Yukon and Innoko Valleys",
-      "states": [
-        "AK"
-      ],
-      "headline": "Winter Storm Warning issued January 1 at 3:42PM AKST until January 4 at 3:00AM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2027-01-01T15:42:00-09:00",
-      "expires": "2027-01-02T07:00:00-09:00",
-      "summary": "* WHAT...Heavy snow expected. Total snow accumulations of 6 to 12 inches. North winds gusting as high as 30 mph in the Yukon Valley Friday into Saturday could lead to pockets of blowing snow.  * WHERE...Lower Yukon, Innoko, and Upper Kuskokwim Valleys.  * WHEN...Until 3 AM AKST Monday.  * IMPACTS...Travel could be very difficult. Areas..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.8c9e7265567c5d17cc67c275e4740904fbbc61ff.003.1",
-      "event": "Winter Storm Warning",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "certainty": "Likely",
-      "area": "Middle Yukon Valley",
-      "states": [
-        "AK"
-      ],
-      "headline": "Winter Storm Warning issued January 1 at 3:42PM AKST until January 4 at 3:00AM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2027-01-01T15:42:00-09:00",
-      "expires": "2027-01-02T07:00:00-09:00",
-      "summary": "* WHAT...Heavy snow expected. Total snow accumulations of 7 to 10 inches.  * WHERE...Middle Yukon Valley. The heaviest snow will be for Kaltag and areas further west. Only minimal accumulations are expected for places like Galena and Ruby.  * WHEN...Until 3 AM AKST Monday.  * IMPACTS...Travel could be very difficult. Falling snow could..."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.8c9e7265567c5d17cc67c275e4740904fbbc61ff.008.1",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Shishmaref; Bering Strait Coast",
-      "states": [
-        "AK"
-      ],
-      "headline": "Winter Storm Watch issued January 1 at 3:42PM AKST until January 4 at 3:00AM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2027-01-01T15:42:00-09:00",
-      "expires": "2027-01-02T07:00:00-09:00",
-      "summary": "* WHAT...Snow and gusty winds possible. Total snow accumulations of 4 to 8 inches possible. North winds could gust as high as 45 mph, especially through the Bering Strait.  * WHERE...Bering Strait Coast, Diomede, and Shishmaref.  * WHEN...From Saturday afternoon through late Sunday night.  * IMPACTS...Travel could be very difficult...."
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.46d6eac1506fed6914125d90679d571699cb9a56.005.1",
       "event": "Heavy Freezing Spray Warning",
       "severity": "Severe",
@@ -1756,22 +1724,6 @@
       "effective": "2027-01-01T15:17:00-09:00",
       "expires": "2027-01-02T04:30:00-09:00",
       "summary": "Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The Alaska Peninsula Waters and the Aleutian Islands up to 100 nm out.  Wind forecasts reflect the predominant speed and direction expected. Sea forecasts represent an average of the highest one-third of the combined wind wave and swell height.  .TONIGHT...N wind 30 kt. Seas 12 ft...."
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.4e5295420f05c3ded55943d7c1e644b2b9b5d7ce.001.1",
-      "event": "Winter Storm Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "certainty": "Possible",
-      "area": "Western Arctic Coast; Northwest Arctic Coast",
-      "states": [
-        "AK"
-      ],
-      "headline": "Winter Storm Watch issued January 1 at 10:54AM AKST until January 4 at 3:00PM AKST by NWS Fairbanks AK",
-      "sender": "NWS Fairbanks AK",
-      "effective": "2027-01-01T10:54:00-09:00",
-      "expires": "2027-01-02T07:00:00-09:00",
-      "summary": "* WHAT...Snow and blowing snow possible. Total snow accumulations up to 4 inches possible. Winds could gust as high as 45 mph. Visibilities could be as low as 1/2 mile or less at times.  * WHERE...Northwest Arctic Coastline  * WHEN...From Saturday afternoon through Monday afternoon.  * IMPACTS...Travel could be very difficult. Areas of..."
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.af334fe382deed2e61fb9e76d88f9017ef4bb681.001.1",
@@ -1982,68 +1934,119 @@
       "summary": "The High Wind Watch has been replaced. Please see the latest information from NWS Los Angeles/Oxnard CA on this developing situation."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.108e286ed7b980fd6d10428e87b5550268c8f538.001.1",
+      "id": "urn:oid:2.49.0.1.840.0.bfab8405073e9880caece016a80943cbbf42f2a7.002.1",
+      "event": "Dense Fog Advisory",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Harding; Northern Perkins; Northern Meade Co Plains; Ziebach; Southern Perkins",
+      "states": [
+        "SD"
+      ],
+      "headline": "Dense Fog Advisory issued January 2 at 8:10AM MST until January 2 at 9:00AM MST by NWS Rapid City SD",
+      "sender": "NWS Rapid City SD",
+      "effective": "2027-01-02T08:10:00-07:00",
+      "expires": "2027-01-02T09:15:00-07:00",
+      "summary": "* WHAT...Visibility one quarter mile or less in dense fog.  * WHERE...Harding, Northern Meade Co Plains, Northern Perkins, Southern Perkins, and Ziebach.  * WHEN...Until 9 AM MST this morning.  * IMPACTS...Low visibility could make driving conditions hazardous."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d294e013f4d78235e9007e81305ef3a2f75b474d.001.1",
+      "event": "Wind Advisory",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Imperial County Southwest",
+      "states": [
+        "CA"
+      ],
+      "headline": "Wind Advisory issued January 2 at 7:01AM PST until January 3 at 2:00AM PST by NWS Phoenix AZ",
+      "sender": "NWS Phoenix AZ",
+      "effective": "2027-01-02T07:01:00-08:00",
+      "expires": "2027-01-02T22:00:00-08:00",
+      "summary": "* WHAT...West winds 25 to 35 mph with gusts up to 55 mph.  * WHERE...Imperial County Southwest.  * WHEN...Until 2 AM PST Sunday.  * IMPACTS...Difficult driving conditions, especially for larger vehicles traveling along roads with crosswinds. Light, unsecured objects may become airborne."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d45ce89263ea76ca12af4f219d553a6d4f4ec2ca.001.1",
       "event": "Special Weather Statement",
       "severity": "Moderate",
       "urgency": "Expected",
       "certainty": "Observed",
-      "area": "East Turnagain Arm; Portage; Turnagain Pass",
+      "area": "Northern Blue Mountains of Oregon; Foothills of the Northern Blue Mountains of Oregon; Foothills of the Blue Mountains of Washington; Northwest Blue Mountains",
       "states": [
-        "AK"
+        "OR",
+        "WA"
       ],
-      "headline": "Special Weather Statement issued January 2 at 5:26AM AKST by NWS Anchorage AK",
-      "sender": "NWS Anchorage AK",
-      "effective": "2027-01-02T05:26:00-09:00",
-      "expires": "2027-01-02T18:00:00-09:00",
-      "summary": "Light to moderate rain and snow showers will continue in similar fashion to Friday. Snow levels will vary between 600 and 1100 ft today, placing the summit of Turnagain Pass frequently between the melt and snow accumulation zone. An additional 3 to 8 inches of wet snow accumulation is expected at the top of the pass through Sunday..."
+      "headline": "Special Weather Statement issued January 2 at 6:58AM PST by NWS Pendleton OR",
+      "sender": "NWS Pendleton OR",
+      "effective": "2027-01-02T06:58:00-08:00",
+      "expires": "2027-01-02T09:30:00-08:00",
+      "summary": "Areas of dense freezing fog with visibility below one quarter mile has been observed on road cameras and weather stations along portions of Interstate 90 near Cabbage Hill and Dead Mans Pass as well as at Tollgate. There are likely other areas of freezing fog as well throughout the Blue Mountains and Foothills areas through late morning...."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.e06f880d07a691a487f143dbf9ce663e81481938.001.1",
-      "event": "Gale Warning",
+      "id": "urn:oid:2.49.0.1.840.0.75db8c31b1b3c1171587487e2a08f41d9bbb46a0.002.1",
+      "event": "Dense Fog Advisory",
       "severity": "Moderate",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Waters from Moriches Inlet NY to Montauk Point NY from 20 to 60 NM",
+      "area": "Harper; Woods; Alfalfa; Grant; Kay; Ellis; Woodward; Major; Garfield; Noble; Roger Mills; Dewey; Custer; Blaine; Kingfisher; Logan; Payne; Beckham; Washita; Cad...",
       "states": [
-        "AN"
+        "OK"
       ],
-      "headline": "Gale Warning issued January 2 at 9:25AM EST until January 4 at 10:00AM EST by NWS Upton NY",
-      "sender": "NWS Upton NY",
-      "effective": "2027-01-02T09:25:00-05:00",
-      "expires": "2027-01-02T22:30:00-05:00",
-      "summary": "* WHAT...Northeast winds 25 to 35 kt with gusts up to 40 kt, highest tonight into Sunday. Seas 11 to 16 feet expected.  * WHERE...Waters from Moriches Inlet NY to Montauk Point NY from 20 to 60 nm.  * WHEN...From 1 AM Sunday to 10 AM EST Monday.  * IMPACTS...Strong winds will cause hazardous seas which could capsize or damage vessels and..."
+      "headline": "Dense Fog Advisory issued January 2 at 8:58AM CST until January 2 at 1:00PM CST by NWS Norman OK",
+      "sender": "NWS Norman OK",
+      "effective": "2027-01-02T08:58:00-06:00",
+      "expires": "2027-01-02T13:00:00-06:00",
+      "summary": "* WHAT...Visibility one quarter mile or less in dense fog.  * WHERE...Portions of central, east central, northern, northwest, southeast, southern, southwest, and western Oklahoma.  * WHEN...Until 1 PM CST this afternoon.  * IMPACTS...Low visibility could make driving conditions hazardous."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.171e25978b9a0fd55ad2107e5dd6f77e1b2d892b.001.1",
-      "event": "Gale Warning",
+      "id": "urn:oid:2.49.0.1.840.0.75db8c31b1b3c1171587487e2a08f41d9bbb46a0.001.1",
+      "event": "Dense Fog Advisory",
       "severity": "Moderate",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Waters from Fenwick Island DE to Chintoteague VA from 20 to 60 NM; Waters from Chincoteague VA to Parramore Island VA from 20 to 60 NM; Waters from Parramore Is...",
+      "area": "Harmon; Greer; Jackson; Hardeman; Foard; Wilbarger; Wichita; Knox; Baylor; Archer; Clay",
       "states": [
-        "AN"
+        "OK",
+        "TX"
       ],
-      "headline": "Gale Warning issued January 2 at 9:20AM EST until January 4 at 1:00PM EST by NWS Wakefield VA",
-      "sender": "NWS Wakefield VA",
-      "effective": "2027-01-02T09:20:00-05:00",
-      "expires": "2027-01-02T17:30:00-05:00",
-      "summary": "* WHAT...North winds 25 to 30 kt with gusts up to 40 kt and seas 10 to 15 ft expected.  * WHERE...Waters from Fenwick Island DE to Chintoteague VA from 20 to 60 NM, Waters from Chincoteague VA to Parramore Island VA from 20 to 60 NM and Waters from Parramore Island VA to Cape Charles Light VA from 20 to 60 NM.  * WHEN...From 4 PM this..."
+      "headline": "Dense Fog Advisory issued January 2 at 8:58AM CST until January 2 at 1:00PM CST by NWS Norman OK",
+      "sender": "NWS Norman OK",
+      "effective": "2027-01-02T08:58:00-06:00",
+      "expires": "2027-01-02T13:00:00-06:00",
+      "summary": "* WHAT...Visibility one quarter mile or less in dense fog.  * WHERE...Portions of southwest Oklahoma and northern Texas.  * WHEN...Until 1 PM CST this afternoon.  * IMPACTS...Low visibility could make driving conditions hazardous."
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.171e25978b9a0fd55ad2107e5dd6f77e1b2d892b.002.1",
-      "event": "Gale Warning",
+      "id": "urn:oid:2.49.0.1.840.0.16201917c5c8da0bf946742be9baea6c4a7925dc.002.1",
+      "event": "Dense Fog Advisory",
       "severity": "Moderate",
       "urgency": "Expected",
       "certainty": "Likely",
-      "area": "Waters from Cape Charles Light to Virginia - North Carolina Border from 20 to 60 NM; Waters from NC VA border to Currituck Beach Light NC from 20 to 60 NM",
+      "area": "McPherson; Logan; Custer; Keith; Perkins; Lincoln; Chase; Hayes; Frontier",
       "states": [
-        "AN"
+        "NE"
       ],
-      "headline": "Gale Warning issued January 2 at 9:20AM EST until January 4 at 1:00PM EST by NWS Wakefield VA",
-      "sender": "NWS Wakefield VA",
-      "effective": "2027-01-02T09:20:00-05:00",
-      "expires": "2027-01-02T17:30:00-05:00",
-      "summary": "* WHAT...North winds 25 to 30 kt with gusts up to 40 kt and seas 11 to 16 ft expected.  * WHERE...Waters from Cape Charles Light to Virginia  -North Carolina Border from 20 to 60 NM and Waters from NC VA border to Currituck Beach Light NC from 20 to 60 NM.  * WHEN...From 4 PM this afternoon to 1 PM EST Monday.  * IMPACTS...Strong winds..."
+      "headline": "Dense Fog Advisory issued January 2 at 8:57AM CST until January 2 at 12:00PM CST by NWS North Platte NE",
+      "sender": "NWS North Platte NE",
+      "effective": "2027-01-02T08:57:00-06:00",
+      "expires": "2027-01-02T12:00:00-06:00",
+      "summary": "* WHAT...Visibility one quarter mile or less in dense fog.  * WHERE...Custer, Chase, Frontier, Hayes, Keith, Lincoln, Perkins, Logan, and McPherson Counties.  * WHEN...Until noon CST /11 AM MST/ today.  * IMPACTS...Low visibility could make driving conditions hazardous."
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.171e24b6d68ba029310259f15b16d1c95ca079a9.002.1",
+      "event": "Dense Fog Advisory",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "area": "Phillips; Rooks; Valley; Sherman; Dawson; Buffalo; Gosper; Phelps; Kearney; Furnas; Harlan; Franklin",
+      "states": [
+        "KS",
+        "NE"
+      ],
+      "headline": "Dense Fog Advisory issued January 2 at 8:55AM CST until January 2 at 12:00PM CST by NWS Hastings NE",
+      "sender": "NWS Hastings NE",
+      "effective": "2027-01-02T08:55:00-06:00",
+      "expires": "2027-01-02T12:00:00-06:00",
+      "summary": "* WHAT...Visibility one quarter mile or less in dense fog.  * WHERE...Portions of north central Kansas and central and south central Nebraska.  * WHEN...Until noon CST today.  * IMPACTS...Low visibility could make driving conditions hazardous."
     }
   ]
 }
